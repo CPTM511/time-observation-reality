@@ -1,0 +1,51 @@
+{
+  "spectrum": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "models": {
+    "isolated": {
+      "edges": 0,
+      "endpoint_change": 0.0,
+      "endpoint_singular_values": null
+    },
+    "diagonal": {
+      "edges": 2,
+      "endpoint_change": 0.0,
+      "endpoint_singular_values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "transfer": {
+      "edges": 2,
+      "endpoint_change": 0.8839795608,
+      "endpoint_singular_values": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "reference_gaps": [
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "mixed_basis_cases": 12,
+  "expanded_dimension": 63
+}

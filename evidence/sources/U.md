@@ -158,6 +158,76 @@ K. Imai, L. Keele and T. Yamamoto · 2010
 
 **Limits** · No estimate is imported. The memory example compares two explicitly specified mechanisms.
 
+## U101
+
+**[Locality from the Spectrum](https://arxiv.org/abs/1702.06142)**
+
+J. S. Cotler, G. R. Penington and D. H. Ranard · 2017
+
+[H01](../claims/H01.md) · [H17](../claims/H17.md)
+
+**Location** · Definition of a tensor product structure and discussion of duals.
+
+**Supports** · Locality may be identifiable generically under structural restrictions.
+
+**Limits** · The examples in note 3 are deliberately special. They do not estimate how typical dual descriptions are.
+
+## U102
+
+**[Does the Hamiltonian determine the tensor product structure and the 3d space?](https://arxiv.org/abs/2401.01793)**
+
+O. C. Stoica · 2024
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md)
+
+**Location** · Abstract and nonuniqueness argument.
+
+**Supports** · A challenge to unique reconstruction of tensor factors from Hamiltonian data.
+
+**Limits** · The equivalence relation between descriptions matters. A symmetry alone need not change operational predictions.
+
+## U103
+
+**[Quantum tensor product structures are observable-induced](https://arxiv.org/abs/quant-ph/0308043)**
+
+P. Zanardi, D. Lidar and S. Lloyd · 2003
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Proposition 1.
+
+**Supports** · Commuting accessible algebras with the required completeness properties induce a tensor product structure.
+
+**Limits** · The physical choice of accessible operations still needs a justification.
+
+## U104
+
+**[Perfect Transfer of Arbitrary States in Quantum Spin Networks](https://arxiv.org/abs/quant-ph/0411020)**
+
+M. Christandl, N. Datta, T. C. Dorlas, A. Ekert, A. Kay and A. J. Landahl · 2004
+
+[H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and engineered spin-chain construction.
+
+**Supports** · Spin exchange can implement exact state transfer in suitably prepared chains.
+
+**Limits** · Note 3 compares number transfer with transverse response in a mixed background. It uses its own three-site calculation.
+
+## U105
+
+**[Quantum dynamics of a single, mobile spin impurity](https://arxiv.org/abs/1209.6468)**
+
+T. Fukuhara et al. · 2012
+
+[H01](../claims/H01.md) · [H17](../claims/H17.md)
+
+**Location** · Single-site spin addressing and time-resolved imaging in an optical lattice.
+
+**Supports** · Demonstrates how spatial propagation can be probed with separately specified lab sites.
+
+**Limits** · No numerical data imported. The lattice supplies a site structure and does not test a cosmological origin of locality.
+
 ## U11
 
 **[SU(2) Cosmological Solitons](https://arxiv.org/pdf/gr-qc/0002031)**

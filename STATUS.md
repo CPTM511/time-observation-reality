@@ -4,6 +4,18 @@
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
+## Candidate foundations under test
+
+[Research note 3](research/03-whole-state.md) tests a condition that any account of physically interacting observers must address. The test concerns a finite universe. It requires neither human subjects nor an assumed correspondence between information and experience.
+
+| Candidate | Current judgment | What would change it |
+|---|---|---|
+| A single timeless state determines both time and a unique finite set of fixed communicating regions | The requirements conflict under unitary covariance. Even relaxing uniqueness to a common graph permits opposite answers about endpoint influence. | Change a premise and predict which interventions are physically local. |
+| The state plus a distinguished family of possible variations | Recovers subsystems in the constructed cases. Closing a broader family under composition removes that division. | Derive the family from independent physical constraints and predict propagation and record orientation together. |
+| Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
+
+This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
+
 ## Progress against the research charter
 
 | Objective | Evidence in hand | What remains |
@@ -26,7 +38,7 @@ These objectives have different standards of proof. Counting papers or assigning
 
 [Research note 2](research/02-shared-record.md) separates three claims. For finite, causally ordered experiments, a static table and a sequential process can predict the same records under adaptive interventions (H04). A single physical record made from one unknown qubit faces a stronger constraint (H08). In the worked example every three of four observables fit, while the full witness is 1.032 against a ceiling of 1. The same reports can arise through different memories even when every trial is linked (H03, H05).
 
-The consequence for H16 and H17 is that separate fits cannot establish a common mechanism. Removing the proposed geometry leaves these synthetic predictions intact. The immediate priority is to find a test that varies a physical interval, a displayed cue and access to memory independently, with linked outcomes. A proposed bridge must improve a prediction over the explanation using the cue alone. The eight-direction comparison in the note identifies which assumptions still lack support.
+The consequence for H16 and H17 is that separate fits cannot establish a common mechanism. Removing the proposed geometry leaves these synthetic predictions intact. For the report study, find a test that varies a physical interval, a displayed cue and access to memory independently, with linked outcomes. A proposed bridge must improve a prediction over the explanation using the cue alone. The eight-direction comparison in the note identifies which assumptions still lack support.
 
 ## Interim result · Quantum information and clock rates
 

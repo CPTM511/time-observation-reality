@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.3 · 2026-12-24
+
+[What must a universe contain to have an inside?](research/03-whole-state.md) · [Release notes](releases/v0.2.0-alpha.3.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a conditional state-generated flow and proved the obstruction to uniquely selected, fixed interacting regions.
+- Constructed three descriptions of one abstract state, including two connected chains with incompatible endpoint predictions. Compared an alternative based on possible variations with independent dynamics.
+- Tested the repair in twelve scrambled bases. Documented its failure under enlarged control sets and the dependence of frequency ratios on the reference state. Added five sources, replay checks and an updated comparison of foundations.
+
 ## v0.2.0-alpha.2 · 2026-12-24
 
 [One past record](research/02-shared-record.md) · [Release notes](releases/v0.2.0-alpha.2.md) · [Issue 2](https://github.com/CPTM511/time-observation-reality/issues/2) · [Issue 4](https://github.com/CPTM511/time-observation-reality/issues/4)

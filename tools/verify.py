@@ -177,6 +177,25 @@ def shared_record():
     print("Research note 2 | witness, subset thresholds and memory contrasts checked")
 
 
+def whole_state():
+    from math import tanh
+    result = read(EXP / "whole_state.json")
+    subset_sums = sorted(sum(t) for r in range(4) for t in combinations((2, 3, 4), r))
+    assert result["spectrum"] == subset_sums and len(set(subset_sums)) == 8
+    m = result["models"]
+    assert [m[k]["edges"] for k in ("isolated", "diagonal", "transfer")] == [0, 2, 2]
+    assert m["isolated"]["endpoint_change"] == m["diagonal"]["endpoint_change"] == 0
+    assert m["diagonal"]["endpoint_singular_values"] == [0, 0, 0]
+    assert m["transfer"]["endpoint_singular_values"] == [1, 0, 0]
+    gain = (tanh(1)+2*tanh(1.5)+tanh(2))/4
+    assert abs(gain-m["transfer"]["endpoint_change"]) < 5.1e-11
+    lo, hi = result["reference_gaps"]
+    assert lo == [2, 3, 4] and hi == [3, 4, 5]
+    assert Fraction(lo[-1], lo[0]) != Fraction(hi[-1], hi[0])
+    assert result["expanded_dimension"] == 8**2-1 and result["mixed_basis_cases"] == 12
+    print("Research note 3 | spectrum, transfer and reference dependence checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -186,6 +205,7 @@ def main():
     monotone()
     clock_frontier()
     shared_record()
+    whole_state()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

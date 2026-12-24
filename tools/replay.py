@@ -43,6 +43,10 @@ def main(tmp):
         (copy/(code+".json")).write_text(out)
         return json.loads(out)
 
+    whole = model("whole_state")
+    assert whole == json.loads((base / "whole_state.json").read_text())
+    print("Research note 3 | spectra, transfer and scrambled-basis reconstructions reproduced")
+
     shared = model("shared_record")
     assert shared == json.loads((base / "shared_record.json").read_text())
     print("Research note 2 | classical subsets, static histories and memory routes reproduced")
