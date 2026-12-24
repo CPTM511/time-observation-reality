@@ -6,11 +6,17 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 6](research/06-space-and-records.md) tests a common reward for paths that close and records that agree. Three reversible moves per site cap the degree. Starting from uniform moves, the log probability cost of a connected graph with uniformly polynomial volume growth is still about twice the number of sites times the base-two logarithm of their number, to leading order. A fixed reward per site cannot overcome this cost. Requiring exact path closure and connectivity can restore local lattice volumes at the price of both assumptions.
+
+Rewarding agreement equally at both ends suppresses large differences in record quality. Rewarding the better end instead creates a directional contrast that is exponentially difficult to distinguish from randomly choosing a special boundary. The example has two snapshots. It supplies no duration, long-term observer or new observations. Four mechanisms with the same 90% passive agreement give fresh-input success between 50% and 90%.
+
+## The earlier direction test
+
 [Research note 5](research/05-neutral-histories.md) assigns probabilities to entire finite histories using one strength of agreement. An internal device can reliably record one side even under exact global reflection. This imposes an architecture for storing records. Exact reflection is extremely rare without conditioning. In the separate balanced model, independent cues produce a 32-step direction at 93.88% of positions on average. Repeating one cue gives only 2.69 per million. These are model calculations.
 
 The strong proposal fails to explain the selection of reality. Summing the records of an acyclic memory network with one comparison per child leaves the prior over wirings unchanged. Independent port choices remove the asymmetric prediction. The same present data can arise with genuine or counterfeit records. Independent anchors distinguish those two laws, but a sequential sampler can reproduce the complete joint distribution of the original model. Allowing all candidate interactions under a fixed link prior makes the neighbourhood of a site grow with system size.
 
-## How this changes the previous result
+## Why the choice of possible changes still matters
 
 [Research note 4](research/04-primitive-changes.md) takes the response of all observables to possible changes as input. In one finite class its symmetry identifies local systems and its strength gives the interaction graph. The graph predicts a minimum order of possible influence. A quadratic rule for sharing resources adds a prediction about writing several records at once. Independent calibration of that rule is missing.
 
@@ -20,7 +26,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-The next comparison must let the network and recording architecture vary. Seek a physical reason for sparse interactions, an entropy gradient and persistent, independently checkable records together. Match the reference measure and the rule for selecting observers when comparing with a special boundary and ordinary dynamics.
+The next comparison must allow many steps and account for every memory register. Determine whether a local conserved process can jointly select finite-dimensional neighbourhoods and successive reliable records. Test for an equivalent endpoint weighting under matched dynamics, interventions and sampling.
 
 ## Candidate foundations under test
 
@@ -32,6 +38,7 @@ The next comparison must let the network and recording architecture vary. Seek a
 | The state plus a distinguished family of possible variations | Recovers subsystems in the constructed cases. Closing a broader family under composition removes that division. | Derive the family from independent physical constraints and predict propagation and record orientation together. |
 | An untimed response determines elementary changes and record direction | A conditional graph and recording cost survive. The symmetric law fails to choose a history or orient it. | Predict a joint budget and the prevalence of stable records with no fitted direction. |
 | Symmetric agreement on whole histories | A local recording direction can be typical. Neither spatial locality nor a unique past follows. | Predict the graph and the prevalence of trustworthy recording devices without putting them in by hand. |
+| Finite coordination and agreement of paths and records | Spatial entropy defeats a fixed bounded reward per site in the tested reference. An end chosen globally by record quality mimics an explicit boundary mixture. | Supply a physical measure and an observable difference under matched preparations, allowing for the cost of reusing records. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

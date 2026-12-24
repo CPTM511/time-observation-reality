@@ -424,6 +424,20 @@ E. T. Jaynes · 1957
 
 **Limits** · A physical choice of support, measure and average agreement still requires justification.
 
+## U119
+
+**[Quantum Graphity: a model of emergent locality](https://arxiv.org/abs/0801.0861)**
+
+T. Konopka, F. Markopoulou and S. Severini · 2008
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and graph degrees of freedom.
+
+**Supports** · Sets out the program of recovering spatial locality from a dynamical graph.
+
+**Limits** · The classical ensemble of permutations in note 6 is a different model.
+
 ## U12
 
 **[Exponential potentials and cosmological scaling solutions](https://arxiv.org/pdf/gr-qc/9711068)**
@@ -437,6 +451,146 @@ E. J. Copeland, A. R. Liddle, D. Wands · 1998
 **Supports** · The classical scalar field of the exponential potential exhibits an analytic solution that evolves with scale.
 
 **Limits** · The stability conclusion of this work is based on its background and fluid conditions and does not directly apply to systems with spatial texture and new material coupling.
+
+## U120
+
+**[Statistical Mechanics of Graphity Models](https://arxiv.org/abs/0805.2283)**
+
+T. Konopka · 2008
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equations 29 through 43 and discussion of characteristic temperatures.
+
+**Supports** · Compares regular and low-energy graph counts and logarithmic inverse-temperature scales.
+
+**Limits** · Partition estimates for graphity give no record channel or exact finite probability for the present move ensemble.
+
+## U121
+
+**[Statistical mechanics of graph models and their implications for emergent spacetime manifolds](https://arxiv.org/abs/1210.3372)**
+
+S. Chen and S. S. Plotkin · 2012
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and discussion of super-extensive graph entropy.
+
+**Supports** · Identifies disorder in the large-system limit of a model that rewards local spatial regularity.
+
+**Limits** · The graph ensemble, physical assumptions and finite-size tests differ from the present case.
+
+## U122
+
+**[Small Graph Classes and Bounded Expansion](https://www.math.mcgill.ca/snorin/papers/besmall.pdf#page=4)**
+
+Z. Dvořák and S. Norine · 2010
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Theorem 4 and its proof by separators.
+
+**Supports** · Bounds labelled counts in hereditary classes with sufficiently small separators.
+
+**Limits** · The theorem concerns undirected graphs. We supply the growth argument and encode the directed moves explicitly.
+
+## U123
+
+**[A bijection for tuples of commuting permutations and a log-concavity conjecture](https://link.springer.com/article/10.1007/s40993-024-00531-8)**
+
+A. Abdesselam, P. Brunialti, T. Doan and P. Velie · 2024
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Theorem 1.1 and reduction to transitive actions.
+
+**Supports** · Counts commuting tuples with a specified number of orbits, used as a small-system check.
+
+**Limits** · Commutativity and transitivity are mathematical restrictions. Their physical origin is open.
+
+## U124
+
+**[Diameters of random circulant graphs](https://arxiv.org/abs/1103.3152)**
+
+J. Marklof and A. Strömbergsson · 2011
+
+[H01](../claims/H01.md)
+
+**Location** · Abstract and finite cyclic graphs with a fixed number of generators.
+
+**Supports** · Connects random cyclic graphs with the geometry of lattices.
+
+**Limits** · The diameter distribution is distinct from the elementary local volume bound in note 6.
+
+## U125
+
+**[Monotonicity of the Quantum Relative Entropy Under Positive Maps](https://arxiv.org/abs/1512.06117)**
+
+A. Müller-Hermes and D. Reeb · 2017
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Main monotonicity theorem.
+
+**Supports** · The channel that measures a basis and retains only disagreements cannot increase relative entropy.
+
+**Limits** · The result does not choose the measurement basis, actual graph or reference state.
+
+## U126
+
+**[Quantum Darwinism in non-ideal environments](https://arxiv.org/abs/0911.4307)**
+
+M. Zwolak, H. T. Quan and W. H. Zurek · 2009
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and mixed environmental fragments.
+
+**Supports** · Studies how mixedness of initially available recording fragments affects information storage.
+
+**Limits** · The decoherence model supplies no law for selection of the interaction graph or for subjective experience.
+
+## U127
+
+**[Thermodynamic cost of creating correlations](https://arxiv.org/abs/1404.2169)**
+
+M. Huber et al. · 2014
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and energetics of correlating thermal quantum systems.
+
+**Supports** · Separates the production of correlations in specified preparations from an unconstrained entropy count.
+
+**Limits** · Energy cost in a thermal setup cannot be inferred from the graph probability in bits.
+
+## U128
+
+**[Strong optimality of the normalized ML models as universal codes and information in data](https://research.ibm.com/publications/strong-optimality-of-the-normalized-ml-models-as-universal-codes-and-information-in-data)**
+
+J. Rissanen · 2001
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract, normalized maximum likelihood.
+
+**Supports** · Normalizing a pointwise maximum of probability laws is an established statistical construction.
+
+**Limits** · A coding criterion gives no evidence for a cosmological boundary condition.
+
+## U129
+
+**[Generalized Bhattacharyya and Chernoff upper bounds on Bayes error using quasi-arithmetic means](https://arxiv.org/abs/1401.4788)**
+
+F. Nielsen · 2014
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Bayes classification and the geometric-mean overlap bound.
+
+**Supports** · Connects binary discrimination error, total variation and distributional overlap.
+
+**Limits** · We supply a direct evaluation for the two endpoint models. Shared interventions are an additional assumption.
 
 ## U13
 

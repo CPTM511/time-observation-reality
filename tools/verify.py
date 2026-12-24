@@ -12,6 +12,7 @@ from urllib.parse import unquote, urlsplit
 
 import record_figure
 import history_figure
+import space_figure
 import clock_figure
 import figure
 import index
@@ -63,6 +64,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert space_figure.render() == space_figure.OUT.read_text(), "Run python3 tools/space_figure.py"
     assert history_figure.render() == history_figure.OUT.read_text(), "Run python3 tools/history_figure.py"
     assert record_figure.render() == record_figure.OUT.read_text(), "Run python3 tools/record_figure.py"
     assert clock_figure.render() == clock_figure.OUT.read_text(), "Run python3 tools/clock_figure.py"
@@ -272,6 +274,45 @@ def neutral_histories():
     print("Research note 5 | balanced runs, mirror condition and past probabilities checked")
 
 
+def space_records():
+    from math import comb, factorial, fsum, log2
+    d = read(EXP / "space_records.json")
+    assert d["weight"] == 9
+    for row in d["small"]:
+        n = row["n"]
+        assert sum(row["by_closed_square_count"]) == factorial(n)**3
+        if n in (2, 3, 5):
+            assert row["connected_commuting"] == factorial(n-1)*(n*n+n+1)
+    for row in d["prime"]:
+        n = row["p"]
+        bits = 2*fsum(log2(i) for i in range(1, n+1))+log2(n/(n*n+n+1))
+        assert abs(bits-row["bits_for_connected_commuting"]) < 6e-9
+        bound = 1/(1+Fraction(n*n*(n*n-1), 12*(n*n+n+1)))
+        assert Fraction(row["any_weight_upper_bound"]) == bound
+        assert abs((1+2**((bits-1-log2(n))/(3*n)))**-1 -
+                   row["connected_prior_half_mass_error_ceiling"]) < 5.1e-11
+    case = d["three_links_per_cell"]
+    deficit = 0.9*log2(1.8)+0.1*log2(0.2)
+    assert abs(case["record_cost_one_end"]-3027*deficit) < 6e-9
+    assert isclose(float(case["maximum_mixture_tv_upper"]), (4/5)**3027/2, rel_tol=1e-10)
+    assert d["gates"]["designs"] == 64 and d["gates"]["histories"] == 1024
+    # Sum directly over numbers of matches at the two ends, preserving
+    # multiplicities. This avoids the signed-difference recurrence in the model.
+    for row in d["comparison"]:
+        n = row["links"]
+        cells = [(comb(n, i)*comb(n, j), 9**i, 9**j)
+                 for i in range(n+1) for j in range(n+1)]
+        z = sum(count*max(a, b) for count, a, b in cells)
+        norm = 2*20**n
+        tv = Fraction(sum(count*abs(norm*max(a, b)-z*(a+b))
+                          for count, a, b in cells), 2*z*norm)
+        assert isclose(float(tv), float(row["tv"]), rel_tol=6e-10)
+        assert tv <= Fraction(4, 5)**n/2
+        if n == 3:
+            assert tv == Fraction(d["gates"]["max_vs_mixture_tv"])
+    print("Research note 6 | graph counts, entropy budget and two-end distributions checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -284,6 +325,7 @@ def main():
     whole_state()
     primitive_changes()
     neutral_histories()
+    space_records()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

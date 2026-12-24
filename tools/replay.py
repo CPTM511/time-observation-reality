@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    spaces = model("space_records")
+    assert spaces == json.loads((base / "space_records.json").read_text())
+    print("Research note 6 | move triples, gate challenges and boundary comparisons reproduced")
     histories = model("neutral_histories")
     assert histories == json.loads((base / "neutral_histories.json").read_text())
     print("Research note 5 | history sums, tape controls and figure data reproduced")

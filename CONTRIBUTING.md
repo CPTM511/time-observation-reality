@@ -23,6 +23,7 @@ python tools/figure.py
 python tools/clock_figure.py
 python tools/record_figure.py
 python tools/history_figure.py
+python tools/space_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## Can the same law make space and a past?
+
+Give each cell in a possible universe only three reversible moves and their inverses. Reward routes that meet and records that agree. Can one rule produce both a spatial neighbourhood and an arrow of time?
+
+**Limiting the number of neighbours still leaves too many ways to connect them.** In the model we can count how unlikely it is to get a connected space in which the number of reachable cells grows at most as a fixed power of distance. Even a complete set of accurate records cannot make such a space typical at fixed comparison strength. Requiring every pair of moves to commute can restore local lattice volumes if we also require connectivity. Each restriction needs its own explanation.
+
+![Four equally accurate records respond differently to a fresh bit. Two rival explanations of a directional history become hard to distinguish as records accumulate.](figures/space-records.svg)
+
+A time-symmetric rule can produce a direction by giving extra weight to whichever end has more accurate records. The catch is that **choosing one special end by a coin toss makes almost the same predictions**. With 96 links in the example, the largest difference in event probabilities between the two complete history laws is about 0.0000000000324. Even a fresh input cannot reliably tell them apart under the same response rule.
+
+These are proofs and finite calculations for specified ensembles. They leave the origin of physical time, observers and experience open.
+
+[Read the study and its failure tests](research/06-space-and-records.md) · [Reproduce the counts](experiments/space_records.py) · [Inspect the results](experiments/space_records.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.6)
+
 ## Can a universe with no preferred future contain observers with a past?
 
 Imagine a complete history that looks exactly the same when reflected, down to the contents of every memory. Could a device inside it still tell which way it has been recording?
@@ -166,7 +180,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 466 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 477 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -190,7 +204,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Can a physical law predict sparse interactions, an entropy gradient and trustworthy memories together, before we supply space or choose which structures count as observers? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare such a law with reversible dynamics and a special boundary. The test needs a prediction about independent records that survives matching the observer selection rules.
+Can a local rule operating over many steps predict a spatial geometry and persistent, independently verifiable records without comparing the ends of the universe or supplying fresh blank memories at each step? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare the full history probabilities and permitted interventions with an ordinary special boundary under the same dynamics.
 
 ### A separate test of the clock model
 

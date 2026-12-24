@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.6 · 2026-12-24
+
+[Can the same law make space and a past?](research/06-space-and-records.md) · [Release notes](releases/v0.2.0-alpha.6.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Counted the cost of spatial growth under a fixed number of reversible moves. Derived a joint bound for geometry and simultaneous records, an obstruction from disconnected components and a restricted lattice limit.
+- Compared four ways of producing equally accurate records. Proved a bound on the difference between rewarding the more accurate end and selecting a special end at random.
+- Added eleven sources, exhaustive graph and gate checks, a separate count of the endpoint distributions and a figure. This is a conditional theory study without new observations.
+
 ## v0.2.0-alpha.5 · 2026-12-24
 
 [Internal arrows in a time-neutral universe](research/05-neutral-histories.md) · [Release notes](releases/v0.2.0-alpha.5.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

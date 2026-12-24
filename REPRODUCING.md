@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–5 clone with `--branch v0.2.0-alpha.5`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–6 clone with `--branch v0.2.0-alpha.6`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison and history probabilities and performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts and endpoint distributions and performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 6](research/06-space-and-records.md) | Enumerate permutation triples through five cells and 1,024 gate histories. Compare two counts of the endpoint probabilities. | At 96 links the total variation is about 3.241 × 10⁻¹¹. The geometry bounds assume uniform moves before weighting. |
 | [Research note 5](research/05-neutral-histories.md) | Sum sign fields, compare the reflected and balanced cases, test memory and counterfeit snapshots, reproduce plot data | In a balanced ring, 12 independent cues give 0.938821 for a 32-step run. One repeated cue gives 0.000002687. Results are conditional on the specified measure. |
 | [Research note 4](research/04-primitive-changes.md) | Recover three weighted graphs and the triangle obstruction, propagate four memories and evaluate a five-ion summary | One of four equally readable records declines while total correlation grows. The 90% trigger has a 0.36 coherence ceiling at the published central population. |
 | [Research note 3](research/03-whole-state.md) | Reconstruct subsystems in twelve hidden bases and compare two connected chains | Identical spectra allow endpoint changes of 0 and 0.8839795608. The extra directions generate 63 traceless dimensions. |
