@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## Can a universe with no preferred future contain observers with a past?
+
+Imagine a complete history that looks exactly the same when reflected, down to the contents of every memory. Could a device inside it still tell which way it has been recording?
+
+**Yes, in a finite model with a recording mechanism.** We give more weight to histories in which adjacent records agree. Neither end is special. We then ask if a device can recover events that played no part in choosing its direction. A device in the reflected half succeeds in the opposite direction.
+
+![The probability of 32 aligned steps rises to 93.88% with 12 independent cues on a balanced ring. The probability of correctly reconstructing all 32 events within a coherent run is 8.13%.](figures/history-arrows.svg)
+
+A less restrictive test gives every history exactly as many forward as backward positions. With 12 independent cues per link, a random position has a **93.88%** chance of sustaining one direction for 32 steps. With the same bit copied 12 times, the chance is **2.69 in a million**. The calculation holds the number of registers and the elementary memory accuracy fixed. Requiring exact balance is itself a strong selection.
+
+The most revealing failure comes when we let the **wiring of the observer** vary. For a broad class of memory trees the rule gives no extra weight to any wiring. If each slot chooses its input independently, both sides become equally predictive. The proposal also connects far too many sites when every pair can interact. A second model can reproduce the entire local snapshot while breaking the connection to the apparent past. Checking independent records could distinguish the two. Neither model explains why an observer has conscious experience.
+
+[Read the derivation and counterexamples](research/05-neutral-histories.md) · [Reproduce the model](experiments/neutral_histories.py) · [Inspect the numbers](experiments/neutral_histories.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.5)
+
 ## Which changes are elementary?
 
 Suppose the only new physical input is a rule for how strongly possible changes disturb each observable. Could that rule reveal what the universe is made of, which parts can affect each other and why memories point toward the past?
@@ -152,7 +166,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 459 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 466 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -176,7 +190,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Can a law on whole histories select both the structure of possible changes and the direction in which durable records accumulate? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) now asks what could break the symmetry between a history and its reverse. A boundary imposed by hand and an observer who defines the past from local records remain distinct alternatives.
+Can a physical law predict sparse interactions, an entropy gradient and trustworthy memories together, before we supply space or choose which structures count as observers? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare such a law with reversible dynamics and a special boundary. The test needs a prediction about independent records that survives matching the observer selection rules.
 
 ### A separate test of the clock model
 

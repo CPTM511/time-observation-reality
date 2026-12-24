@@ -6,6 +6,12 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 5](research/05-neutral-histories.md) assigns probabilities to entire finite histories using one strength of agreement. An internal device can reliably record one side even under exact global reflection. This imposes an architecture for storing records. Exact reflection is extremely rare without conditioning. In the separate balanced model, independent cues produce a 32-step direction at 93.88% of positions on average. Repeating one cue gives only 2.69 per million. These are model calculations.
+
+The strong proposal fails to explain the selection of reality. Summing the records of an acyclic memory network with one comparison per child leaves the prior over wirings unchanged. Independent port choices remove the asymmetric prediction. The same present data can arise with genuine or counterfeit records. Independent anchors distinguish those two laws, but a sequential sampler can reproduce the complete joint distribution of the original model. Allowing all candidate interactions under a fixed link prior makes the neighbourhood of a site grow with system size.
+
+## How this changes the previous result
+
 [Research note 4](research/04-primitive-changes.md) takes the response of all observables to possible changes as input. In one finite class its symmetry identifies local systems and its strength gives the interaction graph. The graph predicts a minimum order of possible influence. A quadratic rule for sharing resources adds a prediction about writing several records at once. Independent calibration of that rule is missing.
 
 Three separate tests limit the claim.
@@ -14,7 +20,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-The next central comparison is between a probability law on whole histories, a stipulated asymmetric boundary and local observer orientation within a symmetric ensemble. Require a prediction about both elementary changes and persistent records. Do not infer the presence of a subject from agreement alone.
+The next comparison must let the network and recording architecture vary. Seek a physical reason for sparse interactions, an entropy gradient and persistent, independently checkable records together. Match the reference measure and the rule for selecting observers when comparing with a special boundary and ordinary dynamics.
 
 ## Candidate foundations under test
 
@@ -25,6 +31,7 @@ The next central comparison is between a probability law on whole histories, a s
 | A single timeless state determines both time and a unique finite set of fixed communicating regions | The requirements conflict under unitary covariance. Even relaxing uniqueness to a common graph permits opposite answers about endpoint influence. | Change a premise and predict which interventions are physically local. |
 | The state plus a distinguished family of possible variations | Recovers subsystems in the constructed cases. Closing a broader family under composition removes that division. | Derive the family from independent physical constraints and predict propagation and record orientation together. |
 | An untimed response determines elementary changes and record direction | A conditional graph and recording cost survive. The symmetric law fails to choose a history or orient it. | Predict a joint budget and the prevalence of stable records with no fitted direction. |
+| Symmetric agreement on whole histories | A local recording direction can be typical. Neither spatial locality nor a unique past follows. | Predict the graph and the prevalence of trustworthy recording devices without putting them in by hand. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

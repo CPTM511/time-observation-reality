@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.5 · 2026-12-24
+
+[Internal arrows in a time-neutral universe](research/05-neutral-histories.md) · [Release notes](releases/v0.2.0-alpha.5.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived the probability of a coherent direction and independent recall under a symmetric measure, exact sign balance and exact reflection. Tested cue repetition, different noise levels and local normalization.
+- Proved that the weight leaves the prior over a class of memory wirings unchanged. Freeing the choice of input at each slot eliminates the directional advantage.
+- Found excessive connectivity when the same weight selects possible links. Constructed an equivalent sequential sampler and a counterfeit with the same local evidence but different predictions for an independent audit.
+- Added seven references, a figure, finite sums, small exhaustive checks and a separate verification method. The model assumes memory slots and supplies no new observational evidence.
+
 ## v0.2.0-alpha.4 · 2026-12-24
 
 [Elementary changes and the direction of records](research/04-primitive-changes.md) · [Release notes](releases/v0.2.0-alpha.4.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

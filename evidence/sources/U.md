@@ -326,6 +326,104 @@ T. Monz et al. · 2011
 
 **Limits** · The four rounded summary values permit a retrospective comparison. The experiment does not test the proposed joint resource law or human observation.
 
+## U112
+
+**[The Quantum Mechanical Arrows of Time](https://arxiv.org/abs/1301.2844)**
+
+J. B. Hartle · 2013
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and time-neutral model cosmologies.
+
+**Supports** · Arrows can differ across regions even with global symmetry.
+
+**Limits** · The argument uses quantum cosmological models on given backgrounds. It does not verify this classical memory law.
+
+## U113
+
+**[Science in a Very Large Universe](https://arxiv.org/abs/0906.0042)**
+
+M. Srednicki and J. Hartle · 2009
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and xerographic distributions.
+
+**Supports** · Repeated observer data require explicit assumptions about location to make further first-person predictions.
+
+**Limits** · The theory and sampling rule must be assessed together. Uniform sampling is one choice.
+
+## U114
+
+**[Time's Arrow and Self-Locating Probability](https://arxiv.org/abs/2001.09972)**
+
+E. K. Chen · 2020
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of the Past Hypothesis with fluctuations.
+
+**Supports** · Rules for locating a subject can affect comparisons between explanations of apparent memories.
+
+**Limits** · This is an argument for underdetermination. It gives no observed frequency of false histories.
+
+## U115
+
+**[Probability distribution of magnetization in the one-dimensional Ising model: Effects of boundary conditions](https://arxiv.org/abs/cond-mat/0308442)**
+
+T. Antal, M. Droz and Z. Rácz · 2003
+
+[H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Magnetization and boundary conditions in the finite Ising chain.
+
+**Supports** · Provides a precedent for counting configurations of a periodic binary chain at given magnetization.
+
+**Limits** · Spin statistics alone carry no memory semantics. The array and reflected microhistory calculations are separate.
+
+## U116
+
+**[Phase transitions in exactly solvable decorated model of localized Ising spins and itinerant electrons](https://arxiv.org/abs/0908.2880)**
+
+J. Strečka, A. Tanaka and M. Jaščur · 2009
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Generalized decoration-iteration transformation.
+
+**Supports** · Auxiliary degrees of freedom can be summed out to obtain an effective Ising interaction.
+
+**Limits** · The physical model concerns electrons and spins. It does not implement the binary recording proposal.
+
+## U117
+
+**[On the Onsager-Yang-Value of the Spontaneous Magnetization](https://ipparco.roma1.infn.it/pagine/deposito/1967-1979/onsageryang.pdf#page=1)**
+
+G. Benettin, G. Gallavotti, G. Jona-Lasinio and A. L. Stella · 1973
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equations 1.1 through 1.3 in Communications in Mathematical Physics 30, 45–54.
+
+**Supports** · Gives the critical condition and distinguishes the bulk order parameter from finite zero-field magnetization.
+
+**Limits** · The threshold in note 5 assumes an infinite square lattice of equally coupled selectors.
+
+## U118
+
+**[Information Theory and Statistical Mechanics](https://doi.org/10.1103/PhysRev.106.620)**
+
+E. T. Jaynes · 1957
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and maximum entropy inference, Physical Review 106, 620.
+
+**Supports** · Provides an inference principle for assigning probabilities subject to known averages.
+
+**Limits** · A physical choice of support, measure and average agreement still requires justification.
+
 ## U12
 
 **[Exponential potentials and cosmological scaling solutions](https://arxiv.org/pdf/gr-qc/9711068)**

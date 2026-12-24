@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    histories = model("neutral_histories")
+    assert histories == json.loads((base / "neutral_histories.json").read_text())
+    print("Research note 5 | history sums, tape controls and figure data reproduced")
     primitive = model("primitive_changes")
     assert primitive == json.loads((base / "primitive_changes.json").read_text())
     print("Research note 4 | graph inversion, memory slopes and ion comparison reproduced")

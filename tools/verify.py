@@ -11,6 +11,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 import record_figure
+import history_figure
 import clock_figure
 import figure
 import index
@@ -62,6 +63,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert history_figure.render() == history_figure.OUT.read_text(), "Run python3 tools/history_figure.py"
     assert record_figure.render() == record_figure.OUT.read_text(), "Run python3 tools/record_figure.py"
     assert clock_figure.render() == clock_figure.OUT.read_text(), "Run python3 tools/clock_figure.py"
     for v in inputs.manifest():
@@ -227,6 +229,49 @@ def primitive_changes():
     print("Research note 4 | weighted cost, diverging slopes and five-ion bounds checked")
 
 
+def neutral_histories():
+    from math import prod, comb
+    d = read(EXP / "neutral_histories.json")
+    assert d["parameters"] == {"sites": 1024, "depth": 32, "bits": 12, "strength": "0.99"}
+    c, n, length = 0.99, 1024, 32
+
+    def match(value, actual):
+        assert isclose(float(value), actual, rel_tol=2e-12), (value, actual)
+
+    # Independent recurrence for relative weights, normalized to two walls.
+    for name, R in (("independent", (1+c**3)**12),
+                    ("repeated", 2/(1+((1-c**3)/(1+c**3))**12)),
+                    ("conditional_normalization", 1)):
+        row = d[name]
+        match(row["ratio"], R)
+        m = n//2
+        w, h = 1., (m-length+1)/m
+        z, hits = w, h
+        for r in range(1, m):
+            w *= ((m-r)/R)**2/(r*(r+1))
+            h *= max(0, m-length+1-r)/(m-r)
+            z += w
+            hits += w*h
+        match(row["run_balanced"], hits/z)
+        match(row["two_walls_given_balance"], 1/z)
+        match(row["oldest_accuracy_balanced"], (1+c**length*hits/z)/2)
+        # Choose even sets of domain walls, excluding the internal window edges.
+        def partitions(count):
+            # Scale both partition functions by 1/4 to keep 2**1024 finite.
+            return sum((comb(count, j)/2)*((1/R)**j) for j in range(0, count+1, 2))
+        match(row["run_free"], partitions(n-length+1)/partitions(n))
+        match(row["mass_balanced"], (n/(4*R**2))*z/partitions(n))
+    best = prod((1+c**i)/2 for i in range(1, length+1))
+    match(d["coherent"]["best_exact_past"], best)
+    match(d["coherent"]["all_match_likelihood_ratio"], best*2**length)
+    cp = 2*c/(1+c*c)
+    match(d["mirror"]["safe_and_coherent"], (1-4*length/n)/(1+(1+cp**3)**-12)**(length-1))
+    assert d["routes_checked"] == 64
+    match(d["free_routing"]["either_side_accuracy"], (1+(c/2)**length)/2)
+    match(d["optional_link"]["equal"], 1/(1+4*(1+c**3)**-12))
+    print("Research note 5 | balanced runs, mirror condition and past probabilities checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -238,6 +283,7 @@ def main():
     shared_record()
     whole_state()
     primitive_changes()
+    neutral_histories()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 
