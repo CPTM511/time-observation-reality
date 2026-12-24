@@ -81,6 +81,9 @@ def indexed():
         if hid in ("H07", "H08", "H16", "H17"):
             page.append("[Research note 1 · The clock-rate bound and its assumptions]"
                         "(../../research/01-clock-frontier.md)")
+        if hid in ("H03", "H04", "H05", "H08", "H16", "H17"):
+            page.append("[Research note 2 · Static histories, access and memory]"
+                        "(../../research/02-shared-record.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

@@ -158,6 +158,25 @@ def clock_frontier():
     print("Research note 1 | stored clock interval and remote branch gap checked")
 
 
+def shared_record():
+    result = read(EXP / "shared_record.json")
+    c, q = Fraction(3, 5), Fraction(7, 10)
+    residual = Fraction(4, 5)
+    assert c**2 + residual**2 == 1
+    eta = q * residual
+    assert result["early"] == float(c) and result["late"] == float(eta)
+    assert q < sqrt(3)-1 and eta < Fraction(2, 3)
+    assert isclose(result["pair_construction_limit"], (sqrt(3)-1)*float(residual))
+    assert isclose(result["common_limit"], float(residual*2/3))
+    assert eta - residual*2/3 == Fraction(2, 75)
+    witness = c*c + 3*residual*eta/2
+    assert result["witness"] == float(witness) > result["witness_limit"] == 1
+    assert result["subsets_of_three"] == 4 and result["static_policy_checks"] == 8*3**2
+    assert result["report_correlations"] == [0.98, 0.98, -0.98, 0.98]
+    assert c*c + 3*residual*eta*Fraction(49, 50)/2 == Fraction(101856, 100000)
+    print("Research note 2 | witness, subset thresholds and memory contrasts checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -166,6 +185,7 @@ def main():
     decision()
     monotone()
     clock_frontier()
+    shared_record()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

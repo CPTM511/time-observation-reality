@@ -18,7 +18,17 @@ This is a mathematical example. It requires coherent access to the signal. The 1
 
 [Read the argument](paper/README.md#three-clocks) · [Inspect the integer bounds](experiments/arc_cert.json) · [Run the calculation](experiments/arc_cert.py) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/3)
 
-## New result · How uniform can a clock remain?
+## Can one past record explain every later observation?
+
+A complete table of histories can reproduce the records of a sequential experiment, even when an observer changes the next question in response to an earlier answer. How much of that table could the observer actually carry with them?
+
+In a two-level clock model, an early energy reading and three possible phase questions give four observables. **Every three admit a common classical record. All four together exclude one.** At an early contrast of 0.60, a single record made from one qubit permits average phase contrast at most 8/15 (about 0.5333). The model reaches 0.56 by keeping the qubit available.
+
+The same passive reports also arise from two different memory pathways. Selectively inverting one stored bit separates their predictions. This calculation shows what an experiment could distinguish. The origin of time and the experience of passage remain open.
+
+[Read the argument across all eight directions](research/02-shared-record.md) · [Inspect the synthetic results](experiments/shared_record.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.2)
+
+## How uniform can a clock remain?
 
 Suppose a device receives a single unknown qubit and must write a complete classical record before learning which phase will be checked. How much information can the record reveal while leaving the qubit recoverable?
 
@@ -118,7 +128,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 442 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 448 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 

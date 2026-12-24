@@ -43,6 +43,10 @@ def main(tmp):
         (copy/(code+".json")).write_text(out)
         return json.loads(out)
 
+    shared = model("shared_record")
+    assert shared == json.loads((base / "shared_record.json").read_text())
+    print("Research note 2 | classical subsets, static histories and memory routes reproduced")
+
     frontier = model("clock_frontier")
     saved = json.loads((base / "clock_frontier.json").read_text())
     assert frontier == saved, "Clock bounds differ from the archived enclosures"

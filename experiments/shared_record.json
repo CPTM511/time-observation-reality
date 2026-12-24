@@ -1,0 +1,16 @@
+{
+  "early": 0.6,
+  "late": 0.56,
+  "subsets_of_three": 4,
+  "common_limit": 0.5333333333,
+  "pair_construction_limit": 0.5856406461,
+  "witness": 1.032,
+  "witness_limit": 1.0,
+  "static_policy_checks": 72,
+  "report_correlations": [
+    0.98,
+    0.98,
+    -0.98,
+    0.98
+  ]
+}

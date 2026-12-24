@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For the first clock-bound study clone with `--branch v0.2.0-alpha.1`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For both research notes clone with `--branch v0.2.0-alpha.2`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds and performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds and common-record witness and performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 2](research/02-shared-record.md) | Construct all four three-observable parents, check 72 input-policy cases and compare two memory routes | Synthetic contrasts 0.60 and 0.56 give a witness of 1.032 above the common-record limit of 1. |
 | [Research note 1](research/01-clock-frontier.md) | Regenerate seven clock bounds, test 175 curvature cases and compare remote preparations | Synthetic instruments. Continuous bound uses two analytic certificates with 128-bit interval arithmetic. |
 | H.31 and H.33 | Distance bounds, integrals, benchmark fit and coupling removal | Compressed data, retrospective test |
 | H.23 and H.29 | Seven integer records, interval bounds, short aperture and peaks | Omitting `--peaks` skips peak checks. No new instrument experiment was run. |

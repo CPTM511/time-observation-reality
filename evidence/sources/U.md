@@ -144,6 +144,20 @@ V. Katariya, M. M. Wilde · 2021
 
 **Limits** · The number of times and the allowed channel types per round are specified. Higher frequency numbers are not directly equivalent to ordinary spatial dimensions.
 
+## U100
+
+**[Identification, Inference and Sensitivity Analysis for Causal Mediation Effects](https://arxiv.org/abs/1011.1079)**
+
+K. Imai, L. Keele and T. Yamamoto · 2010
+
+[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract, identification assumptions and sensitivity analysis.
+
+**Supports** · An observed intermediate variable requires causal assumptions to identify its role as a mediator.
+
+**Limits** · No estimate is imported. The memory example compares two explicitly specified mechanisms.
+
 ## U11
 
 **[SU(2) Cosmological Solitons](https://arxiv.org/pdf/gr-qc/0002031)**
@@ -1319,3 +1333,73 @@ O. Johnson and C. Goldschmidt · 2005
 **Supports** · Independent discrete log-concave laws preserve log concavity under convolution. The note gives its own two-by-two minor argument for the reflected sequence.
 
 **Limits** · The restricted angular interval needs a separate proof. The convolution step covers only the full circle.
+
+## U95
+
+**[Strong Functional Representation Lemma and Applications to Coding Theorems](https://arxiv.org/abs/1701.02827)**
+
+C. T. Li and A. El Gamal · 2017
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract, representation of a channel with independent randomness.
+
+**Supports** · Functional representation offers a general precedent for the finite construction in note 2.
+
+**Limits** · The construction presupposes a causal order and does not select a metaphysics of time.
+
+## U96
+
+**[State discrimination with post-measurement information and incompatibility of quantum measurements](https://arxiv.org/abs/1804.09693)**
+
+C. Carmeli, T. Heinosaari and A. Toigo · 2018
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, timing of side information and compatibility.
+
+**Supports** · Delayed information can distinguish compatible measurements from access to a quantum system.
+
+**Limits** · The early energy flag and the memory intervention in note 2 impose different operational conditions.
+
+## U97
+
+**[Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery](https://arxiv.org/abs/2003.00785)**
+
+N. Andrejic and R. Kunjwal · 2020
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Example 6, trine spin axes.
+
+**Supports** · Pair and triple thresholds for the three planar measurements agree after sign relabeling.
+
+**Limits** · The trine calculation alone places no restriction on the early energy flag.
+
+## U98
+
+**[On compatibility of binary qubit measurements](https://arxiv.org/abs/2407.07711)**
+
+D. Grinko and R. Uola · 2024
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and geometric characterization for unbiased measurements.
+
+**Supports** · General criteria exist for joint measurement of finite families of binary qubit observables.
+
+**Limits** · The witness in note 2 uses balanced contrasts and directly constructs the required joint flag and answer effects.
+
+## U99
+
+**[Sequential random access codes and self-testing of quantum measurement instruments](https://arxiv.org/abs/1905.06726)**
+
+K. Mohan, A. Tavakoli and N. Brunner · 2019
+
+[H08](../claims/H08.md)
+
+**Location** · Abstract, sequential prepare-transform-measure protocol.
+
+**Supports** · Information tradeoffs in sequential access with a surviving quantum system have known precedents.
+
+**Limits** · The task and input ensemble differ from the phase queries in note 2.

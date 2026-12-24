@@ -22,11 +22,17 @@ These objectives have different standards of proof. Counting papers or assigning
 4. **Additional dimensions can be constrained conditionally.** The synthetic beam requires different amounts of hidden deformation depending on whether the whole cross-section is known to avoid a focus. Visible directions alone do not certify that premise. [Geometry and hidden degrees of freedom](paper/README.md#hidden-directions)
 5. **Duration and passage reports test a restricted model.** Even the more permissive ordering accommodates at most 27 of 43 pairs with the stated tolerances. The data leave room for individual scales and stochastic mechanisms. Symmetric branching separately challenges unique personal continuation based on memory alone. [Reports and identity](paper/README.md#direction-memory-and-experience)
 
+## What a common foundation must explain
+
+[Research note 2](research/02-shared-record.md) separates three claims. For finite, causally ordered experiments, a static table and a sequential process can predict the same records under adaptive interventions (H04). A single physical record made from one unknown qubit faces a stronger constraint (H08). In the worked example every three of four observables fit, while the full witness is 1.032 against a ceiling of 1. The same reports can arise through different memories even when every trial is linked (H03, H05).
+
+The consequence for H16 and H17 is that separate fits cannot establish a common mechanism. Removing the proposed geometry leaves these synthetic predictions intact. The immediate priority is to find a test that varies a physical interval, a displayed cue and access to memory independently, with linked outcomes. A proposed bridge must improve a prediction over the explanation using the cue alone. The eight-direction comparison in the note identifies which assumptions still lack support.
+
 ## Interim result · Quantum information and clock rates
 
 [Research note 1](research/01-clock-frontier.md) derives a sharp limit on the uniformity of a clock that responds to a classical record of a single qubit. A remote choice of ensemble exposes an inconsistency in a separate branch-dependent prescription. For an ordinary local instrument the analysis includes recovery of the qubit, different output profiles and a per-trial volume floor. Seven numerical enclosures test the calculation.
 
-This narrows H08 and the conditional H17 model. A hidden preparation label defeats the limit. A software clock can reproduce the displayed values with no change in geometry. No independent clock measurement, consciousness-dependent term or common ontology follows. The next step is to control finite angular sampling and instrument drift before comparing independently measured clocks.
+This narrows H08 and the conditional H17 model. A hidden preparation label defeats the limit. A software clock can reproduce the displayed values with no change in geometry. No independent clock measurement, consciousness-dependent term or common ontology follows. For this specific test, control finite angular sampling and instrument drift before comparing independently measured clocks.
 
 ## What could move the assessment?
 

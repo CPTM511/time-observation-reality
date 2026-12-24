@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.2 · 2026-12-24
+
+[One past record](research/02-shared-record.md) · [Release notes](releases/v0.2.0-alpha.2.md) · [Issue 2](https://github.com/CPTM511/time-observation-reality/issues/2) · [Issue 4](https://github.com/CPTM511/time-observation-reality/issues/4)
+
+- Separated representation of complete histories from information physically available to a local observer. Constructed a four-observable example with compatible proper subsets and an incompatible full set.
+- Compared two observationally equivalent memory pathways under selective intervention. Mapped the limits of both results across the eight research directions.
+- Added a deterministic replay, exact checks of the witness, six sources and a program-level criterion for choosing subsequent investigations. No experimental data were added.
+
 ## v0.2.0-alpha.1 · 2026-12-24
 
 [Clock uniformity and quantum disturbance](research/01-clock-frontier.md) · [Release notes](releases/v0.2.0-alpha.1.md) · [Issue 2](https://github.com/CPTM511/time-observation-reality/issues/2)

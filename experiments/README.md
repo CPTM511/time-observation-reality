@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 2 · One common record](../research/02-shared-record.md) | [Constructions and policy checks](shared_record.py) · [Synthetic results](shared_record.json) |
 | [Research note 1 · Clock uniformity](../research/01-clock-frontier.md) | [Solver and interval certificate](clock_frontier.py) · [Seven enclosures](clock_frontier.json) |
 | [H.31 · First extrapolation](../paper/README.md#the-distance-test) | [Data reader](bao_data.py) · [Bounds and covariance](arc_bao.py) · [Results](arc_bao.json) |
 | H.33 and H.35 · Revised background and controls | [Calculation](arc_late.py) · [Results](arc_late.json) · [Removal test](../appendix/H/35.md) |
