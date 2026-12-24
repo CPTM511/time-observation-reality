@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 4 · Primitive changes](../research/04-primitive-changes.md) | [Graph and record checks](primitive_changes.py) · [Five-ion input](monz_five.json) · [Results](primitive_changes.json) |
 | [Research note 3 · State and locality](../research/03-whole-state.md) | [Reconstruction](whole_state.py) · [Synthetic results](whole_state.json) |
 | [Research note 2 · One common record](../research/02-shared-record.md) | [Constructions and policy checks](shared_record.py) · [Synthetic results](shared_record.json) |
 | [Research note 1 · Clock uniformity](../research/01-clock-frontier.md) | [Solver and interval certificate](clock_frontier.py) · [Seven enclosures](clock_frontier.json) |

@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For all three research notes clone with `--branch v0.2.0-alpha.3`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–4 clone with `--branch v0.2.0-alpha.4`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness and state reconstruction and performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost and five-ion comparison and performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 4](research/04-primitive-changes.md) | Recover three weighted graphs and the triangle obstruction, propagate four memories and evaluate a five-ion summary | One of four equally readable records declines while total correlation grows. The 90% trigger has a 0.36 coherence ceiling at the published central population. |
 | [Research note 3](research/03-whole-state.md) | Reconstruct subsystems in twelve hidden bases and compare two connected chains | Identical spectra allow endpoint changes of 0 and 0.8839795608. The extra directions generate 63 traceless dimensions. |
 | [Research note 2](research/02-shared-record.md) | Construct all four three-observable parents, check 72 input-policy cases and compare two memory routes | Synthetic contrasts 0.60 and 0.56 give a witness of 1.032 above the common-record limit of 1. |
 | [Research note 1](research/01-clock-frontier.md) | Regenerate seven clock bounds, test 175 curvature cases and compare remote preparations | Synthetic instruments. Continuous bound uses two analytic certificates with 128-bit interval arithmetic. |

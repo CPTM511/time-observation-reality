@@ -4,6 +4,18 @@
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
+## What the latest attempt at unification explains
+
+[Research note 4](research/04-primitive-changes.md) takes the response of all observables to possible changes as input. In one finite class its symmetry identifies local systems and its strength gives the interaction graph. The graph predicts a minimum order of possible influence. A quadratic rule for sharing resources adds a prediction about writing several records at once. Independent calibration of that rule is missing.
+
+Three separate tests limit the claim.
+
+- The symmetry leaves no unique nonzero traceless generator. A static constraint on possible paths still needs something to select an actual history.
+- Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
+- A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
+
+The next central comparison is between a probability law on whole histories, a stipulated asymmetric boundary and local observer orientation within a symmetric ensemble. Require a prediction about both elementary changes and persistent records. Do not infer the presence of a subject from agreement alone.
+
 ## Candidate foundations under test
 
 [Research note 3](research/03-whole-state.md) tests a condition that any account of physically interacting observers must address. The test concerns a finite universe. It requires neither human subjects nor an assumed correspondence between information and experience.
@@ -12,6 +24,7 @@ The strongest result so far is a set of conditional links between **what a syste
 |---|---|---|
 | A single timeless state determines both time and a unique finite set of fixed communicating regions | The requirements conflict under unitary covariance. Even relaxing uniqueness to a common graph permits opposite answers about endpoint influence. | Change a premise and predict which interventions are physically local. |
 | The state plus a distinguished family of possible variations | Recovers subsystems in the constructed cases. Closing a broader family under composition removes that division. | Derive the family from independent physical constraints and predict propagation and record orientation together. |
+| An untimed response determines elementary changes and record direction | A conditional graph and recording cost survive. The symmetric law fails to choose a history or orient it. | Predict a joint budget and the prevalence of stable records with no fitted direction. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

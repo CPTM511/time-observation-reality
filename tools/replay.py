@@ -43,6 +43,11 @@ def main(tmp):
         (copy/(code+".json")).write_text(out)
         return json.loads(out)
 
+    shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    primitive = model("primitive_changes")
+    assert primitive == json.loads((base / "primitive_changes.json").read_text())
+    print("Research note 4 | graph inversion, memory slopes and ion comparison reproduced")
+
     whole = model("whole_state")
     assert whole == json.loads((base / "whole_state.json").read_text())
     print("Research note 3 | spectra, transfer and scrambled-basis reconstructions reproduced")

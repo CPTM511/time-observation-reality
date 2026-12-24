@@ -1,0 +1,52 @@
+{
+  "graphs": {
+    "weighted_star": {
+      "symmetry_dimension": 12,
+      "recovered": true
+    },
+    "path": {
+      "symmetry_dimension": 12,
+      "recovered": true
+    },
+    "complete": {
+      "symmetry_dimension": 12,
+      "recovered": true
+    },
+    "triangle": {
+      "symmetry_dimension": 36,
+      "recovered": false
+    }
+  },
+  "records": {
+    "weighted_perfect_length": 2.9386908396,
+    "four_to_one_ratios": [
+      4.0,
+      2.0,
+      1.0
+    ],
+    "readout_success": 0.9330127019,
+    "contrast_slopes": [
+      0.5,
+      0.5,
+      0.5,
+      -1
+    ],
+    "total_correlation_slope": 0.4757130754
+  },
+  "ions": [
+    {
+      "sd_shift": 0,
+      "dephasing_ceiling": 0.36,
+      "coherence": 0.929,
+      "critical_threshold": "929/969",
+      "retained_fraction_min": "569/600"
+    },
+    {
+      "sd_shift": 3,
+      "dephasing_ceiling": 0.468,
+      "coherence": 0.905,
+      "critical_threshold": "905/957",
+      "retained_fraction_min": "437/480"
+    }
+  ]
+}

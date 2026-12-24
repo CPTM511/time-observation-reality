@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.4 · 2026-12-24
+
+[Elementary changes and the direction of records](research/04-primitive-changes.md) · [Release notes](releases/v0.2.0-alpha.4.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Inverted an untimed quadratic response. Recovered a weighted graph in a finite class, identified a three-site exception and proved an obstruction to selecting a unique generator.
+- Derived a conditional minimum cost of redundant writing. Compared three competing resource laws, time-reversed histories and a common blank boundary with diverging local record slopes.
+- Added a retrospective five-ion test of an agreement-only dephasing rule, six sources, a reproducible figure, full checks and revised assessments. No new experiment or claim of a unified physical theory.
+
 ## v0.2.0-alpha.3 · 2026-12-24
 
 [What must a universe contain to have an inside?](research/03-whole-state.md) · [Release notes](releases/v0.2.0-alpha.3.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

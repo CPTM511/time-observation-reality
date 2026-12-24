@@ -10,6 +10,7 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
+import record_figure
 import clock_figure
 import figure
 import index
@@ -61,6 +62,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert record_figure.render() == record_figure.OUT.read_text(), "Run python3 tools/record_figure.py"
     assert clock_figure.render() == clock_figure.OUT.read_text(), "Run python3 tools/clock_figure.py"
     for v in inputs.manifest():
         path = ROOT / v["path"]
@@ -196,6 +198,35 @@ def whole_state():
     print("Research note 3 | spectrum, transfer and reference dependence checked")
 
 
+def primitive_changes():
+    from hashlib import sha256
+    from math import log, pi
+    raw = (EXP / "monz_five.json").read_bytes()
+    assert sha256(raw).hexdigest() == "0688c9bcbeaa192222fa812041ea46e4cbb6dcf77861146b4a0b2c4d61a27e94"
+    data = json.loads(raw)
+    result = read(EXP / "primitive_changes.json")
+    for name in ("path", "weighted_star", "complete"):
+        assert result["graphs"][name] == {"symmetry_dimension": 12, "recovered": True}
+    assert result["graphs"]["triangle"] == {"symmetry_dimension": 36, "recovered": False}
+    r = result["records"]
+    assert abs(r["weighted_perfect_length"]-pi*sqrt(1+4+9)/4) < 5.1e-11
+    assert r["four_to_one_ratios"] == [4, 2, 1]
+    assert abs(r["readout_success"]-(2+sqrt(3))/4) < 5.1e-11
+    assert r["contrast_slopes"] == [0.5]*3+[-1]
+    assert abs(r["total_correlation_slope"]-sqrt(3)*log(3)/4) < 5.1e-11
+    assert [v["sd_shift"] for v in result["ions"]] == [0, 3]
+    for case in result["ions"]:
+        def lower(key):
+            return Fraction(data[key])-case["sd_shift"]*Fraction(data[key+"_sd"])
+        a, b = lower("agreement"), lower("coherence")
+        bound = 9*(1-a)
+        assert Fraction(str(case["dephasing_ceiling"])) == bound < b
+        assert Fraction(str(case["coherence"])) == b
+        assert Fraction(case["critical_threshold"]) == b/(1-a+b)
+        assert Fraction(case["retained_fraction_min"]) == (b-bound)/(a-bound)
+    print("Research note 4 | weighted cost, diverging slopes and five-ion bounds checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -206,6 +237,7 @@ def main():
     clock_frontier()
     shared_record()
     whole_state()
+    primitive_changes()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

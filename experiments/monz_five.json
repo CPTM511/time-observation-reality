@@ -1,0 +1,10 @@
+{
+  "source": "U111",
+  "url": "https://arxiv.org/pdf/1009.6126v2",
+  "column": "Table I, five ions",
+  "units": "Fractions converted from percentages, uncertainties are reported standard deviations",
+  "agreement": "0.960",
+  "agreement_sd": "0.004",
+  "coherence": "0.929",
+  "coherence_sd": "0.008"
+}
