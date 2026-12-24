@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="410" viewBox="0 0 1120 410" role="img" aria-labelledby="title desc">
+<title id="title">DESI DR2 · test of the first late-time extrapolation</title>
+<desc id="desc">At redshifts 0.510, 0.706 and 0.934 all measured central ratios are below the lower bounds of the first model. See H.31 for assumptions and covariance.</desc>
+<rect x="0" y="0" width="1120" height="410" rx="15" fill="#f3f7f7"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
+<text x="38" y="47" text-anchor="start" font-size="27" fill="#142d40" font-weight="700">DESI DR2    /    Distance ratio   D<tspan dy="5" font-size="17">M</tspan><tspan dy="-5">  /  D</tspan><tspan dy="5" font-size="17">H</tspan></text>
+<circle cx="642" cy="39" r="8.5" fill="#04695f" />
+<text x="662" y="45" text-anchor="start" font-size="18" fill="#04695f" font-weight="600">Observed</text>
+<path d="M 829 29 l 10 10 -10 10 -10 -10 Z" fill="#a34423"/>
+<text x="850" y="45" text-anchor="start" font-size="18" fill="#a34423" font-weight="600">Model lower limit</text>
+<text x="40" y="95" text-anchor="start" font-size="18" fill="#486174" font-weight="400">Redshift</text>
+<path d="M201.0 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="201.0" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">0.4</text>
+<path d="M307.38 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="307.38" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">0.6</text>
+<path d="M413.75 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="413.75" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">0.8</text>
+<path d="M520.12 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="520.12" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">1.0</text>
+<path d="M626.5 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="626.5" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">1.2</text>
+<path d="M732.87 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="732.87" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">1.4</text>
+<path d="M839.25 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="839.25" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">1.6</text>
+<path d="M945.63 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="945.63" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">1.8</text>
+<path d="M1052.0 112V320" stroke="#cbd8dc" stroke-width="1"/>
+<text x="1052.0" y="95" text-anchor="middle" font-size="17" fill="#486174" font-weight="400">2.0</text>
+<text x="40" y="154" text-anchor="start" font-size="20" fill="#142d40" font-weight="600">z = 0.510</text>
+<path d="M318.8 148H397.76" stroke="#8598a3" stroke-width="3"/>
+<circle cx="318.8" cy="148" r="8.5" fill="#04695f" />
+<path d="M 397.76 138 l 10 10 -10 10 -10 -10 Z" fill="#a34423"/>
+<text x="302.8" y="154" text-anchor="end" font-size="18" fill="#04695f" font-weight="600">0.6215</text>
+<text x="414.76" y="154" text-anchor="start" font-size="18" fill="#a34423" font-weight="600">0.7699</text>
+<text x="40" y="228" text-anchor="start" font-size="20" fill="#142d40" font-weight="600">z = 0.706</text>
+<path d="M462.59 222H628.72" stroke="#8598a3" stroke-width="3"/>
+<circle cx="462.59" cy="222" r="8.5" fill="#04695f" />
+<path d="M 628.72 212 l 10 10 -10 10 -10 -10 Z" fill="#a34423"/>
+<text x="446.59" y="228" text-anchor="end" font-size="18" fill="#04695f" font-weight="600">0.8918</text>
+<text x="645.72" y="228" text-anchor="start" font-size="18" fill="#a34423" font-weight="600">1.2042</text>
+<text x="40" y="302" text-anchor="start" font-size="20" fill="#142d40" font-weight="600">z = 0.934</text>
+<path d="M638.74 296H948.8" stroke="#8598a3" stroke-width="3"/>
+<circle cx="638.74" cy="296" r="8.5" fill="#04695f" />
+<path d="M 948.8 286 l 10 10 -10 10 -10 -10 Z" fill="#a34423"/>
+<text x="622.74" y="302" text-anchor="end" font-size="18" fill="#04695f" font-weight="600">1.2230</text>
+<text x="965.8" y="302" text-anchor="start" font-size="18" fill="#a34423" font-weight="600">1.8060</text>
+<path d="M38 338H1082" stroke="#c0d0d5"/>
+<text x="39" y="370" text-anchor="start" font-size="17" fill="#142d40" font-weight="600">H.31   ·   Fixed comoving ruler, first model only. Points are ratios of reported means.</text>
+<text x="39" y="395" text-anchor="start" font-size="16" fill="#486174" font-weight="400">Lines connect the data to the model floor. The joint test uses the covariance of both distances.</text>
+</g></svg>

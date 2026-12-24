@@ -1,0 +1,61 @@
+{
+  "seed": 272134,
+  "kind": "synthetic stress test, dual slack varied without fitting",
+  "results": {
+    "regular": {
+      "n": 1,
+      "identity_error": 4.577566798522237e-16,
+      "radial_loss_bound_max": 0.1339745962155614,
+      "support_loss_bound_max": 0.06698729810778073,
+      "min_u": -4.440892098500626e-16,
+      "max_u": -4.440892098500626e-16,
+      "classical_radial_slack_min": -4.440892098500626e-16,
+      "max_random_dual_loss": 0.04341132632544409,
+      "worst_L_condition": 1.0
+    },
+    "whole_sphere": {
+      "n": 3200,
+      "identity_error": 4.6851411639181606e-14,
+      "radial_loss_bound_max": 0.12469238784717093,
+      "support_loss_bound_max": 0.06303986197058244,
+      "min_u": 0.08357136180231262,
+      "max_u": 10148.526223597928,
+      "classical_radial_slack_min": 0.0578086313375416,
+      "max_random_dual_loss": 0.08788676124878993,
+      "worst_L_condition": 9297.771394487472
+    },
+    "near_regular": {
+      "n": 2048,
+      "identity_error": 1.5647474998540478e-15,
+      "radial_loss_bound_max": 0.13397459620681557,
+      "support_loss_bound_max": 0.06698729810368559,
+      "min_u": 6.035794086756141e-11,
+      "max_u": 2.514387878281781,
+      "classical_radial_slack_min": 6.280864717211898e-11,
+      "max_random_dual_loss": 0.12501269089872424,
+      "worst_L_condition": 4.086365473358598
+    },
+    "near_planar": {
+      "n": 1024,
+      "identity_error": 1.0053497077208614e-15,
+      "radial_loss_bound_max": 0.06588122197566987,
+      "support_loss_bound_max": 0.06284835177094007,
+      "min_u": 1.0942390545012728,
+      "max_u": 99997.00002597802,
+      "classical_radial_slack_min": 0.5501927545286656,
+      "max_random_dual_loss": 0.04297272658803121,
+      "worst_L_condition": 78338.80289442315
+    },
+    "latitude_family": {
+      "n": 1001,
+      "identity_error": 3.108624468950438e-14,
+      "radial_loss_bound_max": 0.13397424331958374,
+      "support_loss_bound_max": 0.06698713084391883,
+      "min_u": 2.1914832650793414e-06,
+      "max_u": 398.0000062344912,
+      "classical_radial_slack_min": 2.288706531405893e-06,
+      "max_random_dual_loss": 0.12224890417141177,
+      "worst_L_condition": 28.248893783650985
+    }
+  }
+}

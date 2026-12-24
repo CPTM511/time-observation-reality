@@ -1,0 +1,150 @@
+"""Offline structural checks and three independent checks of the stored numbers."""
+import ast
+import csv
+from fractions import Fraction
+from itertools import combinations
+import json
+from math import isclose, sqrt
+from pathlib import Path
+import re
+import sys
+from urllib.parse import unquote, urlsplit
+
+import figure
+import index
+import inputs
+
+ROOT = Path(__file__).resolve().parents[1]
+EXP = ROOT / "experiments"
+if not __debug__:
+    raise SystemExit("Remove -O and PYTHONOPTIMIZE. Checks require assertions.")
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def documents():
+    missing = []
+    links = 0
+    sources = {json.loads(s)["id"].lower()
+               for s in (ROOT / "evidence/sources.jsonl").read_text().splitlines()}
+    allowed_absent = {v["path"] for v in inputs.manifest() if v["mode"] != "included"}
+    for p in ROOT.rglob("*"):
+        if any(k in {".git", "dist", ".venv", "__pycache__"} for k in p.relative_to(ROOT).parts):
+            continue
+        if p.is_symlink():
+            raise ValueError(f"Unexpected symlink: {p}")
+        if not p.is_file():
+            continue
+        if p.suffix == ".json":
+            read(p)
+        elif p.suffix == ".py":
+            ast.parse(p.read_text(), filename=str(p))
+        elif p.suffix == ".md":
+            text = re.sub(r"\$\$.*?\$\$|```.*?```|`[^`\n]*`", "", p.read_text(), flags=re.S)
+            for raw in re.findall(r"\]\(([^)\n]+)\)", text):
+                url = urlsplit(raw)
+                if url.scheme or url.netloc:
+                    continue
+                target = (p.parent / unquote(url.path)).resolve() if url.path else p
+                links += 1
+                if not target.is_relative_to(ROOT):
+                    missing.append((p.relative_to(ROOT), raw))
+                elif not target.exists() and str(target.relative_to(ROOT)) not in allowed_absent:
+                    missing.append((p.relative_to(ROOT), raw))
+                elif url.fragment and target.parent == ROOT / "evidence/sources":
+                    assert url.fragment in sources and url.fragment[0] == target.stem.lower(), raw
+    if missing:
+        raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
+    print(f"Checked {links} internal Markdown paths and source anchors.")
+    assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    for v in inputs.manifest():
+        path = ROOT / v["path"]
+        if v["mode"] == "included" or path.exists():
+            inputs.verify(path, v)
+
+
+def bao():
+    means = [l.split() for l in (EXP / "bao_mean.txt").read_text().splitlines()
+             if l.strip() and not l.startswith("#")]
+    cov = [list(map(float, l.split())) for l in (EXP / "bao_cov.txt").read_text().splitlines() if l]
+    assert len(means) == len(cov) == 13 and all(len(row) == 13 for row in cov)
+    assert all(cov[i][j] == cov[j][i] for i, j in combinations(range(1, 7), 2))
+    assert all(cov[i][j] == 0 for i, j in combinations(range(1, 7), 2)
+               if (i-1)//2 != (j-1)//2)
+    ref = read(EXP / "arc_bao.json")[0]
+    total = 0
+    assert len(ref["entries"]) == 3
+    for i, row in enumerate(ref["entries"]):
+        u, v = 2*i+1, 2*i+2
+        z = float(means[u][0])
+        assert z == float(means[v][0]) == row["z"]
+        assert (means[u][2], means[v][2]) == ("DM_over_rs", "DH_over_rs")
+        dm, dh = float(means[u][1]), float(means[v][1])
+        f = z*(1+z)*(1-sqrt(3)/8000-9/(32*10**6*z))
+        score = (f*dh-dm)/sqrt(cov[u][u] + f*f*cov[v][v] - 2*f*cov[u][v])
+        for key, val in (("min_ratio", f), ("point_ratio", dm/dh), ("score", score)):
+            assert isclose(val, row[key], rel_tol=1e-11), key
+        total += max(score, 0)**2
+    assert isclose(sqrt(total), ref["distance"], rel_tol=1e-11)
+    assert 27.1147 < sqrt(total) < 27.1149 and 3.5484 < ref["radius"] < 3.5485
+    print(f"H.31 | Gaussian distance {sqrt(total):.6f} > 95% radius {ref['radius']:.6f}")
+
+
+def decision():
+    r, = [x for x in read(EXP / "arc_cert.json") if (x["h"], x["q"]) == (2, 509)]
+    n = int(r["denominator"])
+    err = 6 * sqrt(508 / n)
+    low = int(r["floor"]) / n**3 - err
+    high = int(r["ceil"]) / n**3 + err
+    tv = sqrt(2 * int(r["sum_of_squares"]) / n**6) / 2 + err
+    assert .549040981 < low <= high < .549040984 and 0 < tv < .001362
+    print(f"H.23 | joint {(1+low)/2:.8f} vs phase-only < 0.500681 (equal priors)")
+
+
+def monotone():
+    s = ROOT / "paper/时间感与时长"
+    with (s / "数据/time_data.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.reader(f))[1:]
+    data = {i: (Fraction(r[1]), Fraction(r[0])/Fraction(r[2]))
+            for i, r in enumerate(rows, 1) if "NaN" not in r[:2]}
+    assert len(data) == 43
+
+    def retained(name, sign):
+        with (s / "结果" / f"{name}.csv").open(newline="") as handle:
+            return [r for r in csv.DictReader(handle) if r["version"] == "all"
+                    and int(r["sign"]) == sign and int(r["percent"]) == 20
+                    and Fraction(r["rating_error"]) == 1]
+
+    for sign, optimum in ((-1, 27), (1, 23)):
+        bounds = {i: (sign*x-1, sign*x+1, 4*y/5, 6*y/5) for i, (x, y) in data.items()}
+        groups = [list(map(int, r["rows"].split())) for r in retained("dual", sign)]
+        assert sorted(n for group in groups for n in group) == sorted(data)
+        for group in groups:
+            for i, j in combinations(group, 2):
+                a, b = bounds[i], bounds[j]
+                assert (a[1] < b[0] and a[2] > b[3]) or (b[1] < a[0] and b[2] > a[3])
+        chain = retained("primal", sign)
+        assert len(groups) == len(chain) == len({r["row"] for r in chain}) == optimum
+        last = (float("-inf"), float("-inf"))
+        for i, r in enumerate(chain):
+            assert i == int(r["position"])
+            l, h, lo, hi = bounds[int(r["row"])]
+            x, y = Fraction(r["oriented_speed"]), Fraction(r["ratio"])
+            assert l <= x <= h and lo <= y <= hi and x >= last[0] and y >= last[1]
+            last = (x, y)
+    print("S | exact rational witnesses, ±20% and ±1 point: 27/43 or 23/43")
+
+
+def main():
+    index.main()
+    documents()
+    bao()
+    decision()
+    monotone()
+    print("Offline checks passed. Model assumptions and external citations need separate review.")
+
+
+if __name__ == "__main__":
+    main()

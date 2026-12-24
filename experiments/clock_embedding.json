@@ -1,0 +1,12 @@
+{
+  "kind": "synthetic inverse-map certificate",
+  "edges": 191,
+  "rank": 191,
+  "unscaled_cone_margin_lower": "20817/1000000",
+  "residual_infinity_norm": "4034199733/25000000000000000",
+  "inverse_norm_bound": 6,
+  "radius": "6939/4000000",
+  "time_bound": "45009963/500000",
+  "common_scale_sufficient_in_units_of_largest_period": 10000000,
+  "note": "The bound is sufficient, not minimal. Edge phases may be arbitrary."
+}

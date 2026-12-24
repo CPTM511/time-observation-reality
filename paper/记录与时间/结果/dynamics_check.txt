@@ -1,0 +1,8 @@
+Params {} degree 1310 series tail 3.0581384135164105e-30 error [9.97679541e-13 1.75247234e-12 2.52115074e-12 3.29931028e-12
+ 4.08300364e-12 4.87160087e-12 5.66465162e-12] phase independent [9.97679535e-13 1.75247233e-12 2.52115040e-12 3.29930282e-12
+ 4.08300030e-12 4.87160083e-12 5.66465120e-12]
+Params {'f': -1, 'b': -1} degree 275 series tail 9.129837031996941e-39 error [0.00792369] phase independent [0.00703096]
+Params {'f': 1, 'b': -1} degree 274 series tail 7.726985481908378e-39 error [0.00578322] phase independent [0.00448648]
+Params {'f': -1, 'b': 1} degree 274 series tail 7.726985481908378e-39 error [0.00583996] phase independent [0.00583995]
+Params {'scale': 1.0} degree 273 series tail 7.866524807890656e-39 error [0.18452735] phase independent [0.18452672]
+Params {'flip': True} degree 275 series tail 9.129837031997201e-39 error [0.01510831] phase independent [0.01465986]

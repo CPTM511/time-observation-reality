@@ -1,0 +1,10 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.csv -text
+*.pdf binary
+*.npz binary
+*.zip binary
+*.fits binary
+*.jsonl text eol=lf
+*.cff text eol=lf

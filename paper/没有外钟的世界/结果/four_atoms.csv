@@ -1,0 +1,9 @@
+state,same,shifted,difference_half,odd_fraction,local_negative_PT,local_contrast,nonstationarity
+fixed_product,0.125,-0.125,0.125,0.5,2.28228660763e-17,0.5,0.852386356062
+common_sign,0.375,0.125,0.125,0.5,0,0,0.592927061282
+common_sign_stationary,0.375,0.125,0.125,0.5,0,0,0
+fixed_bell,0.5,-0.5,0.5,0,0.5,1,0.790569415042
+common_phase_bell,0.5,-0.5,0.5,0,0,0,0
+independent_phase_bell,0,0,0,0,0,0,0
+odd_sign,1,1,0,1,0,0,0
+relational_cat,1,-1,1,0,0,0,0

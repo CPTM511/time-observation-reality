@@ -1,0 +1,29 @@
+{
+  "type": "exact rational comparisons of synthetic point pairs",
+  "n": 64,
+  "checked": 2016,
+  "timelike": 186,
+  "spacelike": 1830,
+  "du_zero": 4,
+  "least_nonzero_margin": "158520750747302484376287884239/195164647045342237036019636985000",
+  "min_approx": 0.0008122411161406382,
+  "one_closest": [
+    1,
+    35
+  ],
+  "changes_at_same_coordinates_power1": 140,
+  "diamond_tips": [
+    [
+      "1/8",
+      "-500",
+      "0",
+      "9/10"
+    ],
+    [
+      "3",
+      "500",
+      "0",
+      "9/10"
+    ]
+  ]
+}

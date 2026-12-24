@@ -1,0 +1,14 @@
+{
+  "type": "independent exact check of the explicit construction in T65",
+  "signed_rotation_count": 12,
+  "clock_gauge_count": 12,
+  "clock_first_perm": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "all_256_entries_equal": true,
+  "nonproduct_count": 12,
+  "phase_matrix_nonzero_entries": 256
+}

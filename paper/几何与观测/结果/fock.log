@@ -1,0 +1,4 @@
+L=8 r= 2 full finite-angle D(opp)-D(same) = 4.2372477675484009e-53
+L=8 r= 3 full finite-angle D(opp)-D(same) = -0.050897751389197893
+L=8 r= 5 full finite-angle D(opp)-D(same) = 0.0016026905281885227
+checked 24 entries, max absolute error = 4.95207e-18

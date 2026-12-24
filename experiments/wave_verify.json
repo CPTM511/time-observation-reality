@@ -1,0 +1,16 @@
+{
+  "type": "rational inclusion and non-inclusion checks",
+  "strictly_timed": 186,
+  "pairs": 2016,
+  "equal_u": 6,
+  "comparable_pairs_tested": 2010,
+  "min_absolute_slack": "1539437687171/771485871600000",
+  "near": [
+    5,
+    34
+  ],
+  "min_slack_approx": 0.001995419156514596,
+  "min_coordinate_gap": "11/25000",
+  "min_secant": "1673/62268",
+  "max_secant": "45129743/47619"
+}

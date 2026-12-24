@@ -1,0 +1,17 @@
+[
+  {
+    "path": "paper/working-paper-20261223.pdf",
+    "bytes": 1917654,
+    "sha256": "69ad7a9ce99185b1ea9105d8e1449f96d5bc12a5c392ec2a56ede7169bbd9c74"
+  },
+  {
+    "path": "dist/readers-v0.1.0.zip",
+    "bytes": 30037722,
+    "sha256": "05dec9c0143d03c20b71f949b61a0a4c523ff7b78a8e6b63a92c412489f2c15e"
+  },
+  {
+    "path": "dist/history-v0.1.0.zip",
+    "bytes": 31701289,
+    "sha256": "d39cba611a62fc0acdca76dbf88eb0517a2fe47dc34a99d21d11e7b953285e5c"
+  }
+]

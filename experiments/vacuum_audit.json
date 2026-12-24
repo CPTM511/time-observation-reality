@@ -1,0 +1,17 @@
+{
+  "kind": "integer interval verification, synthetic",
+  "all_pairs": 2016,
+  "certified_independent_absolute_coordinate_half_width": [
+    20718,
+    10485760000
+  ],
+  "as_decimal": 1.975822448730469e-06,
+  "at_next_step_unresolved": [
+    1,
+    [
+      "A1",
+      "S12456"
+    ]
+  ],
+  "caution": "An inconclusive box does not imply a realizable sign reversal."
+}

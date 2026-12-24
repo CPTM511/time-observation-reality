@@ -1,0 +1,122 @@
+"""Recompute selected research results in a disposable isolated copy. No downloads."""
+import csv
+import json
+import math
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+from time import monotonic
+
+ROOT = Path(__file__).resolve().parents[1]
+if not __debug__:
+    raise SystemExit("This replay requires assertions. Remove -O and PYTHONOPTIMIZE.")
+
+def rows(file):
+    with file.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+def run(folder, stem):
+    started = monotonic()
+    res = subprocess.run([sys.executable, "-B", stem+".py"], cwd=folder, check=True,
+        stdout=subprocess.PIPE, text=True, env={**os.environ,"OPENBLAS_NUM_THREADS":"1",
+        "OMP_NUM_THREADS":"1", "VECLIB_MAXIMUM_THREADS":"1","PYTHONHASHSEED":"0"})
+    print("  {:22s} {:.2f}s".format(stem, monotonic()-started),flush=True)
+    return res.stdout
+
+def midpoint(s):
+    return float(s.lstrip("[").split()[0])
+
+def main(tmp):
+    base = ROOT/"experiments"
+    copy = tmp/"models"
+    copy.mkdir()
+    for file in base.glob("*.py"):
+        shutil.copyfile(file,copy/file.name)
+    for f in ("bao_mean.txt","bao_cov.txt","bao_table4.csv","beam_menu.json","beam_matter.json","beam_limit.json"):
+        shutil.copyfile(base/f,copy/f)
+
+    def model(code):
+        out=run(copy,code)
+        (copy/(code+".json")).write_text(out)
+        return json.loads(out)
+
+    old=model("arc_bao")
+    late=model("arc_late")["fit"][0]
+    assert 27.11 < old[0]["distance"] < 27.12 and old[1]["distance"] > 24
+    assert abs(late["dist"]-3.20070011)<1e-7 and late["worst_delta"]<2.25e-6
+    assert late["dist_upper"] < 4.58542
+    print("H.31–33  rejection and deletion test reproduced")
+
+    proof=model("arc_cert")
+    saved=json.loads((base/"arc_cert.json").read_text())
+    assert len(saved)==len(proof)==7
+    for row,ref in zip(proof,saved):
+        for field in ("q","h","degree","common","denominator","floor","ceil","sum_of_squares"):
+            assert row[field]==ref[field],(field,row["q"])
+    big=next(x for x in proof if x["q"]==509)
+    assert midpoint(big["trace_low"])>.549040981 and midpoint(big["trace_high"])<.549040984
+    assert midpoint(big["pure_phase_TV_upper"])<.001362
+    w=model("arc_window")
+    assert w["m"]==508 and 6.8271e-35<midpoint(w["windows"][0]["lo"])<6.8272e-35
+    assert midpoint(w["windows"][0]["hi"])<6.8272e-35
+    if "--peaks" in sys.argv:
+        peaks=model("arc_peak")
+        assert midpoint(peaks["minus"]["upper"])<3.886
+        assert midpoint(peaks["plus"])>13.8236
+    print("H.23, H.29  integer decision bounds and short aperture reproduced")
+
+    foc=model("beam_focus_cert")
+    assert foc["counts"][".02"]==34 and all(midpoint(x)>0 for x in foc["pair"])
+    scan=model("beam_hidden")
+    h=model("beam_hidden_cert")["bounds"]
+    saved=json.loads((base/"beam_hidden.json").read_text())
+    assert len(h)==len(saved)==len(scan)==163
+    for lo,ref,actual in zip(h,saved,scan):
+        assert lo[0]==ref["index"]==actual["index"]
+        assert midpoint(lo[2])<ref["d"]<midpoint(lo[3]) and min(lo[4:])>0
+    print("K.11, K.13c  Gaussian threshold and all 163 optical bounds reproduced")
+    cost=model("beam_cert")["main"]
+    dust=model("beam_dust_cert")
+    limit=model("beam_limit_cert")
+    assert .8959167626<midpoint(cost["lower"])<=midpoint(cost["upper"])<.8959167637
+    m=next(x for x in dust if float(x["m"])==.00034)
+    assert .22129354<midpoint(m["lower"])<=midpoint(m["upper"])<.22129355
+    assert abs(midpoint(limit["mu_scale"])-360.52327)<.00001
+    print("K.21–29  input schedules recertified, no refit of schedules")
+
+    for section,files in [("三时刻的记录",["clock","finite"]),("时间感与时长",["one_clock"])]:
+        src=ROOT/"paper"/section
+        dst=tmp/section
+        dst.mkdir()
+        for f in src.glob("*.py"):
+            shutil.copyfile(f,dst/f.name)
+        if (src/"数据").is_dir():
+            shutil.copytree(src/"数据",dst/"数据")
+        for stem in files:
+            run(dst,stem)
+        if section=="时间感与时长":
+            expected=rows(src/"结果/monotone.csv")
+            found=rows(dst/"结果/monotone.csv")
+            cols=["version","sign","percent","rating_error","n","conflicts","max_kept","min_outside"]
+            assert len(found)==len(expected)>0
+            for a,b in zip(found,expected):
+                assert all(a[k]==b[k] for k in cols)
+        else:
+            for name in ("levels","decision","paired_finite"):
+                a=rows(src/"结果"/(name+".csv"))
+                b=rows(dst/"结果"/(name+".csv"))
+                assert len(a)==len(b)>0
+                for x,y in zip(a,b):
+                    assert x.keys()==y.keys()
+                    for k,v in x.items():
+                        if v!=y[k]:
+                            assert math.isclose(float(v),float(y[k]),abs_tol=1e-10,rel_tol=1e-9),(name,k,v,y[k])
+        print(section," archived comparisons agree")
+
+if __name__=="__main__":
+    with tempfile.TemporaryDirectory() as d:
+        main(Path(d))
+    print("Selected core replays passed. This is not an external replication.")

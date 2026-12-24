@@ -1,0 +1,35 @@
+{
+  "type": "prospective exact count check",
+  "sin_rotation": "3/20",
+  "s_interval": [
+    "143/200",
+    "29/40"
+  ],
+  "g_active_lower": 0.7882063587338032,
+  "g_arm_lower": 0.7861031793669015,
+  "g_separate_upper": 0.7,
+  "plans": [
+    {
+      "v": 1.0,
+      "spam": 0.0,
+      "lost": 0.0,
+      "n": 9752,
+      "k": 9295,
+      "lower": "29867769/31250000",
+      "upper": "91/96",
+      "false_alarm_upper": 0.009948640430726933,
+      "power_lower": 0.9003356696508462
+    },
+    {
+      "v": 0.997,
+      "spam": 0.0005,
+      "lost": 0.0005,
+      "n": 24572,
+      "k": 23385,
+      "lower": "476700651/500000000",
+      "upper": "11381/12000",
+      "false_alarm_upper": 0.009989283430595675,
+      "power_lower": 0.9002017908362769
+    }
+  ]
+}

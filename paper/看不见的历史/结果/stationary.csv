@@ -1,0 +1,4 @@
+early_slots,register_dim,total_dim,residual,spectrum_error,first_gap
+1,8,24,0,3.10075172171e-16,0.5
+2,32,128,0,1.11022302463e-15,0.292893218813
+3,128,640,0,7.1054273576e-15,0.190983005625

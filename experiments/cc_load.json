@@ -1,0 +1,122 @@
+{
+  "SN100_ALVAREZ_PLANCK": {
+    "rows": 873,
+    "valid": 851,
+    "basic": 851,
+    "selected": 84,
+    "galaxies": 62752,
+    "zrange": [
+      0.5020755742123705,
+      0.7871331210746577
+    ],
+    "npeaks_ge_2": 0,
+    "bygroup": [
+      0,
+      9,
+      37,
+      28,
+      10
+    ],
+    "zero_dz": 0,
+    "dt_ratio": [
+      1.0,
+      1.0
+    ]
+  },
+  "SN150_ALVAREZ_PLANCK": {
+    "rows": 394,
+    "valid": 384,
+    "basic": 384,
+    "selected": 201,
+    "galaxies": 214932,
+    "zrange": [
+      0.3578166543433421,
+      0.8085252730111057
+    ],
+    "npeaks_ge_2": 0,
+    "bygroup": [
+      6,
+      40,
+      70,
+      61,
+      24
+    ],
+    "zero_dz": 0,
+    "dt_ratio": [
+      1.0,
+      1.0
+    ]
+  },
+  "SN150_ALVAREZ_RIESS": {
+    "rows": 423,
+    "valid": 407,
+    "basic": 407,
+    "selected": 225,
+    "galaxies": 249000,
+    "zrange": [
+      0.3578166543433421,
+      0.8142608939382884
+    ],
+    "npeaks_ge_2": 0,
+    "bygroup": [
+      15,
+      54,
+      74,
+      59,
+      23
+    ],
+    "zero_dz": 0,
+    "dt_ratio": [
+      1.0,
+      1.0
+    ]
+  },
+  "SN150_JOHANSSON_PLANCK": {
+    "rows": 461,
+    "valid": 439,
+    "basic": 439,
+    "selected": 258,
+    "galaxies": 322607,
+    "zrange": [
+      0.37736492605793154,
+      0.8164303290090461
+    ],
+    "npeaks_ge_2": 0,
+    "bygroup": [
+      40,
+      59,
+      73,
+      62,
+      24
+    ],
+    "zero_dz": 0,
+    "dt_ratio": [
+      1.0,
+      1.0
+    ]
+  },
+  "SN150_THOMAS_PLANCK": {
+    "rows": 440,
+    "valid": 426,
+    "basic": 426,
+    "selected": 246,
+    "galaxies": 280312,
+    "zrange": [
+      0.37736492605793154,
+      0.8142608939382884
+    ],
+    "npeaks_ge_2": 0,
+    "bygroup": [
+      30,
+      56,
+      75,
+      61,
+      24
+    ],
+    "zero_dz": 0,
+    "dt_ratio": [
+      1.0,
+      1.0
+    ]
+  }
+}

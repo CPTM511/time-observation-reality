@@ -1,0 +1,112 @@
+[
+  {
+    "file": "tables/audit_runs.csv",
+    "hash": "70a85c0c386ce0379a09ed0c9f04671dfd15d177ade2b6b48ebb25f4bd614807",
+    "size": 1375
+  },
+  {
+    "file": "tables/baselines_used.tex",
+    "hash": "8002cd9b4fc8e6df94b8f44ff44b3aa2319dbe3d8cef75f4006bd648ef73669d",
+    "size": 1320
+  },
+  {
+    "file": "tables/bound_statement.tex",
+    "hash": "79cdee4dc55a4350dabe6488c70ff60bb213c04ef234e5fed2cbd809f9804baf",
+    "size": 449
+  },
+  {
+    "file": "tables/bound_summary.tex",
+    "hash": "3cca5391830e5fb24b1eed651dc56cdec37dbc8f9f8771734bf0a4591bcbe535",
+    "size": 434
+  },
+  {
+    "file": "tables/diagnostics_appendix.tex",
+    "hash": "6c63530e066feaacfcbc1eb5dfa8bff032f42a5e69aeea6402e62b18cfa1834b",
+    "size": 876
+  },
+  {
+    "file": "tables/edge_blame.tex",
+    "hash": "236f533dc5fff6db17522d346b40e7bdbb94c70e184d9ca7e066d7a4a27518bf",
+    "size": 428
+  },
+  {
+    "file": "tables/final_verdict.tex",
+    "hash": "a83d375625a99bb89479629246a31e8c6eaa7a0230d4b860a0439ed0631d3b45",
+    "size": 794
+  },
+  {
+    "file": "tables/method_comparison.tex",
+    "hash": "e93c4b0c72f7f700f140e9cc3950518b3bdcafc7c71e13d291684ace40a6dd9b",
+    "size": 1138
+  },
+  {
+    "file": "tables/robustness_analysis.tex",
+    "hash": "85486b704793150b56dd823a353453d5c515d30c23ffb90651b9d4a77cdf2595",
+    "size": 1304
+  },
+  {
+    "file": "tables/robustness_summary.tex",
+    "hash": "3bb869e81ed319c4cda8b333c82b6ef388d3f2203b19c705048c680f4b3d5022",
+    "size": 417
+  },
+  {
+    "file": "tables/run00_sanity.tex",
+    "hash": "41d0dbd73607d407a078ba0b3385140c4a2f1e067550723c2140fece55c0fd99",
+    "size": 1176
+  },
+  {
+    "file": "tables/runs_matrix.csv",
+    "hash": "6f948613ceae1335548748379a2ad3bc8462096470718df5110df564fceea903",
+    "size": 3110
+  },
+  {
+    "file": "tables/runs_summary.csv",
+    "hash": "234e4bbb593a7a20b0d18b6e886e3645fb11b8fa1bb1d08d9a35631eef547dd8",
+    "size": 2570
+  },
+  {
+    "file": "tables/sanity_checks.tex",
+    "hash": "3553a5338c06509b2cf2f0e85c4c325ae346529e38ba80abd42fc446f3efbb33",
+    "size": 1834
+  },
+  {
+    "file": "tables/triangles_results.tex",
+    "hash": "d8d501ee5ee3cfb1cceb819714463cdf4052c1ac8f0e5522955b0d12a8f03beb",
+    "size": 1102
+  },
+  {
+    "file": "tables/worst_triangles.tex",
+    "hash": "7118965bd6b986d8b4b724350642cd503bd50917dfd1acdd283c6a7c1d21a7cc",
+    "size": 1065
+  },
+  {
+    "file": "figures/diag_INRIM_ITYb1_PTB_In_CombKnoten_PTB_Sr3_CombKnoten.png",
+    "hash": "f7528cdbd9cbe55e4aa13d8bbe079f3866f039b3b9f5e11f9933f176837284f4",
+    "size": 225387
+  },
+  {
+    "file": "figures/diag_INRIM_ITYb1_PTB_In_CombKnoten_PTB_Yb_CombKnoten.png",
+    "hash": "da69616805e33e706288844565ee680adc9aeae84a8bd7ee1c98b63a92a3a49a",
+    "size": 226018
+  },
+  {
+    "file": "figures/diag_PTB_In_CombKnoten_PTB_Yb_CombKnoten_SYRTE_Sr2.png",
+    "hash": "5059184d583375ddb98e14d50597c73c3db37d0d92dfb2bccd412ef076cd523b",
+    "size": 229919
+  },
+  {
+    "file": "figures/loop_closures.png",
+    "hash": "d342041d73ca7855f337880da5bb385c3966ceac69f7e9b0dde1f6206cb7f294",
+    "size": 225409
+  },
+  {
+    "file": "figures/network.png",
+    "hash": "2ecb1fe2f24261c8070faeebfe4d90d843b009948e21e437c08ca710df542df6",
+    "size": 473673
+  },
+  {
+    "file": "figures/ub_heatmap.png",
+    "hash": "0b07e3a77081799a038c623cb2a6a75d806e98f7b4a75def491e8493045ed768",
+    "size": 314710
+  }
+]

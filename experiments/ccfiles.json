@@ -1,0 +1,131 @@
+{
+  "owner": "caalvarez1999/DESI-DR1-LRGs",
+  "revision": "b380d40ad6da8900be94e2c7f3aec174f431eb01",
+  "files": [
+    {
+      "path": "TABLAS/modelled/vd200225/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN100_ALVAREZ_PLANCK.fits",
+      "sha": "f3538636629f56286d53900e84f33656f46f71ed",
+      "size": 60480
+    },
+    {
+      "path": "TABLAS/modelled/vd200225/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_ALVAREZ_PLANCK.fits",
+      "sha": "612f9f0069c23a28069a2cf284474f6638462bf4",
+      "size": 43200
+    },
+    {
+      "path": "TABLAS/modelled/vd200225/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_ALVAREZ_RIESS.fits",
+      "sha": "adccf7bb7481ec38a8cb9c03aa2aa276acbb1170",
+      "size": 48960
+    },
+    {
+      "path": "TABLAS/modelled/vd200225/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_JOHANSSON_PLANCK.fits",
+      "sha": "1e1d3d3bd92ed18779c8d121a4b141d280aa1f22",
+      "size": 72000
+    },
+    {
+      "path": "TABLAS/modelled/vd200225/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_THOMAS_PLANCK.fits",
+      "sha": "243d8e989b8ee3675659e2d7dac95ee9aabd1e76",
+      "size": 63360
+    },
+    {
+      "path": "TABLAS/modelled/vd225250/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN100_ALVAREZ_PLANCK.fits",
+      "sha": "6baf100bed8fe8f9b5af6c0afe0aee66da2f0660",
+      "size": 144000
+    },
+    {
+      "path": "TABLAS/modelled/vd225250/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_ALVAREZ_PLANCK.fits",
+      "sha": "a29661f128fb01634b2275114ac190db89ee83ae",
+      "size": 80640
+    },
+    {
+      "path": "TABLAS/modelled/vd225250/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_ALVAREZ_RIESS.fits",
+      "sha": "0b30ec1de279913fdd66ff7c66c552e8c544a3f6",
+      "size": 89280
+    },
+    {
+      "path": "TABLAS/modelled/vd225250/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_JOHANSSON_PLANCK.fits",
+      "sha": "b453320b36a2d3110c26c16b686fa68cfd752a50",
+      "size": 103680
+    },
+    {
+      "path": "TABLAS/modelled/vd225250/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_THOMAS_PLANCK.fits",
+      "sha": "10d246ccf7526e4926f25dce5549ef348945adf6",
+      "size": 95040
+    },
+    {
+      "path": "TABLAS/modelled/vd250280/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN100_ALVAREZ_PLANCK.fits",
+      "sha": "7de809f90445aebe52398443c4f9a244ae8d7c91",
+      "size": 264960
+    },
+    {
+      "path": "TABLAS/modelled/vd250280/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_ALVAREZ_PLANCK.fits",
+      "sha": "b481eaaac393e1643c31079e093bdb3a7a266256",
+      "size": 135360
+    },
+    {
+      "path": "TABLAS/modelled/vd250280/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_ALVAREZ_RIESS.fits",
+      "sha": "a8adf208466bc58229e9099a1123889f76b4dc8a",
+      "size": 141120
+    },
+    {
+      "path": "TABLAS/modelled/vd250280/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_JOHANSSON_PLANCK.fits",
+      "sha": "055604fb02053a0dc6bb1c8107114124012776cc",
+      "size": 141120
+    },
+    {
+      "path": "TABLAS/modelled/vd250280/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_THOMAS_PLANCK.fits",
+      "sha": "0917c9aa34e152f9f5eea4e53bdf345784154ac1",
+      "size": 141120
+    },
+    {
+      "path": "TABLAS/modelled/vd280320/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN100_ALVAREZ_PLANCK.fits",
+      "sha": "ed748503e549da2fab4b3678967fa7ba8de1cda5",
+      "size": 285120
+    },
+    {
+      "path": "TABLAS/modelled/vd280320/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_ALVAREZ_PLANCK.fits",
+      "sha": "045d1490e1c1f0676d783812fc9a8068bf32e2a0",
+      "size": 144000
+    },
+    {
+      "path": "TABLAS/modelled/vd280320/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_ALVAREZ_RIESS.fits",
+      "sha": "c5f1f6cc5f26d921b4be44e8fc864f154708856d",
+      "size": 144000
+    },
+    {
+      "path": "TABLAS/modelled/vd280320/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_JOHANSSON_PLANCK.fits",
+      "sha": "36a4343e909c3818f4beff3c70b9e0ee453b2b22",
+      "size": 144000
+    },
+    {
+      "path": "TABLAS/modelled/vd280320/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_THOMAS_PLANCK.fits",
+      "sha": "4583d9c2c09a888a41cb2dfe5cbd4f2a396f7c34",
+      "size": 144000
+    },
+    {
+      "path": "TABLAS/modelled/vd320355/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN100_ALVAREZ_PLANCK.fits",
+      "sha": "2e0ad97faba753c1efb798f2c5e92fbf0dde87e1",
+      "size": 138240
+    },
+    {
+      "path": "TABLAS/modelled/vd320355/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_ALVAREZ_PLANCK.fits",
+      "sha": "716cb023b9e2ecc7217ffe82db459d102d25cf38",
+      "size": 77760
+    },
+    {
+      "path": "TABLAS/modelled/vd320355/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_ALVAREZ_RIESS.fits",
+      "sha": "18ce00c707b5c20a00f2cf3ea75ef846cd87e89c",
+      "size": 77760
+    },
+    {
+      "path": "TABLAS/modelled/vd320355/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_JOHANSSON_PLANCK.fits",
+      "sha": "921b5418971658dc13cd14b3edabf2eecd5a59ae",
+      "size": 77760
+    },
+    {
+      "path": "TABLAS/modelled/vd320355/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_THOMAS_PLANCK.fits",
+      "sha": "7292b7e0ab1fd1fe3b66e3a983f625179995919c",
+      "size": 77760
+    }
+  ]
+}

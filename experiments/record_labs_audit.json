@@ -1,0 +1,36 @@
+{
+  "rational": [
+    {
+      "k": 1,
+      "mean_upper_times_1e12_ceiling": 82116,
+      "high_ceiling_times_1e12": 34208593,
+      "odd_m": 12177907,
+      "nonoverlap": [
+        "minus",
+        "combined"
+      ]
+    },
+    {
+      "k": 2,
+      "mean_upper_times_1e12_ceiling": 140711,
+      "high_ceiling_times_1e12": 58633782,
+      "odd_m": 7106785,
+      "nonoverlap": []
+    },
+    {
+      "k": 3,
+      "mean_upper_times_1e12_ceiling": 199306,
+      "high_ceiling_times_1e12": 83071711,
+      "odd_m": 5017429,
+      "nonoverlap": []
+    },
+    {
+      "k": 5,
+      "mean_upper_times_1e12_ceiling": 316495,
+      "high_ceiling_times_1e12": 131985790,
+      "odd_m": 3159613,
+      "nonoverlap": []
+    }
+  ],
+  "simulation": 3000
+}

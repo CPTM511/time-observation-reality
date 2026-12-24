@@ -1,0 +1,1818 @@
+[
+  {
+    "code": "A.1",
+    "topic": "事件先后",
+    "title": "至少需要几维",
+    "chapter": "appendix/A/1.md",
+    "source": "order_cone",
+    "offline": "t1"
+  },
+  {
+    "code": "A.2",
+    "topic": "真空反例",
+    "title": "小钻石与大相对速度",
+    "chapter": "appendix/A/2.md",
+    "source": "order_wave",
+    "offline": "t2"
+  },
+  {
+    "code": "A.3",
+    "topic": "最少读数",
+    "title": "同一张表，删掉一段",
+    "chapter": "appendix/A/3.md",
+    "source": "order_four",
+    "offline": "t3"
+  },
+  {
+    "code": "A.4",
+    "topic": "定量极限",
+    "title": "两条界能越过多少",
+    "chapter": "appendix/A/4.md",
+    "source": "order_limit",
+    "offline": "t4"
+  },
+  {
+    "code": "A.5",
+    "topic": "局部检验",
+    "title": "从时间差读出潮汐",
+    "chapter": "appendix/A/5.md",
+    "source": "order_tidal",
+    "offline": "t5"
+  },
+  {
+    "code": "A.6",
+    "topic": "相位回归",
+    "title": "整圈数的歧义",
+    "chapter": "appendix/A/6.md",
+    "source": "order_torus",
+    "offline": "t6"
+  },
+  {
+    "code": "A.7",
+    "topic": "重叠区间",
+    "title": "哪些时段要保留记录",
+    "chapter": "appendix/A/7.md",
+    "source": "order_anchor",
+    "offline": "t7"
+  },
+  {
+    "code": "A.8",
+    "topic": "二值量子钟",
+    "title": "校准与能量代价",
+    "chapter": "appendix/A/8.md",
+    "source": "order_bit",
+    "offline": "t8"
+  },
+  {
+    "code": "A.9",
+    "topic": "联合检验",
+    "title": "变化的几何与误判",
+    "chapter": "appendix/A/9.md",
+    "source": "order_rule",
+    "offline": "t9"
+  },
+  {
+    "code": "A.10",
+    "topic": "自校准",
+    "title": "盲调节和失效条件",
+    "chapter": "appendix/A/10.md",
+    "source": "order_adapt",
+    "offline": "t10"
+  },
+  {
+    "code": "B.0",
+    "topic": "宇宙钟",
+    "title": "资料与单位",
+    "chapter": "appendix/B/0.md",
+    "source": "gas_model",
+    "offline": "t11"
+  },
+  {
+    "code": "B.1",
+    "topic": "任意有限阶",
+    "title": "时序仍遗漏的自由",
+    "chapter": "appendix/B/1.md",
+    "source": "gas_branch",
+    "offline": "t12"
+  },
+  {
+    "code": "B.2",
+    "topic": "两点全分布",
+    "title": "独立改变三种读数",
+    "chapter": "appendix/B/2.md",
+    "source": "gas_pair",
+    "offline": "t13"
+  },
+  {
+    "code": "B.3",
+    "topic": "有限动量层",
+    "title": "唯一性的临界线",
+    "chapter": "appendix/B/3.md",
+    "source": "gas_rank",
+    "offline": "t14"
+  },
+  {
+    "code": "B.4",
+    "topic": "任意正谱",
+    "title": "一对共同上下界",
+    "chapter": "appendix/B/4.md",
+    "source": "gas_extreme",
+    "offline": "t15"
+  },
+  {
+    "code": "B.5",
+    "topic": "真空项未知",
+    "title": "边界与单交叉",
+    "chapter": "appendix/B/5.md",
+    "source": "gas_lambda",
+    "offline": "t16"
+  },
+  {
+    "code": "B.6",
+    "topic": "误差上界",
+    "title": "精确资料的分辨率",
+    "chapter": "appendix/B/6.md",
+    "source": "gas_bound",
+    "offline": "t17"
+  },
+  {
+    "code": "B.7",
+    "topic": "算例与反查",
+    "title": "补测位置与真实误差",
+    "chapter": "appendix/B/7.md",
+    "source": "gas_numeric",
+    "offline": "t18"
+  },
+  {
+    "code": "C.1",
+    "topic": "真实光钟",
+    "title": "从梯度到相对位置",
+    "chapter": "appendix/C/1.md",
+    "source": "clock_redshift",
+    "offline": "t19"
+  },
+  {
+    "code": "C.2",
+    "topic": "两段演化",
+    "title": "哪些时长能当经典随机量",
+    "chapter": "appendix/C/2.md",
+    "source": "clock_windows",
+    "offline": "t20"
+  },
+  {
+    "code": "C.3",
+    "topic": "全部相位",
+    "title": "三参数家族的充要条件",
+    "chapter": "appendix/C/3.md",
+    "source": "clock_phase",
+    "offline": "t21"
+  },
+  {
+    "code": "C.4",
+    "topic": "任意四能级",
+    "title": "所有输入的可见度锐界",
+    "chapter": "appendix/C/4.md",
+    "source": "clock_universal",
+    "offline": "t22"
+  },
+  {
+    "code": "C.5",
+    "topic": "更强的比较",
+    "title": "同一替代适应所有试验",
+    "chapter": "appendix/C/5.md",
+    "source": "clock_balance",
+    "offline": "t23"
+  },
+  {
+    "code": "C.6",
+    "topic": "多次使用",
+    "title": "最优判别与联合操作反例",
+    "chapter": "appendix/C/6.md",
+    "source": "clock_uses",
+    "offline": "t24"
+  },
+  {
+    "code": "C.7",
+    "topic": "时间换序",
+    "title": "记录强度和相干门槛",
+    "chapter": "appendix/C/7.md",
+    "source": "clock_mark",
+    "offline": "t25"
+  },
+  {
+    "code": "C.8",
+    "topic": "实验误差",
+    "title": "从相位偏差到试验次数",
+    "chapter": "appendix/C/8.md",
+    "source": "clock_counts",
+    "offline": "t26"
+  },
+  {
+    "code": "C.9",
+    "topic": "一个二能级钟",
+    "title": "独立探针与真实量级",
+    "chapter": "appendix/C/9.md",
+    "source": "clock_flag",
+    "offline": "t27"
+  },
+  {
+    "code": "C.10",
+    "topic": "早测反例",
+    "title": "只保留一个经典比特",
+    "chapter": "appendix/C/10.md",
+    "source": "clock_hidden",
+    "offline": "t28"
+  },
+  {
+    "code": "C.11",
+    "topic": "晚选读出",
+    "title": "漏检与错报的精确界",
+    "chapter": "appendix/C/11.md",
+    "source": "clock_late",
+    "offline": "t29"
+  },
+  {
+    "code": "C.12",
+    "topic": "统计设计",
+    "title": "怎样选择后续读取",
+    "chapter": "appendix/C/12.md",
+    "source": "clock_score",
+    "offline": "t30"
+  },
+  {
+    "code": "C.13",
+    "topic": "总制备预算",
+    "title": "钟差微小时的必要代价",
+    "chapter": "appendix/C/13.md",
+    "source": "clock_budgets",
+    "offline": "t31"
+  },
+  {
+    "code": "M.1",
+    "topic": "二元分布",
+    "title": "重叠何以等于时长",
+    "chapter": "appendix/M/1.md",
+    "source": "record_scalar",
+    "offline": "t32"
+  },
+  {
+    "code": "M.2",
+    "topic": "相干实现",
+    "title": "固定输入和共同保证",
+    "chapter": "appendix/M/2.md",
+    "source": "record_effects",
+    "offline": "t33"
+  },
+  {
+    "code": "M.3",
+    "topic": "拼接定理",
+    "title": "由可加性到洛伦兹几何",
+    "chapter": "appendix/M/3.md",
+    "source": "record_additive",
+    "offline": "t34"
+  },
+  {
+    "code": "M.4",
+    "topic": "相同光锥",
+    "title": "仍可有三种计时读数",
+    "chapter": "appendix/M/4.md",
+    "source": "record_arrow",
+    "offline": "t35"
+  },
+  {
+    "code": "M.5",
+    "topic": "稳健检验",
+    "title": "四轴门槛和近似恢复",
+    "chapter": "appendix/M/5.md",
+    "source": "record_stable",
+    "offline": "t36"
+  },
+  {
+    "code": "M.6",
+    "topic": "观察者互换",
+    "title": "哪些方向允许相对运动",
+    "chapter": "appendix/M/6.md",
+    "source": "record_frame",
+    "offline": "t37"
+  },
+  {
+    "code": "M.7",
+    "topic": "真实运动钟",
+    "title": "锂离子与 μ 子检验",
+    "chapter": "appendix/M/7.md",
+    "source": "record_data",
+    "offline": "t38"
+  },
+  {
+    "code": "M.8",
+    "topic": "决策次序",
+    "title": "知道先验能改变什么",
+    "chapter": "appendix/M/8.md",
+    "source": "record_prior",
+    "offline": "t39"
+  },
+  {
+    "code": "M.9",
+    "topic": "判断收益",
+    "title": "相同时长的精确范围",
+    "chapter": "appendix/M/9.md",
+    "source": "record_range",
+    "offline": "t40"
+  },
+  {
+    "code": "M.10",
+    "topic": "三种问题",
+    "title": "一个可越过的通过率上限",
+    "chapter": "appendix/M/10.md",
+    "source": "record_three",
+    "offline": "t41"
+  },
+  {
+    "code": "M.11",
+    "topic": "主动变换",
+    "title": "坐标与物理操作的区别",
+    "chapter": "appendix/M/11.md",
+    "source": "record_channel",
+    "offline": "t42"
+  },
+  {
+    "code": "M.12",
+    "topic": "量子记忆",
+    "title": "统一交还的维数代价",
+    "chapter": "appendix/M/12.md",
+    "source": "record_rank",
+    "offline": "t43"
+  },
+  {
+    "code": "M.13",
+    "topic": "三能级极限",
+    "title": "四轴和五轴的精确界",
+    "chapter": "appendix/M/13.md",
+    "source": "record_rank3",
+    "offline": "t44"
+  },
+  {
+    "code": "M.14",
+    "topic": "晚选一道题",
+    "title": "回答与交还的差别",
+    "chapter": "appendix/M/14.md",
+    "source": "record_late",
+    "offline": "t45"
+  },
+  {
+    "code": "D.1",
+    "topic": "宇宙学读数",
+    "title": "从光路到固有时",
+    "chapter": "appendix/D/1.md",
+    "source": "bao_map",
+    "offline": "t46"
+  },
+  {
+    "code": "D.2",
+    "topic": "固定距离",
+    "title": "一次交叉与两个极端",
+    "chapter": "appendix/D/2.md",
+    "source": "bao_extreme",
+    "offline": "t47"
+  },
+  {
+    "code": "D.3",
+    "topic": "广义矩",
+    "title": "有限读数的共同极值",
+    "chapter": "appendix/D/3.md",
+    "source": "bao_moment",
+    "offline": "t48"
+  },
+  {
+    "code": "D.4",
+    "topic": "非线性问题",
+    "title": "中间值和光滑近似",
+    "chapter": "appendix/D/4.md",
+    "source": "bao_recover",
+    "offline": "t49"
+  },
+  {
+    "code": "D.5",
+    "topic": "声速限制",
+    "title": "什么时候历史唯一",
+    "chapter": "appendix/D/5.md",
+    "source": "bao_sound",
+    "offline": "t50"
+  },
+  {
+    "code": "D.6",
+    "topic": "合成宇宙",
+    "title": "在哪里补测一次",
+    "chapter": "appendix/D/6.md",
+    "source": "bao_fluid",
+    "offline": "t51"
+  },
+  {
+    "code": "D.7",
+    "topic": "巡天数据",
+    "title": "先问中心是否相容",
+    "chapter": "appendix/D/7.md",
+    "source": "bao_limit",
+    "offline": "t52"
+  },
+  {
+    "code": "D.8",
+    "topic": "时长范围",
+    "title": "误差与物质假设",
+    "chapter": "appendix/D/8.md",
+    "source": "bao_data",
+    "offline": "t53"
+  },
+  {
+    "code": "D.9",
+    "topic": "连续历史",
+    "title": "怎样验证数值端点",
+    "chapter": "appendix/D/9.md",
+    "source": "bao_cert",
+    "offline": "t54"
+  },
+  {
+    "code": "D.10",
+    "topic": "系统偏差",
+    "title": "曲率与红移窗口",
+    "chapter": "appendix/D/10.md",
+    "source": "bao_curve",
+    "offline": "t55"
+  },
+  {
+    "code": "D.11",
+    "topic": "无加速假设",
+    "title": "从宇宙历史到不等式",
+    "chapter": "appendix/D/11.md",
+    "source": "bao_acc",
+    "offline": "t56"
+  },
+  {
+    "code": "D.12",
+    "topic": "检验力",
+    "title": "同一表的强弱信号",
+    "chapter": "appendix/D/12.md",
+    "source": "bao_power",
+    "offline": "t57"
+  },
+  {
+    "code": "D.13",
+    "topic": "高能光子",
+    "title": "联合限制与源的歧义",
+    "chapter": "appendix/D/13.md",
+    "source": "bao_light",
+    "offline": "t58"
+  },
+  {
+    "code": "D.14",
+    "topic": "星系年龄",
+    "title": "从叠加光谱到斜率",
+    "chapter": "appendix/D/14.md",
+    "source": "cc_table",
+    "offline": "t59"
+  },
+  {
+    "code": "D.15",
+    "topic": "年龄窗口",
+    "title": "怎样换算单点速率",
+    "chapter": "appendix/D/15.md",
+    "source": "cc_time",
+    "offline": "t60"
+  },
+  {
+    "code": "D.16",
+    "topic": "绝对物理钟",
+    "title": "声学尺与年龄的联合解",
+    "chapter": "appendix/D/16.md",
+    "source": "cc_joint",
+    "offline": "t61"
+  },
+  {
+    "code": "D.17",
+    "topic": "共同标定",
+    "title": "两组能否共用同一偏移",
+    "chapter": "appendix/D/17.md",
+    "source": "cc_drift",
+    "offline": "t62"
+  },
+  {
+    "code": "E.1",
+    "topic": "原始扫描",
+    "title": "质量、速度和两套校准",
+    "chapter": "appendix/E/1.md",
+    "source": "na_source",
+    "offline": "t63"
+  },
+  {
+    "code": "E.2",
+    "topic": "光学传播",
+    "title": "保留相位与傅里叶符号",
+    "chapter": "appendix/E/2.md",
+    "source": "na_optical",
+    "offline": "t64"
+  },
+  {
+    "code": "E.3",
+    "topic": "留出检验",
+    "title": "对未见扫描的预测",
+    "chapter": "appendix/E/3.md",
+    "source": "na_compare",
+    "offline": "t65"
+  },
+  {
+    "code": "E.4",
+    "topic": "负面结果",
+    "title": "模型败在哪些功率",
+    "chapter": "appendix/E/4.md",
+    "source": "na_controls",
+    "offline": "t66"
+  },
+  {
+    "code": "E.5",
+    "topic": "光学条件",
+    "title": "绝对通量能排除什么",
+    "chapter": "appendix/E/5.md",
+    "source": "na_calibration",
+    "offline": "t67"
+  },
+  {
+    "code": "E.6",
+    "topic": "随机冲量",
+    "title": "所有谐波的共同替代",
+    "chapter": "appendix/E/6.md",
+    "source": "na_rate",
+    "offline": "t68"
+  },
+  {
+    "code": "E.7",
+    "topic": "后验分位",
+    "title": "重算宏观性指标",
+    "chapter": "appendix/E/7.md",
+    "source": "na_inference",
+    "offline": "t69"
+  },
+  {
+    "code": "E.8",
+    "topic": "形状信息",
+    "title": "技术比例的影响",
+    "chapter": "appendix/E/8.md",
+    "source": "na_shapeid",
+    "offline": "t70"
+  },
+  {
+    "code": "E.9",
+    "topic": "混合条纹",
+    "title": "衰减反而增强信号",
+    "chapter": "appendix/E/9.md",
+    "source": "na_mixture",
+    "offline": "t71"
+  },
+  {
+    "code": "E.10",
+    "topic": "两种成因",
+    "title": "几乎相同的完整预测",
+    "chapter": "appendix/E/10.md",
+    "source": "na_twin",
+    "offline": "t72"
+  },
+  {
+    "code": "E.11",
+    "topic": "统计界限",
+    "title": "成功率为何低于 51%",
+    "chapter": "appendix/E/11.md",
+    "source": "na_auditbound",
+    "offline": "t73"
+  },
+  {
+    "code": "E.12",
+    "topic": "时间反演",
+    "title": "质量切换与谱唯一性",
+    "chapter": "appendix/E/12.md",
+    "source": "na_time",
+    "offline": "t74"
+  },
+  {
+    "code": "E.13",
+    "topic": "不可见区间",
+    "title": "不同动力学的相同读数",
+    "chapter": "appendix/E/13.md",
+    "source": "na_missing",
+    "offline": "t75"
+  },
+  {
+    "code": "E.14",
+    "topic": "三档分离",
+    "title": "消去共同损失和扩散",
+    "chapter": "appendix/E/14.md",
+    "source": "na_scales",
+    "offline": "t76"
+  },
+  {
+    "code": "E.15",
+    "topic": "四档检验",
+    "title": "足以推翻整类解释的界",
+    "chapter": "appendix/E/15.md",
+    "source": "na_sharp",
+    "offline": "t77"
+  },
+  {
+    "code": "E.16",
+    "topic": "间距折叠",
+    "title": "有限阶和全部整数档",
+    "chapter": "appendix/E/16.md",
+    "source": "na_alias",
+    "offline": "t78"
+  },
+  {
+    "code": "E.17",
+    "topic": "多组步长",
+    "title": "临界带宽与歧义维数",
+    "chapter": "appendix/E/17.md",
+    "source": "na_lattices",
+    "offline": "t79"
+  },
+  {
+    "code": "E.18",
+    "topic": "实验建议",
+    "title": "哪些间距值得测",
+    "chapter": "appendix/E/18.md",
+    "source": "na_design",
+    "offline": "t80"
+  },
+  {
+    "code": "E.19",
+    "topic": "联合规则",
+    "title": "同时控制三档的误报",
+    "chapter": "appendix/E/19.md",
+    "source": "na_tests",
+    "offline": "t81"
+  },
+  {
+    "code": "E.20",
+    "topic": "有效样本",
+    "title": "必要与充分的读出数",
+    "chapter": "appendix/E/20.md",
+    "source": "na_counts",
+    "offline": "t82"
+  },
+  {
+    "code": "E.21",
+    "topic": "相位反转",
+    "title": "能否同时推回粒子分布",
+    "chapter": "appendix/E/21.md",
+    "source": "na_sourceid",
+    "offline": "t83"
+  },
+  {
+    "code": "F.1",
+    "topic": "预测与方向",
+    "title": "可逆过程能否保留历史",
+    "chapter": "appendix/F/1.md",
+    "source": "bath_history",
+    "offline": "t84"
+  },
+  {
+    "code": "F.2",
+    "topic": "光镊实测",
+    "title": "九份位置轨迹",
+    "chapter": "appendix/F/2.md",
+    "source": "bath_source",
+    "offline": "t85"
+  },
+  {
+    "code": "F.3",
+    "topic": "保留历史",
+    "title": "一步预测的替代解释",
+    "chapter": "appendix/F/3.md",
+    "source": "bath_reads",
+    "offline": "t86"
+  },
+  {
+    "code": "F.4",
+    "topic": "倒放检验",
+    "title": "有限样本的假箭头",
+    "chapter": "appendix/F/4.md",
+    "source": "bath_arrow",
+    "offline": "t87"
+  },
+  {
+    "code": "F.5",
+    "topic": "平衡链",
+    "title": "完整三点表的充要条件",
+    "chapter": "appendix/F/5.md",
+    "source": "bath_factor",
+    "offline": "t88"
+  },
+  {
+    "code": "F.6",
+    "topic": "最小结构",
+    "title": "离真实表最近的平衡解释",
+    "chapter": "appendix/F/6.md",
+    "source": "bath_closest",
+    "offline": "t89"
+  },
+  {
+    "code": "F.7",
+    "topic": "再读一次",
+    "title": "第四次的预测范围",
+    "chapter": "appendix/F/7.md",
+    "source": "bath_next",
+    "offline": "t90"
+  },
+  {
+    "code": "F.8",
+    "topic": "隐藏流",
+    "title": "固定边缘的联合实现",
+    "chapter": "appendix/F/8.md",
+    "source": "bath_flow",
+    "offline": "t91"
+  },
+  {
+    "code": "F.9",
+    "topic": "二值观测",
+    "title": "最小散度与最大重叠",
+    "chapter": "appendix/F/9.md",
+    "source": "bath_binary_limit",
+    "offline": "t92"
+  },
+  {
+    "code": "F.10",
+    "topic": "方向判断",
+    "title": "能隐藏到什么程度",
+    "chapter": "appendix/F/10.md",
+    "source": "bath_tv",
+    "offline": "t93"
+  },
+  {
+    "code": "F.11",
+    "topic": "两色环",
+    "title": "方向与耗散的精确权衡",
+    "chapter": "appendix/F/11.md",
+    "source": "bath_front",
+    "offline": "t94"
+  },
+  {
+    "code": "F.12",
+    "topic": "反演条件",
+    "title": "哪些变量需要反号",
+    "chapter": "appendix/F/12.md",
+    "source": "bath_reverse",
+    "offline": "t95"
+  },
+  {
+    "code": "F.13",
+    "topic": "六项读数",
+    "title": "可见概率固定的空间",
+    "chapter": "appendix/F/13.md",
+    "source": "bath_six",
+    "offline": "t96"
+  },
+  {
+    "code": "F.14",
+    "topic": "速率间隙",
+    "title": "哪些连续过程存在",
+    "chapter": "appendix/F/14.md",
+    "source": "bath_gap",
+    "offline": "t97"
+  },
+  {
+    "code": "F.15",
+    "topic": "一个半步",
+    "title": "正谱仍不够",
+    "chapter": "appendix/F/15.md",
+    "source": "bath_half",
+    "offline": "t98"
+  },
+  {
+    "code": "F.16",
+    "topic": "误差界",
+    "title": "未观测的维数不限",
+    "chapter": "appendix/F/16.md",
+    "source": "bath_robust",
+    "offline": "t99"
+  },
+  {
+    "code": "F.17",
+    "topic": "三个标签",
+    "title": "用绝对值检查中间时刻",
+    "chapter": "appendix/F/17.md",
+    "source": "bath_ternary",
+    "offline": "t100"
+  },
+  {
+    "code": "F.18",
+    "topic": "相位环",
+    "title": "看不出方向仍有约束",
+    "chapter": "appendix/F/18.md",
+    "source": "bath_clock",
+    "offline": "t101"
+  },
+  {
+    "code": "F.19",
+    "topic": "检验力",
+    "title": "三档方案的充分次数",
+    "chapter": "appendix/F/19.md",
+    "source": "bath_score",
+    "offline": "t102"
+  },
+  {
+    "code": "F.20",
+    "topic": "近邻模型",
+    "title": "必要次数与散度率下限",
+    "chapter": "appendix/F/20.md",
+    "source": "bath_bound",
+    "offline": "t103"
+  },
+  {
+    "code": "G.1",
+    "topic": "整体与局部",
+    "title": "有限阶到底遗漏了什么",
+    "chapter": "appendix/G/1.md",
+    "source": "dust_claim",
+    "offline": "t104"
+  },
+  {
+    "code": "G.2",
+    "topic": "尘埃解",
+    "title": "按当地密度决定终点",
+    "chapter": "appendix/G/2.md",
+    "source": "dust_exact",
+    "offline": "t105"
+  },
+  {
+    "code": "G.3",
+    "topic": "共同初始面",
+    "title": "最大时长与静质量",
+    "chapter": "appendix/G/3.md",
+    "source": "dust_build",
+    "offline": "t106"
+  },
+  {
+    "code": "G.4",
+    "topic": "局部历史",
+    "title": "如何给出完整的比例资料",
+    "chapter": "appendix/G/4.md",
+    "source": "dust_history",
+    "offline": "t107"
+  },
+  {
+    "code": "G.5",
+    "topic": "幂和匹配",
+    "title": "恰在下一阶显现",
+    "chapter": "appendix/G/5.md",
+    "source": "dust_match",
+    "offline": "t108"
+  },
+  {
+    "code": "G.6",
+    "topic": "几何代价",
+    "title": "至少需要多少处变化",
+    "chapter": "appendix/G/6.md",
+    "source": "dust_min",
+    "offline": "t109"
+  },
+  {
+    "code": "G.7",
+    "topic": "达到下限",
+    "title": "取整和位置调整",
+    "chapter": "appendix/G/7.md",
+    "source": "dust_fix",
+    "offline": "t110"
+  },
+  {
+    "code": "G.8",
+    "topic": "加装仪器",
+    "title": "有限种校准也可能不够",
+    "chapter": "appendix/G/8.md",
+    "source": "dust_finite",
+    "offline": "t111"
+  },
+  {
+    "code": "G.9",
+    "topic": "破坏条件",
+    "title": "补充哪类读数可以区分",
+    "chapter": "appendix/G/9.md",
+    "source": "dust_limits",
+    "offline": "t112"
+  },
+  {
+    "code": "G.10",
+    "topic": "配对读数",
+    "title": "一个比特和一条连续进度",
+    "chapter": "appendix/G/10.md",
+    "source": "dust_one",
+    "offline": "t113"
+  },
+  {
+    "code": "G.11",
+    "topic": "有限切片",
+    "title": "长时段比例的锐界",
+    "chapter": "appendix/G/11.md",
+    "source": "dust_grid",
+    "offline": "t114"
+  },
+  {
+    "code": "G.12",
+    "topic": "固定尺度",
+    "title": "从唯一到实际可读",
+    "chapter": "appendix/G/12.md",
+    "source": "dust_fixed",
+    "offline": "t115"
+  },
+  {
+    "code": "G.13",
+    "topic": "连续调速",
+    "title": "用概率实现解析分离",
+    "chapter": "appendix/G/13.md",
+    "source": "dust_tune",
+    "offline": "t116"
+  },
+  {
+    "code": "G.14",
+    "topic": "反方构造",
+    "title": "任意选择速率的下界",
+    "chapter": "appendix/G/14.md",
+    "source": "dust_adverse",
+    "offline": "t117"
+  },
+  {
+    "code": "G.15",
+    "topic": "相位资源",
+    "title": "频率数与跨度的共同限制",
+    "chapter": "appendix/G/15.md",
+    "source": "dust_phase",
+    "offline": "t118"
+  },
+  {
+    "code": "G.16",
+    "topic": "联合测量",
+    "title": "如何控制保存的量子信息",
+    "chapter": "appendix/G/16.md",
+    "source": "dust_adapt",
+    "offline": "t119"
+  },
+  {
+    "code": "G.17",
+    "topic": "下界证明",
+    "title": "维数怎样影响外推",
+    "chapter": "appendix/G/17.md",
+    "source": "dust_width",
+    "offline": "t120"
+  },
+  {
+    "code": "G.18",
+    "topic": "读出方案",
+    "title": "相消投影与最高次幂",
+    "chapter": "appendix/G/18.md",
+    "source": "dust_read",
+    "offline": "t121"
+  },
+  {
+    "code": "G.19",
+    "topic": "资源放宽",
+    "title": "何时达到抽样极限",
+    "chapter": "appendix/G/19.md",
+    "source": "dust_gain",
+    "offline": "t122"
+  },
+  {
+    "code": "G.20",
+    "topic": "同题比较",
+    "title": "三种尾部比例的有限样本",
+    "chapter": "appendix/G/20.md",
+    "source": "dust_pair",
+    "offline": "t123"
+  },
+  {
+    "code": "G.21",
+    "topic": "调速方案",
+    "title": "覆盖每一个允许的时长",
+    "chapter": "appendix/G/21.md",
+    "source": "dust_schedule",
+    "offline": "t124"
+  },
+  {
+    "code": "G.22",
+    "topic": "相位方案",
+    "title": "一只或多能级钟的读数",
+    "chapter": "appendix/G/22.md",
+    "source": "dust_values",
+    "offline": "t125"
+  },
+  {
+    "code": "G.23",
+    "topic": "误差反转",
+    "title": "底噪与时间偏移",
+    "chapter": "appendix/G/23.md",
+    "source": "dust_noise",
+    "offline": "t126"
+  },
+  {
+    "code": "G.24",
+    "topic": "复算与局限",
+    "title": "知道一个整体量还缺什么",
+    "chapter": "appendix/G/24.md",
+    "source": "dust_verify",
+    "offline": "t127"
+  },
+  {
+    "code": "J.1",
+    "topic": "两种信使",
+    "title": "到达差与振幅距离",
+    "chapter": "appendix/J/1.md",
+    "source": "jet_arrival",
+    "offline": "t128"
+  },
+  {
+    "code": "J.2",
+    "topic": "测距先验",
+    "title": "怎样还原条件似然",
+    "chapter": "appendix/J/2.md",
+    "source": "jet_distance",
+    "offline": "t129"
+  },
+  {
+    "code": "J.3",
+    "topic": "真实样本",
+    "title": "标准传播仍在峰顶附近",
+    "chapter": "appendix/J/3.md",
+    "source": "jet_event",
+    "offline": "t130"
+  },
+  {
+    "code": "J.4",
+    "topic": "竞争解释",
+    "title": "朝向与标定的影响",
+    "chapter": "appendix/J/4.md",
+    "source": "jet_model",
+    "offline": "t131"
+  },
+  {
+    "code": "J.5",
+    "topic": "复可见度",
+    "title": "从标定表重建射电读数",
+    "chapter": "appendix/J/5.md",
+    "source": "jet_vis",
+    "offline": "t132"
+  },
+  {
+    "code": "J.6",
+    "topic": "点源近似",
+    "title": "把两个时刻叠在一起",
+    "chapter": "appendix/J/6.md",
+    "source": "jet_centres",
+    "offline": "t133"
+  },
+  {
+    "code": "J.7",
+    "topic": "有限基线",
+    "title": "光心为什么不一定可读",
+    "chapter": "appendix/J/7.md",
+    "source": "jet_support",
+    "offline": "t134"
+  },
+  {
+    "code": "J.8",
+    "topic": "非负图像",
+    "title": "未知亮度下的单侧保证",
+    "chapter": "appendix/J/8.md",
+    "source": "jet_signs",
+    "offline": "t135"
+  },
+  {
+    "code": "J.9",
+    "topic": "范围敏感性",
+    "title": "指定两个位置窗口",
+    "chapter": "appendix/J/9.md",
+    "source": "jet_pairtest",
+    "offline": "t136"
+  },
+  {
+    "code": "J.10",
+    "topic": "共同天区",
+    "title": "单一位置阈值的失败",
+    "chapter": "appendix/J/10.md",
+    "source": "jet_power",
+    "offline": "t137"
+  },
+  {
+    "code": "J.11",
+    "topic": "两期总量已知",
+    "title": "高斯测量的最优功效",
+    "chapter": "appendix/J/11.md",
+    "source": "jet_sizes",
+    "offline": "t138"
+  },
+  {
+    "code": "J.12",
+    "topic": "总量完全未知",
+    "title": "凸接受域的限制",
+    "chapter": "appendix/J/12.md",
+    "source": "jet_convex",
+    "offline": "t139"
+  },
+  {
+    "code": "J.13",
+    "topic": "只限比例",
+    "title": "两个端点与无限多亮度",
+    "chapter": "appendix/J/13.md",
+    "source": "jet_ratiojet",
+    "offline": "t140"
+  },
+  {
+    "code": "J.14",
+    "topic": "非线性检验",
+    "title": "同一记录的另一种判法",
+    "chapter": "appendix/J/14.md",
+    "source": "jet_switch",
+    "offline": "t141"
+  },
+  {
+    "code": "J.15",
+    "topic": "功效范围",
+    "title": "观测设计与数值复验",
+    "chapter": "appendix/J/15.md",
+    "source": "jet_sim",
+    "offline": "t142"
+  },
+  {
+    "code": "J.16",
+    "topic": "误差相关",
+    "title": "从基线到扫描和整天",
+    "chapter": "appendix/J/16.md",
+    "source": "jet_fail",
+    "offline": "t143"
+  },
+  {
+    "code": "J.17",
+    "topic": "真实运动",
+    "title": "有限方向的速度集合",
+    "chapter": "appendix/J/17.md",
+    "source": "jet_sky",
+    "offline": "t144"
+  },
+  {
+    "code": "J.18",
+    "topic": "两期光心",
+    "title": "光从哪里来与何时来",
+    "chapter": "appendix/J/18.md",
+    "source": "jet_changes",
+    "offline": "t145"
+  },
+  {
+    "code": "J.19",
+    "topic": "多个时刻",
+    "title": "轨迹能携带的最少信息",
+    "chapter": "appendix/J/19.md",
+    "source": "jet_mult",
+    "offline": "t146"
+  },
+  {
+    "code": "J.20",
+    "topic": "三期实测",
+    "title": "共用参照误差的影响",
+    "chapter": "appendix/J/20.md",
+    "source": "jet_stat",
+    "offline": "t147"
+  },
+  {
+    "code": "J.21",
+    "topic": "反方复查",
+    "title": "减速和发光标签的替代",
+    "chapter": "appendix/J/21.md",
+    "source": "jet_tracks",
+    "offline": "t148"
+  },
+  {
+    "code": "J.22",
+    "topic": "条件筛选",
+    "title": "把位移放回引力波样本",
+    "chapter": "appendix/J/22.md",
+    "source": "jet_envelope",
+    "offline": "t149"
+  },
+  {
+    "code": "J.23",
+    "topic": "解释范围",
+    "title": "下一次观测缺什么",
+    "chapter": "appendix/J/23.md",
+    "source": "jet_final",
+    "offline": "t150"
+  },
+  {
+    "code": "H.1",
+    "topic": "共同问题",
+    "title": "一个场，四种读法",
+    "chapter": "appendix/H/1.md",
+    "source": "arc_story",
+    "offline": "t151"
+  },
+  {
+    "code": "H.2",
+    "topic": "局部几何",
+    "title": "从体积读出到钟率",
+    "chapter": "appendix/H/2.md",
+    "source": "arc_basis",
+    "offline": "t152"
+  },
+  {
+    "code": "H.3",
+    "topic": "场方程",
+    "title": "同一应力的紧致宇宙",
+    "chapter": "appendix/H/3.md",
+    "source": "arc_metric",
+    "offline": "t153"
+  },
+  {
+    "code": "H.4",
+    "topic": "空间闭合",
+    "title": "波的周期与体积",
+    "chapter": "appendix/H/4.md",
+    "source": "arc_cell",
+    "offline": "t154"
+  },
+  {
+    "code": "H.5",
+    "topic": "因果时长",
+    "title": "一个极大值与全部先后表",
+    "chapter": "appendix/H/5.md",
+    "source": "arc_path",
+    "offline": "t155"
+  },
+  {
+    "code": "H.6",
+    "topic": "代价下限",
+    "title": "记录阶数乘上时空维数",
+    "chapter": "appendix/H/6.md",
+    "source": "arc_limit",
+    "offline": "t156"
+  },
+  {
+    "code": "H.7",
+    "topic": "显式构造",
+    "title": "低阶为何没有差别",
+    "chapter": "appendix/H/7.md",
+    "source": "arc_power",
+    "offline": "t157"
+  },
+  {
+    "code": "H.8",
+    "topic": "峰与符号",
+    "title": "统一角度的平坦估计",
+    "chapter": "appendix/H/8.md",
+    "source": "arc_peak",
+    "offline": "t158"
+  },
+  {
+    "code": "H.9",
+    "topic": "双向界",
+    "title": "增加一个事件会怎样",
+    "chapter": "appendix/H/9.md",
+    "source": "arc_sharp",
+    "offline": "t159"
+  },
+  {
+    "code": "H.10",
+    "topic": "守恒读出",
+    "title": "同一个谱怎样制备钟",
+    "chapter": "appendix/H/10.md",
+    "source": "arc_time",
+    "offline": "t160"
+  },
+  {
+    "code": "H.11",
+    "topic": "参照带宽",
+    "title": "多一只钟或多一格相干",
+    "chapter": "appendix/H/11.md",
+    "source": "arc_level",
+    "offline": "t161"
+  },
+  {
+    "code": "H.12",
+    "topic": "参照误差",
+    "title": "信号放大和失谐",
+    "chapter": "appendix/H/12.md",
+    "source": "arc_interval",
+    "offline": "t162"
+  },
+  {
+    "code": "H.13",
+    "topic": "能量扇区",
+    "title": "从完全相同到几乎正交",
+    "chapter": "appendix/H/13.md",
+    "source": "arc_mass",
+    "offline": "t163"
+  },
+  {
+    "code": "H.14",
+    "topic": "相位记录",
+    "title": "保留每一个读数仍会损失什么",
+    "chapter": "appendix/H/14.md",
+    "source": "arc_phase",
+    "offline": "t164"
+  },
+  {
+    "code": "H.15",
+    "topic": "样本数",
+    "title": "未知原点的代价",
+    "chapter": "appendix/H/15.md",
+    "source": "arc_entropy",
+    "offline": "t165"
+  },
+  {
+    "code": "H.16",
+    "topic": "适应性",
+    "title": "下一次可以看着上次来测",
+    "chapter": "appendix/H/16.md",
+    "source": "arc_follow",
+    "offline": "t166"
+  },
+  {
+    "code": "H.17",
+    "topic": "相干记忆",
+    "title": "有多少只钟必须一起保留",
+    "chapter": "appendix/H/17.md",
+    "source": "arc_memory",
+    "offline": "t167"
+  },
+  {
+    "code": "H.18",
+    "topic": "失相干",
+    "title": "不知道哪一些钟可用",
+    "chapter": "appendix/H/18.md",
+    "source": "arc_fade",
+    "offline": "t168"
+  },
+  {
+    "code": "H.19",
+    "topic": "未知位置",
+    "title": "稀疏极限中的台阶",
+    "chapter": "appendix/H/19.md",
+    "source": "arc_count",
+    "offline": "t169"
+  },
+  {
+    "code": "H.20",
+    "topic": "临界位置",
+    "title": "哪些极限严格居中",
+    "chapter": "appendix/H/20.md",
+    "source": "arc_boundary",
+    "offline": "t170"
+  },
+  {
+    "code": "H.21",
+    "topic": "完全混合",
+    "title": "用二值投影分析任意联合测量",
+    "chapter": "appendix/H/21.md",
+    "source": "arc_white",
+    "offline": "t171"
+  },
+  {
+    "code": "H.22",
+    "topic": "有限噪声",
+    "title": "上下界和连续过渡",
+    "chapter": "appendix/H/22.md",
+    "source": "arc_tail",
+    "offline": "t172"
+  },
+  {
+    "code": "H.23",
+    "topic": "计算检验",
+    "title": "三只钟与四个能级的反例",
+    "chapter": "appendix/H/23.md",
+    "source": "arc_example",
+    "offline": "t173"
+  },
+  {
+    "code": "H.24",
+    "topic": "误差保证",
+    "title": "到九成正确要多少份",
+    "chapter": "appendix/H/24.md",
+    "source": "arc_confidence",
+    "offline": "t174"
+  },
+  {
+    "code": "H.25",
+    "topic": "短窗限制",
+    "title": "窗外的波去了哪里",
+    "chapter": "appendix/H/25.md",
+    "source": "arc_filter",
+    "offline": "t175"
+  },
+  {
+    "code": "H.26",
+    "topic": "局部记录",
+    "title": "两段幂律和一次饱和",
+    "chapter": "appendix/H/26.md",
+    "source": "arc_local",
+    "offline": "t176"
+  },
+  {
+    "code": "H.27",
+    "topic": "命中计数",
+    "title": "何时几乎保留全部信息",
+    "chapter": "appendix/H/27.md",
+    "source": "arc_click",
+    "offline": "t177"
+  },
+  {
+    "code": "H.28",
+    "topic": "恢复整只钟",
+    "title": "最小特征值与时间分辨率",
+    "chapter": "appendix/H/28.md",
+    "source": "arc_inverse",
+    "offline": "t178"
+  },
+  {
+    "code": "H.29",
+    "topic": "同一宇宙",
+    "title": "对照时长、先后、计数和相干",
+    "chapter": "appendix/H/29.md",
+    "source": "arc_compare",
+    "offline": "t179"
+  },
+  {
+    "code": "H.30",
+    "topic": "检验一",
+    "title": "能量条件和微扰风险",
+    "chapter": "appendix/H/30.md",
+    "source": "arc_regime",
+    "offline": "t180"
+  },
+  {
+    "code": "H.31",
+    "topic": "检验二",
+    "title": "红移资料淘汰直接外推",
+    "chapter": "appendix/H/31.md",
+    "source": "arc_wrong",
+    "offline": "t181"
+  },
+  {
+    "code": "H.32",
+    "topic": "修订方案",
+    "title": "容纳晚期背景的代价",
+    "chapter": "appendix/H/32.md",
+    "source": "arc_redo",
+    "offline": "t182"
+  },
+  {
+    "code": "H.33",
+    "topic": "实测比较",
+    "title": "消去标尺后还剩多少信号",
+    "chapter": "appendix/H/33.md",
+    "source": "arc_test",
+    "offline": "t183"
+  },
+  {
+    "code": "H.34",
+    "topic": "局域限制",
+    "title": "太阳系与双信使约束",
+    "chapter": "appendix/H/34.md",
+    "source": "arc_gravity",
+    "offline": "t184"
+  },
+  {
+    "code": "H.35",
+    "topic": "删去新机制",
+    "title": "哪些观察能迫使我们恢复它",
+    "chapter": "appendix/H/35.md",
+    "source": "arc_gaps",
+    "offline": "t185"
+  },
+  {
+    "code": "K.1",
+    "topic": "问题",
+    "title": "距离能否限制场的变化",
+    "chapter": "appendix/K/1.md",
+    "source": "beam_intro",
+    "offline": "t186"
+  },
+  {
+    "code": "K.2",
+    "topic": "光束",
+    "title": "四维正标量与聚焦",
+    "chapter": "appendix/K/2.md",
+    "source": "beam_focusing",
+    "offline": "t187"
+  },
+  {
+    "code": "K.3",
+    "topic": "第一条界",
+    "title": "带精确余项的有限区间",
+    "chapter": "appendix/K/3.md",
+    "source": "beam_form",
+    "offline": "t188"
+  },
+  {
+    "code": "K.4",
+    "topic": "过零",
+    "title": "两端膨胀率和经过的刻度",
+    "chapter": "appendix/K/4.md",
+    "source": "beam_fixed",
+    "offline": "t189"
+  },
+  {
+    "code": "K.5",
+    "topic": "再加倍率",
+    "title": "完整边界与恢复",
+    "chapter": "appendix/K/5.md",
+    "source": "beam_front",
+    "offline": "t190"
+  },
+  {
+    "code": "K.6",
+    "topic": "等号与反例",
+    "title": "怎样实现可行的边界数据",
+    "chapter": "appendix/K/6.md",
+    "source": "beam_plane",
+    "offline": "t191"
+  },
+  {
+    "code": "K.7",
+    "topic": "有限取样",
+    "title": "斜率消去、噪声和凸检验",
+    "chapter": "appendix/K/7.md",
+    "source": "beam_cone",
+    "offline": "t192"
+  },
+  {
+    "code": "K.8",
+    "topic": "物理刻度",
+    "title": "钟和光分别读到什么",
+    "chapter": "appendix/K/8.md",
+    "source": "beam_phys",
+    "offline": "t193"
+  },
+  {
+    "code": "K.9",
+    "topic": "观测起点",
+    "title": "从零半径出发的额外约束",
+    "chapter": "appendix/K/9.md",
+    "source": "beam_vertex",
+    "offline": "t194"
+  },
+  {
+    "code": "K.10",
+    "topic": "多次记录",
+    "title": "由起点到整串实测量",
+    "chapter": "appendix/K/10.md",
+    "source": "beam_chain",
+    "offline": "t195"
+  },
+  {
+    "code": "K.11",
+    "topic": "误差检验",
+    "title": "可被推翻的合成例子",
+    "chapter": "appendix/K/11.md",
+    "source": "beam_noise",
+    "offline": "t196"
+  },
+  {
+    "code": "K.12",
+    "topic": "连续读数",
+    "title": "一条曲线还是几个点",
+    "chapter": "appendix/K/12.md",
+    "source": "beam_complete",
+    "offline": "t197"
+  },
+  {
+    "code": "K.13",
+    "topic": "条件审查",
+    "title": "哪些假设一撤就不成立",
+    "chapter": "appendix/K/13.md",
+    "source": "beam_check",
+    "offline": "t198"
+  },
+  {
+    "code": "K.13a",
+    "topic": "维数",
+    "title": "整个光束的形状",
+    "chapter": "appendix/K/13a.md",
+    "source": "beam_screen",
+    "offline": "t199"
+  },
+  {
+    "code": "K.13b",
+    "topic": "隐藏轴",
+    "title": "只见一部分屏幕能否推断全体",
+    "chapter": "appendix/K/13b.md",
+    "source": "beam_project",
+    "offline": "t200"
+  },
+  {
+    "code": "K.13c",
+    "topic": "可检验代价",
+    "title": "允许隐藏方向变化多少",
+    "chapter": "appendix/K/13c.md",
+    "source": "beam_hidden",
+    "offline": "t201"
+  },
+  {
+    "code": "K.14",
+    "topic": "背景",
+    "title": "把时长与场程放在同一坐标",
+    "chapter": "appendix/K/14.md",
+    "source": "beam_cosm",
+    "offline": "t202"
+  },
+  {
+    "code": "K.15",
+    "topic": "固定历时",
+    "title": "倒数仿射速度的最优性",
+    "chapter": "appendix/K/15.md",
+    "source": "beam_schedule",
+    "offline": "t203"
+  },
+  {
+    "code": "K.16",
+    "topic": "证明",
+    "title": "随终点变化的值函数",
+    "chapter": "appendix/K/16.md",
+    "source": "beam_verification",
+    "offline": "t204"
+  },
+  {
+    "code": "K.17",
+    "topic": "可达性",
+    "title": "最小场程与所有中间值",
+    "chapter": "appendix/K/17.md",
+    "source": "beam_floor",
+    "offline": "t205"
+  },
+  {
+    "code": "K.18",
+    "topic": "场方程",
+    "title": "如何实现这些膨胀史",
+    "chapter": "appendix/K/18.md",
+    "source": "beam_reconstruct",
+    "offline": "t206"
+  },
+  {
+    "code": "K.19",
+    "topic": "观测量",
+    "title": "从有限距离到联合检验",
+    "chapter": "appendix/K/19.md",
+    "source": "beam_input",
+    "offline": "t207"
+  },
+  {
+    "code": "K.20",
+    "topic": "连续上界",
+    "title": "防止漏过陡峭的变化",
+    "chapter": "appendix/K/20.md",
+    "source": "beam_ellipse",
+    "offline": "t208"
+  },
+  {
+    "code": "K.21",
+    "topic": "首轮数据",
+    "title": "没有独立物质下限",
+    "chapter": "appendix/K/21.md",
+    "source": "beam_results",
+    "offline": "t209"
+  },
+  {
+    "code": "K.22",
+    "topic": "复核",
+    "title": "包围整个曲线族",
+    "chapter": "appendix/K/22.md",
+    "source": "beam_algorithm",
+    "offline": "t210"
+  },
+  {
+    "code": "K.23",
+    "topic": "无压物质",
+    "title": "物质占去多少动能",
+    "chapter": "appendix/K/23.md",
+    "source": "beam_positive",
+    "offline": "t211"
+  },
+  {
+    "code": "K.24",
+    "topic": "共同约束",
+    "title": "一条历史给邻近参数的上界",
+    "chapter": "appendix/K/24.md",
+    "source": "beam_dual",
+    "offline": "t212"
+  },
+  {
+    "code": "K.25",
+    "topic": "第二轮数据",
+    "title": "从物质假设到场程余量",
+    "chapter": "appendix/K/25.md",
+    "source": "beam_budget",
+    "offline": "t213"
+  },
+  {
+    "code": "K.26",
+    "topic": "区间计算",
+    "title": "怎样复核微分方程和舍入",
+    "chapter": "appendix/K/26.md",
+    "source": "beam_residual",
+    "offline": "t214"
+  },
+  {
+    "code": "K.27",
+    "topic": "最后的物质比例",
+    "title": "查找在边界上相切的背景",
+    "chapter": "appendix/K/27.md",
+    "source": "beam_edge",
+    "offline": "t215"
+  },
+  {
+    "code": "K.28",
+    "topic": "全局证明",
+    "title": "用正权排除一切更大的物质项",
+    "chapter": "appendix/K/28.md",
+    "source": "beam_normal",
+    "offline": "t216"
+  },
+  {
+    "code": "K.29",
+    "topic": "临界律",
+    "title": "为什么是平方根",
+    "chapter": "appendix/K/29.md",
+    "source": "beam_root",
+    "offline": "t217"
+  },
+  {
+    "code": "K.30",
+    "topic": "换回物质钟",
+    "title": "引力波与电磁光度",
+    "chapter": "appendix/K/30.md",
+    "source": "beam_change",
+    "offline": "t218"
+  },
+  {
+    "code": "K.31",
+    "topic": "实用界",
+    "title": "有限耦合下的容许偏离",
+    "chapter": "appendix/K/31.md",
+    "source": "beam_finite",
+    "offline": "t219"
+  },
+  {
+    "code": "K.32",
+    "topic": "边界邻域",
+    "title": "不允许任意改变红移标签",
+    "chapter": "appendix/K/32.md",
+    "source": "beam_approach",
+    "offline": "t220"
+  },
+  {
+    "code": "K.33",
+    "topic": "单点仪器",
+    "title": "为何临界信号的指数为 1.5",
+    "chapter": "appendix/K/33.md",
+    "source": "beam_pulse",
+    "offline": "t221"
+  },
+  {
+    "code": "K.34",
+    "topic": "速率连续性",
+    "title": "斜率受限后的信号",
+    "chapter": "appendix/K/34.md",
+    "source": "beam_rate",
+    "offline": "t222"
+  },
+  {
+    "code": "K.35",
+    "topic": "有限窗口",
+    "title": "空间平均怎样改变导数信息",
+    "chapter": "appendix/K/35.md",
+    "source": "beam_width",
+    "offline": "t223"
+  },
+  {
+    "code": "K.36",
+    "topic": "两端的效应",
+    "title": "平方与一个对数因子",
+    "chapter": "appendix/K/36.md",
+    "source": "beam_log",
+    "offline": "t224"
+  },
+  {
+    "code": "K.37",
+    "topic": "极限顺序",
+    "title": "窗口和响应一起缩小",
+    "chapter": "appendix/K/37.md",
+    "source": "beam_interpolate",
+    "offline": "t225"
+  },
+  {
+    "code": "K.38",
+    "topic": "窗口复核",
+    "title": "用相同协方差重算",
+    "chapter": "appendix/K/38.md",
+    "source": "beam_numbers",
+    "offline": "t226"
+  },
+  {
+    "code": "K.39",
+    "topic": "证据上限",
+    "title": "等效解释、局限和下一项测量",
+    "chapter": "appendix/K/39.md",
+    "source": "beam_counter",
+    "offline": "t227"
+  }
+]

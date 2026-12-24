@@ -1,0 +1,56 @@
+{
+  "kind": "synthetic hidden-state and joint clock simulation",
+  "geometry": {
+    "checked": 80000,
+    "strict": 788,
+    "classical": 79212
+  },
+  "circuit": {
+    "checked": 800,
+    "max_error": 7.24483134732925e-15
+  },
+  "sim": {
+    "g1.0": {
+      "nsim": 10000,
+      "cap": 100,
+      "objective": {
+        "crossed": 10000,
+        "mean_truncated": 30.0,
+        "median_among_crossing": 30.0
+      },
+      "admissible_q": {
+        "crossed": 95,
+        "mean_truncated": 99.335,
+        "median_among_crossing": 30.0
+      }
+    },
+    "g0.5": {
+      "nsim": 10000,
+      "cap": 1000,
+      "objective": {
+        "crossed": 10000,
+        "mean_truncated": 199.705,
+        "median_among_crossing": 183.0
+      },
+      "admissible_q": {
+        "crossed": 88,
+        "mean_truncated": 992.9595,
+        "median_among_crossing": 174.0
+      }
+    },
+    "miss15": {
+      "nsim": 10000,
+      "cap": 12000,
+      "objective": {
+        "crossed": 9977,
+        "mean_truncated": 2715.9522,
+        "median_among_crossing": 2252.0
+      },
+      "admissible_q": {
+        "crossed": 92,
+        "mean_truncated": 11914.9452,
+        "median_among_crossing": 2362.5
+      }
+    }
+  }
+}

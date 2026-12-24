@@ -1,0 +1,7 @@
+group,filename,url,digest,value
+siren,gw17_low_spin_PhenomPNRT_posterior_samples.dat.gz,https://dcc.ligo.org/public/0150/P1800061/011/low_spin_PhenomPNRT_posterior_samples.dat.gz,sha256,c641b776bc4a65fc101d84989b8f12597d2936031219c65d69a5c824d69c464a
+siren,gw17_high_spin_PhenomPNRT_posterior_samples.dat.gz,https://dcc.ligo.org/public/0150/P1800061/011/high_spin_PhenomPNRT_posterior_samples.dat.gz,sha256,619c3469e23a3fb324bc6f2cf12229c15cac907e424c2fc4f134294cdca4bb2c
+catalog,GW5-icarogw_fullpop_spectral_xi0_narrow.json,https://zenodo.org/api/records/20378418/files/icarogw_fullpop_spectral_xi0_narrow.json/content,md5,ebbba2365a99e189989a25f1f1303606
+catalog,GW5-icarogw_fullpop_spectral_xi0_wide.json,https://zenodo.org/api/records/20378418/files/icarogw_fullpop_spectral_xi0_wide.json/content,md5,38fa3f5544b6aae5ea9b94dfe21fe2c9
+catalog,GW5-gwcosmo_fullpop_des_xi0_wide.json,https://zenodo.org/api/records/20378418/files/gwcosmo_fullpop_des_xi0_wide.json/content,md5,b54a09313934d3667a7f5c388cae2ef4
+catalog,GW5-gwcosmo_fullpop_des_xi0_narrow.json,https://zenodo.org/api/records/20378418/files/gwcosmo_fullpop_des_xi0_narrow.json/content,md5,36f9c44a3354671c5b2a335e84d597b2

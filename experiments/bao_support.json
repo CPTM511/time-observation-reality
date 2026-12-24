@@ -1,0 +1,7 @@
+{
+  "seed": 248,
+  "payoff_checks": 600,
+  "max_abs_error": 8.526512829121202e-14,
+  "random_benchmarks": 3000,
+  "max_violation": 1.4210854715202004e-14
+}

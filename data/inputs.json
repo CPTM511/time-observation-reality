@@ -1,0 +1,306 @@
+[
+  {
+    "path": "paper/跨国钟网/公开资料/16539534.zip",
+    "url": "https://zenodo.org/records/16539534/files/March%202023%20campaign%20results.zip",
+    "source": "https://doi.org/10.5281/zenodo.16539534",
+    "bytes": 87204378,
+    "sha256": "1da17551f7a4920d5c1cd3df82d19ff28fc5afbadbd8390810af77393aed4989",
+    "mode": "download"
+  },
+  {
+    "path": "paper/跨国钟网/公开资料/17107693.zip",
+    "url": "https://zenodo.org/records/17107693/files/ROCIT%20campaign%20results.zip",
+    "source": "https://doi.org/10.5281/zenodo.17107693",
+    "bytes": 83530540,
+    "sha256": "6168e24a0c29ce0929e9651460f11ea77f151176e1ba3d0fe3428e1e08bd56bd",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/gw_low.dat.gz",
+    "url": "https://dcc.ligo.org/public/0150/P1800061/011/low_spin_PhenomPNRT_posterior_samples.dat.gz",
+    "source": "U18",
+    "bytes": 433240,
+    "sha256": "c641b776bc4a65fc101d84989b8f12597d2936031219c65d69a5c824d69c464a",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/gw_high.dat.gz",
+    "url": "https://dcc.ligo.org/public/0150/P1800061/011/high_spin_PhenomPNRT_posterior_samples.dat.gz",
+    "source": "U18",
+    "bytes": 994634,
+    "sha256": "619c3469e23a3fb324bc6f2cf12229c15cac907e424c2fc4f134294cdca4bb2c",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/na.zip",
+    "url": "https://zenodo.org/records/17502163/files/Na-Cluster-Interference.zip",
+    "source": "Q17",
+    "bytes": 88626,
+    "sha256": "b92355d06e06f16b3c746020ef7bc6c6eac6a629d36d739aff79e6a894003b9a",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/gw_vlbi_full.tar.gz",
+    "url": "https://zenodo.org/records/20078339/files/calibrated_vlbi_data.tar.gz",
+    "source": "U28",
+    "bytes": 4796447,
+    "sha256": "608320146a746fafbb32341c04c17d132569e85465b7be85247436bc982d8e15",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/bathdata.dat",
+    "url": "https://zenodo.org/records/19881972/files/Lokesh_IE_Data_V2.zip",
+    "source": "T26",
+    "bytes": 48475488,
+    "sha256": "246601aad83873d0297596a9d75e28732314ee92b8f9610f9edf397036500cb5",
+    "mode": "range",
+    "offset": 1614732930,
+    "total": 1722278760
+  },
+  {
+    "path": "experiments/bathread.dat",
+    "url": "https://zenodo.org/records/19881972/files/Lokesh_IE_Data_V2.zip",
+    "source": "T26",
+    "bytes": 1201,
+    "sha256": "494400543ae8f1c93699b7d2da4cc42655af5afd51e77dddab0dc66e6216f1a0",
+    "mode": "range",
+    "offset": 1671507157,
+    "total": 1722278760
+  },
+  {
+    "path": "experiments/bathend.dat",
+    "url": "https://zenodo.org/records/19881972/files/Lokesh_IE_Data_V2.zip",
+    "source": "T26",
+    "bytes": 65536,
+    "sha256": "305656a9a19461d5953dc655c52bad8e24a5b974647e9d8d320bf22f324d55c5",
+    "mode": "range",
+    "offset": 1722213224,
+    "total": 1722278760
+  },
+  {
+    "path": "experiments/bathinfo.dat",
+    "url": "https://zenodo.org/records/19881972/files/Lokesh_IE_Data_V2.zip",
+    "source": "T26",
+    "bytes": 39843,
+    "sha256": "503f08bd8634e57bf5d2b253434655ee212e1242248f39a63510ee9b44f91b7e",
+    "mode": "range",
+    "offset": 0,
+    "total": 1722278760
+  },
+  {
+    "path": "experiments/ccraw/vd200225_SN100_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd200225/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN100_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 60480,
+    "sha256": "071311a04ce2ae62302c25ea1e8edc7cd25042e5caacfdc3aaf819b890d59b03",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd200225_SN150_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd200225/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 43200,
+    "sha256": "d22eb2a7c060de34dda4312a1cd72417635e581945b249da7f0eb558a845f845",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd200225_SN150_ALVAREZ_RIESS.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd200225/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_ALVAREZ_RIESS.fits",
+    "source": "G89",
+    "bytes": 48960,
+    "sha256": "cba1a85d4c04529c97ece8ffddd1344d29a38508e1e370a26319fc3aed446592",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd200225_SN150_JOHANSSON_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd200225/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_JOHANSSON_PLANCK.fits",
+    "source": "G89",
+    "bytes": 72000,
+    "sha256": "545d11e2e72f3198cea0d10a972da3faf3d59f505e89c58ae0f0e24cec3f352f",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd200225_SN150_THOMAS_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd200225/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd200225_SN150_THOMAS_PLANCK.fits",
+    "source": "G89",
+    "bytes": 63360,
+    "sha256": "39f96955925ae92d92fa8aa81e537cd22a1e5a6a554be70ec357030ec72a5949",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd225250_SN100_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd225250/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN100_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 144000,
+    "sha256": "8d5ee1215811d6f3c44acfb513eabcf461e268b62775bbeeffe30ea8941d1386",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd225250_SN150_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd225250/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 80640,
+    "sha256": "27ef57e3fd903f816817d3753def21d47cc30215a9d64f822edf9a8f1429e893",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd225250_SN150_ALVAREZ_RIESS.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd225250/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_ALVAREZ_RIESS.fits",
+    "source": "G89",
+    "bytes": 89280,
+    "sha256": "f8e3c1a39b5e2de4a31afe0065e7d10d3580643f4df3011be2b6b67dff7951cd",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd225250_SN150_JOHANSSON_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd225250/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_JOHANSSON_PLANCK.fits",
+    "source": "G89",
+    "bytes": 103680,
+    "sha256": "74eb6cdb278d8612102ce8b35158e6237241114ac41f4169130707013d1c051d",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd225250_SN150_THOMAS_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd225250/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd225250_SN150_THOMAS_PLANCK.fits",
+    "source": "G89",
+    "bytes": 95040,
+    "sha256": "3cab414b1492f35b93c7b3e5d557a33e5b3a3895a2bde46c4109d71a7de610aa",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd250280_SN100_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd250280/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN100_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 264960,
+    "sha256": "d3fe00ae2798612cb768c092b0717a83f5ac1c4a31bfea17a4256df2f9444dd0",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd250280_SN150_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd250280/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 135360,
+    "sha256": "dd8bdf640a7f9c0554daa5e9c5987241f53c99b4776724d0b919452f0d92f718",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd250280_SN150_ALVAREZ_RIESS.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd250280/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_ALVAREZ_RIESS.fits",
+    "source": "G89",
+    "bytes": 141120,
+    "sha256": "5aea4fc0b85b796773536dc8f3e555bb4237dc04b61b86d8d8374b82490e3461",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd250280_SN150_JOHANSSON_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd250280/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_JOHANSSON_PLANCK.fits",
+    "source": "G89",
+    "bytes": 141120,
+    "sha256": "aea9210fb3dc20a784933c67b290e3f0adf23cc22becbb9290796054c6e0faa0",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd250280_SN150_THOMAS_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd250280/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd250280_SN150_THOMAS_PLANCK.fits",
+    "source": "G89",
+    "bytes": 141120,
+    "sha256": "f38527bd41e0ef401f0e910addfb78faa6b2f4365988f38228ee708e55503035",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd280320_SN100_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd280320/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN100_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 285120,
+    "sha256": "aac9d72ef695e95d465122e3a69f766e09b92368fc5906528fba7961871aebad",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd280320_SN150_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd280320/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 144000,
+    "sha256": "96ba6599f7ee2a8a677480f8ca088209626f635e18ef204bb65258d7fb6ccac7",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd280320_SN150_ALVAREZ_RIESS.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd280320/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_ALVAREZ_RIESS.fits",
+    "source": "G89",
+    "bytes": 144000,
+    "sha256": "dfe1ada23006031a3b7a45b93bc95af4d4d7cbfe461bf0e8dd4a3f8930cfe992",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd280320_SN150_JOHANSSON_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd280320/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_JOHANSSON_PLANCK.fits",
+    "source": "G89",
+    "bytes": 144000,
+    "sha256": "b6ddef6f7a5a1208b2584da371bdad305ae9d84be628d4c2712b3ca400dc1098",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd280320_SN150_THOMAS_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd280320/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd280320_SN150_THOMAS_PLANCK.fits",
+    "source": "G89",
+    "bytes": 144000,
+    "sha256": "e0ee90376bb5106fb9b37f971f7fc9760e761757b1a04c838cb350373b82bc42",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd320355_SN100_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd320355/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN100_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 138240,
+    "sha256": "e2f25bd0cb90f0b7387a69446dd3ada1c24ec0b0665cb0d5db12fd325636851a",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd320355_SN150_ALVAREZ_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd320355/ALVAREZ/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_ALVAREZ_PLANCK.fits",
+    "source": "G89",
+    "bytes": 77760,
+    "sha256": "4f7740b3001ef46c8762b566c674e9033aeab9075479f1a9f4977890bac3ae51",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd320355_SN150_ALVAREZ_RIESS.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd320355/ALVAREZ/RIESS/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_ALVAREZ_RIESS.fits",
+    "source": "G89",
+    "bytes": 77760,
+    "sha256": "94220d686561d89e71577a55a6194573ef79619476e639d3829b80efb10e42da",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd320355_SN150_JOHANSSON_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd320355/JOHANSSON/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_JOHANSSON_PLANCK.fits",
+    "source": "G89",
+    "bytes": 77760,
+    "sha256": "bf10064c0fe8b50b1181cce2082f36de3898d5b3ad83c9556ecee8b94100c6de",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/ccraw/vd320355_SN150_THOMAS_PLANCK.fits",
+    "url": "https://raw.githubusercontent.com/caalvarez1999/DESI-DR1-LRGs/b380d40ad6da8900be94e2c7f3aec174f431eb01/TABLAS/modelled/vd320355/THOMAS/PLANCK/posteriorsDESI_TMJ_custom250924b_vd320355_SN150_THOMAS_PLANCK.fits",
+    "source": "G89",
+    "bytes": 77760,
+    "sha256": "b8dc0caf99e92242bdf2c85354039447f7cb5df51a31e7b9f72625cdb231b274",
+    "mode": "download"
+  },
+  {
+    "path": "experiments/bao_mean.txt",
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+    "source": "G24",
+    "bytes": 472,
+    "sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "mode": "included"
+  },
+  {
+    "path": "experiments/bao_cov.txt",
+    "url": "https://raw.githubusercontent.com/CobayaSampler/bao_data/bb0c1c9009dc76d1391300e169e8df38fd1096db/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+    "source": "G25",
+    "bytes": 2547,
+    "sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "mode": "included"
+  }
+]

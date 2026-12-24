@@ -1,0 +1,981 @@
+{
+  "kind": "adaptive synthetic experiments with fixed true geometry",
+  "target": {
+    "tau": [
+      0.000591665679067782,
+      0.00659719513974645,
+      0.09863536326800315,
+      1.71167554585607
+    ],
+    "replicates": 16384,
+    "Omega0": 1,
+    "rng": "PCG64",
+    "seed": 92115,
+    "points": [
+      {
+        "n": 1,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": 0.0,
+        "median_max_abs_logit_error": 15.086307655406856,
+        "max_abs_logit_error": 15.086307655406856,
+        "min_used_or_proposed": 0.6099412323794914,
+        "max_used_or_proposed": 2.0992686039390986
+      },
+      {
+        "n": 10,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.009347511398465878,
+        "median_max_abs_logit_error": 6.887481190555429,
+        "max_abs_logit_error": 8.39561265690736,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 140.9064357212122
+      },
+      {
+        "n": 25,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.02070977752148319,
+        "median_max_abs_logit_error": 1.4777667705062492,
+        "max_abs_logit_error": 3.442535841415066,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 2203.979157816997
+      },
+      {
+        "n": 50,
+        "optimal": {
+          "hits": 64,
+          "rate": 0.00390625,
+          "interval": [
+            0.003009548966505257,
+            0.0049854940041310185
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.008107627465012235,
+        "median_max_abs_logit_error": 0.5217736227332592,
+        "max_abs_logit_error": 1.6386485369677901,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 100,
+        "optimal": {
+          "hits": 806,
+          "rate": 0.0491943359375,
+          "interval": [
+            0.04593246920317713,
+            0.05261740006738146
+          ]
+        },
+        "simple": {
+          "hits": 137,
+          "rate": 0.00836181640625,
+          "interval": [
+            0.0070248025743073214,
+            0.009877494388793854
+          ]
+        },
+        "mean_log_rate": 0.0008071569533638132,
+        "median_max_abs_logit_error": 0.3930889980704988,
+        "max_abs_logit_error": 1.391121591913616,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 200,
+        "optimal": {
+          "hits": 3005,
+          "rate": 0.18341064453125,
+          "interval": [
+            0.17751084444817455,
+            0.18942305093784817
+          ]
+        },
+        "simple": {
+          "hits": 2929,
+          "rate": 0.17877197265625,
+          "interval": [
+            0.17293181347847789,
+            0.18472639579841166
+          ]
+        },
+        "mean_log_rate": 0.006489802331060617,
+        "median_max_abs_logit_error": 0.3010090144744497,
+        "max_abs_logit_error": 0.9956786135104239,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 300,
+        "optimal": {
+          "hits": 5668,
+          "rate": 0.345947265625,
+          "interval": [
+            0.3386609674362215,
+            0.35328828919730915
+          ]
+        },
+        "simple": {
+          "hits": 7369,
+          "rate": 0.44976806640625,
+          "interval": [
+            0.4421296590236174,
+            0.4574243137765755
+          ]
+        },
+        "mean_log_rate": 0.008927087698991275,
+        "median_max_abs_logit_error": 0.2544138630431196,
+        "max_abs_logit_error": 1.026882531034155,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 400,
+        "optimal": {
+          "hits": 8373,
+          "rate": 0.51104736328125,
+          "interval": [
+            0.5033612143571844,
+            0.5187295888081328
+          ]
+        },
+        "simple": {
+          "hits": 10913,
+          "rate": 0.66607666015625,
+          "interval": [
+            0.6587957093489945,
+            0.6732986114261652
+          ]
+        },
+        "mean_log_rate": 0.01027612796593587,
+        "median_max_abs_logit_error": 0.22741731803783605,
+        "max_abs_logit_error": 0.818041421513084,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 500,
+        "optimal": {
+          "hits": 10769,
+          "rate": 0.65728759765625,
+          "interval": [
+            0.6499622248826828,
+            0.6645570952130874
+          ]
+        },
+        "simple": {
+          "hits": 13130,
+          "rate": 0.8013916015625,
+          "interval": [
+            0.7951989650369049,
+            0.8074770590626636
+          ]
+        },
+        "mean_log_rate": 0.011187965721966698,
+        "median_max_abs_logit_error": 0.20794612231867093,
+        "max_abs_logit_error": 0.7674056699412866,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 750,
+        "optimal": {
+          "hits": 14392,
+          "rate": 0.87841796875,
+          "interval": [
+            0.8733161073529953,
+            0.8833850650161389
+          ]
+        },
+        "simple": {
+          "hits": 15534,
+          "rate": 0.9481201171875,
+          "interval": [
+            0.9446131994257665,
+            0.9514668454465769
+          ]
+        },
+        "mean_log_rate": 0.012418504037140983,
+        "median_max_abs_logit_error": 0.17723990553569297,
+        "max_abs_logit_error": 0.5908298506310772,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 1000,
+        "optimal": {
+          "hits": 15814,
+          "rate": 0.9652099609375,
+          "interval": [
+            0.9622896591538139,
+            0.9679635566605148
+          ]
+        },
+        "simple": {
+          "hits": 16184,
+          "rate": 0.98779296875,
+          "interval": [
+            0.9859916311510941,
+            0.9894178731056932
+          ]
+        },
+        "mean_log_rate": 0.013091927386015959,
+        "median_max_abs_logit_error": 0.15938755719096998,
+        "max_abs_logit_error": 0.5272920558918495,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 1500,
+        "optimal": {
+          "hits": 16346,
+          "rate": 0.9976806640625,
+          "interval": [
+            0.9968179060536565,
+            0.9983581930998607
+          ]
+        },
+        "simple": {
+          "hits": 16366,
+          "rate": 0.9989013671875,
+          "interval": [
+            0.9982642401386035,
+            0.9993487546935318
+          ]
+        },
+        "mean_log_rate": 0.013834692814768363,
+        "median_max_abs_logit_error": 0.13312864553245962,
+        "max_abs_logit_error": 0.4351739800080283,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      },
+      {
+        "n": 2000,
+        "optimal": {
+          "hits": 16381,
+          "rate": 0.99981689453125,
+          "interval": [
+            0.9994649822921435,
+            0.9999622376583596
+          ]
+        },
+        "simple": {
+          "hits": 16382,
+          "rate": 0.9998779296875,
+          "interval": [
+            0.9995591103625164,
+            0.9999852163769516
+          ]
+        },
+        "mean_log_rate": 0.014207686708410666,
+        "median_max_abs_logit_error": 0.1216607322106884,
+        "max_abs_logit_error": 0.4282056727952961,
+        "min_used_or_proposed": 0.1882404379223094,
+        "max_used_or_proposed": 4783.494019743584
+      }
+    ]
+  },
+  "null_boundary": {
+    "tau": [
+      0.000591665679067782,
+      0.00659719513974645,
+      0.09863536326800315,
+      1.099804775196786
+    ],
+    "replicates": 16384,
+    "Omega0": 1,
+    "rng": "PCG64",
+    "seed": 92116,
+    "points": [
+      {
+        "n": 1,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": 0.0,
+        "median_max_abs_logit_error": 14.865137627810949,
+        "max_abs_logit_error": 14.865137627810949,
+        "min_used_or_proposed": 0.6099412323794914,
+        "max_used_or_proposed": 2.0992686039390986
+      },
+      {
+        "n": 10,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.011824486187709416,
+        "median_max_abs_logit_error": 6.968247860406969,
+        "max_abs_logit_error": 8.528486983475982,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 118.8329242323405
+      },
+      {
+        "n": 25,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.027563394911476524,
+        "median_max_abs_logit_error": 1.5179417918512024,
+        "max_abs_logit_error": 3.408213453315421,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 1952.9632665694392
+      },
+      {
+        "n": 50,
+        "optimal": {
+          "hits": 1,
+          "rate": 6.103515625e-05,
+          "interval": [
+            1.545275113437436e-06,
+            0.00034001868423937055
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.02266072707067246,
+        "median_max_abs_logit_error": 0.5194798587479174,
+        "max_abs_logit_error": 1.8462152565622616,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 100,
+        "optimal": {
+          "hits": 8,
+          "rate": 0.00048828125,
+          "interval": [
+            0.00021082800454399204,
+            0.0009618807908824319
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.00022512598920984992
+          ]
+        },
+        "mean_log_rate": -0.014598637858515031,
+        "median_max_abs_logit_error": 0.391767150218698,
+        "max_abs_logit_error": 1.3053918651838425,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 200,
+        "optimal": {
+          "hits": 14,
+          "rate": 0.0008544921875,
+          "interval": [
+            0.0004672350724889069,
+            0.00143327749533591
+          ]
+        },
+        "simple": {
+          "hits": 12,
+          "rate": 0.000732421875,
+          "interval": [
+            0.0003785085174344506,
+            0.0012790437270669862
+          ]
+        },
+        "mean_log_rate": -0.008505253768227817,
+        "median_max_abs_logit_error": 0.3007389669205419,
+        "max_abs_logit_error": 1.1515860437230823,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 300,
+        "optimal": {
+          "hits": 16,
+          "rate": 0.0009765625,
+          "interval": [
+            0.0005582896154231891,
+            0.001585393158421165
+          ]
+        },
+        "simple": {
+          "hits": 29,
+          "rate": 0.00177001953125,
+          "interval": [
+            0.0011857203818946506,
+            0.0025410618827702886
+          ]
+        },
+        "mean_log_rate": -0.006098990409307511,
+        "median_max_abs_logit_error": 0.2551346260501587,
+        "max_abs_logit_error": 0.8618394770511784,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 400,
+        "optimal": {
+          "hits": 16,
+          "rate": 0.0009765625,
+          "interval": [
+            0.0005582896154231891,
+            0.001585393158421165
+          ]
+        },
+        "simple": {
+          "hits": 44,
+          "rate": 0.002685546875,
+          "interval": [
+            0.001951979880468766,
+            0.0036035629590319427
+          ]
+        },
+        "mean_log_rate": -0.004758025579529557,
+        "median_max_abs_logit_error": 0.22685403051537498,
+        "max_abs_logit_error": 0.7295714317967401,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 500,
+        "optimal": {
+          "hits": 16,
+          "rate": 0.0009765625,
+          "interval": [
+            0.0005582896154231891,
+            0.001585393158421165
+          ]
+        },
+        "simple": {
+          "hits": 52,
+          "rate": 0.003173828125,
+          "interval": [
+            0.0023712475031814288,
+            0.004159995917124746
+          ]
+        },
+        "mean_log_rate": -0.003910264383059383,
+        "median_max_abs_logit_error": 0.2090009947231697,
+        "max_abs_logit_error": 0.6588532138148859,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 750,
+        "optimal": {
+          "hits": 21,
+          "rate": 0.00128173828125,
+          "interval": [
+            0.0007935857867943753,
+            0.00195860932819013
+          ]
+        },
+        "simple": {
+          "hits": 79,
+          "rate": 0.00482177734375,
+          "interval": [
+            0.00381924982968854,
+            0.006005802138160237
+          ]
+        },
+        "mean_log_rate": -0.0027355982683283605,
+        "median_max_abs_logit_error": 0.17729962760231774,
+        "max_abs_logit_error": 0.5881787247358496,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 1000,
+        "optimal": {
+          "hits": 22,
+          "rate": 0.0013427734375,
+          "interval": [
+            0.0008416942849128118,
+            0.0020322734795584518
+          ]
+        },
+        "simple": {
+          "hits": 81,
+          "rate": 0.00494384765625,
+          "interval": [
+            0.0039280096901479905,
+            0.00614105866771358
+          ]
+        },
+        "mean_log_rate": -0.0021164669696639394,
+        "median_max_abs_logit_error": 0.1576302347656166,
+        "max_abs_logit_error": 0.5308403247569049,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 1500,
+        "optimal": {
+          "hits": 22,
+          "rate": 0.0013427734375,
+          "interval": [
+            0.0008416942849128118,
+            0.0020322734795584518
+          ]
+        },
+        "simple": {
+          "hits": 82,
+          "rate": 0.0050048828125,
+          "interval": [
+            0.003982452175816221,
+            0.006208625473247384
+          ]
+        },
+        "mean_log_rate": -0.0014681076341238274,
+        "median_max_abs_logit_error": 0.13427075559541102,
+        "max_abs_logit_error": 0.4939218217601389,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      },
+      {
+        "n": 2000,
+        "optimal": {
+          "hits": 24,
+          "rate": 0.00146484375,
+          "interval": [
+            0.000938771481465077,
+            0.002178792402841273
+          ]
+        },
+        "simple": {
+          "hits": 83,
+          "rate": 0.00506591796875,
+          "interval": [
+            0.004036935352769347,
+            0.006276152288785504
+          ]
+        },
+        "mean_log_rate": -0.0011262373829129793,
+        "median_max_abs_logit_error": 0.12030944975078951,
+        "max_abs_logit_error": 0.36673814723546494,
+        "min_used_or_proposed": 0.27962036012722047,
+        "max_used_or_proposed": 3931.916808177452
+      }
+    ]
+  },
+  "stress": {
+    "tau": [
+      0.000591665679067782,
+      0.00659719513974645,
+      0.09863536326800315,
+      1.71167554585607
+    ],
+    "replicates": 4096,
+    "Omega0": 1000,
+    "rng": "PCG64",
+    "seed": 92117,
+    "points": [
+      {
+        "n": 1,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "mean_log_rate": 0.0,
+        "median_max_abs_logit_error": 14.669286014671133,
+        "max_abs_logit_error": 14.669286014671133,
+        "min_used_or_proposed": 476.3563834201995,
+        "max_used_or_proposed": 1639.5022125309
+      },
+      {
+        "n": 10,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "mean_log_rate": -0.00015026630162375898,
+        "median_max_abs_logit_error": 6.66213100734465,
+        "max_abs_logit_error": 8.304264239972987,
+        "min_used_or_proposed": 7.096907922492139,
+        "max_used_or_proposed": 4429.25360942649
+      },
+      {
+        "n": 25,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "mean_log_rate": -6.335758045795172e-05,
+        "median_max_abs_logit_error": 1.418617223728119,
+        "max_abs_logit_error": 3.1286619277908025,
+        "min_used_or_proposed": 0.5877161350383421,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 50,
+        "optimal": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "simple": {
+          "hits": 0,
+          "rate": 0.0,
+          "interval": [
+            0.0,
+            0.0009001999122098056
+          ]
+        },
+        "mean_log_rate": 0.0006781360064985783,
+        "median_max_abs_logit_error": 0.5150012023258574,
+        "max_abs_logit_error": 1.6303965333611283,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 100,
+        "optimal": {
+          "hits": 12,
+          "rate": 0.0029296875,
+          "interval": [
+            0.0015147002014833692,
+            0.005111976422432129
+          ]
+        },
+        "simple": {
+          "hits": 8,
+          "rate": 0.001953125,
+          "interval": [
+            0.0008435860521081444,
+            0.0038447885554961808
+          ]
+        },
+        "mean_log_rate": 0.003602171746919014,
+        "median_max_abs_logit_error": 0.3937727198234935,
+        "max_abs_logit_error": 1.1724827787859313,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 200,
+        "optimal": {
+          "hits": 321,
+          "rate": 0.078369140625,
+          "interval": [
+            0.07031965449572115,
+            0.08702590599617496
+          ]
+        },
+        "simple": {
+          "hits": 473,
+          "rate": 0.115478515625,
+          "interval": [
+            0.10584573282859261,
+            0.12566345517789373
+          ]
+        },
+        "mean_log_rate": 0.007318630422676818,
+        "median_max_abs_logit_error": 0.29788246061387014,
+        "max_abs_logit_error": 0.9494962499438075,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 300,
+        "optimal": {
+          "hits": 1032,
+          "rate": 0.251953125,
+          "interval": [
+            0.2387165944292142,
+            0.26554432966860647
+          ]
+        },
+        "simple": {
+          "hits": 1478,
+          "rate": 0.36083984375,
+          "interval": [
+            0.3461141786021256,
+            0.3757642617651234
+          ]
+        },
+        "mean_log_rate": 0.00913075443904141,
+        "median_max_abs_logit_error": 0.25468598955963095,
+        "max_abs_logit_error": 0.7389023536983776,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 400,
+        "optimal": {
+          "hits": 1900,
+          "rate": 0.4638671875,
+          "interval": [
+            0.44850331184175846,
+            0.4792826485599065
+          ]
+        },
+        "simple": {
+          "hits": 2368,
+          "rate": 0.578125,
+          "interval": [
+            0.5628275037134387,
+            0.5933109489280959
+          ]
+        },
+        "mean_log_rate": 0.01034251934433579,
+        "median_max_abs_logit_error": 0.22375465630925984,
+        "max_abs_logit_error": 0.703791237673963,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 500,
+        "optimal": {
+          "hits": 2668,
+          "rate": 0.6513671875,
+          "interval": [
+            0.6365474867950998,
+            0.6659706827294297
+          ]
+        },
+        "simple": {
+          "hits": 3039,
+          "rate": 0.741943359375,
+          "interval": [
+            0.7282515364821228,
+            0.7552892676961485
+          ]
+        },
+        "mean_log_rate": 0.011230738827404305,
+        "median_max_abs_logit_error": 0.20799618223444716,
+        "max_abs_logit_error": 0.6147147298594566,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 750,
+        "optimal": {
+          "hits": 3749,
+          "rate": 0.915283203125,
+          "interval": [
+            0.9063341904400882,
+            0.9236344747401107
+          ]
+        },
+        "simple": {
+          "hits": 3814,
+          "rate": 0.93115234375,
+          "interval": [
+            0.922964281820396,
+            0.9387186894597065
+          ]
+        },
+        "mean_log_rate": 0.01231174947326579,
+        "median_max_abs_logit_error": 0.17716449539103074,
+        "max_abs_logit_error": 0.5449919279013751,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 1000,
+        "optimal": {
+          "hits": 4025,
+          "rate": 0.982666015625,
+          "interval": [
+            0.9781851989670995,
+            0.9864378347794367
+          ]
+        },
+        "simple": {
+          "hits": 4027,
+          "rate": 0.983154296875,
+          "interval": [
+            0.9787284952918951,
+            0.9868700084128615
+          ]
+        },
+        "mean_log_rate": 0.013030115550745996,
+        "median_max_abs_logit_error": 0.15845161216010784,
+        "max_abs_logit_error": 0.4789243388892137,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 1500,
+        "optimal": {
+          "hits": 4095,
+          "rate": 0.999755859375,
+          "interval": [
+            0.9986404943693127,
+            0.9999938189136461
+          ]
+        },
+        "simple": {
+          "hits": 4093,
+          "rate": 0.999267578125,
+          "interval": [
+            0.9978610589126181,
+            0.999848931524637
+          ]
+        },
+        "mean_log_rate": 0.013785408335375489,
+        "median_max_abs_logit_error": 0.13599950455359444,
+        "max_abs_logit_error": 0.4066785249285241,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      },
+      {
+        "n": 2000,
+        "optimal": {
+          "hits": 4096,
+          "rate": 1.0,
+          "interval": [
+            0.9990998000877902,
+            1.0
+          ]
+        },
+        "simple": {
+          "hits": 4096,
+          "rate": 1.0,
+          "interval": [
+            0.9990998000877902,
+            1.0
+          ]
+        },
+        "mean_log_rate": 0.014210177734976164,
+        "median_max_abs_logit_error": 0.11997051114932233,
+        "max_abs_logit_error": 0.3702130527415415,
+        "min_used_or_proposed": 0.3027378576025806,
+        "max_used_or_proposed": 4644.346365400806
+      }
+    ]
+  }
+}

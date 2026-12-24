@@ -1,0 +1,282 @@
+{
+  "type": "fixed design, prospective, binary outcomes; no experimental shots",
+  "constant_bound": 1.9391840614221871,
+  "max_numeric_trig_error": 4.440892098500626e-16,
+  "n_stress": 2000,
+  "seed": 24219,
+  "max_observed_coefficient": 1.7305163375174561,
+  "all_hits_n": {
+    "0.05": 44,
+    "0.01": 67,
+    "0.001": 100,
+    "1e-06": 200
+  },
+  "cases": {
+    "tetra_1.0": {
+      "p": 1.0,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 65,
+        "at": 65,
+        "randomize": 0.9063769378155928,
+        "size_nonrandom": 0.0,
+        "power_nonrandom": 0.0,
+        "power_random": 0.9063769378155928
+      },
+      "previous_power_random": 0.8456611956841222,
+      "min_nonrandom": {
+        "n": 67,
+        "at": 66,
+        "randomize": 0.008564593653342778,
+        "size_nonrandom": 0.00960431213078074,
+        "power_nonrandom": 1.0,
+        "power_random": 1.0
+      }
+    },
+    "tetra_0.99": {
+      "p": 0.995,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 96,
+        "at": 95,
+        "randomize": 0.983198645233146,
+        "size_nonrandom": 0.0012858946686192243,
+        "power_nonrandom": 0.6180388156137954,
+        "power_random": 0.9111788805205607
+      },
+      "previous_power_random": 0.8931100913422793,
+      "min_nonrandom": {
+        "n": 97,
+        "at": 95,
+        "randomize": 0.015447133226730844,
+        "size_nonrandom": 0.009555201180811391,
+        "power_nonrandom": 0.9146974471084174,
+        "power_random": 0.9158142937519979
+      }
+    },
+    "tetra_0.95": {
+      "p": 0.975,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 322,
+        "at": 310,
+        "randomize": 0.2672994291112597,
+        "size_nonrandom": 0.007872411779243735,
+        "power_nonrandom": 0.8871848681340372,
+        "power_random": 0.9002931747225598
+      },
+      "previous_power_random": 0.8998073822452805,
+      "min_nonrandom": {
+        "n": 336,
+        "at": 323,
+        "randomize": 0.03132619609217242,
+        "size_nonrandom": 0.009715862691298116,
+        "power_nonrandom": 0.9176383482710092,
+        "power_random": 0.9187962097265857
+      }
+    },
+    "tetra_0.9": {
+      "p": 0.95,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 2505,
+        "at": 2366,
+        "randomize": 0.8382821711108559,
+        "size_nonrandom": 0.008232865332611111,
+        "power_nonrandom": 0.8866227463085269,
+        "power_random": 0.9001509546425667
+      },
+      "previous_power_random": 0.8999250642436761,
+      "min_nonrandom": {
+        "n": 2508,
+        "at": 2368,
+        "randomize": 0.031429796802411196,
+        "size_nonrandom": 0.009922421120025988,
+        "power_nonrandom": 0.9003260383806608,
+        "power_random": 0.9007856211973668
+      }
+    },
+    "tetra_0.88": {
+      "p": 0.94,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 15922,
+        "at": 14928,
+        "randomize": 0.32178238280515137,
+        "size_nonrandom": 0.00971852491794675,
+        "power_nonrandom": 0.8981584026729091,
+        "power_random": 0.9000052711387194
+      },
+      "previous_power_random": 0.8999942062649472,
+      "min_nonrandom": {
+        "n": 15933,
+        "at": 14938,
+        "randomize": 0.04007278840421858,
+        "size_nonrandom": 0.009964196141074144,
+        "power_nonrandom": 0.9000606943401478,
+        "power_random": 0.9002874131807843
+      }
+    },
+    "tetra_0.87": {
+      "p": 0.935,
+      "q": 0.9330127018922193,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 203424,
+        "at": 190059,
+        "randomize": 0.650102751361857,
+        "size_nonrandom": 0.009845897434698853,
+        "power_nonrandom": 0.8989773186945026,
+        "power_random": 0.9000017533458518
+      },
+      "previous_power_random": 0.8999997960082224,
+      "min_nonrandom": {
+        "n": 203475,
+        "at": 190106,
+        "randomize": 0.035571651124329834,
+        "size_nonrandom": 0.0099914606570005,
+        "power_nonrandom": 0.9000306063103718,
+        "power_random": 0.9000862240072995
+      }
+    },
+    "tetra_0.865": {
+      "possible": false
+    },
+    "reversal_ideal": {
+      "p": 0.9564354645876383,
+      "q": 0.9419417382415922,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 3014,
+        "at": 2868,
+        "randomize": 0.2704915589787416,
+        "size_nonrandom": 0.009380903379385777,
+        "power_nonrandom": 0.8960390687988796,
+        "power_random": 0.9000252400358254
+      },
+      "previous_power_random": 0.8999756517320998,
+      "min_nonrandom": {
+        "n": 3028,
+        "at": 2881,
+        "randomize": 0.030205119067907023,
+        "size_nonrandom": 0.009927661714292805,
+        "power_nonrandom": 0.9014874126721767,
+        "power_random": 0.9019136446007248
+      },
+      "angles": 0,
+      "v": 1.0,
+      "sp": 0.0,
+      "loss": 0.0,
+      "p_lower": 0.9564354645876383,
+      "q_upper": 0.9419417382415922
+    },
+    "reversal_99": {
+      "p": 0.9518711099417618,
+      "q": 0.9419417382415922,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 6682,
+        "at": 6338,
+        "randomize": 0.6227247430718336,
+        "size_nonrandom": 0.00911372045204968,
+        "power_nonrandom": 0.8938457571547975,
+        "power_random": 0.9000098678468884
+      },
+      "previous_power_random": 0.8999508832065793,
+      "min_nonrandom": {
+        "n": 6689,
+        "at": 6344,
+        "randomize": 0.019223173941779984,
+        "size_nonrandom": 0.009970467414747552,
+        "power_nonrandom": 0.9003741529838324,
+        "power_random": 0.900555482128149
+      },
+      "angles": 0,
+      "v": 0.99,
+      "sp": 0.0,
+      "loss": 0.0,
+      "p_lower": 0.9518711099417618,
+      "q_upper": 0.9419417382415922
+    },
+    "reversal_phase": {
+      "p": 0.9514354645876383,
+      "q": 0.9419417382415922,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 7336,
+        "at": 6956,
+        "randomize": 0.46646554426152564,
+        "size_nonrandom": 0.009355108486720784,
+        "power_nonrandom": 0.8956567431830429,
+        "power_random": 0.9000007824289946
+      },
+      "previous_power_random": 0.8999622496635142,
+      "min_nonrandom": {
+        "n": 7346,
+        "at": 6965,
+        "randomize": 0.02848817484569508,
+        "size_nonrandom": 0.009958476839040926,
+        "power_nonrandom": 0.9003772598433641,
+        "power_random": 0.9006333249155999
+      },
+      "angles": 0.05,
+      "v": 1.0,
+      "sp": 0.0,
+      "loss": 0.0,
+      "p_lower": 0.9514354645876383,
+      "q_upper": 0.9419417382415922
+    },
+    "reversal_guarded": {
+      "p": 0.9471782872647001,
+      "q": 0.9429417382415922,
+      "alpha": 0.01,
+      "goal": 0.9,
+      "min_random": {
+        "n": 37776,
+        "at": 35725,
+        "randomize": 0.7061753731240725,
+        "size_nonrandom": 0.00958063074425985,
+        "power_nonrandom": 0.8971627025959189,
+        "power_random": 0.9000055395814518
+      },
+      "previous_power_random": 0.8999938017291158,
+      "min_nonrandom": {
+        "n": 37800,
+        "at": 35747,
+        "randomize": 0.046478430235612725,
+        "size_nonrandom": 0.009971434590385327,
+        "power_nonrandom": 0.9000513767346984,
+        "power_random": 0.9002345301157656
+      },
+      "angles": 0.05,
+      "v": 0.995,
+      "sp": 0.001,
+      "loss": 0.001,
+      "p_lower": 0.9471782872647001,
+      "q_upper": 0.9429417382415922
+    },
+    "reversal_break": {
+      "possible": false,
+      "angles": 0.05,
+      "v": 0.99,
+      "sp": 0.002,
+      "loss": 0.003,
+      "p_lower": 0.9419211099417618,
+      "q_upper": 0.9439417382415922
+    }
+  }
+}
