@@ -2,6 +2,17 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.1.2 · 2026-12-24
+
+**Full English research archive.** This editorial release opens the repository for public reading. The scientific conclusions and evidence grades remain unchanged.
+
+- Published the complete [working paper](paper/working-paper.md), its [PDF edition](paper/working-paper-en.pdf), the twenty studies and all 227 technical sections in English.
+- Added direct access to [49 earlier papers](history/README.md). The translated papers retain their original page boundaries, equations, tables and figure references.
+- Translated the detailed evidence records, assessment notes, research charter and analysis plans. Updated file paths, program references and chart labels together.
+- Added an offline reading edition with 42 interactive figures and [coverage checks](EDITION.md). The translation has not received independent line-by-line scientific review.
+
+[Release notes](releases/v0.1.2.md) · [Attachment manifest](releases/v0.1.2.json)
+
 ## v0.1.1 · 2026-12-24
 
 **English edition.** This patch changes how the work is presented. The physical models, data, archived results and assessment of the unification hypothesis remain unchanged.

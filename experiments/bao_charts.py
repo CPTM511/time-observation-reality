@@ -46,7 +46,7 @@ def main():
     b=read('bao_bands.json')
     q=read('cc_weights.json')['two']
     t=read('bao_flat.json')['span']['L-1']
-    labels=['仅连续','较宽斜率','主导能量','另限非正压','无加速组','物质与真空']
+    labels=['Continuity only','Broad slope limits','Dominant energy condition','Nonpositive pressure added','No acceleration','Matter and vacuum']
     intervals=[read('bao_light.json')['unbounded']['span']['ellipsoid']['L-1']]+[a[n]['span'][:2] for n in ['wide','dec','slow','nonacc']]+[[v[0] for v in t]]
     print(json.dumps(dict(fluid=fluid(),bands=b,ages=[q['knots'],*q['height']],labels=labels,intervals=intervals),ensure_ascii=False,separators=(',',':')))
 if __name__=='__main__':main()

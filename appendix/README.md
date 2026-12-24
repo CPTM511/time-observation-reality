@@ -2,7 +2,7 @@
 
 [English overview](../paper/README.md) · [Evidence](../evidence/README.md) · [Programs](../experiments/README.md) · [Offline editions](../readers/README.md)
 
-The 227 entries below open the original mathematical manuscripts in Chinese. Each English title describes the question or calculation in that section. H.1 is a section, H01 is a hypothesis and study H belongs to the earlier paper. B.0 and B.7 index the introduction and worked example in the offline edition.
+The 227 entries below open the full mathematical sections in English. The [edition notes](../EDITION.md) explain the translation checks and limitations. H.1 is a section, H01 is a hypothesis and study H belongs to the earlier paper. B.0 and B.7 index the introduction and worked example in the offline edition.
 
 ## A short reading sequence
 

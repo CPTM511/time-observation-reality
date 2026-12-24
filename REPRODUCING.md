@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For an exact copy of this English edition, clone with `--branch v0.1.1`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For an exact copy of this English edition, clone with `--branch v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It performs three checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It performs three checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|

@@ -8,11 +8,11 @@ def charts():
     records=[dict(delta=d,s=q['success'])for d,q in zip(np.array(y['each']['percent'])[:,0],y['directions']['quartiles']['each'])]
     tr=json.load(open('bath_trial.json'))
     q,e=model()
-    sim=[dict(name='F.18 合成环',v=metrics(q)['mom'])]
+    sim=[dict(name='F.18 Synthetic ring',v=metrics(q)['mom'])]
     for p in tr['probe']:
         if p['params'][0]==24 and p['params'][1]in [.1,.2,.5]:
-            sim.append(dict(name='合成环，速率比 '+str(p['params'][1]),v=p['mom']))
+            sim.append(dict(name='Synthetic ring, rate ratio '+str(p['params'][1]),v=p['mom']))
     for r in tr['hold']:
-        sim.append(dict(name='光镊，间隔 '+str(r['lag']/100)+' 秒',v=r['test']['mom']))
+        sim.append(dict(name='Optical tweezers, lag '+str(r['lag']/100)+' s',v=r['test']['mom']))
     return dict(series=x.round(3),records=records,sim=sim)
 if __name__=='__main__':put(charts())

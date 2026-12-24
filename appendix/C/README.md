@@ -2,7 +2,7 @@
 
 # C · Optical clock measurements and quantum clocks
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [C.1 · From frequency gradients to relative position](1.md)
 - [C.2 · When durations admit a classical random variable](2.md)

@@ -1,4 +1,4 @@
-"""Verify a research snapshot. Only --publish may contact the private GitHub remote."""
+"""Verify a research snapshot. Only --publish may contact the public GitHub remote."""
 import argparse
 import hashlib
 import json
@@ -81,8 +81,8 @@ def publish(tag, notes, paths):
     require(run("git", "branch", "--show-current") == "main"
             and not run("git", "status", "--porcelain"), "Need a clean main checkout")
     repo = json.loads(run("gh", "api", "repos/" + REPO))
-    require(repo["private"] and repo["full_name"] == REPO and repo["default_branch"] == "main",
-            "Expected private repository on main")
+    require(not repo["private"] and repo["full_name"] == REPO and repo["default_branch"] == "main",
+            "Expected public repository on main")
     commit = run("git", "rev-parse", "HEAD")
     require(run("git", "ls-remote", "origin", "refs/heads/main").split()[0] == commit,
             "Publish the reviewed main commit first")
@@ -113,7 +113,7 @@ def publish(tag, notes, paths):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--publish", action="store_true", help="Create a new private GitHub release")
+    parser.add_argument("--publish", action="store_true", help="Create a new public GitHub release")
     args = parser.parse_args()
     tag, notes, assets = metadata()
     verify.main()

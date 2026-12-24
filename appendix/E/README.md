@@ -2,7 +2,7 @@
 
 # E · Matter-wave interference
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [E.1 · Mass, velocity and two calibrations](1.md)
 - [E.2 · Phase retention and the Fourier sign convention](2.md)

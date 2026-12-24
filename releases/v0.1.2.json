@@ -1,0 +1,17 @@
+[
+  {
+    "path": "dist/english-library-v0.1.2.zip",
+    "bytes": 42901255,
+    "sha256": "18b68b5b120e5731703747ed622cf8bd78856b0e3108a5f248762ee10d3ef684"
+  },
+  {
+    "path": "paper/working-paper-en.pdf",
+    "bytes": 447203,
+    "sha256": "35a5d80fbf34862c7be5b2bc8f7fd52d34ad88fc10d4123ce60e29f65f9fc11b"
+  },
+  {
+    "path": "paper/time-observation-reality-en.pdf",
+    "bytes": 528020,
+    "sha256": "a4b1396ea805e97fde992557e60ea3efd66fc30f9eec675d7b1abcd3947ba38a"
+  }
+]

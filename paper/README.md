@@ -1,6 +1,6 @@
 # What can local records tell us about reality?
 
-[Home](../README.md) · [English research brief (PDF)](time-observation-reality-en.pdf) · [Evidence register](../evidence/README.md) · [Reproduction guide](../REPRODUCING.md)
+[Home](../README.md) · [Full working paper](working-paper.md) · [Full PDF](working-paper-en.pdf) · [English research brief (PDF)](time-observation-reality-en.pdf) · [Evidence register](../evidence/README.md) · [Reproduction guide](../REPRODUCING.md)
 
 **Research overview · 24 December 2026**
 
@@ -75,7 +75,7 @@ When the receiver captures only a short window of the same wave and retains all 
 
 A separate study asks which of **three times** was chosen. Two signals rotate in opposite directions with a finite phase reference. With a five-level reference, separable measurements succeed at most 58.21% of the time and the best joint measurement reaches 64.40%. With no reference both give one third. The hypotheses and baselines differ from the two-model task above.
 
-[Short aperture H.29](../appendix/H/29.md) · [Window calculation](../experiments/arc_window.py) · [Study T results](%E4%B8%89%E6%97%B6%E5%88%BB%E7%9A%84%E8%AE%B0%E5%BD%95/%E7%BB%93%E6%9E%9C/levels.csv)
+[Short aperture H.29](../appendix/H/29.md) · [Window calculation](../experiments/arc_window.py) · [Study T results](t-three-times/results/levels.csv)
 
 ## The distance test
 
@@ -127,7 +127,7 @@ A feasible chain witnesses the reported count. A partition of the observations i
 
 A similar distinction arises in personal identity. Two symmetric successors may inherit the same classical archive. A rule that uses only that archive cannot select one successor while respecting the exchange symmetry. The argument restricts criteria for personal continuation. It offers no count of subjects and no explanation of why either successor has an experience.
 
-[Study Q](%E7%89%A9%E7%90%86%E8%BD%A8%E8%BF%B9%E4%B8%AD%E7%9A%84%E6%96%B9%E5%90%91/%E8%80%97%E6%95%A3%E7%9B%B8%E5%90%8C%E8%B0%81%E6%9B%B4%E5%AE%B9%E6%98%93%E5%88%A4%E6%96%AD%E6%96%B9%E5%90%91.md) · [Feasible chains](%E6%97%B6%E9%97%B4%E6%84%9F%E4%B8%8E%E6%97%B6%E9%95%BF/%E7%BB%93%E6%9E%9C/primal.csv) · [Exclusion certificates](%E6%97%B6%E9%97%B4%E6%84%9F%E4%B8%8E%E6%97%B6%E9%95%BF/%E7%BB%93%E6%9E%9C/dual.csv) · [Personal identity](../evidence/claims/H05.md)
+[Study Q](q-thermodynamics/equal-dissipation.md) · [Feasible chains](s-time-reports/results/primal.csv) · [Exclusion certificates](s-time-reports/results/dual.csv) · [Personal identity](../evidence/claims/H05.md)
 
 ## Evidence standards
 
@@ -145,4 +145,4 @@ The research charter treats the following as categories of support. They do not 
 
 The next step toward a common physical mechanism is a prediction across independently calibrated observables. A claim of shared ontology would additionally need a principle that constrains experience in a way competing theories cannot reproduce. The project has yet to establish either claim.
 
-[Current assessment](../STATUS.md) · [Study guide A to T](STUDIES.md) · [Original working paper in Chinese](working-paper-20261223.pdf) · [Original research charter](%E7%A0%94%E7%A9%B6%E7%BA%A6%E5%AE%9A-V1.0.md) · [Technical sections](../appendix/README.md)
+[Current assessment](../STATUS.md) · [Study guide A to T](STUDIES.md) · [Complete working paper](working-paper.md) · [Research charter V1.0](charter-v1.md) · [Technical sections](../appendix/README.md)

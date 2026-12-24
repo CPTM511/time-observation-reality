@@ -1,0 +1,16 @@
+# Direction test design
+
+Shanghai time 2026 12 23 13 33 minutes. All three tables have been reviewed, and the compatibility with different configurations has been assessed. The following mechanisms, which were proposed post hoc, have not been calculated in this batch of statistics. The data does not constitute a new experimental setup.
+
+## Physical premises and discriminant objectives
+
+The initial state, basis, field, and coupling matrix, as publicly specified by the author, are selected. For the same positive time length t, compare the two forecasts evolved according to $+t$ and $-t$. The Hamiltonian and initial state are mutually adjoint with respect to each other. If the entire apparatus together with the phase standard is conjugated, the probability remains unchanged. This test only asks which evolution is more consistent with the given phase definition. The experiment did not implement time reversal and did not provide the origin of the physical time arrow.
+
+Each t and each global setting, consider only a continuous sequence of three consecutive data points. For 18 paragraphs, two eight-cell probability tables $p_+,p_-$ are calculated on the basis of the archive theory, with the maximum total variation distance paragraph selected, with the value listed to the left. The book is a book of names and names to be used as a book of records. For each actual sample, record the value of $g={\rm sign}(p_+-p_-)$ in the corresponding result. The absolute difference is less than $10^{-12}$, denoted as 0. Verification of all Y -axis results swaps two distributions and inverts the g sign. The number of repetitions for each line is averaged. Settings without directional information are listed.
+
+## The determination and negation of results
+
+- Check the 0 time of the simulation, all configurations without Y, and only configurations with Y and Z are symmetric. The final case requires the global Z parity conservation in the global state.
+- Multiple correction using **All** $8\times27\times18=3888$ candidate three windows, including unselected windows. Under the independent identical distribution assumption within the group, the two-sided confidence interval for Hoeffding, and the upper bound for the overall error rate 0.01. Single g is located at [−1,1]. The window is selected by reference prediction, and cannot be adjusted for under-desired physical measurements.
+- Lists directions for each 216 selection window, the amount of deviations from the simulation of the positive and negative prediction and the direction of the 0 exclusion. Distinguish between "which side is closer" and "whether the precise model is valid." The stability of the half-report results is determined under the condition of the reversal of Y. Previous findings of inconsistent edges across settings do not justify assuming independence between errors in different settings nor merging them into a single precise state.
+- The calibration error is discussed in terms of total variation, and no upper bound is given for hardware faults based on archival data. As subsequent experiments, additional independent direction reference and blind time evolution markers must be recorded during measurement.

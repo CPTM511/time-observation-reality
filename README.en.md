@@ -1,5 +1,3 @@
 # Time, Observation & Reality
 
-The [main README](README.md) is now the English edition.
-
-[Research overview](paper/README.md) · [Evidence register](evidence/README.md) · [Reproduction guide](REPRODUCING.md) · [Current assessment](STATUS.md)
+[Research homepage](README.md) · [Full paper](paper/working-paper.md) · [Technical companion](appendix/README.md) · [Historical library](history/README.md) · [Evidence](evidence/README.md) · [Offline reading](readers/README.md)

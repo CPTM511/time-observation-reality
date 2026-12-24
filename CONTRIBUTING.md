@@ -2,7 +2,7 @@
 
 [Research standards](paper/README.md#evidence-standards) · [Current milestone](https://github.com/CPTM511/time-observation-reality/milestone/1) · [Report a counterexample or replication](https://github.com/CPTM511/time-observation-reality/issues/new/choose)
 
-Write new GitHub materials in English. Preserve original documents and data in their recorded language. Keep the repository private.
+Write all materials in English, including complete mathematical derivations, source notes, figure labels and release files. Keep original data unchanged. This repository is public. See the [edition notes](EDITION.md) for how to report a translation error.
 
 ## Start with a claim that could fail
 
@@ -26,14 +26,14 @@ python tools/replay.py --peaks
 git diff --stat
 ```
 
-## Publish a versioned private snapshot
+## Publish a versioned snapshot
 
 Use a new version for each substantive research iteration. Use a patch version for corrections and editorial changes. The original charter V1.0 and the repository version are independent. Version numbers do not estimate progress toward unification.
 
 - Update `VERSION`, `CITATION.cff` and the first dated entry in `CHANGELOG.md` using `## vX.Y.Z · YYYY-MM-DD`. Add `releases/vX.Y.Z.md` with changed judgments, limitations, test results and related issues. Use permanent tag links.
 - List the release files in `releases/vX.Y.Z.json`. Each entry contains `path`, `bytes` and `sha256`. Only PDF or ZIP files directly under `paper/` or `dist/` are eligible. Use an empty list for a release without new attachments. Refer to earlier assets by their original release. To preflight v0.1.0 first place its two downloaded ZIP files in `dist/`.
-- Run `python tools/release.py`. The default is an offline preflight with local checksum generation. Review the files, excluding credentials, private conversations, identifying information and unauthorized materials. Commit and push the reviewed revision to the private repository.
+- Run `python tools/release.py`. The default is an offline preflight with local checksum generation. Review the files, excluding credentials, private conversations, identifying information and unauthorized materials. Commit and push the reviewed revision to the public repository.
 - Run `python tools/release.py --publish` from a clean main checkout with Git and an authenticated GitHub CLI. It replays the selected calculations, checks the remote and commit, creates an annotated tag and release, and checks uploaded assets. Preserve existing tags. If interrupted, inspect the tag, draft and assets before recovery.
 - Fetch the published tag into a separate checkout, verify the remote commit and asset digests, and rerun the checks. Link results back to the issue, including unresolved alternatives.
 
-Regular drafts can be saved as commits. Publication is an explicit step. No timed jobs, automatic external data requests or public publishing are enabled.
+Regular drafts can be saved as commits. Publication is an explicit step. The default verification commands run offline. Creating a public release requires an explicit publish command.

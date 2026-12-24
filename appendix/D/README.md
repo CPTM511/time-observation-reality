@@ -2,7 +2,7 @@
 
 # D · Cosmological distances and elapsed time
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [D.1 · From light paths to proper time](1.md)
 - [D.2 · One crossing and two extremes](2.md)

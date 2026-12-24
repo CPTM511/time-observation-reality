@@ -49,4 +49,4 @@ Each of the 18 hypotheses opens into a set of questions. The 57 entries distingu
 
 [English register](register.en.json) · [Index generator](../tools/index.py)
 
-Original records in Chinese · [Questions](questions.json) · [Competing accounts](competition.json) · [Annotated sources](sources.jsonl)
+Detailed records · [Questions](questions.json) · [Competing accounts](competition.json) · [Annotated sources](sources.jsonl)

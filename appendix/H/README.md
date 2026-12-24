@@ -2,7 +2,7 @@
 
 # H · Can one field govern clock rate and phase?
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [H.1 · One field and four ways to read it](1.md)
 - [H.2 · From physical volume to clock rate](2.md)

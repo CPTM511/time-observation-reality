@@ -1,6 +1,6 @@
 # Time, Observation & Reality
 
-[Research brief (PDF)](paper/time-observation-reality-en.pdf) · [Mathematical overview](paper/README.md) · [18 hypotheses](evidence/README.md) · [Technical companion](appendix/README.md) · [Reproduce the results](REPRODUCING.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
+[Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
 **Could two universes leave exactly the same records of pairs of events, yet allow radically different amounts of time to elapse?**
 
@@ -17,6 +17,19 @@ In the final case, three clocks share an unknown initial phase. Each model is eq
 This is a mathematical example. It requires coherent access to the signal. The 1.86 ratio compares maximal proper times between slices, and says nothing about the ages of particular observers.
 
 [Read the argument](paper/README.md#three-clocks) · [Inspect the integer bounds](experiments/arc_cert.json) · [Run the calculation](experiments/arc_cert.py) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/3)
+
+## Read the research
+
+| Start with a question | Follow the argument | Check the evidence |
+|---|---|---|
+| What can an observer infer from local records? | [Six-page brief](paper/time-observation-reality-en.pdf) · [Complete working paper](paper/working-paper.md) | [Twenty studies and their programs](paper/STUDIES.md) |
+| When does a rule for joining records imply a spacetime metric? | [Additivity theorem](appendix/M/3.md) · [Clock rates and physical volume](appendix/H/2.md) | [Which assumptions can we remove?](appendix/H/35.md) |
+| Can joint access to three clocks reveal hidden information? | [Measurement setup](appendix/H/1.md) · [Integer bounds](appendix/H/23.md) | [Limited access](appendix/H/29.md) · [Numerical certificate](experiments/arc_cert.json) |
+| Why did the first cosmological prediction fail? | [Original extrapolation](appendix/H/31.md) · [Revision](appendix/H/33.md) | [Distances](experiments/bao_mean.txt) · [Covariance](experiments/bao_cov.txt) |
+| Do the same memories imply the same self? | [First paper](history/early/01.md) · [Continuity and agency](paper/agency.md) | [Historical library](history/README.md) · [Rival explanations](evidence/README.md) |
+
+The [mathematical overview](paper/README.md) connects these results. The [current assessment](STATUS.md) explains what survived later tests. For offline reading, [download the English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip), extract it and open `index.html`. In the reader, [42 interactive figures](readers/README.md) let you vary clock bandwidth, measurement loss and cosmological assumptions alongside the derivations.
+
 
 ## The larger question
 
@@ -101,7 +114,7 @@ The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific 
 
 ## Reproduce the calculations
 
-With repository access and Python 3.11 or later, the first check requires only the standard library.
+The first check uses only the Python standard library and runs offline after cloning. Use Python 3.11 or later.
 
 ```sh
 git clone https://github.com/CPTM511/time-observation-reality.git
@@ -127,6 +140,6 @@ Can event counts at two locations predict the ratio of independently calibrated 
 
 ---
 
-**Reading the archive** · The [English research overview](paper/README.md) and [chapter guide](appendix/README.md) lead to the original Chinese manuscripts, preserved with their equations, citations and data. Hypothesis **H01**, technical section **H.1** and paper study **H** use separate numbering systems.
+**About this edition** · The working paper, derivations, historical papers, research plans and source notes are available in English. The translations are provisional. [Edition notes](EDITION.md) describe the checks, the original archive and how to flag a disputed passage. H01 identifies a hypothesis, H.1 a technical section and H a study in the working paper.
 
 [Current assessment](STATUS.md) · [Version history](CHANGELOG.md) · [Report a counterexample](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Attribution](NOTICE.md)

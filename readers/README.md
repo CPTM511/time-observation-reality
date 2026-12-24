@@ -1,19 +1,15 @@
-# Reading editions
+# Read offline
 
-## English
+[Download the English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip) · [Full working paper (PDF)](../paper/working-paper-en.pdf) · [Research brief (PDF)](../paper/time-observation-reality-en.pdf)
 
-Start with the [research brief (PDF)](../paper/time-observation-reality-en.pdf) or the [longer English overview](../paper/README.md). For the supporting arguments, browse the [20 studies](../paper/STUDIES.md), [227 technical sections](../appendix/README.md), [57 questions](../evidence/README.md) or [current assessment](../STATUS.md).
+Extract the entire ZIP and open `index.html` in a browser. Keep the folders together. The reader opens local files, renders equations without a network connection and includes the original English PDFs for papers 17–23. Links to external publications, optional datasets and the issue tracker require a connection.
 
-## Original offline editions
-
-[Release v0.1.0](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) preserves the Chinese working paper and interactive reading editions. Download `readers-v0.1.0.zip`, extract it completely and open `index.html` locally. Formula rendering and interactive figures run in the browser. External citations require internet access.
-
-| Volume | Contents |
+| Collection | Where to begin |
 |---|---|
-| Working paper | Main text, initial assessments and tables. Retain the relative locations under `paper/` for links to programs and data. |
-| 00 | Research questions, evidence categories and criteria |
-| 01 | The 425 records available when the offline edition was assembled. The [current register](../evidence/README.md) contains additional entries. |
-| 02 | Competing explanations for the original hypotheses |
-| 03 | Mathematics, technical chapters and interactive figures. The `offline` field in the [catalog](../appendix/catalog.json) identifies the corresponding anchor. |
+| Research question and evidence standards | [Charter](../paper/charter-v1.md) · [Current assessment](../STATUS.md) |
+| Working paper | [All 17 sections](../paper/working-paper.md) · [Studies A–T](../paper/STUDIES.md) |
+| Evidence and rival explanations | [18 hypotheses, 57 questions and 440 sources](../evidence/README.md) |
+| Mathematics | [Technical companion](../appendix/README.md) · [Reproduction](../REPRODUCING.md) |
+| Earlier work | [49 papers](../history/README.md) · [Edition notes](../EDITION.md) |
 
-These are historical editions. Operational conversation text was removed when the original archive was assembled. Some inputs and the software environment must be obtained separately. [Historical papers](../history/README.md) · [Data restoration](../data/README.md)
+The reader presents the underlying texts, mathematics, figures and tables in English. Open `appendix/figures.html` in the extracted folder to explore 42 interactive figures. Each figure links back to its derivation. The controls use local JavaScript and require no network connection. For the programs and recorded data use the [tagged repository](https://github.com/CPTM511/time-observation-reality/tree/v0.1.2).

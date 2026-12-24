@@ -2,7 +2,7 @@
 
 # G · Global duration and local histories
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [G.1 · What finite-order records miss](1.md)
 - [G.2 · Local density as an endpoint rule](2.md)

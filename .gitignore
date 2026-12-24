@@ -9,8 +9,8 @@ __pycache__/
 .ipynb_checkpoints/
 /dist/
 # Derived from data/inputs.json. These artifacts stay at their source.
-/paper/跨国钟网/公开资料/16539534.zip
-/paper/跨国钟网/公开资料/17107693.zip
+/paper/g-clock-networks/inputs/16539534.zip
+/paper/g-clock-networks/inputs/17107693.zip
 /experiments/gw_low.dat.gz
 /experiments/gw_high.dat.gz
 /experiments/na.zip

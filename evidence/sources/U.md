@@ -2,7 +2,7 @@
 
 # U · Connections across fields and candidate mechanisms
 
-The title opens the primary record. Hypothesis links identify where each source is discussed. The original Chinese notes give the precise location, scope of support and limits of each citation.
+The title opens the primary record. Hypothesis links identify where each source is discussed. Each note identifies the relevant passage, the claim it supports and its limits. The translations of these notes are provisional.
 
 ## U01
 
@@ -10,7 +10,13 @@ The title opens the primary record. Hypothesis links identify where each source 
 
 S. Surya · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u01)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, Section 2 and Section 3
+
+**Supports** · By classifying the number of events in discrete time intervals, compare the abundance statistics obtained from spacetime sampling. Such comparisons are computable, and may result in information loss.
+
+**Limits** · The cumulative abundance of intervals differs from the distribution of each complete preorder table.
 
 ## U02
 
@@ -18,7 +24,13 @@ S. Surya · 2025
 
 M. Braun, C. Sämann · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u02)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 1.2–1.3
+
+**Supports** · For all order-random time-separated matrix distributions on a normalized, bounded Lorentzian measure space, the isomorphism criterion is given.
+
+**Limits** · Time separation includes numerical distance. Finite order sequences and dimensionless local readings provide limited data.
 
 ## U03
 
@@ -26,7 +38,13 @@ M. Braun, C. Sämann · 2025
 
 T. Banakh, E. Jabłońska, W. Jabłoński · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u03)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 3 and Conclusion 1
+
+**Supports** · affine span full space tightness set with an d weight and non-empty interior in O d dimensions.
+
+**Limits** · This applies only to continuous curves. Two limited and differentials, scale separation and gravity delineation of the same areas are additional evidence.
 
 ## U04
 
@@ -34,7 +52,13 @@ T. Banakh, E. Jabłońska, W. Jabłoński · 2018
 
 D. M. Kane · 2011
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u04)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 4 and Proposition 5–6
+
+**Supports** · A precise reproduction of the given function space's average using an equal-weight finite set of points, with an upper bound on the scale of parameters dependent on the path-connected design problem.
+
+**Limits** · To compare the empirical distributions of two endpoints differing by a specified multiple, it is necessary to eliminate the large node contributions within a small interval.
 
 ## U05
 
@@ -42,7 +66,13 @@ D. M. Kane · 2011
 
 H. J. Brown, Y. Grabovsky · 2024
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u05)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md)
+
+**Location** · (1.1), Theorem 2.1
+
+**Supports** · When the interval is [0,1], the relative difference of two completely monotonic functions with respect to L² is extrapolated to the right at x>1, and its limit power is 2 arcsin(1/x)/π.
+
+**Limits** · The distinction here concerns the support points of the survival distribution, with input being binary clock records, normalized probability, non-negative tail quantities, single-event noise, and rate limits. The angle exponentials have clear precedents in the analytical extension.
 
 ## U06
 
@@ -50,7 +80,13 @@ H. J. Brown, Y. Grabovsky · 2024
 
 Y. Wu, P. Yang · 2016
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u06)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and proof of theorem 1–2
+
+**Supports** · Chebyshev polynomials control the interval deviation, construct a distinguishable distribution through orthogonalization, and derive upper and lower bounds for statistical costs.
+
+**Limits** · The problem involves the size of support for discrete distributions and multiple sampling. The duration is a continuous variable, the reading is the conditional survival probability, and the problem and the exact coefficient must be re-calculated.
 
 ## U07
 
@@ -58,7 +94,13 @@ Y. Wu, P. Yang · 2016
 
 O. Friedland, Y. Yomdin · 2013
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u07)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 1.1, reciting the original Nazarov variation
+
+**Supports** · The finite exponentials of purely imaginary frequencies can be derived from the upper bound of positive measures within the interval, with the cost increasing exponentially with the number of terms, and independent of the smallest frequency interval.
+
+**Limits** · Only for the amplification of a small number of frequencies on the real axis. Further analysis is required regarding the extension to the complex plane, channel comparison, and the number of samples.
 
 ## U08
 
@@ -66,7 +108,13 @@ O. Friedland, Y. Yomdin · 2013
 
 S. Pirandola, R. Laurenza, C. Lupo, J. L. Pereira · 2019
 
-[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u08)
+[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md)
+
+**Location** · 4 page, successive substitution argument and method section
+
+**Supports** · During adaptive operation, the two channels to be compared may be sequentially replaced, and the simulation error is accumulated each time.
+
+**Limits** · This work does not use the port hidden transmission scheme. It is not possible to reach the full lower limit of energy level by replacing it in a single order.
 
 ## U09
 
@@ -74,7 +122,13 @@ S. Pirandola, R. Laurenza, C. Lupo, J. L. Pereira · 2019
 
 R. Demkowicz-Dobrzański, J. Kołodyński, M. Guţă · 2012
 
-[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u09)
+[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md)
+
+**Location** · Classical simulation and channel expansion two classes
+
+**Supports** · By implementing different Kraus methods, introducing auxiliary systems, or using classical simulations, one can limit the gain of parameter estimation under noise.
+
+**Limits** · Local estimation precision and composite hypothesis testing error rates are not equivalent; this study directly compares the two purifications.
 
 ## U10
 
@@ -82,7 +136,13 @@ R. Demkowicz-Dobrzański, J. Kołodyński, M. Guţă · 2012
 
 V. Katariya, M. M. Wilde · 2021
 
-[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u10)
+[H02](../claims/H02.md) · [H06](../claims/H06.md) · [H10](../claims/H10.md) · [H17](../claims/H17.md)
+
+**Location** · Section 2–3 and Figure 1
+
+**Supports** · Incorporate multi-round channel, quantum memory, and adaptive strategies into a unified description of estimation and prediction.
+
+**Limits** · The number of times and the allowed channel types per round are specified. Higher frequency numbers are not directly equivalent to ordinary spatial dimensions.
 
 ## U11
 
@@ -90,7 +150,13 @@ V. Katariya, M. M. Wilde · 2021
 
 C. Lechner, S. Husa, P. C. Aichelburg · 2000
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u11)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Section 2
+
+**Supports** · The nonlinear σ model of the Einstein gravity coupled spherical target possesses specific cosmological solutions including the Einstein static universe.
+
+**Limits** · The study concerns static spherically symmetric problems, and the dynamic expansion and measurement coupling must be independently verified.
 
 ## U12
 
@@ -98,7 +164,13 @@ C. Lechner, S. Husa, P. C. Aichelburg · 2000
 
 E. J. Copeland, A. R. Liddle, D. Wands · 1998
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u12)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Table I, scalar-dominated evolution and phase diagram
+
+**Supports** · The classical scalar field of the exponential potential exhibits an analytic solution that evolves with scale.
+
+**Limits** · The stability conclusion of this work is based on its background and fluid conditions and does not directly apply to systems with spatial texture and new material coupling.
 
 ## U13
 
@@ -106,7 +178,13 @@ E. J. Copeland, A. R. Liddle, D. Wands · 1998
 
 T. Damour, G. Esposito-Farèse · 1995
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u13)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section II, equations (2.3)–(2.5), and post-Newtonian parameters.
+
+**Supports** · The physical metric and the Einstein metric are related through a conformal connection involving multiple scalar functions, and the conventional matter shares a physical metric.
+
+**Limits** · Unstable, slow, and weak self-gravity conditions will affect the applicability of local constraints.
 
 ## U14
 
@@ -114,7 +192,13 @@ T. Damour, G. Esposito-Farèse · 1995
 
 M. Hohmann et al. · 2017
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u14)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section III–V, particularly V.A
+
+**Supports** · The coupling direction within the scalar space, the mass eigenstates, and the experimental distance collectively constrain γ. The analysis of the Cassini observation is presented.
+
+**Limits** · No quality formula can be used without inspection when there is a position or shield.
 
 ## U15
 
@@ -122,7 +206,13 @@ M. Hohmann et al. · 2017
 
 B. Bertotti, L. Iess, P. Tortora · 2003
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u15)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Nature 425, 374–376, Abstract and Frequency Shift Analysis
+
+**Supports** · The spacecraft's solar approach signal indicates γ−1 equals (2.1±2.3)×10⁻⁵, and it represents a weak field deviation under strong constraints.
+
+**Limits** · This constraint applies only to the propagation effects within an environment and should not be considered as a scalar upper limit for any arbitrary spatial position.
 
 ## U16
 
@@ -130,7 +220,13 @@ B. Bertotti, L. Iess, P. Tortora · 2003
 
 C. Dalang, P. Fleury, L. Lombriser · 2020
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u16)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equation (1), derivation of geometric optics propagation and measurement quantities
+
+**Supports** · Under the stated propagation and source terms assumptions, the ratio of gravitational wave to electromagnetic luminosity distance is determined by the effective Planck mass ratio at the observer and source ends.
+
+**Limits** · Only constrain the endpoints. Generalized multi-field model, waveform generation, and interconversion should be further investigated.
 
 ## U17
 
@@ -138,7 +234,13 @@ C. Dalang, P. Fleury, L. Lombriser · 2020
 
 C. Dalang, L. Lombriser · 2019
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u17)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract: Discussion of shielding and two types of standard distances.
+
+**Supports** · Source and observation end shielding can eliminate a class of propagation deviations. If the shielding is insufficient, the intrinsic properties of standard candles may also be altered.
+
+**Limits** · The effect cannot be changed by default to only gravitational wave range without changing the substance source.
 
 ## U18
 
@@ -146,7 +248,13 @@ C. Dalang, L. Lombriser · 2019
 
 LIGO Scientific Collaboration, Virgo Collaboration · Data record
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u18)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Data indicates the 11–16 row, with low-spin and high-spin PhenomPNRT compressed posterior table.
+
+**Supports** · Providing joint parameter samples related to Table II and Figure 4–12 can preserve the correlation between orientation, distance, and mass.
+
+**Limits** · The posterior of the model for a single event cannot be used as an estimate of the number of independent celestial bodies.
 
 ## U19
 
@@ -154,7 +262,13 @@ LIGO Scientific Collaboration, Virgo Collaboration · Data record
 
 Gravitational Wave Open Science Center · Data record
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u19)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Event description, data identification, and parameter estimation entry
+
+**Supports** · From the event page, it can be traced back to the observation time, the three detectors involved, and the sample parameters of P1800061.
+
+**Limits** · This work reuses public parameters for estimation, without reconstructing the time-domain strain or noise model during the absence of the interferometer.
 
 ## U20
 
@@ -162,7 +276,13 @@ Gravitational Wave Open Science Center · Data record
 
 M. Cantiello et al. · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u20)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and F110W distance measurement
+
+**Supports** · HST 's F110W provide distance modulus 33.05±0.08±0.10 for random and systematic scales.
+
+**Limits** · Two filters share the distance step. It is assumed that the endpoint ratio is based on standard stellar models without modification due to new physics.
 
 ## U21
 
@@ -170,7 +290,13 @@ M. Cantiello et al. · 2018
 
 B. P. Abbott et al. · 2019
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u21)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section II.D, III.A, Figure 4, Table II
+
+**Supports** · The original GW distance prior density is directly compared to the luminosity distance square, with a fixed electromagnetic antenna, and a further limitation on the inclination is displayed when the host distance is introduced.
+
+**Limits** · The results of the host-weighted reweighting cannot be considered as two independent measurements based on the same host.
 
 ## U22
 
@@ -178,7 +304,13 @@ B. P. Abbott et al. · 2019
 
 J. B. Jensen et al. · 2021
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u22)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Table 3, continuation of Table NGC 4993, and Table Note b
+
+**Supports** · After adjusting zero points to the F110W distance of the same host, list the distance modulus 33.023±0.076 star equal and 40.2±1.4 Mpc.
+
+**Limits** · Another calibration for the same original host data. The system component must be considered separately.
 
 ## U23
 
@@ -186,7 +318,13 @@ J. B. Jensen et al. · 2021
 
 K. Pardo et al. · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u23)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Distance Damping Model
+
+**Supports** · The use of gravitational waves and electromagnetic distance measurements to constrain specific extra-dimensional leakage has been previously reported.
+
+**Limits** · The dimensionality depends on the selected decay and shielding rules. Alteration of the scalar coupling can also manifest as a distance deviation.
 
 ## U24
 
@@ -194,7 +332,13 @@ K. Pardo et al. · 2018
 
 J. B. Jensen et al. · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u24)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of original zero-point system error in Section 2
+
+**Supports** · Use the JWST red giant branch to recalibrate the entire SBF zero point, and note that the previous distance scale has an uncertainty of approximately 0.09 magnitudes.
+
+**Limits** · The zero-point fluctuations are not automatically constituting a new measurement of NGC 4993. This study is used to evaluate the calibration sensitivity.
 
 ## U25
 
@@ -202,7 +346,13 @@ J. B. Jensen et al. · 2025
 
 K. P. Mooley, J. Anderson, W. Lu · 2022
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u25)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Text page 2–4, Figure 1, page 57, column (1)–(6) of the radio position table, and page HST.
+
+**Supports** · The report reported the difference in the location of 8 helioptic and subsequent radios, indicating the common and respective errors of multiple radio moments. Take the earliest position as the merged point, and under the sub-luminal point source approximation, the emission region direction can be restricted.
+
+**Limits** · First optical position approximation position. The regions dominated in different stages may vary, and the centroid should not be considered as a single material entity.
 
 ## U26
 
@@ -210,7 +360,13 @@ K. P. Mooley, J. Anderson, W. Lu · 2022
 
 K. Gourdji et al. · 2026 · Preprint in archive
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u26)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Section II.1–II.5, III, Appendix Figure 7, Table 3–4
+
+**Supports** · Three-phase calibration, polarization marking, error analysis, and jet flow model details are provided. At fixed distances, the inferred viewpoint differs from that at variable distances.
+
+**Limits** · Combined inference used the same low-spin gravitational wave sample. It is not valid to treat the combined distance or angle posterior as independent observations.
 
 ## U27
 
@@ -218,7 +374,13 @@ K. Gourdji et al. · 2026 · Preprint in archive
 
 K. Hotokezaka et al. · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u27)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Page 2–3, combined geometric and distance constraints of the jet
+
+**Supports** · Under the given jet and light curve model, the constraints obtained by using the viewing angle and distance are narrower than those obtained solely from gravitational waves.
+
+**Limits** · The angular interval is conditioned by the model and the distance used, and is not an independent direct angle measure.
 
 ## U28
 
@@ -226,7 +388,13 @@ K. Hotokezaka et al. · 2018
 
 K. Gourdji · 2026 · Data record
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u28)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Metadata, calibrated_vlbi_data.tar.gz and combined fitting directory explanation
+
+**Supports** · Provide the second calibration Global array and the original HSA data, as well as the joint fitting of 28. The visibility from the radio continuum.
+
+**Limits** · Calibrated and frequency-time averaged, not single-station voltage records. Public License CC BY 4.0.
 
 ## U29
 
@@ -234,7 +402,13 @@ K. Gourdji · 2026 · Data record
 
 K. P. Mooley et al. · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u29)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Page 2, Method and Observation Table
+
+**Supports** · Two HSA locations are moved east about 2.67 msec, reporting statistics and systems uncertainty.
+
+**Limits** · Detected is the change in the position of the luminous source at the small scale; it cannot determine the material rate, direction, and physical distance alone.
 
 ## U30
 
@@ -242,7 +416,13 @@ K. P. Mooley et al. · 2018
 
 G. Ghirlanda et al. · 2019
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u30)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Analysis of the Angular Size of the Global VLBI Array
+
+**Supports** · The observation constraints of another array were imposed after 207.4 days.
+
+**Limits** · Do not treat the re-fitting of another calibration or the same data set as an additional observation.
 
 ## U31
 
@@ -250,7 +430,13 @@ G. Ghirlanda et al. · 2019
 
 E. W. Greisen · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u31)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · AIPS Memo 117, page 7–10, table 1, and FQ table
+
+**Supports** · The dimensions of the random group, the polarization encoding, the baseline in seconds, and the proportionality factor are given.
+
+**Limits** · Specific frequency and calibration file header. This study only analyzes three known formats.
 
 ## U32
 
@@ -258,7 +444,13 @@ E. W. Greisen · 2025
 
 H. J. van Eerten, G. S. Ryan · 2024
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u32)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract: Scaling relations between centroid, angular size, and light variation
+
+**Supports** · Under specified jet structure and dynamical conditions, the position, scale, and optical variability of features can be compared after rescaling with respect to different physical parameters.
+
+**Limits** · These scaling relations differ from those derived under the constraints of restricted light propagation and emission path.
 
 ## U33
 
@@ -266,7 +458,13 @@ H. J. van Eerten, G. S. Ryan · 2024
 
 A. Caproni, Z. Abraham · 2003
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u33)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Type (5)
+
+**Supports** · Apparent transverse velocity is calculated by multiplying the photometric distance by the angular velocity and dividing by 1+z.
+
+**Limits** · The conversion uses distance duality and conventional optical paths, and does not guarantee tracking of a single fluorescent entity.
 
 ## U34
 
@@ -274,7 +472,13 @@ A. Caproni, Z. Abraham · 2003
 
 A. Goldenshluger, A. Juditsky, A. Nemirovski · 2016
 
-[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u34)
+[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Fixed covariance Gaussian observation, convex assumption, and separation test.
+
+**Supports** · The nearest point among the convex mean sets and the fixed covariance can be used to construct an affine test.
+
+**Limits** · The convexity of a set must be proven first. The centroid difference of the two normalized brightness periods cannot be directly treated as a linear functional.
 
 ## U35
 
@@ -282,7 +486,13 @@ A. Goldenshluger, A. Juditsky, A. Nemirovski · 2016
 
 V. H. de la Peña, M. J. Klass, T. L. Lai · 2004
 
-[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u35)
+[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Condition Symmetry Situations
+
+**Supports** · The symmetry of conditions and the index variation of the measure constructed by the sample itself are systematically studied.
+
+**Limits** · The symmetry and independence of the radio error are additional assumptions and cannot be inferred from the file format.
 
 ## U36
 
@@ -290,7 +500,13 @@ V. H. de la Peña, M. J. Klass, T. L. Lai · 2004
 
 R. Lachaume · 2003
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u36)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and low spatial frequency phase expansion
+
+**Supports** · Approaching the zero baseline, the optical center enters the first-order phase term, and higher moments will cause deviations.
+
+**Limits** · Finite non-zero baseline cannot be directly zeroed at the zero-point derivative. The Fourier principle shared by this sky plane model.
 
 ## U37
 
@@ -298,7 +514,13 @@ R. Lachaume · 2003
 
 A. Saumard, J. A. Wellner · 2014
 
-[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u37)
+[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 3.1.3, Theorem 3.3
+
+**Supports** · Prékopa edge theorem is used to prove that the probability of Gaussian noise falling into a given convex acceptance region is a function of the mean logarithmic concavity.
+
+**Limits** · The non-convex domain cannot be treated in the same way. Convex mean value set and convex data acceptance domain are two conditions.
 
 ## U38
 
@@ -306,15 +528,27 @@ A. Saumard, J. A. Wellner · 2014
 
 V. Bentkus, D. Dzindzalieta · 2015
 
-[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u38)
+[H01](../claims/H01.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Bernoulli 21(2), 1231–1237, Theorem 1.1
+
+**Supports** · The normalized weighted sum of the asymmetric symmetry symbols has a single-sided tail no greater than the standard normal tail multiplied by 1/[4Φ(−√2)].
+
+**Limits** · Ensure the input from independent symbols. If different observational groups are subject to uncorrected drift, the sample group size cannot be compensated for.
 
 ## U39
 
 **[Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A](https://arxiv.org/pdf/1710.05834)**
 
-B. P. Abbott et al.，LIGO, Virgo, Fermi GBM, INTEGRAL · 2017
+B. P. Abbott et al., LIGO, Virgo, Fermi GBM, INTEGRAL · 2017
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u39)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract: Comparative study of double messenger velocities on page 6
+
+**Supports** · Two types of signals differ by approximately 1.74 seconds. The author restricted the propagation speed difference using 26 Mpc and two assumed emission times.
+
+**Limits** · The time difference cannot be decomposed separately into the emission delay and the propagation difference. The same propagation speed does not guarantee the same amplitude distance.
 
 ## U40
 
@@ -322,7 +556,13 @@ B. P. Abbott et al.，LIGO, Virgo, Fermi GBM, INTEGRAL · 2017
 
 I. Sason · 2015
 
-[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u40)
+[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section II.C, Proposition 3
+
+**Supports** · Two distributions with a fixed total variation have a lower bound of Jensen–Shannon -type divergence that can be achieved by a two-point distribution.
+
+**Limits** · Be sure to note the normalization factor of two and the logarithmic base. It must be further demonstrated that, under the physical constraints, the same optimal distribution can be achieved when converting to the mechanical domain.
 
 ## U41
 
@@ -330,7 +570,13 @@ I. Sason · 2015
 
 A. Globerson, N. Tishby · 2004
 
-[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u41)
+[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 2.1, equations (5) and (10)
+
+**Supports** · Minimization of mutual information under specified constraints and class probability has been formulated in both the original and dual forms.
+
+**Limits** · This passage further specifies the allowed spacetime trajectories, intertemporal error regions, and physical interpretations, and does not treat the principle of minimal information as original.
 
 ## U42
 
@@ -338,7 +584,13 @@ A. Globerson, N. Tishby · 2004
 
 X. Guo, C. Lin, Z. Xu · 2026
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u42)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section 2, Lemma 2.1
+
+**Supports** · Gives full plus polynomial index and Weil boundary, and only the number of primes is taken.
+
+**Limits** · Only using the whole-period boundary, the continuous angle window function and sector estimation are further verified.
 
 ## U43
 
@@ -346,7 +598,13 @@ X. Guo, C. Lin, Z. Xu · 2026
 
 M. B. Nathanson · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u43)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 1
+
+**Supports** · Strictly distinguishable by the unordered multiset h and uniqueness.
+
+**Limits** · Definition and construction already exists. Individuality and uniqueness cannot ensure that the amplitude of the peak is restricted in the opposite case.
 
 ## U44
 
@@ -354,7 +612,13 @@ M. B. Nathanson · 2025
 
 D. Ruiz, C. Trujillo · 2016
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u44)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section 2, Theorem 1, and Proof
+
+**Supports** · Newton is shown to have characteristics greater than h at vector to generate h heavy and unique sets.
+
+**Limits** · This study fully adopts the power vector concept presented in the prior example. Additional weights, flatness in angles, and physical readout are to be determined.
 
 ## U45
 
@@ -362,7 +626,13 @@ D. Ruiz, C. Trujillo · 2016
 
 E. Romanov, T. Bendory, O. Ordentlich · 2021
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u45)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction and Section 2
+
+**Supports** · Study the required number of samples and signal-to-noise ratio transition in noisy cyclic shifted high-dimensional signals.
+
+**Limits** · Each shift, additive noise, estimated signal, and the common angle mentioned in this work are different tasks; therefore, the critical constants cannot be directly applied.
 
 ## U46
 
@@ -370,7 +640,13 @@ E. Romanov, T. Bendory, O. Ordentlich · 2021
 
 S. Koh, S. Kouwn, O.-K. Kwon, P. Oh · 2013
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u46)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract, Section II
+
+**Supports** · Scalar triplets exhibit spatial gradients while the stress remains uniform and isotropic, with clear cosmological precedents.
+
+**Limits** · The background and perturbation calculations cannot replace the verification of the field equations involving four zero-directional waves, tightly wound around and coupled with matter clocks.
 
 ## U47
 
@@ -378,7 +654,13 @@ S. Koh, S. Kouwn, O.-K. Kwon, P. Oh · 2013
 
 S. D. Bartlett, T. Rudolph, R. W. Spekkens · 2004
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u47)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, Section II
+
+**Supports** · When the common reference frame is unknown, the combined invariant measurement can read the relative information between systems.
+
+**Limits** · The problem is the spin of the relative parameter. The in-phase energy, sample order, and error must be re-calculated.
 
 ## U48
 
@@ -386,7 +668,13 @@ S. D. Bartlett, T. Rudolph, R. W. Spekkens · 2004
 
 H.-C. Cheng, L. Gao · 2023
 
-[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u48)
+[H03](../claims/H03.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction and Task Definition
+
+**Supports** · When the relevant system is introduced into a large number of unrelated positions, the detectability remains unchanged, and the single event has been verified.
+
+**Limits** · The coherently separated positions form a multiset of overlapping subspaces, and each total frequency possesses a sign structure.
 
 ## U49
 
@@ -394,7 +682,13 @@ H.-C. Cheng, L. Gao · 2023
 
 J. Banks, C. Moore, R. Vershynin, N. Verzelen, J. Xu · 2017
 
-[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u49)
+[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction and Second-Order Moment Methods
+
+**Supports** · In high-Gaussian matrices with hidden structures, detect boundary using second-order moment analysis.
+
+**Limits** · The phase likelihood is truncated and explicitly calculated angular correlation, with the observed object and limit sequence differing.
 
 ## U50
 
@@ -402,7 +696,13 @@ J. Banks, C. Moore, R. Vershynin, N. Verzelen, J. Xu · 2017
 
 H. Nagaoka, M. Hayashi · 2006
 
-[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u50)
+[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, from Section II onward
+
+**Supports** · The evaluation of the simple assumptions of classical and quantum mechanics with respect to the information spectrum threshold.
+
+**Limits** · After common phase mixing, the operators are not sequentially independent, requiring additional angular averaging.
 
 ## U51
 
@@ -410,7 +710,13 @@ H. Nagaoka, M. Hayashi · 2006
 
 R. O’Donnell · 2021
 
-[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u51)
+[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Sections 8.1, 8.4
+
+**Supports** · The product measure orthogonal basis and the biased two-valued expansion are applicable to the square sum decomposition at each position.
+
+**Limits** · Two sets of non-interchangeable projection operators, which are based on the normalization trace, and which do not assume that all quantum readings possess joint classical probability.
 
 ## U52
 
@@ -418,7 +724,13 @@ R. O’Donnell · 2021
 
 J. P. Simpson, E. Palias, S. T. Jose · 2026 · Preprint in archive
 
-[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u52)
+[H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section III A, title 5
+
+**Supports** · The convex hull of a set of input collections can be analyzed using the minimax principle.
+
+**Limits** · This work considers a batch of orbits with a common unknown angle, differing from the task of successive angle reselection.
 
 ## U53
 
@@ -426,7 +738,13 @@ J. P. Simpson, E. Palias, S. T. Jose · 2026 · Preprint in archive
 
 I. Marvian, R. W. Spekkens · 2011
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u53)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Characteristic Function Definitions
+
+**Supports** · A set of identical states with the same asymmetry can be characterized by group invariant functions.
+
+**Limits** · The resources do not represent a prohibition on known diagonal phase operations, nor do they equal the solution of multiple discrimination problems involving two unknown inputs.
 
 ## U54
 
@@ -434,7 +752,13 @@ I. Marvian, R. W. Spekkens · 2011
 
 D. Langlois, S. Renaux-Petel · 2008
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u54)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and second-order action
+
+**Supports** · In the uniform background multi-field kinetic model, isentropic and entropy perturbations can propagate at different speeds.
+
+**Limits** · The candidate features require re-evaluation due to the spatial gradient mentioned in the previous study.
 
 ## U55
 
@@ -442,7 +766,13 @@ D. Langlois, S. Renaux-Petel · 2008
 
 P. Brax, P. Valageas · 2014
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u55)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and static spherically symmetric solutions.
+
+**Supports** · Radial flow with an upper bound or non-monotonicity may lead to difficulties in the existence of strong source static solutions and the development of hyperbolicity.
+
+**Limits** · Scalar, background, and coupling are different. This study only evaluates the risk associated with a failed attempt.
 
 ## U56
 
@@ -450,7 +780,13 @@ P. Brax, P. Valageas · 2014
 
 M. Celoria, D. Comelli, L. Pilo · 2017
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u56)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract, Introduction
+
+**Supports** · Multiple coupled scalar derivatives can represent self-gravitating media in a cosmological context, leaving tractable perturbations for study.
+
+**Limits** · The field coordinates of the medium are not automatically the clock of the observer.
 
 ## U57
 
@@ -458,7 +794,13 @@ M. Celoria, D. Comelli, L. Pilo · 2017
 
 E. Ayón-Beato et al. · 2013
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u57)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Section I, II, and the active tensor given by equation (6)
+
+**Supports** · Conformal coupled scalar fields on the standard cosmological background have non-trivial and improved stress-free.
+
+**Limits** · A simple example of this precedent. The interaction with the vacuum field, residual radiation, and material response must be verified separately.
 
 ## U58
 
@@ -466,7 +808,13 @@ E. Ayón-Beato et al. · 2013
 
 G. Tasinato, A. Garoffolo, D. Bertacca, S. Matarrese · 2021
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u58)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, Photometric Distance, and Reciprocity Relationship Sections
+
+**Supports** · In the short-wave approximation, analyze the propagation of gravitational waves, luminosity distance, and reciprocity relations in scalar-tensor theories.
+
+**Limits** · High-frequency, cone, and amplitude transport all have premises. One cannot treat the distance ratio as a direct read number of any scalar field based on a waveform.
 
 ## U59
 
@@ -474,7 +822,13 @@ G. Tasinato, A. Garoffolo, D. Bertacca, S. Matarrese · 2021
 
 C. Burrage, J. Dombrowski · 2020
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u59)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and Equation (1.5) applicable conditions
+
+**Supports** · Local results from lunar laser ranging must be checked for shielding and equivalence principle at the universal scale.
+
+**Limits** · No universal boundary has been provided for all the materials in the background of this article.
 
 ## U60
 
@@ -482,7 +836,13 @@ C. Burrage, J. Dombrowski · 2020
 
 A. Herderschee, A. C. Wall · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u60)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 2, equation (5)–(7)
+
+**Supports** · Using the Richard equation and the zero-energy condition, restrict the scalar field variation along the light ray in the ratio of the positive-energy beam expansion rate.
+
+**Limits** · This study directly adopts the focusing mechanism used, and further imposes fixed affine interval, scaling, multiple-point data, zero-crossing, and physical metric constraints.
 
 ## U61
 
@@ -490,7 +850,13 @@ A. Herderschee, A. C. Wall · 2025
 
 L. Biskupek, J. Müller, J.-M. Torre · 2020
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u61)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · 1 Right column
+
+**Supports** · The estimated annual relative drift of the lunar laser ranging technique is (−5.0±9.6)×10⁻¹⁵, and multiple relativistic parameters are reported.
+
+**Limits** · Only for local, gradual, and ordinary material readings, without re-doing the lunar orbit determination.
 
 ## U62
 
@@ -498,7 +864,13 @@ L. Biskupek, J. Müller, J.-M. Torre · 2020
 
 V. Perlick · 2004
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u62)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md)
+
+**Location** · Introduction and Section 2
+
+**Supports** · In the general spacetime, affine light rays, observers, and geometric frameworks of lenses.
+
+**Limits** · The clock reading or the redshift itself is not equal to the affine distance. Specific mapping depends on the observation protocol.
 
 ## U63
 
@@ -506,7 +878,13 @@ V. Perlick · 2004
 
 C. J. Fewster, E.-A. Kontou · 2019
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u63)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md)
+
+**Location** · Introduction and the Indicative Argument for the Zero Geodesic Marker
+
+**Supports** · Converts a focus or conjugate point question to a factor with weights that is different from the trial function.
+
+**Limits** · The finite endpoint problem is treated explicitly in optimization, without considering the variational method as a new conclusion.
 
 ## U64
 
@@ -514,7 +892,13 @@ C. J. Fewster, E.-A. Kontou · 2019
 
 T. Damour, G. Esposito-Farèse · 1996
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u64)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and Section II, III
+
+**Supports** · The spontaneous scalarization of neutron stars can produce differences much larger than those predicted in weak-field scenarios in strong gravitational fields.
+
+**Limits** · This work contains scalar, curvilinear space-time, and extra matter variables, and does not include a solution to the neutron star equation, and cannot use a critical value.
 
 ## U65
 
@@ -522,7 +906,13 @@ T. Damour, G. Esposito-Farèse · 1996
 
 J.-P. Pellonpää, J. Schultz · 2013
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u65)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md)
+
+**Location** · Introduction: Phase Measure and Minimum Measurement Model
+
+**Supports** · The measure of the phase in the conventional theory is well established and its measurement is realized.
+
+**Limits** · This work only considers sparse spectrum embedding in the measure, and does not claim that all energy instruments achieve canonical phase measurement.
 
 ## U66
 
@@ -530,7 +920,13 @@ J.-P. Pellonpää, J. Schultz · 2013
 
 M. Tsang · 2025
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u66)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md)
+
+**Location** · Sections 4.2, 5.1, 6.6
+
+**Supports** · Coherent states, multi-mode coherent light, and quantum descriptions involving beam splitters form the basis of the filter diagram presented in this work.
+
+**Limits** · Quantum optical operation principles cannot prove that the universe's scalar field has been effectively collected by such instruments.
 
 ## U67
 
@@ -538,7 +934,13 @@ M. Tsang · 2025
 
 D. Batenkov, L. Demanet, G. Goldman, Y. Yomdin · 2019
 
-[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u67)
+[H02](../claims/H02.md) · [H03](../claims/H03.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, Introduction, and Minimum Eigenvalue Results
+
+**Supports** · The concentration of frequency enhances the difficulty of the inverse Fourier transform, and there is a known relationship between the smallest singular value and the concentration level.
+
+**Limits** · The article further directly controls the product of spacing increments during the growth of the sample dimension, interpreted as the success rate of non-destructive quantum extraction.
 
 ## U68
 
@@ -546,7 +948,13 @@ D. Batenkov, L. Demanet, G. Goldman, Y. Yomdin · 2019
 
 T. Rudelius · 2025
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u68)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md)
+
+**Location** · Abstract and Euclidean space derivation
+
+**Supports** · Reconfirm the flat case using the Friedmann equations and discuss the boundary conditions at the initial and final limits.
+
+**Limits** · When the duration or distance is fixed, the maximum path is subject to the intermediate history constraint.
 
 ## U69
 
@@ -554,7 +962,13 @@ T. Rudelius · 2025
 
 A. A. Starobinsky · 1998
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u69)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md)
+
+**Location** · (19) near
+
+**Supports** · Given the expansion function and the dust fraction, reconstruct the positive scalar kinetic energy and potential energy.
+
+**Limits** · Finite error-limited readings cannot uniquely determine the entire expansion function; the study considers the compatibility function simultaneously with its bounds.
 
 ## U70
 
@@ -562,7 +976,13 @@ A. A. Starobinsky · 1998
 
 S. Wang et al. · 2026
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u70)
+[H01](../claims/H01.md) · [H02](../claims/H02.md)
+
+**Location** · Abstract, Section 3.2
+
+**Supports** · The joint reconstruction of the potential and kinetic energy using Gaussian processes is another specific application of the second release of data, DESI.
+
+**Limits** · The conditions for the reconstructed data, the combined data, and the extreme value problem of this study cannot be directly compared with confidence intervals.
 
 ## U71
 
@@ -570,7 +990,13 @@ S. Wang et al. · 2026
 
 B. Boisseau, G. Esposito-Farèse, D. Polarski, A. A. Starobinsky · 2000
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u71)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Reconstruction Problem
+
+**Supports** · Reconstruct the coupling between the scalar tensor theory and the perturbations in distance and matter.
+
+**Limits** · This work addresses the compatibility of a finite number of values obtained from a light beam, and does not solely rely on the unique action from distance.
 
 ## U72
 
@@ -578,7 +1004,13 @@ B. Boisseau, G. Esposito-Farèse, D. Polarski, A. A. Starobinsky · 2000
 
 D. Ivanov, S. Liberati, M. Viel, M. Visser · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u72)
+[H01](../claims/H01.md) · [H02](../claims/H02.md)
+
+**Location** · Sections 2.2, 3
+
+**Supports** · Normalization affine parameters, distance, and focusing must be treated separately, and conformal metric transformations are given.
+
+**Limits** · The fixed redshift is not fixed in the affine interval.
 
 ## U73
 
@@ -586,7 +1018,13 @@ D. Ivanov, S. Liberati, M. Viel, M. Visser · 2018
 
 L. Amendola, I. Sawicki, M. Kunz, I. D. Saltas · 2018
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u73)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Equation (6) and page 3 near the source discussion
+
+**Supports** · The amplitude of the standard alarm sensor is assumed to be subject to the effective Planck mass ratio on both sides.
+
+**Limits** · Source environment, different propagation mechanisms, and shielding will alter this explanation.
 
 ## U74
 
@@ -594,7 +1032,13 @@ L. Amendola, I. Sawicki, M. Kunz, I. D. Saltas · 2018
 
 M. Sion · 1958
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u74)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md)
+
+**Location** · Theorem 3.4 follows from the previous conclusion.
+
+**Supports** · A compact variable domain can be exchanged under the semi-continuous and convex-concave conditions.
+
+**Limits** · It must be verified that the optical support function indeed satisfies the convex-concave condition, and the exchange itself does not resolve the equality attainability.
 
 ## U75
 
@@ -602,7 +1046,13 @@ M. Sion · 1958
 
 A. Goldenshluger, A. Juditsky, A. Nemirovski · 2016
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u75)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md)
+
+**Location** · Page 6: Gauss Transformation Case
+
+**Supports** · Under the common covariance, the nearest point of two convex sets is given by a Gaussian test based on linear separation.
+
+**Limits** · The three-position measurement set and the real number distance require further verification. The error covariance is assumed to be independent.
 
 ## U76
 
@@ -610,7 +1060,13 @@ A. Goldenshluger, A. Juditsky, A. Nemirovski · 2016
 
 M. Ortaggio, V. Pravda, A. Pravdová · 2007
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u76)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Section 1 and the Higher-dimensional Sakai equations
+
+**Supports** · The expansion, shear, and rotation of higher-dimensional beams are governed by corresponding propagation equations.
+
+**Limits** · This work is restricted to regions with irrotational, positive axial metric. Dimension cannot be determined solely from a single projection axis.
 
 ## U77
 
@@ -618,7 +1074,13 @@ M. Ortaggio, V. Pravda, A. Pravdová · 2007
 
 L.-H. Lim, R. Sepulchre, K. Ye · 2019
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u77)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md)
+
+**Location** · Section II and main submatrix construction
+
+**Supports** · The earth-metric distance of a positive definite matrix is theoretically established in relation to the relative eigenvalues, principal submatrices, and geometric comparisons of different dimensions.
+
+**Limits** · This work presents a multi-node criterion with time-sequenced, field-dependent, and partial transverse observations.
 
 ## U78
 
@@ -626,7 +1088,13 @@ L.-H. Lim, R. Sepulchre, K. Ye · 2019
 
 L. P. Hughston, R. Jozsa, W. K. Wootters · 1993
 
-[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H10](../claims/H10.md) · [H11](../claims/H11.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u78)
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H10](../claims/H10.md) · [H11](../claims/H11.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Phys. Lett. A 183, 14–18: Abstract and remote preparation proposition
+
+**Supports** · Given the same mixed state, the remote preparation can be implemented at the pure state end corresponding to the given mixed state.
+
+**Limits** · Use ordinary entanglement, conditional, and measurement rules. The following provides a direct finite-dimensional proof.
 
 ## U79
 
@@ -634,7 +1102,13 @@ L. P. Hughston, R. Jozsa, W. K. Wootters · 1993
 
 A. Kent · 2005
 
-[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H10](../claims/H10.md) · [H11](../claims/H11.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u79)
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H10](../claims/H10.md) · [H11](../claims/H11.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Page 4 Figure 1 and its subsequent light cone limits
+
+**Supports** · By proposing a non-linear readout concept on the past light cone's local state, it is shown that rejecting superluminal transmission is insufficient to rule out all alternative theories.
+
+**Limits** · Which quantities can be read out are modified. Can the results be verified in both theoretical physics and experimental physics?
 
 ## U80
 
@@ -642,7 +1116,13 @@ A. Kent · 2005
 
 F. Hansen, G. K. Pedersen · 2002
 
-[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u80)
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · 2 Page operator Group, Text operator Jansen Differential
+
+**Supports** · Operator convex functions are ordered under the square root of weighted sums that preserve the identity element.
+
+**Limits** · It is not possible to apply the same principles to every scalar concave function. This work provides a direct proof of fractional exponents.
 
 ## U81
 
@@ -650,7 +1130,13 @@ F. Hansen, G. K. Pedersen · 2002
 
 A. Tilloy · 2024
 
-[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u81)
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, 2 and subsequent hybrid dynamics construction
+
+**Supports** · Continuous quantum measurement and feedback on the recorded information can be used to represent the joint evolution of quantum and classical variables.
+
+**Limits** · This is processed once per input and output, and no claims are made based on this regarding relativistic measurement dynamics.
 
 ## U82
 
@@ -658,7 +1144,13 @@ A. Tilloy · 2024
 
 J. Oppenheim, C. Sparaciari, B. Šoda, Z. Weller-Davies · 2022
 
-[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u82)
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Decoherence and the Trade-off with Diffusion
+
+**Supports** · In the fully mixed thermodynamic system under study, classical diffusion and quantum decoherence are subject to the same constraints.
+
+**Limits** · The boundary of the velocity and diffusion coefficient cannot be directly substituted for the fixed field spatial distribution and frequency boundary of this study.
 
 ## U83
 
@@ -666,7 +1158,13 @@ J. Oppenheim, C. Sparaciari, B. Šoda, Z. Weller-Davies · 2022
 
 K. Banaszek · 2000
 
-[H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u83)
+[H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Page 1–3, average operation fidelity and estimated fidelity
+
+**Supports** · The acquisition of unknown pure state information during quantum operations, while preserving the input quality, involves the Kraus trace.
+
+**Limits** · The target and prior are not required to respond to all directions simultaneously.
 
 ## U84
 
@@ -674,7 +1172,13 @@ K. Banaszek · 2000
 
 M. J. Renner · 2026
 
-[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u84)
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract: Main conclusions of combined simulation
+
+**Supports** · All white noise generalized measurements on a single quantum bit are achievable with critical visibility of one half.
+
+**Limits** · Cannot be directly extrapolated to a four-component anti-commutative algebra, continuous real number records, or measurements with additional perturbation budget.
 
 ## U85
 
@@ -682,7 +1186,13 @@ M. J. Renner · 2026
 
 Y. Zhang, E. Chitambar · 2023
 
-[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u85)
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Theorems: Parent Measurement Constructed Before and After 1
+
+**Supports** · The critical derivability of the generalized measurement and the projection measurement in the two-qubit state Werner is identical.
+
+**Limits** · Cannot be inferred from the indefiniteness of geometry.
 
 ## U86
 
@@ -690,7 +1200,13 @@ Y. Zhang, E. Chitambar · 2023
 
 Y. Xu · 2014
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u86)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Page 1, hypothetical and main variant
+
+**Supports** · The uncertainty relations between the spatial concentration and the derivative energy on a spherical surface have been extensively studied.
+
+**Limits** · The requirements of weight, invariance, and zero-mean are different from those of the non-negative square root distribution here.
 
 ## U87
 
@@ -698,7 +1214,13 @@ Y. Xu · 2014
 
 Z. Hradil et al. · 2006
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u87)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, page 2: (10), (11)
+
+**Supports** · The distribution of angular momentum and the restricted optimal state can be determined by the Mathieu equation.
+
+**Limits** · One-dimensional circles correspond to periodic boundary conditions, and cannot be directly substituted by the endpoint conditions after radialization in three dimensions.
 
 ## U88
 
@@ -706,7 +1228,13 @@ Z. Hradil et al. · 2006
 
 L. Mišta, Jr., M. Mišta, Z. Hradil · 2024
 
-[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u88)
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract: Comparison of the 3 ground state and von Mises state on page Mathieu
+
+**Supports** · The optimal state of the circular motion is very close to the approximation of the exponential family, and the two conditions must still be distinguished.
+
+**Limits** · The variables under control also include the maximum slope at each position and the fidelity of the quantum input.
 
 ## U89
 
@@ -714,7 +1242,13 @@ L. Mišta, Jr., M. Mišta, Z. Hradil · 2024
 
 M. Hayashi · 2014
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u89)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Page 51–53 Theorem 15, 16, Equation (156)
+
+**Supports** · When the three spherical surfaces are considered as SU(2), the optimal relationship between position dispersion and momentum is expressed by Mathieu eigenvalues.
+
+**Limits** · There exists a single distribution optimal problem. Use it for any random geometric configuration under arbitrary quantum instruments and verify the impact of mixing on the boundary.
 
 ## U90
 
@@ -722,7 +1256,13 @@ M. Hayashi · 2014
 
 M. Hayashi · 2023
 
-[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u90)
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Cycle Phase Section
+
+**Supports** · Comparing different estimation objectives and characteristic equations under the same specified window and given energy.
+
+**Limits** · One cannot equate the integral window with the derivative energy merely on the basis of formal similarity.
 
 ## U91
 
@@ -730,7 +1270,13 @@ M. Hayashi · 2023
 
 Y. Kozitsky · 2026 · Preprint in archive
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u91)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · 1, Abstract and Problem Statement
+
+**Supports** · The zeros of the partition function of anisotropic rotors with even-numbered components on one-dimensional lattices.
+
+**Limits** · The adjacent literature on magnetic susceptibility. Process the eigenvectors of a single spherical rotor without using its conclusions.
 
 ## U92
 
@@ -738,4 +1284,10 @@ Y. Kozitsky · 2026 · Preprint in archive
 
 I. D’Ambrosio (submitter) · 2026 · **Unverified lead. Excluded from evidential support.**
 
-[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md) · [Evidence notes](https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence/sources/U.md#u92)
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Hexagon Item Summary, Author Disclosure, and Source Disclosure
+
+**Supports** · The entry claims that the zero-point conclusion and response inequalities for any-dimensional classical rotor, suggesting the need to verify the validity of different techniques for cross-checking.
+
+**Limits** · This station indicates primarily generated by AI, and the manual interpretation column is no parts. The form has not been verified, and only precedential clues have been registered, without being considered as a basis for proof. The identifier belongs to Hexagon.

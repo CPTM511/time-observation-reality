@@ -1,6 +1,6 @@
 # Analysis plans and design notes
 
-These files preserve the original internal plans in Chinese. Their timestamps come from the working records. The date of import into Git gives no independent evidence of preregistration. Analyses of previously inspected data are exploratory or retrospective.
+These are English translations of the original internal analysis plans. Their timestamps come from the working records. The date of import into Git gives no independent evidence of preregistration. Analyses of previously inspected data are exploratory or retrospective.
 
 ## Clocks and observations
 

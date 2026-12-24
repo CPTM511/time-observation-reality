@@ -2,7 +2,7 @@
 
 # M · Records, geometry and readout
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [M.1 · When overlap measures duration](1.md)
 - [M.2 · Fixed inputs and a common guarantee](2.md)

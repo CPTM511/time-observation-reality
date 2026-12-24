@@ -2,7 +2,7 @@
 
 # F · The arrow of time in a thermal bath
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [F.1 · Can a reversible process retain a history?](1.md)
 - [F.2 · Nine position trajectories](2.md)

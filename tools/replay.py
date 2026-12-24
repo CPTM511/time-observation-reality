@@ -87,34 +87,34 @@ def main(tmp):
     assert abs(midpoint(limit["mu_scale"])-360.52327)<.00001
     print("K.21–29  input schedules recertified, no refit of schedules")
 
-    for section,files in [("三时刻的记录",["clock","finite"]),("时间感与时长",["one_clock"])]:
+    for section,files in [("t-three-times",["clock","finite"]),("s-time-reports",["one_clock"])]:
         src=ROOT/"paper"/section
         dst=tmp/section
         dst.mkdir()
         for f in src.glob("*.py"):
             shutil.copyfile(f,dst/f.name)
-        if (src/"数据").is_dir():
-            shutil.copytree(src/"数据",dst/"数据")
+        if (src/"data").is_dir():
+            shutil.copytree(src/"data",dst/"data")
         for stem in files:
             run(dst,stem)
-        if section=="时间感与时长":
-            expected=rows(src/"结果/monotone.csv")
-            found=rows(dst/"结果/monotone.csv")
+        if section=="s-time-reports":
+            expected=rows(src/"results/monotone.csv")
+            found=rows(dst/"results/monotone.csv")
             cols=["version","sign","percent","rating_error","n","conflicts","max_kept","min_outside"]
             assert len(found)==len(expected)>0
             for a,b in zip(found,expected):
                 assert all(a[k]==b[k] for k in cols)
         else:
             for name in ("levels","decision","paired_finite"):
-                a=rows(src/"结果"/(name+".csv"))
-                b=rows(dst/"结果"/(name+".csv"))
+                a=rows(src/"results"/(name+".csv"))
+                b=rows(dst/"results"/(name+".csv"))
                 assert len(a)==len(b)>0
                 for x,y in zip(a,b):
                     assert x.keys()==y.keys()
                     for k,v in x.items():
                         if v!=y[k]:
                             assert math.isclose(float(v),float(y[k]),abs_tol=1e-10,rel_tol=1e-9),(name,k,v,y[k])
-        label = "Study S" if section == "时间感与时长" else "Study T"
+        label = "Study S" if section == "s-time-reports" else "Study T"
         print(label, "archived comparisons agree")
 
 if __name__=="__main__":

@@ -2,7 +2,7 @@
 
 # B · Expansion history and finite-order data
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [B.0 · Data and units](0.md)
 - [B.1 · What chronological order leaves undetermined](1.md)

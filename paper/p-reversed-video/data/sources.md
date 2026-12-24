@@ -1,0 +1,7 @@
+# Sources and permissions
+
+Nao Hanyu, Kei Watanabe, Shigeru Kitazawa (2023), [Ready to detect a reversal of time’s arrow: a psychophysical study using short video clips in daily scenes](https://doi.org/10.1098/rsos.230036), Royal Society Open Science 10, 230036. Figure 2 is from [PMC Public Repository](https://pmc-oa-opendata.s3.amazonaws.com/PMC10113813.1/rsos230036f02.jpg), and [Original](https://pmc.ncbi.nlm.nih.gov/articles/PMC10113813/) uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [aot_fig2.jpg](aot_fig2.jpg) remains unchanged, and SHA-256 is equal to 021b4c616098f2d68b21ab049e76a6d232e685644c6a6b1e11ce8c2ffc333bc2.
+- [Figure 2a.txt](figure-2a.txt) is transcribed grid by grid from the panel a, with the black square counted as zero. From left to right, the correct probability is 0, 0.1,..., 1. The correctness of the probability assessment from above to below is 1, 0.9,..., 0. Gin number is the number of video. The algorithm reverses the sequence into an increasing order. Derivative table and analysis were generated in this paper. The probability should be evaluated according to the grid values shown, with special attention to missed responses and the denominator.
+- [Dryad: Original data index](https://doi.org/10.5061/dryad.cfxpnvx9q). No personal sequential reaction file was obtained for login, and no identity or individual reaction time data was used.

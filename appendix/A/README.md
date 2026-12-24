@@ -2,7 +2,7 @@
 
 # A · Geometry from causal order
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [A.1 · Minimum dimension consistent with the observations](1.md)
 - [A.2 · Small causal diamonds at high relative speed](2.md)

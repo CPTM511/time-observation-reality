@@ -1,0 +1,2215 @@
+{
+  "source_tag": "v0.1.1",
+  "source_commit": "fc979ce50abf521cc33ec62027205ef5ce8e7eac",
+  "expressions": 15481,
+  "documents": [
+    {
+      "path": "appendix/A/1.md",
+      "source_git_blob": "caf55a63a09c09e0779c4174eb38478ee50b640a",
+      "expressions": 62,
+      "math_sha256": "d663d1169db60d792cc3deac4135a9a4a7b37e62141a8bc77894b999afbb9684"
+    },
+    {
+      "path": "appendix/A/10.md",
+      "source_git_blob": "b2e521ad3e4c30d217ee13a86cb1438c552b6408",
+      "expressions": 51,
+      "math_sha256": "739acb701fd69c4f05697ed9cb5e3366c6e5f27a77dd7fa8462b6dde2075ab5c"
+    },
+    {
+      "path": "appendix/A/2.md",
+      "source_git_blob": "c489998b491f5b93f820dc09061da73dd9593280",
+      "expressions": 79,
+      "math_sha256": "78e24640d636f4919fddda5311213b8008445c393afcff30f0554045721f2df7"
+    },
+    {
+      "path": "appendix/A/3.md",
+      "source_git_blob": "4a2b8e2cf79545ab82e5f422c8e7c3f11f853a15",
+      "expressions": 109,
+      "math_sha256": "fc9ce0e0f6ee2dbe2f00c82aa44292af47178ce746ddd281e5573c1e6d5bbbb9"
+    },
+    {
+      "path": "appendix/A/4.md",
+      "source_git_blob": "6e52a509962cad213f552aabc4dc2438a831b56c",
+      "expressions": 97,
+      "math_sha256": "1bb4b0446b3d5c08520225016ad1c85c4e7190e7f21dcdbcc355346316711c28"
+    },
+    {
+      "path": "appendix/A/5.md",
+      "source_git_blob": "02667735f994a1f40c178250ec8a5fa9053aaa7e",
+      "expressions": 48,
+      "math_sha256": "7b18cbdbdfa076a0ceed90d20f8e9fc7cb21eb53dfc880d8f37c2a2e5ebefb38"
+    },
+    {
+      "path": "appendix/A/6.md",
+      "source_git_blob": "ed8a79adc2c0aa690d27888f7ef57f7eaaf5ee03",
+      "expressions": 51,
+      "math_sha256": "9ad09c093da1e8c84ca63858ea761710e207eed905f3614af65732d38f85b47e"
+    },
+    {
+      "path": "appendix/A/7.md",
+      "source_git_blob": "0b1aa1c2414b3bdd4be5252fd515d963f572dbda",
+      "expressions": 58,
+      "math_sha256": "a9aaecfef10a189242c6e23565413a67ae6d4e1c38a6d0c52ca97040262f97ca"
+    },
+    {
+      "path": "appendix/A/8.md",
+      "source_git_blob": "47ea0ca4d594476749d755d34ff3d55e0cf4a6d8",
+      "expressions": 91,
+      "math_sha256": "1f15845634b360b7564f89bb427394a9394874091d75a20fbfe58169642d37a8"
+    },
+    {
+      "path": "appendix/A/9.md",
+      "source_git_blob": "bb1fae14e66f1f5743dfd60ff64fa2dc44d52206",
+      "expressions": 127,
+      "math_sha256": "ae5f570851aff95c1def999189a679ca03dc2691a6f19fb748c79282729d10f1"
+    },
+    {
+      "path": "appendix/B/0.md",
+      "source_git_blob": "01d3c788ec2882f77da8953a7c9b6f0204bab63a",
+      "expressions": 50,
+      "math_sha256": "f25d12604d8f5e1500b164a969cd2b7b23ca8f5b059ff0d5d9a883a6de5dc60d"
+    },
+    {
+      "path": "appendix/B/1.md",
+      "source_git_blob": "58aade0aa65ace6f22646ed2f90e4615702d4cc2",
+      "expressions": 85,
+      "math_sha256": "4ddfad5fcc89299bd43efe9e2792f4d31de778c050e946c7b078882cda078019"
+    },
+    {
+      "path": "appendix/B/2.md",
+      "source_git_blob": "33a1a8b75feebcec7ded1000d12c43c97dbf87bc",
+      "expressions": 90,
+      "math_sha256": "1e11dcbb07e38ff0fedd0ab2a22afd71c0d6d5796e0a7828add00815e6971ce0"
+    },
+    {
+      "path": "appendix/B/3.md",
+      "source_git_blob": "790acf98039cb80044bcf40aa06a649e5c05c0b9",
+      "expressions": 79,
+      "math_sha256": "3951c0782c2703c4191a1f0b1c072f04da2ee11e7c050c7db9caed1022255e82"
+    },
+    {
+      "path": "appendix/B/4.md",
+      "source_git_blob": "2f0d4c62574bba5c13a2822cf213c506b02a368b",
+      "expressions": 79,
+      "math_sha256": "c9f32ffbdf58cd045fd6384651edd7b54834ac4c6f7ef6524e2d70bc8268a87b"
+    },
+    {
+      "path": "appendix/B/5.md",
+      "source_git_blob": "6d8daa8a0420eb7cb74ddb9a5a12b52507a35a26",
+      "expressions": 85,
+      "math_sha256": "5893793f2ef0f663158b759cbbf4125271f3d8cba59c49e536591166e2882d92"
+    },
+    {
+      "path": "appendix/B/6.md",
+      "source_git_blob": "1f41daf51fb0e2c3650ea4531ee1a6d8a1ddb7ce",
+      "expressions": 100,
+      "math_sha256": "406ae017f067d831f5e7d35092cab1037f6b78e7140c8a6970408c466a3a9221"
+    },
+    {
+      "path": "appendix/B/7.md",
+      "source_git_blob": "a686e80e0f3cf252fb8bd1e9715928bb55cbdd92",
+      "expressions": 89,
+      "math_sha256": "ed92804acea399f8dc149b9d6f77409c76cbf922dc06f288582aabb59319adce"
+    },
+    {
+      "path": "appendix/C/1.md",
+      "source_git_blob": "ae411db778a47fc244d6026951ac1b62a2f0fbe7",
+      "expressions": 63,
+      "math_sha256": "b43ea7be9be11de52437018579d8589e97a4c3dc38475725bcc4ded62aabc832"
+    },
+    {
+      "path": "appendix/C/10.md",
+      "source_git_blob": "11b1e2a4c0e7dc905c627aa7b6358fdeef54d765",
+      "expressions": 20,
+      "math_sha256": "2bdf1a17a246a035895600ccfe5face0cb8362a71c3805ee6065c9582760ec5c"
+    },
+    {
+      "path": "appendix/C/11.md",
+      "source_git_blob": "8e26a06ef5b54d537c0a0e6bab897e11ff1e7583",
+      "expressions": 57,
+      "math_sha256": "4bf7d2e6fc9ee2085dec5efd6445fdb36793d68bbf8dabede377aa527539675f"
+    },
+    {
+      "path": "appendix/C/12.md",
+      "source_git_blob": "412b2c66bf577878d4bd29e7780e3c0da65dfa4b",
+      "expressions": 73,
+      "math_sha256": "3c6856257dbe25949daa2ebfe6bc69b2d18f91f7302ce10ee9c9011add3f34c1"
+    },
+    {
+      "path": "appendix/C/13.md",
+      "source_git_blob": "26e8534881e954e979d94934561d83f71cbb2d25",
+      "expressions": 69,
+      "math_sha256": "4a7cec2dc078c81bbe6324debe6c58c580ce767b72eb72d61e1303f01bf446c9"
+    },
+    {
+      "path": "appendix/C/2.md",
+      "source_git_blob": "2bda60696be60a98f564abfa590a29302b0a3cf2",
+      "expressions": 57,
+      "math_sha256": "8e9cb935f95fbc129f7df7b8cec2a51f2434d96d2852ad6e446f81bd6207f8e3"
+    },
+    {
+      "path": "appendix/C/3.md",
+      "source_git_blob": "529cb3ab9d5ebeea3e8e1401169e2c31860e47c4",
+      "expressions": 62,
+      "math_sha256": "427dfa3ce8b7682580cd1040ece023936a05ec001026e37aa4f52baac215d074"
+    },
+    {
+      "path": "appendix/C/4.md",
+      "source_git_blob": "4cb8799b3ba192f747672af9dd9772011a2c4987",
+      "expressions": 83,
+      "math_sha256": "c3c0ff9d3987db5e0a4a0b3b8509069a830a403968b12092a5458616e464b4f4"
+    },
+    {
+      "path": "appendix/C/5.md",
+      "source_git_blob": "44883dd0de118c4697542055cdda998eddf06690",
+      "expressions": 73,
+      "math_sha256": "9ea63af4b285c38badd4876154db29fe493ecf8a126c72ddd78d0031a29de889"
+    },
+    {
+      "path": "appendix/C/6.md",
+      "source_git_blob": "6b44ce6c1a295563cfd046113b4002317ce73dec",
+      "expressions": 62,
+      "math_sha256": "a10d2b22cffe48640c8eda1225ab5254158477919e3a0b44bebddb13cedd9c99"
+    },
+    {
+      "path": "appendix/C/7.md",
+      "source_git_blob": "0aaad063818ee23887e44a4593253506c3b0a12a",
+      "expressions": 66,
+      "math_sha256": "ac5c12cb1eeadbe7012b814b3381e1334b73711ab5a77cbfb4ca5402d134b9c5"
+    },
+    {
+      "path": "appendix/C/8.md",
+      "source_git_blob": "45c4c31bbb151525e253966e3cb40aba22d3c106",
+      "expressions": 45,
+      "math_sha256": "b857d32069c96f09f9635f99010d7feeef56e795eee36bf0fcb68d309c7c3807"
+    },
+    {
+      "path": "appendix/C/9.md",
+      "source_git_blob": "c5390e6eaaeac8a08cd78b1ce1241fe93e1763a1",
+      "expressions": 48,
+      "math_sha256": "3c4776b956487c6647220a992ff712d35474d0713565c37423841542330c99f3"
+    },
+    {
+      "path": "appendix/D/1.md",
+      "source_git_blob": "5a555cc2ac66b360ff48acf64447501fca8f66ac",
+      "expressions": 31,
+      "math_sha256": "5becb74cf233ae681f371e762b88f1b1d36e36b10bf4503346b9b762b9bbe95a"
+    },
+    {
+      "path": "appendix/D/10.md",
+      "source_git_blob": "692f9d7a32dd1a570935f4c37c0b5b1f98e1a377",
+      "expressions": 58,
+      "math_sha256": "133cacc20ffcb3b5296c613a56f2600ff0e1e8f2b84889d3580e0857a7deaee8"
+    },
+    {
+      "path": "appendix/D/11.md",
+      "source_git_blob": "8ec1ded19c4cb53eeaa2b99eb80a6c8faf9019f9",
+      "expressions": 49,
+      "math_sha256": "16cd86e74da189ad933ccc1624a62130ffeca7925291ed28741e54a7e5efe89d"
+    },
+    {
+      "path": "appendix/D/12.md",
+      "source_git_blob": "f58a9782e75c3c66a637040aa036126d7eb19d94",
+      "expressions": 20,
+      "math_sha256": "ba0b2dc572c826c44f056ad79107034da130bae694e94b51978ebf4bc9cf9234"
+    },
+    {
+      "path": "appendix/D/13.md",
+      "source_git_blob": "69f15034a4e86d4d5ef44f5024c40489d7820e4d",
+      "expressions": 23,
+      "math_sha256": "3bdacf422fedd28e19120a2faa2dfaadfacca3af0de628543cbc916c6c831e64"
+    },
+    {
+      "path": "appendix/D/14.md",
+      "source_git_blob": "5da82bb6ace0fe07d52e60e97ffe4339233a0694",
+      "expressions": 19,
+      "math_sha256": "e89e4e7fe559fc030224f6e0a95415eeee688b917acb5359653e620b6ea7f31e"
+    },
+    {
+      "path": "appendix/D/15.md",
+      "source_git_blob": "505f2d6b9b1839034e97995168e71fdf70f2487b",
+      "expressions": 33,
+      "math_sha256": "86a47d515a6f657e75cfe694688dbf132b2ed89048cb2acb528dbed6f86c3435"
+    },
+    {
+      "path": "appendix/D/16.md",
+      "source_git_blob": "8c93fbfecfef17aa3effc3d344038c1770f8087e",
+      "expressions": 42,
+      "math_sha256": "651e5c64d7a5343c48f9ea7ee0e1794228777b06d9e50d940cfb56ce43ec1c99"
+    },
+    {
+      "path": "appendix/D/17.md",
+      "source_git_blob": "1155919aab379d1db3a9811e64616832e08a0fc6",
+      "expressions": 31,
+      "math_sha256": "7ec4d4cb24b05478895d8221c05144f946f0d3fbb46376447c6d9494460695ba"
+    },
+    {
+      "path": "appendix/D/2.md",
+      "source_git_blob": "804d2965e227b66574534e6dd4d080cdd01f889d",
+      "expressions": 44,
+      "math_sha256": "8bc9c51d03ccac5b7589f79ddb606f6acbfb08bb5a969e22811b4f9bccea9b52"
+    },
+    {
+      "path": "appendix/D/3.md",
+      "source_git_blob": "bd9bd3bc5931bf11c1a4d11cb16ee75c60e1194d",
+      "expressions": 104,
+      "math_sha256": "3f5ef2b513bf3f6b5dc91fc6e78a62a9d5bfe89786034b5ae69e9fd8f8845935"
+    },
+    {
+      "path": "appendix/D/4.md",
+      "source_git_blob": "79764e7143936ccb7a63127dc0c7b1c0344485d8",
+      "expressions": 17,
+      "math_sha256": "ca8dc6a205827da91524e50c4fb6458484ef29ed3c7908e11d81e1546a2e83f5"
+    },
+    {
+      "path": "appendix/D/5.md",
+      "source_git_blob": "a8465f1137e18b68476c7adb49c09cf9a0143261",
+      "expressions": 37,
+      "math_sha256": "0b61ba423d72753534d88b4a6188b30fc7e131df9ea5b4f173f52289f102ac8f"
+    },
+    {
+      "path": "appendix/D/6.md",
+      "source_git_blob": "2e19d828db89be2a0953051df4ce7ad81bb74031",
+      "expressions": 51,
+      "math_sha256": "7afbe0acc22390ed3aced7e10460f8ead574dfd1074f57fe18c34349a0a36cc7"
+    },
+    {
+      "path": "appendix/D/7.md",
+      "source_git_blob": "8541f760bfa3d3742f643c69866c672ae2444665",
+      "expressions": 25,
+      "math_sha256": "c9fe238b89d289cbb1bba53435624476d9145caae2115a0b5f3fbca74cbe7825"
+    },
+    {
+      "path": "appendix/D/8.md",
+      "source_git_blob": "adb5fb8ff4511eda3d9e1fb42d9c92b3f605faa9",
+      "expressions": 21,
+      "math_sha256": "59e83d111cd316b61b2973c51238d5f5940d1a27822a454b7e3f40c48c15e5e6"
+    },
+    {
+      "path": "appendix/D/9.md",
+      "source_git_blob": "119ff13621aced497ac586835e27f5b728462877",
+      "expressions": 72,
+      "math_sha256": "c7ca33e0c8f1a50ded6aa50016ef4494799954cb2d8c61a19c81c3ed13387595"
+    },
+    {
+      "path": "appendix/E/1.md",
+      "source_git_blob": "3fa0857fad226d0501e2010be810c24c78bd6a97",
+      "expressions": 6,
+      "math_sha256": "ad2516cfe771c26a10cd66c377d59d892fb9e75df7ac262e6ddcfc97a7e11946"
+    },
+    {
+      "path": "appendix/E/10.md",
+      "source_git_blob": "ba63740da285b45f6c84b2787592b3942e00f2db",
+      "expressions": 26,
+      "math_sha256": "d63dcce7f5883376018087e52bfb9a318fa1181954837d2bd10e4c53409c47ef"
+    },
+    {
+      "path": "appendix/E/11.md",
+      "source_git_blob": "23ddbbc7f8db5c13f88617b241b43354880e6692",
+      "expressions": 34,
+      "math_sha256": "2084ff01d3fae3aa85deb91284f68bfadc52640def98fedced7b518d9befbe26"
+    },
+    {
+      "path": "appendix/E/12.md",
+      "source_git_blob": "abdbe75b9efcbc43868b14b4d158921fd5871678",
+      "expressions": 53,
+      "math_sha256": "62debd5c0875e08b0f2236b38856077be953d24f9163a7a4df629123e7a80511"
+    },
+    {
+      "path": "appendix/E/13.md",
+      "source_git_blob": "1152647019e5da6846433db60d04b0e3ec8dd226",
+      "expressions": 22,
+      "math_sha256": "759016c8297a491dae7dce89945a21e9a80c5ee0cb1fd3ce81fc81c7c56a9724"
+    },
+    {
+      "path": "appendix/E/14.md",
+      "source_git_blob": "8bb1da33e7b8760470c7013c6bf9c46353862ceb",
+      "expressions": 29,
+      "math_sha256": "026624523d126f905b04cf09b7bc852a67a12369fb5c136463559d3305f1f9d1"
+    },
+    {
+      "path": "appendix/E/15.md",
+      "source_git_blob": "6e7cd87faa8ae08b6cac89609d6e49cd823a45fd",
+      "expressions": 42,
+      "math_sha256": "ea564568ef728b47e595f956efc2a7a9b29c79c2fec012cb1a8db7a1cf795530"
+    },
+    {
+      "path": "appendix/E/16.md",
+      "source_git_blob": "f891714de52a9baa890fa3400aaaf328ad6a78ba",
+      "expressions": 31,
+      "math_sha256": "0f5b2fda6a56834f52bbca94e004a8d41a18dd5ed90a39fdd686295c0fe5dd5c"
+    },
+    {
+      "path": "appendix/E/17.md",
+      "source_git_blob": "82073f11e390744d800734a998381a589f5c059a",
+      "expressions": 74,
+      "math_sha256": "69bef6cc21c716390077ef6b0933c5145e286def836c83dbb60b18a15911bbc2"
+    },
+    {
+      "path": "appendix/E/18.md",
+      "source_git_blob": "87f48b081d4edb0e9959bea5eb468c1e23a5dd31",
+      "expressions": 25,
+      "math_sha256": "871e04858a4f80239882c9006aacd1a3b0e219342a7a028600ad8e046be6e050"
+    },
+    {
+      "path": "appendix/E/19.md",
+      "source_git_blob": "f3cf98d34ba3b851b3ca437b1eb4eecaedaf9e97",
+      "expressions": 38,
+      "math_sha256": "e6c3a79c2cf3a60869ed802b1bac1dd197390324b198e07d34348558518d510a"
+    },
+    {
+      "path": "appendix/E/2.md",
+      "source_git_blob": "2f858e07013f3face8b9ca912fbb0288fc7aa70b",
+      "expressions": 36,
+      "math_sha256": "a2f5822711cef7bc8e236eac98505ed8950c37bd9594abb1e307721983f621cb"
+    },
+    {
+      "path": "appendix/E/20.md",
+      "source_git_blob": "30730ec44b828838941fc92c386ae16a0ef0ec1e",
+      "expressions": 35,
+      "math_sha256": "478d965a6a9c971099a95eea289ad60fb9c71eb1ae849cb15510ba30ee490170"
+    },
+    {
+      "path": "appendix/E/21.md",
+      "source_git_blob": "7f002117fc35bcfe5accf8eea395454b227a13eb",
+      "expressions": 68,
+      "math_sha256": "e2648d8e42194513190584bee932b992d3f71966aed634a43d2d554f9acfc23f"
+    },
+    {
+      "path": "appendix/E/3.md",
+      "source_git_blob": "6df2372c38c698beaf63780cd5fe3c134b010052",
+      "expressions": 19,
+      "math_sha256": "9c36dd3186f4b7c3bb56aae10d2a446f7d2d7aa69bfb530bbf68e0fd8ca153b7"
+    },
+    {
+      "path": "appendix/E/4.md",
+      "source_git_blob": "8290b571acf2e3654fb2508a19632c403d6cc276",
+      "expressions": 8,
+      "math_sha256": "75bcfc67ef7e3b8878ebc5aa2dfcb6cd471d05df765d05b588e2559c26853a04"
+    },
+    {
+      "path": "appendix/E/5.md",
+      "source_git_blob": "8dae05d12c6ff551d0832f523adbb44daace1810",
+      "expressions": 7,
+      "math_sha256": "5c2f890e58616e6b6156dc02ebcb78bcaee2d6d1a1c60f1ca6aa9393e31433b9"
+    },
+    {
+      "path": "appendix/E/6.md",
+      "source_git_blob": "44d6cdd72155b91fb6f3649de8b4291d8cbdb172",
+      "expressions": 27,
+      "math_sha256": "b666dfee4ff3ad7007077c0f9397d8e3afe238f3ee5bcf837abb2cf6b028e922"
+    },
+    {
+      "path": "appendix/E/7.md",
+      "source_git_blob": "b158e60d3266aa920a26a785fd7daeba952e9fd0",
+      "expressions": 21,
+      "math_sha256": "6a401de2b7d20b967edc5745cb03812bd475263219189d9b254574babd370d7f"
+    },
+    {
+      "path": "appendix/E/8.md",
+      "source_git_blob": "1d8aa7825f02bfdcf3ea00364af942612f9f3159",
+      "expressions": 22,
+      "math_sha256": "995af9e943c7ffadb8ca308a5014b270e3ad5b575ca1f75f825d6b7821b97ecf"
+    },
+    {
+      "path": "appendix/E/9.md",
+      "source_git_blob": "be59d34e283bd01f149ca4aeee42519bf7468cf0",
+      "expressions": 19,
+      "math_sha256": "00fccd02596eaf9c7bcb8881223cfad9dc76582db834f91101f162ed1645082c"
+    },
+    {
+      "path": "appendix/F/1.md",
+      "source_git_blob": "214d72b13d4d3008d373085d7a6c3c6f6d070f00",
+      "expressions": 33,
+      "math_sha256": "5f8d9f85fd50a56b7757cc9fee3bbf95c9470e417d76e577769639578f2837ea"
+    },
+    {
+      "path": "appendix/F/10.md",
+      "source_git_blob": "1ff2a3133490713768e4ba3d4acc742acf6613b3",
+      "expressions": 29,
+      "math_sha256": "e3e1540374a1cba50482e73e5b01c9c60e46e0be1044f4f8678f2e2887794046"
+    },
+    {
+      "path": "appendix/F/11.md",
+      "source_git_blob": "6b589a4160a4a907adaa358b44c92c26e0cd8fdb",
+      "expressions": 54,
+      "math_sha256": "1cf5ded5c3fc19bdb6c571de9213b1d3c7144cf024c6b20f3946695a2c3eb954"
+    },
+    {
+      "path": "appendix/F/12.md",
+      "source_git_blob": "6134647a2adf7232ef8f233f97c553bb357c9ac6",
+      "expressions": 11,
+      "math_sha256": "0489e78477cb012275cd01b147ea66c377a10a2c1326a97bc639fa256b0fa0b1"
+    },
+    {
+      "path": "appendix/F/13.md",
+      "source_git_blob": "4e3a2046088744bff3bff259809c3394174796c6",
+      "expressions": 44,
+      "math_sha256": "4d2d94f6fd266e422cd3decc436627af3a668447c2a596ce1441deba037f2642"
+    },
+    {
+      "path": "appendix/F/14.md",
+      "source_git_blob": "273de29e0a4839a6476ac672f0b2316aa90cdb27",
+      "expressions": 61,
+      "math_sha256": "c705c62078c9282669261b1398c43e2029ff6586aa41651a55a2dc0a53457873"
+    },
+    {
+      "path": "appendix/F/15.md",
+      "source_git_blob": "d1a5409c4aaf3dcf49165da6a8a2d89795e1a5bd",
+      "expressions": 23,
+      "math_sha256": "b8e2485d57814d54a4522b8a96c72e892297fbf5ecfa7a3bc61df70ef3b8ed4a"
+    },
+    {
+      "path": "appendix/F/16.md",
+      "source_git_blob": "3d7a36900a96c9bb02bb7dcab76290dc908fe43d",
+      "expressions": 50,
+      "math_sha256": "6bb3841a6bd042fb07eb14fce0865a97c86dbd01d01d8714ff7e3754a5026b7a"
+    },
+    {
+      "path": "appendix/F/17.md",
+      "source_git_blob": "385306c28f9f7514314c27af7bcc979f0f6d4a0d",
+      "expressions": 41,
+      "math_sha256": "7d9ecfcd14f57d6832765962158947531ccb212c2d44bfb2036f177db5c41805"
+    },
+    {
+      "path": "appendix/F/18.md",
+      "source_git_blob": "edff57f9f26e4e53460da0b47178401542b7878c",
+      "expressions": 37,
+      "math_sha256": "fa9968d66978d62aa4f99997d85b181b6b8fae06493b1436741473fa4ab57e4a"
+    },
+    {
+      "path": "appendix/F/19.md",
+      "source_git_blob": "d40e0a82cc88bb00df7c21d5a16f80aed46be758",
+      "expressions": 36,
+      "math_sha256": "533ad0f102aa11ab001001aa7d4ca6aec96adc2ae8bd13f342295ae7c241051c"
+    },
+    {
+      "path": "appendix/F/2.md",
+      "source_git_blob": "6982dce9c377701536b2e6e1e256d03661f29bc1",
+      "expressions": 9,
+      "math_sha256": "d4875d11eb91c4ee4f8a69d19988fcbb75e8e63b3ecb2887a4a9b1c9f769dba3"
+    },
+    {
+      "path": "appendix/F/20.md",
+      "source_git_blob": "39a1d1bbab533b8bb9ba891ba9c4fc448bc014d4",
+      "expressions": 48,
+      "math_sha256": "4d5e734a7d9f5892ac47d0670183ce609246d0e7a89be35793d8101b3c59be7d"
+    },
+    {
+      "path": "appendix/F/3.md",
+      "source_git_blob": "635107d328d42dd713c5262a14d83aa643bc519c",
+      "expressions": 18,
+      "math_sha256": "d8315465e3b92c2a3fb3d6609e505d109e223bda35084945824a4e440151f34f"
+    },
+    {
+      "path": "appendix/F/4.md",
+      "source_git_blob": "5f7e56258e61b38a34f5eb9e3098fbf8ff349597",
+      "expressions": 27,
+      "math_sha256": "a3f56b83d5e8aaee56dc42789892044eb21acbd62f70c4c3541e1346e79727e6"
+    },
+    {
+      "path": "appendix/F/5.md",
+      "source_git_blob": "1f398f9dc105d9464b6fe39e0ddfc82c96b16af7",
+      "expressions": 19,
+      "math_sha256": "2359b8e17154eb802e27343862342b7b3819bed26bc09ea0a5bd12c57ac23c64"
+    },
+    {
+      "path": "appendix/F/6.md",
+      "source_git_blob": "fe1ae9a89bc377db4044c3b5cbb695655aba2e7f",
+      "expressions": 36,
+      "math_sha256": "8abfc9e93c218a876e14ca3b930cd0bae42f61e0cabbbe3225d0014e37f5c32f"
+    },
+    {
+      "path": "appendix/F/7.md",
+      "source_git_blob": "22a6342849b454a3b27e6eb6487109ca745adc61",
+      "expressions": 11,
+      "math_sha256": "97b3e543d0c100d5b64c17a1505bb0bf62f761d4a195d54715bc4d6e811aba14"
+    },
+    {
+      "path": "appendix/F/8.md",
+      "source_git_blob": "e8450c1a412fea836ef353ac1ac765a9efb9f9d2",
+      "expressions": 25,
+      "math_sha256": "f75d81a3edabe78002ec0d46800ce08b6e7cb4e00db6e9a450b57d877a4680f7"
+    },
+    {
+      "path": "appendix/F/9.md",
+      "source_git_blob": "480db224c4bbc13839c5e16318573d0359b3bc16",
+      "expressions": 55,
+      "math_sha256": "1846d74de4b4ba927ac20c208a915d5bf8fd3df7eb2a53407bf09aeafc095c63"
+    },
+    {
+      "path": "appendix/G/1.md",
+      "source_git_blob": "aacff4da44e33f411c8e3f7cdcc4bad48f06b774",
+      "expressions": 12,
+      "math_sha256": "8ce6ed1c4608a5346fb79039db57d4f14eabf26a324e599968484a9ddbd67a6f"
+    },
+    {
+      "path": "appendix/G/10.md",
+      "source_git_blob": "f5abcb764372570cacb6b13b9b091303bf826fbd",
+      "expressions": 29,
+      "math_sha256": "8b10b5a7c7819390c57f03f8ddffb9fcc2224b4a1e73dc0d1ad47e496764b783"
+    },
+    {
+      "path": "appendix/G/11.md",
+      "source_git_blob": "abe920f0dfd6003d913558ff6126f49b031f682d",
+      "expressions": 20,
+      "math_sha256": "d73f22e9869e7c9d83aa74d59298eaf43ec9525d661b223990fa3d28f53476b6"
+    },
+    {
+      "path": "appendix/G/12.md",
+      "source_git_blob": "7127fb10e429746956b0f90c6628c12b1b3b3f0c",
+      "expressions": 57,
+      "math_sha256": "f496902ef739e938a00eb3ebd8720be0c090b3b76a8ba9a221e9bf37433db0b4"
+    },
+    {
+      "path": "appendix/G/13.md",
+      "source_git_blob": "4e5cd986e3afce85f5012445395c38071f1423ef",
+      "expressions": 45,
+      "math_sha256": "028079f4f95262e2899cb4ccd9489e03fd50d89b1fb5cbbdde48b2f82edb0a11"
+    },
+    {
+      "path": "appendix/G/14.md",
+      "source_git_blob": "eaf251ba6ce891692b53da7d6df213da6c94a5f1",
+      "expressions": 42,
+      "math_sha256": "332933435eef7b7472debf91632664a640cfee1b8808b75d730920231b0e0f12"
+    },
+    {
+      "path": "appendix/G/15.md",
+      "source_git_blob": "04b1fdb750960f1209cfdb477280780f6062c49f",
+      "expressions": 23,
+      "math_sha256": "56a99f9debc88c94754d003f22b5f1a6753fba455c7c8c5cd64220f1ddb36ac3"
+    },
+    {
+      "path": "appendix/G/16.md",
+      "source_git_blob": "7a6f8fa5c6e26c35af04b71396334739e40918f4",
+      "expressions": 33,
+      "math_sha256": "ef06f71b9ff26d9f60537e256ba6d97de86ff9c6fcf743de1c62977523e6c1b8"
+    },
+    {
+      "path": "appendix/G/17.md",
+      "source_git_blob": "bd2f131d20de0850c5acb2ab0ebdc69d7863d78a",
+      "expressions": 44,
+      "math_sha256": "becb37e113fabc75a7789ad1db71117265cb3ef34b2bbd950873f230c1a0b046"
+    },
+    {
+      "path": "appendix/G/18.md",
+      "source_git_blob": "b0b1b3deb77948b69b13d368b717b7c6740dfc17",
+      "expressions": 48,
+      "math_sha256": "9b3b236614f713371d3b776b170e37db6a3b0be218d1b2ff3631322771a4e088"
+    },
+    {
+      "path": "appendix/G/19.md",
+      "source_git_blob": "d5e69b81dc250700fd55240c138ba398874a837a",
+      "expressions": 37,
+      "math_sha256": "4ad2c7a5b2031ca941ac9cf730d9df3e8ef94840508873d14fc4cdda2aa6040e"
+    },
+    {
+      "path": "appendix/G/2.md",
+      "source_git_blob": "b1390f3b5f32b9282335014c73289e8b7732e7a2",
+      "expressions": 24,
+      "math_sha256": "3fc4d275198485bc801b0a361f04d01ead7a2dcc1d5503860a7298492ea1580d"
+    },
+    {
+      "path": "appendix/G/20.md",
+      "source_git_blob": "d9d139501328f84fe353d8727d2b0b00fa760db4",
+      "expressions": 24,
+      "math_sha256": "0ad723c92bf318f0c4a5addcfa1f1a881810e39523526e01064653bcf416e868"
+    },
+    {
+      "path": "appendix/G/21.md",
+      "source_git_blob": "f6749d702cbdf3fef110a9ccb617c8dfdde92ab0",
+      "expressions": 36,
+      "math_sha256": "86b21bc18fb478253cc55b40d57e1c8486eb49b5a76ba68ce4141da3bf83e8db"
+    },
+    {
+      "path": "appendix/G/22.md",
+      "source_git_blob": "1545a0ead0db013ff1c092ff9823a05b40a37193",
+      "expressions": 54,
+      "math_sha256": "2714cb02194bdca459a71fe3cb18275dc46633e7a6d7d30a923dc280c50e52b4"
+    },
+    {
+      "path": "appendix/G/23.md",
+      "source_git_blob": "d761118cccbd21d5a9a0d6b94c0ed90076f63807",
+      "expressions": 25,
+      "math_sha256": "5687e4170fb0479ad529efe0b271aa95b20009b5e15994d910f8f7e2454cccd0"
+    },
+    {
+      "path": "appendix/G/24.md",
+      "source_git_blob": "911a4353815af690c7e46e431e4cd5c20dcfec7e",
+      "expressions": 17,
+      "math_sha256": "7a74878ba58d00153f95eb3adaef1e06cbee4f21139d9f59d4311d5e0d7bf80e"
+    },
+    {
+      "path": "appendix/G/3.md",
+      "source_git_blob": "9041e9ee0ce3780b86a622042964f7a8fff2351f",
+      "expressions": 28,
+      "math_sha256": "5f521b2cc6a6172999f6c24029cbbb9203c443036e98e3b1475f66ef8c74a5e9"
+    },
+    {
+      "path": "appendix/G/4.md",
+      "source_git_blob": "b837d47e7b558077ada4df8e564411b91c195b04",
+      "expressions": 31,
+      "math_sha256": "18af9796c236f4fade46af6a7ec7513ef5c2e315d48a10fd458d087a4f20cc80"
+    },
+    {
+      "path": "appendix/G/5.md",
+      "source_git_blob": "369f7505945c619d6c23252531da34a88ae449cd",
+      "expressions": 34,
+      "math_sha256": "7dd05ddf8b533bddf631a0485c7798a93c278965d49263ac6629e5e88c24a7d2"
+    },
+    {
+      "path": "appendix/G/6.md",
+      "source_git_blob": "c41d4cf89cab7ae46c16e43954ea1d8afb09a237",
+      "expressions": 43,
+      "math_sha256": "bdd1cb1a68c8b653b463359c6ed24ee16ef60486e6a00e0b4329a9346a603128"
+    },
+    {
+      "path": "appendix/G/7.md",
+      "source_git_blob": "894c73b77a155d45ce93f64e4f9202b33e3213f4",
+      "expressions": 51,
+      "math_sha256": "aa700c33fa78f136be6664ac10b9f1799e179a1bc1981a16861b6646597525fe"
+    },
+    {
+      "path": "appendix/G/8.md",
+      "source_git_blob": "fcf3bbaf2d473cd96ac066f25cbcc3558813c64e",
+      "expressions": 37,
+      "math_sha256": "62190021c77ce6857c3916ac6445d54ba664616a2f97c7fde317a720f3ba01ba"
+    },
+    {
+      "path": "appendix/G/9.md",
+      "source_git_blob": "f8d04ee34fd0f2461f60864434eb21c71a6b3c64",
+      "expressions": 11,
+      "math_sha256": "b1f3e067aabbf5f702a2b27733c790136a37a5fc77cb657755008eded1b11759"
+    },
+    {
+      "path": "appendix/H/1.md",
+      "source_git_blob": "5c752f1074883f8aefb8162fd9126ea8a969388a",
+      "expressions": 11,
+      "math_sha256": "1a58f4e30d7d4d42bf9d2575b3acf5ddb3444e4abcdc66d708753630186c2926"
+    },
+    {
+      "path": "appendix/H/10.md",
+      "source_git_blob": "c6e9fc25f55176be8fe46cfe8efd100a3cb3b20a",
+      "expressions": 41,
+      "math_sha256": "5736d0f3ca5a78baae3e0620113b014f09625bf77fa2be11a2498585b6fd899d"
+    },
+    {
+      "path": "appendix/H/11.md",
+      "source_git_blob": "ca8947a108441e342cb580324892e5e170b8bcf0",
+      "expressions": 38,
+      "math_sha256": "849ec92afbe9f0da676093b147d767e750a8d18bfcecac7b53312e246880ce13"
+    },
+    {
+      "path": "appendix/H/12.md",
+      "source_git_blob": "d0f4a9d99c671359ef8b99c32322eeea61fe3975",
+      "expressions": 26,
+      "math_sha256": "babbb71229054880f300a8b0e27296c0c55777aef26f7e92415da2347cd69f0b"
+    },
+    {
+      "path": "appendix/H/13.md",
+      "source_git_blob": "acd3e8974aad235ace34e4c0e283572b512b1923",
+      "expressions": 22,
+      "math_sha256": "84d8fb25ce63662d1d662f27b3e27820d9b69e706d9541989d55d0875f912129"
+    },
+    {
+      "path": "appendix/H/14.md",
+      "source_git_blob": "5c08a04ea55f6b76e16360c4a149ef080fa8cc96",
+      "expressions": 33,
+      "math_sha256": "56eb19b4cfa517da510d5933e83a01d0573e5fc1ad4abda156841f364d4defca"
+    },
+    {
+      "path": "appendix/H/15.md",
+      "source_git_blob": "6abc2e97ef67632fb0e6949d3ff610d096424bad",
+      "expressions": 36,
+      "math_sha256": "9146c7fc0426ae00fc9594a05b473ecb46a28e2a9747f51189808b23d893d6aa"
+    },
+    {
+      "path": "appendix/H/16.md",
+      "source_git_blob": "e1dab821e136c00b483edf4a2e0dcbbce32ed172",
+      "expressions": 29,
+      "math_sha256": "26946f411f542d9be4ba6d89e6b72657013a41e0ca88c9569ef94cdd9958526f"
+    },
+    {
+      "path": "appendix/H/17.md",
+      "source_git_blob": "dc01e579d961094af996f217282bc1b24a868efd",
+      "expressions": 48,
+      "math_sha256": "a3578231cccc5a439b41c2bc4f8fb2b51351f9bb521cd74db6c5306a235861e9"
+    },
+    {
+      "path": "appendix/H/18.md",
+      "source_git_blob": "a320e97c4a666ccb5ea99807c7ca01ca6333204f",
+      "expressions": 36,
+      "math_sha256": "f8f536aa7480096dc1d4d91026520a152e4c87c47035e190b43fdeed788b41ab"
+    },
+    {
+      "path": "appendix/H/19.md",
+      "source_git_blob": "0dbdf6dbea8b9efc27e8d50a810b39260f561562",
+      "expressions": 54,
+      "math_sha256": "75abd77e6faf2fcbe4a794c3c3b5e05e61b0cb9e26c73e5d411692312b4bb410"
+    },
+    {
+      "path": "appendix/H/2.md",
+      "source_git_blob": "ccfc05e9e7c63ee68ced1b8fc7d9b754a2f26318",
+      "expressions": 24,
+      "math_sha256": "5a98cdc275a0035af92ea2eabd3226ae653d31e4a65156aeb74aa90d5461f454"
+    },
+    {
+      "path": "appendix/H/20.md",
+      "source_git_blob": "ba4f6582c976b7617fd1693647a209a62860d919",
+      "expressions": 56,
+      "math_sha256": "fd6c2e4a19510e10817ba3627ad31a9162adaea7605f5d2e5b62e10c906792ae"
+    },
+    {
+      "path": "appendix/H/21.md",
+      "source_git_blob": "748e6d4252c6429bad277695a8b42f19f2da4572",
+      "expressions": 41,
+      "math_sha256": "351c399b30cfbfac61525d6f32ff246842e0578e3079af8803824bf838bb8bc8"
+    },
+    {
+      "path": "appendix/H/22.md",
+      "source_git_blob": "2662403ded6d0562447ea437764550d113cc3c5f",
+      "expressions": 42,
+      "math_sha256": "70e9d5b3489d7746be4e45f9a58bae75eb8fe643f98a69ecf93eebccd686eced"
+    },
+    {
+      "path": "appendix/H/23.md",
+      "source_git_blob": "6f2d915706df6af83a252204d5d78b70d3633a6d",
+      "expressions": 33,
+      "math_sha256": "7c4e2c3f01308d713c6a64a961dbbf7fda1e6496bda9b3c1b65fbdc045845a51"
+    },
+    {
+      "path": "appendix/H/24.md",
+      "source_git_blob": "86e216f93f1a5fcad46322ab3beec17af781e7bd",
+      "expressions": 39,
+      "math_sha256": "a076f456365fe8ed472f0a4aa3e0a46c9f6878d70b43f01990232826d162a44f"
+    },
+    {
+      "path": "appendix/H/25.md",
+      "source_git_blob": "3dd91cae3b3508a3eafc29fed825263629d7e9f8",
+      "expressions": 28,
+      "math_sha256": "ac4c1145f1277e9def632cf09f4bf8bc03bec0df853febfa988ecdb1633d5feb"
+    },
+    {
+      "path": "appendix/H/26.md",
+      "source_git_blob": "665612f626b36832a38dc32d1d2d43dcd3340f9e",
+      "expressions": 42,
+      "math_sha256": "55b431ddde91811503234af7e8b805f75a41c1934c3e4c9e113d26a5dff7deb4"
+    },
+    {
+      "path": "appendix/H/27.md",
+      "source_git_blob": "d2a94a6d5da6be59b61b500abb9574c5fae54904",
+      "expressions": 33,
+      "math_sha256": "7e7737e66ab8e6740474c17c18b1ae8ba0e35e7fa0900797845d9d5844249447"
+    },
+    {
+      "path": "appendix/H/28.md",
+      "source_git_blob": "a448d6b70f66eb7021c1bede655ab4039aca72da",
+      "expressions": 50,
+      "math_sha256": "ba7b93b5859a73c6e2c260c73d25f7dc52e786f7898aac6c11792865cba255fc"
+    },
+    {
+      "path": "appendix/H/29.md",
+      "source_git_blob": "203096dff0230d62a47e7aae5aae4d0154657380",
+      "expressions": 82,
+      "math_sha256": "25807d63df66d9f1b8fa6098c54ab6ab1b71781630efbff6863f6a2b541aeb0d"
+    },
+    {
+      "path": "appendix/H/3.md",
+      "source_git_blob": "fe7aa92199bfce09fd3fd67279884f170b61f2ec",
+      "expressions": 45,
+      "math_sha256": "17ea44ea03d77a14d5469dc0eb09ed8596b30cd45fa671f78859c70dc7161672"
+    },
+    {
+      "path": "appendix/H/30.md",
+      "source_git_blob": "6fa635fec1ffd29cefcc1454891c827503c09c98",
+      "expressions": 25,
+      "math_sha256": "48d8f56d440a9a8ef1bfabe9c3dd03d5d41f226e6c0caf8fda3c629875357345"
+    },
+    {
+      "path": "appendix/H/31.md",
+      "source_git_blob": "1932bfcc7f17955940d0fe63538eb3e41ed84231",
+      "expressions": 22,
+      "math_sha256": "ef2c74f0d8c4bfabfc998d6133bb535eaf5ff0ffef4eb70b4274eaa68a5be4cb"
+    },
+    {
+      "path": "appendix/H/32.md",
+      "source_git_blob": "209ef2127a2b2853e6fde4de2976edf702c80052",
+      "expressions": 57,
+      "math_sha256": "15760621119ac609a9eb24857d0be119a0e75a985a068f9f4dc3e42336ecf996"
+    },
+    {
+      "path": "appendix/H/33.md",
+      "source_git_blob": "5d4f376018703f0bcc7508eb17ad638345fec098",
+      "expressions": 28,
+      "math_sha256": "bb2094af3268ab454989ff7686348c635e91f599f758cf5c1c4c9f8d4a051a43"
+    },
+    {
+      "path": "appendix/H/34.md",
+      "source_git_blob": "d88bb98684cb4652acddbb8b37314a3b447fc122",
+      "expressions": 49,
+      "math_sha256": "332dc8680851b4c7dea8d1e9d83ed705a454dbfc4c2c355d5625f24226804ded"
+    },
+    {
+      "path": "appendix/H/35.md",
+      "source_git_blob": "84d42c7794db589bb0190709c130441c4445a7ba",
+      "expressions": 7,
+      "math_sha256": "4297bb7c4ea80d35621bd444aa5aae36dc1179dea53fc5e26c01766e9e8bba56"
+    },
+    {
+      "path": "appendix/H/4.md",
+      "source_git_blob": "430f4b3a0df5590a653021790c981b0c22bd518d",
+      "expressions": 32,
+      "math_sha256": "b053df333c745792f0b5c8165273667e5b0a3e9361eb7f738f437e93a0702786"
+    },
+    {
+      "path": "appendix/H/5.md",
+      "source_git_blob": "9322d0ab720e74f25ae2eee9c873d1268ff369f5",
+      "expressions": 25,
+      "math_sha256": "6dab288175ff83dd2e125cc3c271d251cb140ba0de83ced32607aa8af14e232c"
+    },
+    {
+      "path": "appendix/H/6.md",
+      "source_git_blob": "0824992c27d1848742bce32a48db923d2143f05e",
+      "expressions": 35,
+      "math_sha256": "1b462e4b85b89e716aab134bd3d83b7a32a4b108fff86c900222c865762c0e87"
+    },
+    {
+      "path": "appendix/H/7.md",
+      "source_git_blob": "747e81af5ce7df6cb2953807e21eb3475bf4196b",
+      "expressions": 34,
+      "math_sha256": "f1bb0e8dbfba208c80dae2327a567ffb05ac11c18feb42c17185ebe270c48801"
+    },
+    {
+      "path": "appendix/H/8.md",
+      "source_git_blob": "e64ab7b0744d23dca5854e0560e1c9c31446e2fc",
+      "expressions": 41,
+      "math_sha256": "d28e9d5e21aed4456b71afdee3f1171b76f6f223ea295bf027dd09f4ce2f536c"
+    },
+    {
+      "path": "appendix/H/9.md",
+      "source_git_blob": "20ef4d3ee771363f762394f6218bd3322b4a99f3",
+      "expressions": 28,
+      "math_sha256": "7a2b9ba3518177b507e076d33d3885456f638f22a44a28dc3386e5c82669c806"
+    },
+    {
+      "path": "appendix/J/1.md",
+      "source_git_blob": "c58836f11687312ed012a356b3191433b3aaa761",
+      "expressions": 21,
+      "math_sha256": "8a9a56c6d2d3dccadda383b773db62cdb3319fd908ecab4985758a358063965c"
+    },
+    {
+      "path": "appendix/J/10.md",
+      "source_git_blob": "32906fc48fde662afb90e15616de99d230e2795f",
+      "expressions": 16,
+      "math_sha256": "2811df4b569e6bf2c6ea1ce4fe83e4e5a03a33cfdc7e664a9e4f604b6dc22ffb"
+    },
+    {
+      "path": "appendix/J/11.md",
+      "source_git_blob": "ff1e1664a69524fa4d6a3a0cf8619c051052326b",
+      "expressions": 33,
+      "math_sha256": "404c8843937c3414a8d22b508dc8cb13d6c5eb4f061becd4c2d369baac246e85"
+    },
+    {
+      "path": "appendix/J/12.md",
+      "source_git_blob": "3f1044dce3abe7c6f95dba329cd44efba3c63039",
+      "expressions": 19,
+      "math_sha256": "87ae874d6f53d6392ddeab47cb65684089d0c1fbd1f637b0f2d75a448b643b00"
+    },
+    {
+      "path": "appendix/J/13.md",
+      "source_git_blob": "90e21990de77665cf071dd0bf32b6e6a85d0f129",
+      "expressions": 16,
+      "math_sha256": "85f6215fa6909aeb6561c7fe090f0e5b6093548ac3200dc747d792e7007dd0b6"
+    },
+    {
+      "path": "appendix/J/14.md",
+      "source_git_blob": "716fc03fddf93c0b9262fc0c4cb5b79b882e5d80",
+      "expressions": 12,
+      "math_sha256": "27391b104b4485c247af86d82b077e20979def6872e79659c4e889cccd814429"
+    },
+    {
+      "path": "appendix/J/15.md",
+      "source_git_blob": "ab3699338fd9eaafaa184bd1c4ef6236b32e40d9",
+      "expressions": 16,
+      "math_sha256": "22c5c0d5652af24f0b3b6d2e685161ef6baff150b8306fdc38f22d4a6c8013d2"
+    },
+    {
+      "path": "appendix/J/16.md",
+      "source_git_blob": "90372a3b4ee2bfaed16650a890fa6e6d726b6419",
+      "expressions": 17,
+      "math_sha256": "1e306a49d6367e6b0664fc9a7363bb2db7ddece4e7f25a856ad54d7c52ec4f67"
+    },
+    {
+      "path": "appendix/J/17.md",
+      "source_git_blob": "45acc67672110b73f1e3e9d5d20b0a38ba7538d6",
+      "expressions": 26,
+      "math_sha256": "dc3163ba8bcb374748821ab7182f5c66e2e12d564af40a2eb53f8344495719c6"
+    },
+    {
+      "path": "appendix/J/18.md",
+      "source_git_blob": "fb493f1fb366f2c775f3d05026784a04bf9c2702",
+      "expressions": 29,
+      "math_sha256": "4376b8efb50ca20cd3dc4487b8601752d3a28cd517fa137fe88ec1b988f828c3"
+    },
+    {
+      "path": "appendix/J/19.md",
+      "source_git_blob": "f31308ca8a2746a8aa7138b91eac9d4e453b1baf",
+      "expressions": 31,
+      "math_sha256": "4b4ca47c61fb12d9b7b861f3f75faf94a5c5e1dc650168b6dbcbd038a9847ae5"
+    },
+    {
+      "path": "appendix/J/2.md",
+      "source_git_blob": "3dacb5fa555e46c1753e6a1c1dcc8d54a58e0258",
+      "expressions": 29,
+      "math_sha256": "36a7436658155a68534702b049e8babd546a83769d513aed065f1fb58719eec8"
+    },
+    {
+      "path": "appendix/J/20.md",
+      "source_git_blob": "3af9f003639f35a8beae5df63e4a31d518cdffb9",
+      "expressions": 8,
+      "math_sha256": "6eae9ff9c1014d3dbe189c506fbc77ec4962128f63730428cfc7b04365bf5361"
+    },
+    {
+      "path": "appendix/J/21.md",
+      "source_git_blob": "dd7e1b465e05a3d101f00fb2a896cfd7399d563c",
+      "expressions": 9,
+      "math_sha256": "5925a03e93a45492f8f3a2fc1c7d43242a0857479fb4ca05ae8a8e9a93b9bb5b"
+    },
+    {
+      "path": "appendix/J/22.md",
+      "source_git_blob": "5fb1ca78aa76bd3d3f9e83159bbb85adf07dc32d",
+      "expressions": 16,
+      "math_sha256": "fb6836cb53806caa7125f1e7b5f5c0083b542785510866c6e9317c44b48f9d35"
+    },
+    {
+      "path": "appendix/J/23.md",
+      "source_git_blob": "dc00187aaf80c309c14e8433f6a21570f88219d9",
+      "expressions": 4,
+      "math_sha256": "bb5a4e56b602b86f120ee9da9114398443c76c0cdda838ebfe07fc8e93eee834"
+    },
+    {
+      "path": "appendix/J/3.md",
+      "source_git_blob": "c1dbb9e022e016cb653469ee5455a219b64dd23c",
+      "expressions": 14,
+      "math_sha256": "aee432a3fe855dd23ae958c8c857ce2cd123859342906236fb7fee95e541499c"
+    },
+    {
+      "path": "appendix/J/4.md",
+      "source_git_blob": "eab9beb15e7134a4a46277ea7cd2df4f79721fc5",
+      "expressions": 6,
+      "math_sha256": "9f6a450b3a66cb985afb59241b7090c0a2101aff381613047e774e3dcc0cc928"
+    },
+    {
+      "path": "appendix/J/5.md",
+      "source_git_blob": "4428ff98159ea384ca32b6ee6152327f3e190bc5",
+      "expressions": 15,
+      "math_sha256": "c50d023ec95616768f5586ae7cb59c4e063c41dc01aa615060d95fc42fdf0088"
+    },
+    {
+      "path": "appendix/J/6.md",
+      "source_git_blob": "bc4bb256374ff36ef011276958e1f8418d54c704",
+      "expressions": 12,
+      "math_sha256": "c2e7cf9532fb314afdfbeb92344a79bdf002a7f19d2e67ef5567a232f743bf02"
+    },
+    {
+      "path": "appendix/J/7.md",
+      "source_git_blob": "b0fd0e95dc3e30e145bbcbe3c429c4e2b4ff7bd7",
+      "expressions": 15,
+      "math_sha256": "9695c4e9347c1d4419a006533afd9f0ef64dcdacb5a146e21034bee19e23f77e"
+    },
+    {
+      "path": "appendix/J/8.md",
+      "source_git_blob": "a0bdd4244dc92552c761710b0e94d3eb3e71fd1a",
+      "expressions": 33,
+      "math_sha256": "96f426796b8e1d4ca4ed98bc651935ebc19d0c0b6c1c1ee2b6b89310c2bf3473"
+    },
+    {
+      "path": "appendix/J/9.md",
+      "source_git_blob": "243c40c83f6830a6776ce3a228e8769497539784",
+      "expressions": 15,
+      "math_sha256": "3a7bbbfa7a5e8f51871bb7505676b4cbfb852538d6d728599b7fc0c731e0088d"
+    },
+    {
+      "path": "appendix/K/1.md",
+      "source_git_blob": "38165a11ffafc22dc6f28e1fc04e83bfdc588128",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "appendix/K/10.md",
+      "source_git_blob": "2fadc799a78adcb41dd76f8401f7abe0c889d560",
+      "expressions": 22,
+      "math_sha256": "15db60d9071444267116ec98de466e8679b6139506972b43e1b360b2d97a899a"
+    },
+    {
+      "path": "appendix/K/11.md",
+      "source_git_blob": "8bfc9569a3073474cd44fcf427b4e2b698b9c8e8",
+      "expressions": 25,
+      "math_sha256": "8c376dd7593a3df7714ab64c85127b249e76f118bbe5cff91573a82feaf41886"
+    },
+    {
+      "path": "appendix/K/12.md",
+      "source_git_blob": "43394ca217ad0cb7c17c311fcf5a0a5705d59fac",
+      "expressions": 23,
+      "math_sha256": "2478a3780a67b8e8a3e6e10499e2c5a80d6d6ce81fddb9172630ad2bd800ff07"
+    },
+    {
+      "path": "appendix/K/13.md",
+      "source_git_blob": "37c417783749251d00be7d5408033b18213c8e6a",
+      "expressions": 5,
+      "math_sha256": "97d88155e2fce2b77cd00ab34cf098226b7acc168b122314f65ca11f172ab230"
+    },
+    {
+      "path": "appendix/K/13a.md",
+      "source_git_blob": "44b9e4e7857e099ef3b19fbfa803e0b435e1898c",
+      "expressions": 39,
+      "math_sha256": "6a11be48a73a6011dfce94b88ea365dd7436e2a9654b19e03770e69d72b54a39"
+    },
+    {
+      "path": "appendix/K/13b.md",
+      "source_git_blob": "42cd2a274fdee231a408127433c86ea68aaba57c",
+      "expressions": 32,
+      "math_sha256": "87313f25f1078a469e4e77e57f7951352dddf05329081b9313be75bd0951c708"
+    },
+    {
+      "path": "appendix/K/13c.md",
+      "source_git_blob": "b0ed926caad2bee690822080df4db31e0deb1507",
+      "expressions": 37,
+      "math_sha256": "8124420bf264036f7776da41c9e3416a910dbd2f8c461049a1c847d2392a5f40"
+    },
+    {
+      "path": "appendix/K/14.md",
+      "source_git_blob": "c25c39f964d428ae097fef36758ef4b4ada16482",
+      "expressions": 28,
+      "math_sha256": "8ee814ef9d8661f4a2a180668ddcff0a56772f0f105084047d1b7df3c012110e"
+    },
+    {
+      "path": "appendix/K/15.md",
+      "source_git_blob": "8f886e8122adc2430fb39f66a287059f912e74ec",
+      "expressions": 44,
+      "math_sha256": "15e5a582662857d3a5fccd9eaa8509b0f51c71991b327bdde08e0cbdb3db18e4"
+    },
+    {
+      "path": "appendix/K/16.md",
+      "source_git_blob": "bea89f9daec2bb80e898c8d19f903388ce4af703",
+      "expressions": 27,
+      "math_sha256": "0c3f9858078cbca5004b28050731d5b9d1e4758c58948bd4d4ae3730ac7aaeb5"
+    },
+    {
+      "path": "appendix/K/17.md",
+      "source_git_blob": "d2485f128fbf123d90ca16bedf7177bba90ec455",
+      "expressions": 21,
+      "math_sha256": "dac7598660bad3c90c16341a260cf91f496a796148fe27fb94952c1c44dcb4f3"
+    },
+    {
+      "path": "appendix/K/18.md",
+      "source_git_blob": "1fd12538e88ced427f56c5e1337f7d5103e3244e",
+      "expressions": 20,
+      "math_sha256": "0d333a504d42acfff20f47ff95a8b59eb42199ea9eda09d1e4659ef4702a9533"
+    },
+    {
+      "path": "appendix/K/19.md",
+      "source_git_blob": "403f76d462c720f322b2b7a8cf0823683a093800",
+      "expressions": 23,
+      "math_sha256": "851e4d18fd7b7955358f8c4952d84b44153dbe87f5b14cc4b2deda71d09d90f6"
+    },
+    {
+      "path": "appendix/K/2.md",
+      "source_git_blob": "c093b94a3acfcdca730f696354efbff1b4f09301",
+      "expressions": 24,
+      "math_sha256": "3cdf2d45275f9de3177a361adf7a74e84aed041a131b02b5397a8dc87096a9d5"
+    },
+    {
+      "path": "appendix/K/20.md",
+      "source_git_blob": "3921aff805d8d5c737567101e2c0385472a8af50",
+      "expressions": 36,
+      "math_sha256": "17e7ea6bfbfeed419e97db83d769a882a6b1d86b4cc88e5dbcee3f6bb38377c4"
+    },
+    {
+      "path": "appendix/K/21.md",
+      "source_git_blob": "eb5e4ae96f4a30ecf20faca1b55d85aa53ba248d",
+      "expressions": 12,
+      "math_sha256": "2093d32980e5b9fc921549030f7c5875573d33750db6f947c28d2eee7bf01a2d"
+    },
+    {
+      "path": "appendix/K/22.md",
+      "source_git_blob": "3a32d247965655c34b88fdbbb4fa5e1a9662affa",
+      "expressions": 34,
+      "math_sha256": "9d2a1e89e79af4729b1daaf8457c020363b1938e2e988ea98ab6b10bb5a886ca"
+    },
+    {
+      "path": "appendix/K/23.md",
+      "source_git_blob": "593de8272cf05f5b598af70b179e7eb852748fdd",
+      "expressions": 25,
+      "math_sha256": "744b7c41db8e2ba2d8a798d1f8763f2426f40d20bcff607bb177a11bd3059f6d"
+    },
+    {
+      "path": "appendix/K/24.md",
+      "source_git_blob": "4c66a17f07e202e8e2e7e973cf1f87a4878b01d4",
+      "expressions": 38,
+      "math_sha256": "20eaa95d9bf1c8a1d5b409c5b479995be0711c5f99152158d02041bf83854f59"
+    },
+    {
+      "path": "appendix/K/25.md",
+      "source_git_blob": "900d50211d6e13e519999f54c05b7d9b62ce5703",
+      "expressions": 11,
+      "math_sha256": "43e042859f72971facf428ff3a24c4960c734555189daab11318334d777e2d0e"
+    },
+    {
+      "path": "appendix/K/26.md",
+      "source_git_blob": "4fc77abe00574ef4b8877e5892db4b73189f774a",
+      "expressions": 28,
+      "math_sha256": "130d5e7330eca940a1becb8220ff34a06a6f7ee443d24d719b247e6f8f2e7662"
+    },
+    {
+      "path": "appendix/K/27.md",
+      "source_git_blob": "fe1226d0790df5bde0f5c4eb9c9fa3974742b27d",
+      "expressions": 35,
+      "math_sha256": "f4c4435dd8d1f01e21fc2dc5c22a9bde70568a12a73397f82a9630798aa0ec94"
+    },
+    {
+      "path": "appendix/K/28.md",
+      "source_git_blob": "0f37a6e394398deff27a1974399278241edca3dd",
+      "expressions": 21,
+      "math_sha256": "ef2828d47c5d61f2b1fdfa7eced9c7dd1806cc3fdec54748abe9d31d4de1061a"
+    },
+    {
+      "path": "appendix/K/29.md",
+      "source_git_blob": "eb9f25d6c54077b31f15685f73ef9c21ad73dbb2",
+      "expressions": 33,
+      "math_sha256": "eaeaf12ec3c6ebd157552f0351369062b3fe3b4afb77ec5868851f13af6f7842"
+    },
+    {
+      "path": "appendix/K/3.md",
+      "source_git_blob": "de84f370aba1d39326b3abda0fbd96b26606e197",
+      "expressions": 28,
+      "math_sha256": "435dba6ccc9b6bd1c18e717a0f3d8e89b2618fa1a0ab10a854ac9eb21b194268"
+    },
+    {
+      "path": "appendix/K/30.md",
+      "source_git_blob": "2f6da50dd8faf4c70e2005fcf770e4aa234721a7",
+      "expressions": 22,
+      "math_sha256": "d9ef67b029bb2287a3ae8dde74dfae7ee34d524ff83baa710e255b1270af7292"
+    },
+    {
+      "path": "appendix/K/31.md",
+      "source_git_blob": "de777178d8c2ef27cd359cea9cafda3040daeaf4",
+      "expressions": 42,
+      "math_sha256": "685dab12eb095ee73b9fa3d1eb9e889702d704dafb1ddeab14012f179ecbd453"
+    },
+    {
+      "path": "appendix/K/32.md",
+      "source_git_blob": "31af1d8d7debded2e2a1f080f494ce9de03a77eb",
+      "expressions": 38,
+      "math_sha256": "eccb36710af82ae9a8b7f5a43b3780eba7957d28ac473e3d7f8c608d7ab808db"
+    },
+    {
+      "path": "appendix/K/33.md",
+      "source_git_blob": "a043a0d9f3ad09e5de7fd649f881f8e60d013cb4",
+      "expressions": 40,
+      "math_sha256": "c3f78c454f54ad45f4133615d2b9147246df90f9241d2a6bd51898038bd3692d"
+    },
+    {
+      "path": "appendix/K/34.md",
+      "source_git_blob": "0c1c43a9a4dde2f186a77083c97fde0cfd71b481",
+      "expressions": 34,
+      "math_sha256": "49b9dd54c4cfc9402d02025a748ac6dcb4f84934ad30b1ef2a5ad9bc68b13678"
+    },
+    {
+      "path": "appendix/K/35.md",
+      "source_git_blob": "bbff933c1eca40b9bc7a63b2dc1ee213f15c9087",
+      "expressions": 27,
+      "math_sha256": "931aa30c7656c0870ddb696a1ba6f43293d50b7509483721233616002f59747e"
+    },
+    {
+      "path": "appendix/K/36.md",
+      "source_git_blob": "5ec1db361e4e5546369cf41d03d925f7252153f1",
+      "expressions": 44,
+      "math_sha256": "4de4ede1af77affa134dd53d39a26ef68a0e5ac748503dde0575f7afac8c9267"
+    },
+    {
+      "path": "appendix/K/37.md",
+      "source_git_blob": "63b6c430801d79550a5f7fe792401504c5af56ca",
+      "expressions": 87,
+      "math_sha256": "1512883fe8feabb2888fe8e64b8ae6b8ad82065832aaa6237f5f5be3bc66b922"
+    },
+    {
+      "path": "appendix/K/38.md",
+      "source_git_blob": "062aeaae3ab94915a540464f5e1638e5fe565d71",
+      "expressions": 58,
+      "math_sha256": "3aea2960eb3f9a1f2be2acde296f3d5de8ca9feb0b599525471d8f1116941039"
+    },
+    {
+      "path": "appendix/K/39.md",
+      "source_git_blob": "0350b9aea08d3b406ddd38a02c6a14765460f804",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "appendix/K/4.md",
+      "source_git_blob": "be50a3fbf0531541fb19718e8ac451d085184246",
+      "expressions": 26,
+      "math_sha256": "5aa7eef9f88219f2ba1d60a95bfc068d6a80c36b57d9e401e0b2f5ede6f9f752"
+    },
+    {
+      "path": "appendix/K/5.md",
+      "source_git_blob": "936a353ab374da13a76b22e05ca45bc7396e6213",
+      "expressions": 42,
+      "math_sha256": "2867b25ff163f161b03cdf2acb31989228eda26a5aa6cc91386efc1a15044b5c"
+    },
+    {
+      "path": "appendix/K/6.md",
+      "source_git_blob": "17db9c12a3a7dc7e7eafc31a07d32d5006ca64e6",
+      "expressions": 21,
+      "math_sha256": "ad4077d12664b9f9b3754c81e7579a2e7974d3c7b95c33b3c3d8a62ee9e93033"
+    },
+    {
+      "path": "appendix/K/7.md",
+      "source_git_blob": "936d6f98f05665cd338ee82feb99a6ead8c09daa",
+      "expressions": 17,
+      "math_sha256": "b24b4f4933820bc2e7de3c3e2d9834c6a82033aced219964ae3394847959b10d"
+    },
+    {
+      "path": "appendix/K/8.md",
+      "source_git_blob": "4931b37452693e051d46ea20cf159122923bf220",
+      "expressions": 27,
+      "math_sha256": "7f4e90a3309d1cb66e095e8ce50e2e1300e6829aae149cfad937ae89522275af"
+    },
+    {
+      "path": "appendix/K/9.md",
+      "source_git_blob": "533923f7bc16cb0053c9b8a4f67bfa3a6a71faf5",
+      "expressions": 33,
+      "math_sha256": "d60e1921fd95108d33acaa3c2395cc97b2819e2b582cd866993630f8ee6c2b1c"
+    },
+    {
+      "path": "appendix/M/1.md",
+      "source_git_blob": "6c7a182d6a02525d85be32c6f907b2ef771de36d",
+      "expressions": 73,
+      "math_sha256": "13e02d96dff86220a683b1aece661de56c829a9ff7b1a1a746255fe3ecbccb83"
+    },
+    {
+      "path": "appendix/M/10.md",
+      "source_git_blob": "b071b85acea17d390abc04151bbd2910cda4cddb",
+      "expressions": 69,
+      "math_sha256": "6701c96959836b69d2447ba6176126b61644b540368448c03d792137cc994869"
+    },
+    {
+      "path": "appendix/M/11.md",
+      "source_git_blob": "4d38a2aac0d4e6af697d6081bd7875099a581278",
+      "expressions": 67,
+      "math_sha256": "bf9e2ca80d742973ae200fa6f058940e2dc3c1527cbf971a8c83ce06acdb8ebb"
+    },
+    {
+      "path": "appendix/M/12.md",
+      "source_git_blob": "1cd7fd8b6d07efcb99e7eee2213376bd5e91feee",
+      "expressions": 44,
+      "math_sha256": "e20ba34f718e70f4a6a00f2701665b9a09094c19874434a037921d2bf2fb2a50"
+    },
+    {
+      "path": "appendix/M/13.md",
+      "source_git_blob": "c27858108350b5525d59957d34d651c98f2df514",
+      "expressions": 46,
+      "math_sha256": "9454abea9feb9da94efe786442d5837bcb8d2e1f4c4be67aaf129c78cf619a36"
+    },
+    {
+      "path": "appendix/M/14.md",
+      "source_git_blob": "344da0388f2812eed240c268377f9c7b92b58b58",
+      "expressions": 69,
+      "math_sha256": "93d8e4f18c02bafe54efb72060d91739132445c965ecf38178666494932214ad"
+    },
+    {
+      "path": "appendix/M/2.md",
+      "source_git_blob": "4da3408c870393ae173ed0efca416e3b3d8edb6f",
+      "expressions": 55,
+      "math_sha256": "88efef2b52bd5e0df6d563b1bec3032eab45dd2ddbfb8ab2636a1316cb448699"
+    },
+    {
+      "path": "appendix/M/3.md",
+      "source_git_blob": "f02f9a3b6f523dfa8d067fcf575c01c64e7ba9a3",
+      "expressions": 50,
+      "math_sha256": "ddf4e6b559a1143aad1c1d3dba8e70e5b878facf30785c0937ee260778821c2e"
+    },
+    {
+      "path": "appendix/M/4.md",
+      "source_git_blob": "9f080d1b3d57845ca084eac88fba48ef55392486",
+      "expressions": 87,
+      "math_sha256": "d8799a022046008214dbf63d6c1959fba80d246c2b589fc30e657e20b323b40d"
+    },
+    {
+      "path": "appendix/M/5.md",
+      "source_git_blob": "61dc6ebefecd8cc7c14a994b620ef4c009571c57",
+      "expressions": 99,
+      "math_sha256": "501fbff2eb596432cbe07a409b16768b759db6a4072c1c6d06f62134297532d4"
+    },
+    {
+      "path": "appendix/M/6.md",
+      "source_git_blob": "2ed888ca358757dd3dfcedd791e00497478e9341",
+      "expressions": 89,
+      "math_sha256": "f788eca1dd3d230b92edde42086fe0b39834b00eb89a6fc1c58903b5c106f080"
+    },
+    {
+      "path": "appendix/M/7.md",
+      "source_git_blob": "ab52e47c21a2b688d98aaf2a77d419de92c1c6cf",
+      "expressions": 63,
+      "math_sha256": "d693c855e259cb4372a90d04c7d7261096a6901b983630fedc716982f5232c63"
+    },
+    {
+      "path": "appendix/M/8.md",
+      "source_git_blob": "41fcb0ba93bd68378617cb6b2cb7258b00e5af63",
+      "expressions": 77,
+      "math_sha256": "4fcb2ef47708eb550cdb6121d5e6adc794bbac96ecdaf226df1d98c68bf6a7d6"
+    },
+    {
+      "path": "appendix/M/9.md",
+      "source_git_blob": "44071ff2a1bba1b098afe4a3d7ffbaf8f345121b",
+      "expressions": 58,
+      "math_sha256": "ea52a8fd911d5a351614031447139400ad3bc871c258dc92f5aea8ef4335a836"
+    },
+    {
+      "path": "paper/t-three-times/time-discrimination.md",
+      "source_git_blob": "059a26a14a8c13b940a59910c402290b1c248221",
+      "expressions": 70,
+      "math_sha256": "d4535af12880c10cda5b37668fddbfd806c5f487bd3565a5251dbec6aeb5b527"
+    },
+    {
+      "path": "paper/l-sequential-observations/third-observation.md",
+      "source_git_blob": "9c44b0d264ba726959d02a58cced3f57db3286c0",
+      "expressions": 92,
+      "math_sha256": "c1c760a6df8895225a8a6bd6d1e925222878530b66d968d7cee2a01847e2cfe9"
+    },
+    {
+      "path": "paper/l-sequential-observations/two-meters.md",
+      "source_git_blob": "c22892d659963e65b66e27e5677c744bdc71b6f5",
+      "expressions": 61,
+      "math_sha256": "2458dfa5fd8ba271871dd34f376a008d6274d1b39b5d759ec0707fd65274964b"
+    },
+    {
+      "path": "paper/l-sequential-observations/photon-data.md",
+      "source_git_blob": "5b924f7b45dbb62d65a6b1cd355efd0ae5b2182e",
+      "expressions": 17,
+      "math_sha256": "fd6716d319ef18c77b2db2d580af89f42704f86cc22341e4b633b58e5142bf8a"
+    },
+    {
+      "path": "paper/l-sequential-observations/replication.md",
+      "source_git_blob": "d16b8e051ee41b789ba9b679ef5cd41078d26505",
+      "expressions": 2,
+      "math_sha256": "b9dcc230f2fe03de7916a6f36e77d4a3ea0cd603c29790116135779092bb8e8e"
+    },
+    {
+      "path": "paper/l-sequential-observations/audit-design.md",
+      "source_git_blob": "45ddad0dcb24640523b0c57f7e9118c570df413e",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/l-sequential-observations/minimum-system.md",
+      "source_git_blob": "6b61ab73f2fb87d6de5ac3ff0c3252ff3e2feba4",
+      "expressions": 66,
+      "math_sha256": "e13f1c49deed7cee91457c4e24886f3eaf10582b5c48fc098a696b9d8beb8cb9"
+    },
+    {
+      "path": "paper/l-sequential-observations/statistical-cost.md",
+      "source_git_blob": "e170eb311209e21e57c89128f3385a8fa04adc88",
+      "expressions": 45,
+      "math_sha256": "1cbebbbc724fa05291c5a3e69e29982232924125c37dc715ff7357fb0f1b8f13"
+    },
+    {
+      "path": "paper/m-quantum-memory/hidden-dimension.md",
+      "source_git_blob": "45ab9bf284efd4726b6dbfbe0a3dd58195fdb321",
+      "expressions": 56,
+      "math_sha256": "46d89bf418f89623ae257c25397793f940df8497ef553e21cf7527affe08fdd7"
+    },
+    {
+      "path": "paper/m-quantum-memory/analysis-plan.md",
+      "source_git_blob": "b08e49541dd0018eac8c7f2270f297a4ca71c7a5",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/m-quantum-memory/reproducibility.md",
+      "source_git_blob": "2fd16758e113a6dc85e5e666f55ddb90a072a9ee",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/m-quantum-memory/classical-realization.md",
+      "source_git_blob": "f973d2d1a186ded7f0bf821b1927a2b9b9ca3c86",
+      "expressions": 53,
+      "math_sha256": "ab33c8256724912f84ad18039879abc8109a48e352d88bd259b0e9025119b36f"
+    },
+    {
+      "path": "paper/m-quantum-memory/superconducting-qubits.md",
+      "source_git_blob": "cffb31278ad10e46d07684962a441e547c9febcb",
+      "expressions": 18,
+      "math_sha256": "ca6d0c7024e448697c0cd3cba4b405037f1b8b61785e2a753bb60588800ee444"
+    },
+    {
+      "path": "paper/working-paper.md",
+      "source_git_blob": "392b60fe666dfa3f901db3949d7d44e493da266c",
+      "expressions": 53,
+      "math_sha256": "608dfcd333e00a277c9f51ecd90a0fb24109101d594e65f054ccfb5babd94b45"
+    },
+    {
+      "path": "paper/j-common-clock/smooth-perturbations.md",
+      "source_git_blob": "4be7d8656a248b58f4211f177bfc5625901feb07",
+      "expressions": 126,
+      "math_sha256": "91cdd4e2b7b2ccb945c4206bd255c8bf8b99565bb892378cccc702b3490a38fe"
+    },
+    {
+      "path": "paper/j-common-clock/common-rate.md",
+      "source_git_blob": "59db92a46cc7b9b804c1b7922a17777b17f74a7f",
+      "expressions": 50,
+      "math_sha256": "86e8fa4e3698cc77fd522978f511ea0bf3eb91288744e84bba50d2d4c61d06f6"
+    },
+    {
+      "path": "paper/j-common-clock/reproducibility.md",
+      "source_git_blob": "6d43f2c01dc91bbc960430ee4deaa061e742b0b5",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/j-common-clock/spectrum.md",
+      "source_git_blob": "cedf52075ba979a9088201f6233a3eb1241c895b",
+      "expressions": 140,
+      "math_sha256": "38f79380129ad3fd2b5feda147ddcfa42702a2e909f8827acf6cc17ba5221d13"
+    },
+    {
+      "path": "paper/j-common-clock/static-readings.md",
+      "source_git_blob": "3d55c6a7f4c286cd5714f684bd5894a2c06ddcfb",
+      "expressions": 84,
+      "math_sha256": "54034478853defd7deec3d74973ebb24e24701bed0775e6442e3cdb29e13ea19"
+    },
+    {
+      "path": "paper/i-motion/counterpropagation.md",
+      "source_git_blob": "a1c47d632828d7f721b3f091fe4dc853f4c07012",
+      "expressions": 72,
+      "math_sha256": "a090248676a2a163ef9195006658bc9c930272ca1f4daf6a129dbf862e399a55"
+    },
+    {
+      "path": "paper/i-motion/replication.md",
+      "source_git_blob": "76437eb80ae4e80eb6ea13d5f93d5444c97a625a",
+      "expressions": 17,
+      "math_sha256": "b7cf93225f6b0f27929fdbd0785cfd55794ee3ffcbc7fa3349616a2b2839e396"
+    },
+    {
+      "path": "paper/i-motion/density-spectrum.md",
+      "source_git_blob": "a4aa9ca1aa6a91bb1d9db8a72da1df811dba7f7c",
+      "expressions": 104,
+      "math_sha256": "150456474923397f34267e1819f3b32b45a147d7212e83d9c9fa0db6c6fe9a07"
+    },
+    {
+      "path": "paper/i-motion/phase-pulses.md",
+      "source_git_blob": "3a9a039fdfefd2041f3090b6ea9494325d57805b",
+      "expressions": 139,
+      "math_sha256": "0890ef7764fbfa4d90f709f29fd35fee679f6468782877e87f147990304a3deb"
+    },
+    {
+      "path": "paper/a-geometry/reproducibility.md",
+      "source_git_blob": "1142e2edf0df88d0f43a4ea7e663fdb8ef17916d",
+      "expressions": 14,
+      "math_sha256": "b45cf1acc14d3bc1f66d62cd82005b027aad5d5dc5273c30ffadab9580406299"
+    },
+    {
+      "path": "paper/a-geometry/extension-plan.md",
+      "source_git_blob": "73bb2d695d5e67276cc7a9dba8b983e69aa74104",
+      "expressions": 5,
+      "math_sha256": "00494c2f1013247b8d6a3eba9f22dbf4a1b4228d99267c6a9177bf243c18b464"
+    },
+    {
+      "path": "paper/a-geometry/microscopic-proof.md",
+      "source_git_blob": "ed008e0019fe454a60f8da62a0782ae33b2f5cc1",
+      "expressions": 188,
+      "math_sha256": "10c2f73d2d87926161b2241cf3169884667de2f3702eeee0e2cfcef3e1f18b5f"
+    },
+    {
+      "path": "paper/a-geometry/numerical-plan.md",
+      "source_git_blob": "a8e08796e272b9bc39a0f6bd83304f1cddf07757",
+      "expressions": 8,
+      "math_sha256": "57f8ed4f71e6f7680ce89f2a23ab183b32955a1e9cdda2af9c39646d6bc3113a"
+    },
+    {
+      "path": "paper/a-geometry/first-results.md",
+      "source_git_blob": "e80069391d223056db2e954934de6efc26934280",
+      "expressions": 10,
+      "math_sha256": "f4f3786ffc829235efad9048c8d47b940098d7aaeec49f9ccd353320e8f63fc4"
+    },
+    {
+      "path": "paper/assessments.md",
+      "source_git_blob": "ceeeb2c7d2f33c17334ce159c822d0664fe0f441",
+      "expressions": 1,
+      "math_sha256": "9ca4af2cee7b338141e29ec24373e3c1f6a9dd71d757c2c001c93b5052c1ae38"
+    },
+    {
+      "path": "paper/adversarial-review.md",
+      "source_git_blob": "b0475afeecc712fe04d11861297ce12aa0ef5af1",
+      "expressions": 4,
+      "math_sha256": "ddefddeac515c4eeefe53e3e3e1678cd07819894d254f5353c3e698ae3f58f15"
+    },
+    {
+      "path": "paper/research-map.md",
+      "source_git_blob": "1655bd028b6dfa3f217eb01ec6fae9889c6a68c9",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/agency.md",
+      "source_git_blob": "49ac7886c1159127e6a69f9b1be0419f2c10d296",
+      "expressions": 22,
+      "math_sha256": "5f3ac298b09c55626ea1e3588db8b68535b790902b6e0f224c04cd3c409bd9db"
+    },
+    {
+      "path": "paper/e-propagation/entropy-table.md",
+      "source_git_blob": "dfd6e9962c63dcd7eef12d1dc446cabb8eb750b0",
+      "expressions": 37,
+      "math_sha256": "8181133554c09d131fb35625ab8178ede2188d4ca26293ccec8e0e642a1e591b"
+    },
+    {
+      "path": "paper/e-propagation/thermal-geometry.md",
+      "source_git_blob": "d0692d942b66475ba3e79db1a7ad84f657063d38",
+      "expressions": 136,
+      "math_sha256": "04322a55c88a24da9d3ed514e66b21d40ab927df7519024a6926e971ade03516"
+    },
+    {
+      "path": "paper/e-propagation/design.md",
+      "source_git_blob": "8fd030916a2be738af194a18d944221d0098c4c6",
+      "expressions": 17,
+      "math_sha256": "b13f4381a5c64f82f448bb34c3d5fd8888db9b2b6542772c462e6a5e54ed6ead"
+    },
+    {
+      "path": "paper/e-propagation/reproducibility.md",
+      "source_git_blob": "f27327c1fb88c3b9d5c7322ca2e5cbf9edc9fdaf",
+      "expressions": 79,
+      "math_sha256": "8a7325582759fde18f1f219ff6fcaa679f99f1084f45b8e37300d88f2cccaa89"
+    },
+    {
+      "path": "paper/c-orientation/network-theorem.md",
+      "source_git_blob": "0b0662f4a299fb2ce17a19e4f6d44b8d5cff2579",
+      "expressions": 89,
+      "math_sha256": "e0a422f6d456a6d9e587b36c270ad23ad7e7e4afdae47718542b1353e5409d54"
+    },
+    {
+      "path": "paper/r-interference/measurement-count.md",
+      "source_git_blob": "b6796d6ffbfc96ea9ea9e338b12494facfaf4231",
+      "expressions": 32,
+      "math_sha256": "aba7de38d29cb32c5293e7c466f2dcb33d4705c500a147595aeaa8596523e09b"
+    },
+    {
+      "path": "paper/r-interference/three-qubit-plan.md",
+      "source_git_blob": "2bcbaf4d13c89bb3abadaeee8f60ddb4b3e3433c",
+      "expressions": 56,
+      "math_sha256": "508f516a359b523782ae73b749a54d36960cadd4a0fc8dfe451bf7b2e613275c"
+    },
+    {
+      "path": "paper/r-interference/complementary-observables.md",
+      "source_git_blob": "fb3e82848d1cce61baf467065320543c61eb92f0",
+      "expressions": 75,
+      "math_sha256": "c41b5faf5e3420799e91fe61b0a837930269e89b8b7702fbb37d483a45dad2cb"
+    },
+    {
+      "path": "paper/r-interference/common-fringes.md",
+      "source_git_blob": "128a255b5086c02bbb9c75db251d37fb8a72737d",
+      "expressions": 63,
+      "math_sha256": "1c9503725199b0cd246d473fa8cce2f34626cd687d15debd135029befb61e26f"
+    },
+    {
+      "path": "paper/r-interference/record-and-motion.md",
+      "source_git_blob": "825b4b4e0005ac63dc341c583736cacea7ab7798",
+      "expressions": 75,
+      "math_sha256": "78e3cec5bff96b5f93c19ab28c9225ec386c32b2a85ba250d6de3dea6687f96f"
+    },
+    {
+      "path": "paper/r-interference/qubit-certification.md",
+      "source_git_blob": "fe806ecd6b742a8ec56f5c52314eccfe139872e2",
+      "expressions": 79,
+      "math_sha256": "92e975317a0e9700bba5c8ea5de6b9c0f2c80900315815e9f66ec998b5963952"
+    },
+    {
+      "path": "paper/r-interference/noise.md",
+      "source_git_blob": "bfa9ef5168fd7d8fb9f01c858db0391d7cc65db8",
+      "expressions": 121,
+      "math_sha256": "c732c10c492d6813d01c503d744a4f5b5e9986f121486040f0e1596a31016712"
+    },
+    {
+      "path": "paper/r-interference/reproducibility.md",
+      "source_git_blob": "fcb69f9942b9a69f9ff411be9fd31939ee2548a3",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/r-interference/direction-marker-plan.md",
+      "source_git_blob": "05139ea5007e569b03ae63bb3e2c5958e7cfd211",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/r-interference/rejected-models.md",
+      "source_git_blob": "8ed707b3c9b43207ab2ac56defd1c532183eadb5",
+      "expressions": 32,
+      "math_sha256": "69b8950778f4632669854eddc7343a7aa0de413885db2e7d4bbb52e73feb961e"
+    },
+    {
+      "path": "paper/r-interference/optimal-direction.md",
+      "source_git_blob": "22d1c78382ab4891cc03b33f9437965decc5016f",
+      "expressions": 144,
+      "math_sha256": "1b0a123b9ff8a6be9439cdb5a165bf6caf53945c6a0b16fae020ae10824ae90c"
+    },
+    {
+      "path": "paper/r-interference/separate-carriers.md",
+      "source_git_blob": "64284f74d7351e334a4db1e8d3bdbcba5c66cfb6",
+      "expressions": 112,
+      "math_sha256": "805515ec3151f6f7d14c9ea6811f08c329918edf9a40533b593ce4022f50d59f"
+    },
+    {
+      "path": "paper/d-spacetime/apparent-dimension.md",
+      "source_git_blob": "042e9b9dcacb66e0643e894ee7538f85a5f49e57",
+      "expressions": 133,
+      "math_sha256": "2419584f23b8ef2729b103dfe3f7859e4b051910ce6f9db2561f158c71ab45b1"
+    },
+    {
+      "path": "paper/d-spacetime/reproducibility.md",
+      "source_git_blob": "4855af811a732a6a1ba8b60754b90f646c12100e",
+      "expressions": 7,
+      "math_sha256": "05ab2af53cb782c897bb96491ffa74d2834f9622f9659cd280ec9b84475260ce"
+    },
+    {
+      "path": "paper/d-spacetime/test-design.md",
+      "source_git_blob": "734a9cb7d3c4a48c6e01fd359ce54b7fa26d80a3",
+      "expressions": 3,
+      "math_sha256": "020398cdfe4c8589d1f1c1f00456b162d9e0e609eb84e6a5e0115b47b86a7794"
+    },
+    {
+      "path": "paper/d-spacetime/entanglement-clock.md",
+      "source_git_blob": "264748d633c714857b818512db5caa2964105c1f",
+      "expressions": 148,
+      "math_sha256": "0b8b854a2ff10b486e7ce8cc01d1efdfd69811aa3a753755007a1fd96ca97dd8"
+    },
+    {
+      "path": "paper/d-spacetime/energy-and-light.md",
+      "source_git_blob": "5e6c9f0ce3f10d19be9e9516b4be2942e44b9fe3",
+      "expressions": 123,
+      "math_sha256": "6ad5a1b936a6ee622c86452944ba0d825d0c61c65553a02a096889839f4c15ae"
+    },
+    {
+      "path": "paper/d-spacetime/counterexamples.md",
+      "source_git_blob": "e5ec14b0de761c53ba4186e5707bcccfab0fc0c6",
+      "expressions": 75,
+      "math_sha256": "166caf352aef229907f67b196a2110fe308e7d77b2cc2a0cd5aa318d157d767c"
+    },
+    {
+      "path": "paper/s-time-reports/source-audit.md",
+      "source_git_blob": "bd40ef09af253ca6c8262feb430a01557efe778e",
+      "expressions": 9,
+      "math_sha256": "d095b57a7fc8b78bd3c3b20b6c8a301834e41477e7217c945f34c37415aab17d"
+    },
+    {
+      "path": "paper/s-time-reports/reproducibility.md",
+      "source_git_blob": "976fe08a5aa1500abde464d4790694612f7bf370",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/s-time-reports/monotonicity.md",
+      "source_git_blob": "51023dcf7d6cab78b4680bf11e72c8b2173fa65b",
+      "expressions": 35,
+      "math_sha256": "461bbbd185797e44294dcbec102591df15c69dfc9ac4a81149fe5be803f8898b"
+    },
+    {
+      "path": "paper/s-time-reports/analysis-plan.md",
+      "source_git_blob": "756d03fee6f49e85c5716ed9041d85263a9e6b92",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/k-relational-time/four-clocks.md",
+      "source_git_blob": "b9908f2d123b8326e4a2faa44cc17ff8a430782c",
+      "expressions": 111,
+      "math_sha256": "6b3c97663f1609e81096321f5b7a9ab54e5e3e0c5859e50ec9c785e816218997"
+    },
+    {
+      "path": "paper/k-relational-time/reproducibility.md",
+      "source_git_blob": "f5f38eae2265d67203ca7b9aa34ba5620638fdf2",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/k-relational-time/minimum-readouts.md",
+      "source_git_blob": "c6c44a3866c68ac8f44716fd0e03773302eb7a58",
+      "expressions": 88,
+      "math_sha256": "75b135c5adea8f4c754df4c6611af8e50b16c8c9144eb4abaaf418f752021e52"
+    },
+    {
+      "path": "paper/k-relational-time/missing-reference.md",
+      "source_git_blob": "1649816cc281c1bcbbab4bf8edbadb36fd45f897",
+      "expressions": 102,
+      "math_sha256": "e7dde3588bc68f348e578111667146b031fc1157285639c8d9cfbd51da271f93"
+    },
+    {
+      "path": "paper/k-relational-time/phase-recovery.md",
+      "source_git_blob": "ec81e76d7d4d3b1911ceef8e8307be9d3e65845b",
+      "expressions": 49,
+      "math_sha256": "90050a97fc7a605316a0a8c4b672ae011cac57c6902286303b90d558def75b45"
+    },
+    {
+      "path": "paper/k-relational-time/phase-noise.md",
+      "source_git_blob": "9262c899536d7290359917ee9990d36e94aa432e",
+      "expressions": 53,
+      "math_sha256": "477a3833eb95a5c4ea95adb2f37d47b596fdfb6fc81d2fe78fea5fb476554632"
+    },
+    {
+      "path": "paper/k-relational-time/clock-direction.md",
+      "source_git_blob": "e9dc15f5123fc25fe2914935827aec8862a40d88",
+      "expressions": 75,
+      "math_sha256": "550e7e21acda5338da5cc8d60d9322776936a31d0024cc9aab8c114504ef99dd"
+    },
+    {
+      "path": "paper/k-relational-time/relative-time.md",
+      "source_git_blob": "44a15105c8c68bb9bd068f60963ee65fab866c5c",
+      "expressions": 59,
+      "math_sha256": "30d18cb1e9091bec5b61e526f61a6e4f06ca9938145b9217a03aec41f2e78ed9"
+    },
+    {
+      "path": "paper/q-thermodynamics/sampling-time.md",
+      "source_git_blob": "2e6ff6ba61a39ced00f360c0a561545b2488ead4",
+      "expressions": 89,
+      "math_sha256": "05ccc73afb8bd1ba3a0c4f70a0861f07f48f73034335854b1b47ffa94c957191"
+    },
+    {
+      "path": "paper/q-thermodynamics/transient-correlations.md",
+      "source_git_blob": "367d34c54c59743ac47a927f70b78f2454ae23c1",
+      "expressions": 56,
+      "math_sha256": "053adff637f3cfbe576d65291e0ba8a82578c140bfaf6ff5c22379a92c9eed40"
+    },
+    {
+      "path": "paper/q-thermodynamics/optical-trap-plan.md",
+      "source_git_blob": "289fc7c90abba795e2b06db2d80b02f30f567307",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/q-thermodynamics/optical-trap-audit.md",
+      "source_git_blob": "56dfa3ee5cb3e965097f98e29f9ae1101837fc6a",
+      "expressions": 40,
+      "math_sha256": "a15c288fcd75bf7afa1945e4348ada1eb63857e9d3f47a7c77c99ca9532bc7ba"
+    },
+    {
+      "path": "paper/q-thermodynamics/resolution.md",
+      "source_git_blob": "df8bfc48f9daf478860ae13e3305e7fbdb063f89",
+      "expressions": 106,
+      "math_sha256": "a19daee2839c5a6748cabdf9a2bfca6cf6d698cc47bada09aee0f947747eed00"
+    },
+    {
+      "path": "paper/q-thermodynamics/sampling-audit.md",
+      "source_git_blob": "f2e5d745bb61d62e56970aa738e1de9712fcbe0e",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/q-thermodynamics/one-more-observation.md",
+      "source_git_blob": "0465cff9380279844d9394e9e5bf48eee7ca830b",
+      "expressions": 34,
+      "math_sha256": "52cb3bc16a39fc3ec72744182d3f9cd6dd9e2ecd35474148247f3e16f74dbc4e"
+    },
+    {
+      "path": "paper/q-thermodynamics/figure-guide.md",
+      "source_git_blob": "32014b0865875a5900e7908945c914e853a7d25e",
+      "expressions": 24,
+      "math_sha256": "e30384c57cbcbc51b4f0c17f1d74fa03b7a35a8c661b5683343a4edfe35bb303"
+    },
+    {
+      "path": "paper/q-thermodynamics/reproducibility.md",
+      "source_git_blob": "2734adb0f5245add03ad2b4324e2704c0f1cb810",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/q-thermodynamics/minimum-dissipation.md",
+      "source_git_blob": "8327be262739ce770dd507c0ec669d8017303e7e",
+      "expressions": 49,
+      "math_sha256": "5e3f393bd938423975585913c515269e108bc3c74a23304d6157cba48ca41e8f"
+    },
+    {
+      "path": "paper/q-thermodynamics/data/sources.md",
+      "source_git_blob": "3ceefae7c588636db5a0b64c51185a0633362e01",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/q-thermodynamics/hidden-motion.md",
+      "source_git_blob": "838d144d3c6740110dc02a7f72289bb4c28ab50f",
+      "expressions": 68,
+      "math_sha256": "a993bed331c3a4a58e0d5f142c40e88fcede46e623e0e1ffb53d1f4d09ecdaba"
+    },
+    {
+      "path": "paper/q-thermodynamics/weak-coupling.md",
+      "source_git_blob": "506399a7e15230d2f92cce3917346871e55560ae",
+      "expressions": 123,
+      "math_sha256": "ef97dda3fb5d09b6b17a26627f74a222d3f3a51622b4936eb492ca475f28fc4d"
+    },
+    {
+      "path": "paper/q-thermodynamics/equal-dissipation.md",
+      "source_git_blob": "fc874f8d0e9d5601e2f34e61ad689b7f58c5418e",
+      "expressions": 74,
+      "math_sha256": "b3745a5727ae8d88ef888f42f2f33a37db3efe9fced93a36035867fad5e26ca0"
+    },
+    {
+      "path": "paper/h-dynamics/relative-entropy.md",
+      "source_git_blob": "712d08ab3fbe9483cd1a37c6186d665ed37d0c8f",
+      "expressions": 246,
+      "math_sha256": "ad51e8c0291125f8fecd7d8a4ac79e5e5b5e620cd19e535c120263f25ea19bf6"
+    },
+    {
+      "path": "paper/h-dynamics/replication.md",
+      "source_git_blob": "82d58392256803e21483dcb9ffab5a024914f45b",
+      "expressions": 20,
+      "math_sha256": "8ecf21054b32b369f2061c0b1b1cc59b01dbd12d2a013ebddc755bffb0b78492"
+    },
+    {
+      "path": "paper/h-dynamics/energy-calibration.md",
+      "source_git_blob": "0c1c3ec37bad9a77b9d9d17077ec1df29f934c56",
+      "expressions": 95,
+      "math_sha256": "4f1187a748c5406efe7be7a361e908f642a0b2d6d2b5220f58dbfdcd89e408b0"
+    },
+    {
+      "path": "paper/h-dynamics/reverse-dynamics.md",
+      "source_git_blob": "21175a4f984ff40025a1d64e173469769f09c001",
+      "expressions": 89,
+      "math_sha256": "4c69f21e15a09d6bc2d0373617ef5bc7159d32ee830639a668923b46f85c38d4"
+    },
+    {
+      "path": "paper/h-dynamics/sample-resolution.md",
+      "source_git_blob": "6484b53d2269f45d23e9c4767406f06e84da82eb",
+      "expressions": 233,
+      "math_sha256": "8a10c37a215376086eefe2633f98a1713a0b988a442a6bd7ba54902914451a64"
+    },
+    {
+      "path": "paper/n-hidden-histories/ion-bounds.md",
+      "source_git_blob": "878f36314575503ad7100507ad5e87bd164db513",
+      "expressions": 28,
+      "math_sha256": "acc99d8a4f32f81b44bd3e32586cfeff4f0d141fb4d7f4a62aaa9a98005505cf"
+    },
+    {
+      "path": "paper/n-hidden-histories/inaccessible-history.md",
+      "source_git_blob": "748f2213b98c1e8043336547203f3d5ccbbbb3b9",
+      "expressions": 46,
+      "math_sha256": "d5f0a53755680fe06afc632194c680cd9fee09c41b180e50416dcd4251da285c"
+    },
+    {
+      "path": "paper/n-hidden-histories/reproducibility.md",
+      "source_git_blob": "95076fad67d52b79d02114430ad3216148399e43",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/n-hidden-histories/record-test-plan.md",
+      "source_git_blob": "bcce10afd91fe6342573b47e27133c2e5515ff79",
+      "expressions": 1,
+      "math_sha256": "fd7c6e6141102f48193d06fdb2cec9c0e1a0753d53ff9a48cab965c7e8bdc944"
+    },
+    {
+      "path": "paper/n-hidden-histories/reconstruction.md",
+      "source_git_blob": "55ff3e483fc858f6f85dea952df185f8cdb1bc7f",
+      "expressions": 45,
+      "math_sha256": "ed87ebb3538c3c48fe83f41f64b33634fb31b631383234a8b9f019d6a490538c"
+    },
+    {
+      "path": "paper/n-hidden-histories/static-constraints.md",
+      "source_git_blob": "ae8ff3c694508e038825af960de7c9117ab39697",
+      "expressions": 41,
+      "math_sha256": "ac68825b0e06f86a2821c0475d9fe771f912cceaa89c38c489580f916b5ce12e"
+    },
+    {
+      "path": "paper/n-hidden-histories/research-design.md",
+      "source_git_blob": "15e0c29a7fee802d9845592552c633c15835a9d9",
+      "expressions": 4,
+      "math_sha256": "2efcd585eb404f360276ff004a3d72cef9bc7dbef3da1697789631e77b7be920"
+    },
+    {
+      "path": "paper/n-hidden-histories/memory-access.md",
+      "source_git_blob": "133d8a827c85c6e27ca7618af271843b7e8ef3ac",
+      "expressions": 69,
+      "math_sha256": "eba1c469d1c9557518b853db1751c271788091f868df3f717c66b5bf216dfaaa"
+    },
+    {
+      "path": "paper/f-optical-clocks/common-rate.md",
+      "source_git_blob": "d43caffc53ab0a2d5cd196df6d0ac5db9f16cd8b",
+      "expressions": 125,
+      "math_sha256": "a8d344d554aca33493e913490a772f6bbb7c4248f6b4b49c36f9dcbf13dd28ae"
+    },
+    {
+      "path": "paper/f-optical-clocks/replication.md",
+      "source_git_blob": "a370c71f5f7b2ae27e1f7554d19a4c4f4f2d1ec5",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/f-optical-clocks/design.md",
+      "source_git_blob": "d07001aa885a8a97b0fa07b0a5baae349c3a0325",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/f-optical-clocks/clock-offsets.md",
+      "source_git_blob": "d418bf5c3ae34d4e1b748a3c363b81de46c70f94",
+      "expressions": 106,
+      "math_sha256": "87815f312e35f404894ea659f23314f9a8b2edf048c5fab1bfbcaa7e0f4721c5"
+    },
+    {
+      "path": "paper/brief.md",
+      "source_git_blob": "d35245fb4d81f677688cf397b7926b997c42bc10",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/charter-v1.md",
+      "source_git_blob": "27ffc8d7e2cf5f15bad7e6af6bcc65a3b68a5e15",
+      "expressions": 12,
+      "math_sha256": "58f5734a8384c0f130d3218fbfc7b690f90fdd6acc09230aa6ce8eeec2d770bb"
+    },
+    {
+      "path": "paper/o-spatial-dimension/single-transition.md",
+      "source_git_blob": "bbbe389c533a13a64eaa5d3d13b249f729a970cd",
+      "expressions": 168,
+      "math_sha256": "edbbaaa3a0d1db67e627df9d8ffd4b0885b4b0b3c4280708b762f013b14859a5"
+    },
+    {
+      "path": "paper/o-spatial-dimension/multimessenger.md",
+      "source_git_blob": "32d3879672002db7977e7dec9dbf6b99d8cccfad",
+      "expressions": 75,
+      "math_sha256": "3ac4d5cc742b0eca53ed95e8b2de041338f087519198d61994ff956ccb765565"
+    },
+    {
+      "path": "paper/o-spatial-dimension/multiple-scales.md",
+      "source_git_blob": "88d4a98be00fc3d5d1c8d68d72b0e7c1da01d6de",
+      "expressions": 120,
+      "math_sha256": "6b37a3c474015bdfe3d5e85061eea0961f703ea6e4697609bb4b1420296102aa"
+    },
+    {
+      "path": "paper/o-spatial-dimension/distance-plan.md",
+      "source_git_blob": "8d4e71da24475feba55aea22831f9185a1dc33e9",
+      "expressions": 1,
+      "math_sha256": "74b537b7673feb1b9b0a1f170faf83f88a5a23572269a94169e72e873d476c57"
+    },
+    {
+      "path": "paper/o-spatial-dimension/catalog.md",
+      "source_git_blob": "dd4263f7e0b174f1b5de47cf691cddb7929a078c",
+      "expressions": 100,
+      "math_sha256": "057228feb3f8965a544e9082063786849dac473c47e5636d12410b31897c41ea"
+    },
+    {
+      "path": "paper/p-reversed-video/shared-videos.md",
+      "source_git_blob": "4d9a640e7a46f5066dd1c9cd678733b35ef70387",
+      "expressions": 45,
+      "math_sha256": "91c3d83ce7353bd4723288d96a6331d7a503c5acfd05c7d780f0650822e2d994"
+    },
+    {
+      "path": "paper/p-reversed-video/reproducibility.md",
+      "source_git_blob": "46e549c4aa40fb6ce2e98f750640379b39005d5d",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/p-reversed-video/multiple-readouts.md",
+      "source_git_blob": "9d5f4837704a24695d93ec2969ac1d5d71d07ce2",
+      "expressions": 104,
+      "math_sha256": "b5007693270d146f9cb004b90dc975dec7604f41dbb2fd2eea02e2662fb24987"
+    },
+    {
+      "path": "paper/p-reversed-video/data/sources.md",
+      "source_git_blob": "2198988cabbee54b8de5962a566ff2015eefec38",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/p-reversed-video/biased-observer.md",
+      "source_git_blob": "0d3e2684aa6786e014bab09f21ef7f4da5e6691d",
+      "expressions": 60,
+      "math_sha256": "4808b33ff1dc8440668b21d608773dc32224da0632d0945a7d445c721a2c31e4"
+    },
+    {
+      "path": "paper/prior-work.md",
+      "source_git_blob": "b9e076a9d1f3656ba6aadd8fa7a0467b8dba0f33",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/b-ion-records/two-body-control.md",
+      "source_git_blob": "db3aef65b3ed6d849a252eaed8c7deb961d389e3",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/b-ion-records/raw-data-plan.md",
+      "source_git_blob": "edf81cf543faa426bddf7842c2f5aa6f0b2a895e",
+      "expressions": 1,
+      "math_sha256": "9eaebc1a29088460bb22ad96a3c88321782c8f8cd31ed84d407df9b201d6e4f5"
+    },
+    {
+      "path": "paper/b-ion-records/rate-design.md",
+      "source_git_blob": "f2688770539bdaa89226ba49f72e460f016f7449",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/b-ion-records/reversal.md",
+      "source_git_blob": "7d2c0669f8b8ac37ba16917b5ddf413315020eaa",
+      "expressions": 81,
+      "math_sha256": "5449a766da2fc3e821adbcff95f1ed4f13693a7126c193e19b996cf4a3e1a02c"
+    },
+    {
+      "path": "paper/b-ion-records/reproducibility.md",
+      "source_git_blob": "d2b1585b11ee00a9ba024687df297f20712b5908",
+      "expressions": 1,
+      "math_sha256": "4e1597a32ec5b1978204094db74f52befc17ed80171136d67817d715afd55de6"
+    },
+    {
+      "path": "paper/b-ion-records/data/sources-and-licenses.md",
+      "source_git_blob": "7971ac971a20442bdec30ef65b69abac395848ef",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/b-ion-records/direction-plan.md",
+      "source_git_blob": "0258c3908d95fde90624c7d7757556ac4e4def0a",
+      "expressions": 6,
+      "math_sha256": "c7e69ff908885f3be63fa663c3f99e2477dcbccc794c39d4417b5f314266f3dd"
+    },
+    {
+      "path": "paper/b-ion-records/rotation-plan.md",
+      "source_git_blob": "c56b1c34a61aebc49cc9767c829b10616c821e9f",
+      "expressions": 4,
+      "math_sha256": "3e0cf00e553e97c425f597763ca05a6bd0e6a398ee148a776f0a36a945b87971"
+    },
+    {
+      "path": "paper/b-ion-records/ion-reanalysis.md",
+      "source_git_blob": "bf4714c0cede9675a4278a2994c26cb8afbfcb3d",
+      "expressions": 99,
+      "math_sha256": "7c60a38c20172b0233c080adefc8dcc7e8289ace6fefd6ad2a76a699daa6fa0f"
+    },
+    {
+      "path": "paper/g-clock-networks/analysis-plan.md",
+      "source_git_blob": "782adf1589cdeb81a8e7cf93973f0075a3346741",
+      "expressions": 2,
+      "math_sha256": "21ea4af3346d24379a51838edcd75ad6fa08a9903deca991cde42375597b66ea"
+    },
+    {
+      "path": "paper/g-clock-networks/replication.md",
+      "source_git_blob": "b39949feeda01b463028febf394d723ece171294",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "paper/g-clock-networks/european-network.md",
+      "source_git_blob": "69439a69cdcbcf0b7eb71633fbe5d14a041d764c",
+      "expressions": 45,
+      "math_sha256": "1f99ddd460ef344e4f88504ab5729d6acbc33dea346ed623a3bbc5b4d2a2d769"
+    },
+    {
+      "path": "paper/g-clock-networks/cycle-consistency.md",
+      "source_git_blob": "308008a5d50293261cfc101ceb83a3d087d4f049",
+      "expressions": 154,
+      "math_sha256": "f647fbcf011c1c187da30b0a539b0c7b88a8402feec531e37aaf08b3c7aea0fa"
+    },
+    {
+      "path": "plans/plan_adapt.md",
+      "source_git_blob": "60f511f1346470e17d6af3dc1ce7fa7e26023580",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_arc_bao.md",
+      "source_git_blob": "6b35825fdd7a78e4add6da0ef1d9824efdd429ab",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_arc_late.md",
+      "source_git_blob": "ce23a11ee7ba4ae32160559a5aa3707882b44ff8",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bao.md",
+      "source_git_blob": "619e61c63b1cd424417d6bb356f9307f3e7a9e86",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bao_age.md",
+      "source_git_blob": "dbeb00d53643755a1ec53b38d10ba829b41d9931",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bao_extension.md",
+      "source_git_blob": "19f6f2a082e0aea80e45d4de21b36a90be03addd",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bao_spectra.md",
+      "source_git_blob": "6da402be2fde5c07080666045e120c29c9cfc86c",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bath.md",
+      "source_git_blob": "7f5a1707781ee8498a6a9982388b09eea91e5285",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_bath_overlap.md",
+      "source_git_blob": "3ad6d024b00f50ecb73808547f34d2b5b1f11278",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_beam.md",
+      "source_git_blob": "0bfa948f2ab10ae7b50562b6bf1c4623378db0c0",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_cone.md",
+      "source_git_blob": "a770329af8e28be3e5db4c79ace424bf0632853f",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_gw.md",
+      "source_git_blob": "57287acce0c2dbbf8b6c31817b6b9dd931711061",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_na.md",
+      "source_git_blob": "50e41d88d3d5172415277aef801afb9307e4fe8c",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_project.md",
+      "source_git_blob": "53dd390d2fe64c9307c40f1db7a735daed4f9320",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_source.md",
+      "source_git_blob": "fbb6c14c4d1ea001600f58483ac9247ea6f971cc",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_t03.md",
+      "source_git_blob": "d25ec6424eecb84a5db978250772c0c6e28e9ddf",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plans/plan_vlbi.md",
+      "source_git_blob": "c1bb35341acbb13d968a10580161f348ced93428",
+      "expressions": 0,
+      "math_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

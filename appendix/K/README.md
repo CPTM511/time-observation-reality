@@ -2,7 +2,7 @@
 
 # K · Beam focusing and scalar field excursions
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [K.1 · Can distances constrain field variation?](1.md)
 - [K.2 · Focusing and a positive scalar in four dimensions](2.md)

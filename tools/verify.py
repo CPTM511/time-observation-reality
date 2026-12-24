@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import clock_figure
 import figure
 import index
+import edition
 import inputs
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -106,15 +107,15 @@ def decision():
 
 
 def monotone():
-    s = ROOT / "paper/时间感与时长"
-    with (s / "数据/time_data.csv").open(encoding="utf-8-sig", newline="") as f:
+    s = ROOT / "paper/s-time-reports"
+    with (s / "data/time_data.csv").open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.reader(f))[1:]
     data = {i: (Fraction(r[1]), Fraction(r[0])/Fraction(r[2]))
             for i, r in enumerate(rows, 1) if "NaN" not in r[:2]}
     assert len(data) == 43
 
     def retained(name, sign):
-        with (s / "结果" / f"{name}.csv").open(newline="") as handle:
+        with (s / "results" / f"{name}.csv").open(newline="") as handle:
             return [r for r in csv.DictReader(handle) if r["version"] == "all"
                     and int(r["sign"]) == sign and int(r["percent"]) == 20
                     and Fraction(r["rating_error"]) == 1]
@@ -141,6 +142,7 @@ def monotone():
 
 def main():
     index.main()
+    edition.check()
     documents()
     bao()
     decision()

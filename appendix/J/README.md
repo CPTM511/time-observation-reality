@@ -2,7 +2,7 @@
 
 # J · Multimessenger observations and radio sources
 
-Each title opens the original technical section in Chinese.
+Each title opens the corresponding derivation, calculation or test in English.
 
 - [J.1 · Arrival-time differences and amplitude distance](1.md)
 - [J.2 · Reconstructing a conditional likelihood](2.md)
