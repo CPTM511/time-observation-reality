@@ -140,6 +140,24 @@ def monotone():
     print("S | exact rational witnesses, ±20% and ±1 point: 27/43 or 23/43")
 
 
+def clock_frontier():
+    result = read(EXP / "clock_frontier.json")
+    assert result["bits"] == 128 and result["half_circle_bins"] == 8192
+    assert result["curvature_checks"] == 175 and len(result["bounds"]) == 7
+    nominal, = [v for v in result["bounds"] if
+                (v["d"], v["b"], v["contrast"], v["retention"]) == (4, "0.5", "0.4", "0.4")]
+    for v in result["bounds"]:
+        s2 = float(v["contrast"])**2/(1-float(v["retention"])**2)
+        assert s2 < (1-float(v["b"]))**2
+        assert abs((1-s2)**(1/(2*v["d"]))-v["previous"]) < 5.1e-9
+        assert 0 < v["upper"]-v["lower"] < 1e-6
+    assert nominal["lower"] == 0.95688891 and nominal["upper"] == 0.95688894
+    assert nominal["upper"] < 0.965 < nominal["previous"]
+    gap = 1-(0.5**0.25+1.5**0.25)/2
+    assert abs(result["steering"]["branch_gap"]-gap) < 5.1e-10
+    print("Research note 1 | stored clock interval and remote branch gap checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -147,6 +165,7 @@ def main():
     bao()
     decision()
     monotone()
+    clock_frontier()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

@@ -22,12 +22,18 @@ These objectives have different standards of proof. Counting papers or assigning
 4. **Additional dimensions can be constrained conditionally.** The synthetic beam requires different amounts of hidden deformation depending on whether the whole cross-section is known to avoid a focus. Visible directions alone do not certify that premise. [Geometry and hidden degrees of freedom](paper/README.md#hidden-directions)
 5. **Duration and passage reports test a restricted model.** Even the more permissive ordering accommodates at most 27 of 43 pairs with the stated tolerances. The data leave room for individual scales and stochastic mechanisms. Symmetric branching separately challenges unique personal continuation based on memory alone. [Reports and identity](paper/README.md#direction-memory-and-experience)
 
+## Interim result · Quantum information and clock rates
+
+[Research note 1](research/01-clock-frontier.md) derives a sharp limit on the uniformity of a clock that responds to a classical record of a single qubit. A remote choice of ensemble exposes an inconsistency in a separate branch-dependent prescription. For an ordinary local instrument the analysis includes recovery of the qubit, different output profiles and a per-trial volume floor. Seven numerical enclosures test the calculation.
+
+This narrows H08 and the conditional H17 model. A hidden preparation label defeats the limit. A software clock can reproduce the displayed values with no change in geometry. No independent clock measurement, consciousness-dependent term or common ontology follows. The next step is to control finite angular sampling and instrument drift before comparing independently measured clocks.
+
 ## What could move the assessment?
 
 | Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
 | Does one field govern geometry and phase? | Predict independent clock ratios while controlling source strength, efficiency and drift. | A persistent failure of the fourth-power relation, or equal performance from an efficiency-only control. |
-| Can a single quantum state source a classical field? | Compare local clock statistics for two remote preparations of the same mixed state. | If remote choices control unconditional local records under the stated rules, reject that version. This is currently a proposal. |
+| Can a single quantum state source a classical field? | Compare local clock statistics for two remote preparations of the same mixed state. | If remote choices control unconditional local records under the stated rules, reject that version. The branch-rule contradiction is now derived. An experimental comparison remains open. |
 | Do both time reports depend on one pathway? | Test a model on repeated, independently measured, held-out conditions within people. | Failure after accounting for proxy error would narrow that mechanism. Prediction of reports alone would still leave experience unexplained. |
 
 ## Verification status

@@ -30,7 +30,7 @@ def sha(path):
 
 def metadata():
     version = (ROOT / "VERSION").read_text().strip()
-    require(re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)", version), "Bad VERSION")
+    require(re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-alpha\.[1-9]\d*)?", version), "Bad VERSION")
     tag = "v" + version
     cff = (ROOT / "CITATION.cff").read_text().splitlines()
     require(f'version: "{version}"' in cff, "Update CITATION.cff")
@@ -97,10 +97,13 @@ def publish(tag, notes, paths):
         require(run("git", "rev-parse", tag+"^{commit}") == commit, "Local tag mismatch")
         run("git", "push", "origin", ref)
     title = f"{tag} · Time, Observation & Reality"
+    prerelease = "-alpha." in tag
+    flags = ["--prerelease"] if prerelease else []
     url = run("gh", "release", "create", tag, "--repo", REPO, "--verify-tag",
-              "--title", title, "--notes-file", str(notes), *map(str, paths))
+              "--title", title, "--notes-file", str(notes), *flags, *map(str, paths))
     result = json.loads(run("gh", "api", "repos/" + REPO + "/releases/tags/" + tag))
     require(not result["draft"] and result["tag_name"] == tag, "Check release state")
+    require(result["prerelease"] == prerelease, "Check prerelease designation")
     actual = {v["name"]: v for v in result["assets"] if v["state"] == "uploaded"}
     require(set(actual) == {p.name for p in paths}, "Check attached files")
     for p in paths:

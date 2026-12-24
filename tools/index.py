@@ -78,6 +78,9 @@ def indexed():
             "[All hypotheses](../README.md) · [Current assessment](../../STATUS.md)",
             f"# {hid} · {g['title']}", f"**Assessment** · {g['verdict']}",
         ]
+        if hid in ("H07", "H08", "H16", "H17"):
+            page.append("[Research note 1 · The clock-rate bound and its assumptions]"
+                        "(../../research/01-clock-frontier.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

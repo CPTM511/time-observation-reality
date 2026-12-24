@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.1 · 2026-12-24
+
+[Clock uniformity and quantum disturbance](research/01-clock-frontier.md) · [Release notes](releases/v0.2.0-alpha.1.md) · [Issue 2](https://github.com/CPTM511/time-observation-reality/issues/2)
+
+- Derived the sharp clock-rate bound with a volume floor, including the effect of mixing instrument outcomes. Added an attaining instrument, a preparation-leak counterexample and an unconditional remote preparation test.
+- Added seven numerical enclosures and reproducible checks to the core replay. Updated the evidence register with the circular distribution and convolution precedents.
+- Added support for numbered alpha releases. This is one study in the open five-study milestone. The offline edition stays at v0.1.2.
+
 ## v0.1.2 · 2026-12-24
 
 **Full English research archive.** This editorial release opens the repository for public reading. The scientific conclusions and evidence grades remain unchanged.

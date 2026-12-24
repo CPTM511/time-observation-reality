@@ -18,6 +18,14 @@ This is a mathematical example. It requires coherent access to the signal. The 1
 
 [Read the argument](paper/README.md#three-clocks) · [Inspect the integer bounds](experiments/arc_cert.json) · [Run the calculation](experiments/arc_cert.py) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/3)
 
+## New result · How uniform can a clock remain?
+
+Suppose a device receives a single unknown qubit and must write a complete classical record before learning which phase will be checked. How much information can the record reveal while leaving the qubit recoverable?
+
+In one four-dimensional model, a clock-rate ratio of **0.965** would pass our earlier test and fail the sharper one. At phase contrast 0.4, retention 0.4 and minimum volume multiplier 0.5, the maximum lies between **0.95688891 and 0.95688894**. The result depends on an assumed relation between physical volume and clock rate. This prediction awaits an experiment.
+
+[Read the proof and counterexample](research/01-clock-frontier.md) · [Inspect the bounds](experiments/clock_frontier.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.1)
+
 ## Read the research
 
 | Start with a question | Follow the argument | Check the evidence |
@@ -28,7 +36,7 @@ This is a mathematical example. It requires coherent access to the signal. The 1
 | Why did the first cosmological prediction fail? | [Original extrapolation](appendix/H/31.md) · [Revision](appendix/H/33.md) | [Distances](experiments/bao_mean.txt) · [Covariance](experiments/bao_cov.txt) |
 | Do the same memories imply the same self? | [First paper](history/early/01.md) · [Continuity and agency](paper/agency.md) | [Historical library](history/README.md) · [Rival explanations](evidence/README.md) |
 
-The [mathematical overview](paper/README.md) connects these results. The [current assessment](STATUS.md) explains what survived later tests. For offline reading, [download the English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip), extract it and open `index.html`. In the reader, [42 interactive figures](readers/README.md) let you vary clock bandwidth, measurement loss and cosmological assumptions alongside the derivations.
+The [mathematical overview](paper/README.md) connects these results. The [current assessment](STATUS.md) explains what survived later tests. For offline reading, [download the v0.1.2 English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip), extract it and open `index.html`. In the reader, [42 interactive figures](readers/README.md) let you vary clock bandwidth, measurement loss and cosmological assumptions alongside the derivations.
 
 
 ## The larger question
@@ -110,7 +118,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 440 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 442 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 

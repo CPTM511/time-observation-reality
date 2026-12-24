@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For an exact copy of this English edition, clone with `--branch v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For the first clock-bound study clone with `--branch v0.2.0-alpha.1`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It performs three checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds and performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 1](research/01-clock-frontier.md) | Regenerate seven clock bounds, test 175 curvature cases and compare remote preparations | Synthetic instruments. Continuous bound uses two analytic certificates with 128-bit interval arithmetic. |
 | H.31 and H.33 | Distance bounds, integrals, benchmark fit and coupling removal | Compressed data, retrospective test |
 | H.23 and H.29 | Seven integer records, interval bounds, short aperture and peaks | Omitting `--peaks` skips peak checks. No new instrument experiment was run. |
 | K.11 and K.13c | Focusing criterion and 163 hidden-direction cases | Synthetic geometry |

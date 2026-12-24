@@ -2,7 +2,7 @@
 
 [Working paper](paper/working-paper.md) · [Historical papers](history/README.md) · [Technical companion](appendix/README.md) · [Report an error](https://github.com/CPTM511/time-observation-reality/issues/new)
 
-The English edition follows the project as it stood at v0.1.1. The [current assessment](STATUS.md) takes precedence when a later analysis revises an earlier claim. Historical texts preserve the reasoning at the time of writing.
+This page describes the v0.1.2 translation baseline. Subsequent research appears in the [version history](CHANGELOG.md) and is outside that offline archive. The English edition follows the project as it stood at v0.1.1. The [current assessment](STATUS.md) takes precedence when a later analysis revises an earlier claim. Historical texts preserve the reasoning at the time of writing.
 
 | Collection | English text | Comparison point |
 |---|---|---|

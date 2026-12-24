@@ -43,6 +43,11 @@ def main(tmp):
         (copy/(code+".json")).write_text(out)
         return json.loads(out)
 
+    frontier = model("clock_frontier")
+    saved = json.loads((base / "clock_frontier.json").read_text())
+    assert frontier == saved, "Clock bounds differ from the archived enclosures"
+    print("Research note 1 | seven clock bounds and remote preparations reproduced")
+
     old=model("arc_bao")
     late=model("arc_late")["fit"][0]
     assert 27.11 < old[0]["distance"] < 27.12 and old[1]["distance"] > 24

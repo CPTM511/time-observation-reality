@@ -1,6 +1,8 @@
 # Read offline
 
-[Download the English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip) · [Full working paper (PDF)](../paper/working-paper-en.pdf) · [Research brief (PDF)](../paper/time-observation-reality-en.pdf)
+[Download the v0.1.2 English library](https://github.com/CPTM511/time-observation-reality/releases/download/v0.1.2/english-library-v0.1.2.zip) · [Full working paper (PDF)](../paper/working-paper-en.pdf) · [Research brief (PDF)](../paper/time-observation-reality-en.pdf)
+
+The ZIP preserves the translation baseline. Later studies, beginning with [research note 1](../research/01-clock-frontier.md), are in the repository.
 
 Extract the entire ZIP and open `index.html` in a browser. Keep the folders together. The reader opens local files, renders equations without a network connection and includes the original English PDFs for papers 17–23. Links to external publications, optional datasets and the issue tracker require a connection.
 

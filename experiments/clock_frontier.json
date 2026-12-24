@@ -1,0 +1,74 @@
+{
+  "bits": 128,
+  "half_circle_bins": 8192,
+  "curvature_checks": 175,
+  "steering": {
+    "branch_gap": 0.026210833,
+    "minimax_bias": 0.013422157
+  },
+  "bounds": [
+    {
+      "d": 2,
+      "b": "0",
+      "contrast": "0.4",
+      "retention": "0.4",
+      "previous": 0.94854384,
+      "lower": 0.94854382,
+      "upper": 0.94854385
+    },
+    {
+      "d": 4,
+      "b": "0",
+      "contrast": "0.4",
+      "retention": "0.4",
+      "previous": 0.97393215,
+      "lower": 0.96090353,
+      "upper": 0.96090356
+    },
+    {
+      "d": 4,
+      "b": "0.5",
+      "contrast": "0.4",
+      "retention": "0",
+      "previous": 0.9784416,
+      "lower": 0.96661046,
+      "upper": 0.9666105
+    },
+    {
+      "d": 4,
+      "b": "0.5",
+      "contrast": "0.4",
+      "retention": "0.4",
+      "previous": 0.97393215,
+      "lower": 0.95688891,
+      "upper": 0.95688894
+    },
+    {
+      "d": 4,
+      "b": "0.5",
+      "contrast": "0.49",
+      "retention": "0",
+      "previous": 0.96626123,
+      "lower": 0.92089414,
+      "upper": 0.92089419
+    },
+    {
+      "d": 4,
+      "b": "0.5",
+      "contrast": "0.18",
+      "retention": "0.8",
+      "previous": 0.98828038,
+      "lower": 0.98242103,
+      "upper": 0.98242106
+    },
+    {
+      "d": 8,
+      "b": "0.5",
+      "contrast": "0.4",
+      "retention": "0.4",
+      "previous": 0.98688001,
+      "lower": 0.97499365,
+      "upper": 0.97499368
+    }
+  ]
+}
