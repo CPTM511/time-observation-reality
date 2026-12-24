@@ -1,20 +1,20 @@
 ---
-name: 提交复算或独立复现
-about: 报告一致与不一致的结果，并交代与原实现共享了哪些材料
-title: "[复算] "
+name: Reproduction or independent replication
+about: Report matches and discrepancies and identify any materials shared with the original study
+title: "[Replication] "
 labels: replication
 ---
 
-**标签、提交与目标数值**
+**Tag, commit and target quantity**
 
-**方法的独立性**
+**Degree of independence**
 
-说明是原程序重跑、不同实现、不同原始资料还是独立实验。
+State whether you reran the archived program, wrote an independent implementation, analyzed new data or conducted a separate experiment.
 
-**输入来源、校验值、运行环境、命令和随机数种子**
+**Input provenance, checksums, environment, commands and random seeds**
 
-**事前容差、预期结果、实际结果与差异**
+**Prespecified tolerance, expected result, observed result and discrepancy**
 
-**差异是否会改变结论**
+**Impact on the conclusion**
 
-请移除凭据、可识别个人的信息和无许可分发的原始数据。
+Remove credentials, identifying information and raw material without permission to distribute.

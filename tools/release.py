@@ -96,7 +96,7 @@ def publish(tag, notes, paths):
             run("git", "tag", "-a", tag, "-m", f"Time, Observation & Reality {tag}", commit)
         require(run("git", "rev-parse", tag+"^{commit}") == commit, "Local tag mismatch")
         run("git", "push", "origin", ref)
-    title = f"{tag} · 时间、观察与现实 / Time, Observation & Reality"
+    title = f"{tag} · Time, Observation & Reality"
     url = run("gh", "release", "create", tag, "--repo", REPO, "--verify-tag",
               "--title", title, "--notes-file", str(notes), *map(str, paths))
     result = json.loads(run("gh", "api", "repos/" + REPO + "/releases/tags/" + tag))

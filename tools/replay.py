@@ -114,7 +114,8 @@ def main(tmp):
                     for k,v in x.items():
                         if v!=y[k]:
                             assert math.isclose(float(v),float(y[k]),abs_tol=1e-10,rel_tol=1e-9),(name,k,v,y[k])
-        print(section," archived comparisons agree")
+        label = "Study S" if section == "时间感与时长" else "Study T"
+        print(label, "archived comparisons agree")
 
 if __name__=="__main__":
     with tempfile.TemporaryDirectory() as d:

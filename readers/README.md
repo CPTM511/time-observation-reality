@@ -1,13 +1,19 @@
-# 离线阅读
+# Reading editions
 
-在 [v0.1.0 版本页](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) 下载 `readers-v0.1.0.zip`。完整解压后在浏览器打开 `index.html`。浏览器本地运行公式排版和交互图。查看远端文献需联网，若受限可直接使用仓库里的 Markdown 和 PDF。
+## English
 
-| 卷 | 能看到什么 |
+Start with the [research brief (PDF)](../paper/time-observation-reality-en.pdf) or the [longer English overview](../paper/README.md). For the supporting arguments, browse the [20 studies](../paper/STUDIES.md), [227 technical sections](../appendix/README.md), [57 questions](../evidence/README.md) or [current assessment](../STATUS.md).
+
+## Original offline editions
+
+[Release v0.1.0](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) preserves the Chinese working paper and interactive reading editions. Download `readers-v0.1.0.zip`, extract it completely and open `index.html` locally. Formula rendering and interactive figures run in the browser. External citations require internet access.
+
+| Volume | Contents |
 |---|---|
-| 综合工作论文 | 主文、简报、首轮裁决和计算表。保留 `paper/` 下的相对位置，阅读器中指向配套程序和输入的链接依赖这些目录。 |
-| 00 | 研究问题、证据等级和裁决标准 |
-| 01 | 在该阅读版制成时的 425 条参考记录。新增资料以[当前证据索引](../evidence/README.md)为准。 |
-| 02 | 十八项假说的竞争解释 |
-| 03 | 数学与技术附录、交互图和章节定位。可用[对应表](../appendix/catalog.json)的 `offline` 字段定位。 |
+| Working paper | Main text, initial assessments and tables. Retain the relative locations under `paper/` for links to programs and data. |
+| 00 | Research questions, evidence categories and criteria |
+| 01 | The 425 records available when the offline edition was assembled. The [current register](../evidence/README.md) contains additional entries. |
+| 02 | Competing explanations for the original hypotheses |
+| 03 | Mathematics, technical chapters and interactive figures. The `offline` field in the [catalog](../appendix/catalog.json) identifies the corresponding anchor. |
 
-这是固定的早期阅读版。离线文件保留当时的论证和部分早期进度描述，删除会话操作文字。外部原始档案、早期资料的所有源文件与整套研究的运行环境未打入本包。阅读时结合[最新判断](../STATUS.md)及[历史稿目录](../history/README.md)。
+These are historical editions. Operational conversation text was removed when the original archive was assembled. Some inputs and the software environment must be obtained separately. [Historical papers](../history/README.md) · [Data restoration](../data/README.md)

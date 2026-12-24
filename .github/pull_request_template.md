@@ -1,14 +1,14 @@
-## 对总问题的影响
+## Impact on the research question
 
-关联议题、原结论、现结论、证据类型与适用条件。
+Link the issue. State the prior claim, revised assessment, evidence type and scope.
 
-## 最强反驳
+## Strongest challenge
 
-哪些解释仍能产生同样的记录？删除新机制后的预报有什么变化？
+Which alternatives still reproduce the same records? What changes when the proposed mechanism is removed?
 
-## 可核对的依据
+## Verification
 
-- [ ] 原始来源、数据版本、使用条件与程序均可追溯。
-- [ ] 写明是否已看过数据、误差界、失败结果及尚未复算部分。
-- [ ] 运行离线检查，涉及计算时附复算命令与结果。
-- [ ] 更新相应的判断和变更记录。保留先前反例，区分数学、实测、模拟与哲学。
+- [ ] Sources, inputs, versions, permissions and programs are traceable.
+- [ ] Prior access to data, error bounds, failures and outstanding checks are documented.
+- [ ] Offline checks passed. Relevant replay commands and results are included.
+- [ ] The assessment and changelog reflect the change. Prior counterexamples remain accessible. Mathematical arguments, observations, simulations and philosophical claims are distinguished.

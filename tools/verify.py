@@ -10,6 +10,7 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
+import clock_figure
 import figure
 import index
 import inputs
@@ -59,6 +60,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert clock_figure.render() == clock_figure.OUT.read_text(), "Run python3 tools/clock_figure.py"
     for v in inputs.manifest():
         path = ROOT / v["path"]
         if v["mode"] == "included" or path.exists():

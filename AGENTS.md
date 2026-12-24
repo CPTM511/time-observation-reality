@@ -1,8 +1,9 @@
-# 本仓库的研究与版本约定
+# Research and version policy
 
-以 [研究约定](paper/研究约定-V1.0.md)、[当前判断](STATUS.md)、[版本流程](CONTRIBUTING.md)和用户当前指令为准。总问题是宇宙结构、时间、信息、观察与意识的可能共同基础。时间贯穿各方向，结论允许开放或为否定。
+Follow the [research charter and evidence categories](paper/README.md#evidence-standards), [current assessment](STATUS.md), [release procedure](CONTRIBUTING.md) and current instructions from the user. The central question concerns a possible common basis for cosmic structure, time, information, observation and consciousness. Time runs through all eight directions. Negative or open conclusions are valid.
 
-- 开始前核对最新标签、未提交改动和关联议题。先提出会改变判断的证据，主动寻找能解释同一结果的替代模型。
-- 明确物理观测、条件定理、成熟理论推论、数值模拟、可证伪假说、未验证猜想和哲学主张。报告新的结果如何影响总问题。保留失败模型及其适用条件。
-- 对每次实质研究迭代，按 CONTRIBUTING.md 同步假说及证据、阶段判断、复算、变更记录、版本号、Git 标签和私有 Release。更新后核对 GitHub 上的实际结果。资料与验证不足时保留为工作稿，说明缺口。
-- 仅同步已授权的研究材料。保持私有，排除会话记录、私密信息与未获许可的资料。公开发表、邀请协作者、支出、对外联络或新增实验需遵循用户授权范围。
+- Write new project documentation, research summaries, figures, issue titles and descriptions, release notes and other GitHub-facing material in English. Preserve historical source documents, data, file names needed by the programs and prior tags.
+- Check the latest tag, uncommitted changes and related issues first. State what evidence would change the assessment and look for rival accounts of the same records.
+- Distinguish observations, conditional proofs, consequences of established theory, numerical results, falsifiable hypotheses, unverified conjectures and philosophy. Record how each finding changes the central question, including failures and scope.
+- For substantive research iterations, follow CONTRIBUTING.md to update the evidence, assessment, replay checks, changelog, version, tag and private release. Verify the remote result. If a result is incomplete, keep it provisional and explain the missing evidence.
+- Keep this repository private. Exclude private conversations, identifying information and materials lacking permission. Respect existing authorization limits for publication, collaboration, spending, contact and new experiments.

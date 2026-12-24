@@ -1,64 +1,64 @@
-# 早期研究档案
+# Historical working papers
 
-[首版下载](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) 中的 `history-v0.1.0.zip` 保存两组共 49 份工作稿 PDF。两组编号仅在各自组内有效。页数、文件数、成稿顺序均不代表证据强度。部分假说后经修订或放弃。请结合[旧稿审查](../paper/议题与旧稿审查.md)和[本期判断](../STATUS.md)阅读。
+[Release v0.1.0](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) contains the original 49 PDFs in the history archive. This English guide identifies them by series, local ID and the first 16 digits of each SHA-256 digest. [Full digests and original file names](SHA256SUMS) are preserved.
 
-下表只列 SHA‑256 的前 16 位。压缩包内及[本目录](SHA256SUMS)保存完整散列，供原件比对。
+Some conclusions were subsequently narrowed or abandoned. Consult the [current assessment](../STATUS.md) and [English research overview](../paper/README.md) before citing an early claim.
 
-## 原先的意识、时间与自我专题
+## Early work on consciousness, time and self
 
-| 文件名 | SHA‑256 前 16 位 |
-|---|---|
-| 意识与时间研究-01-记录与主体.pdf | `eb4fc6a1b8e56b88` |
-| 意识与时间研究-02-时间次序.pdf | `4d44d6acffcbb7f7` |
-| 意识与时间研究-03-双侧比较.pdf | `3dca726fe4a224b4` |
-| 意识与时间研究-04-空间维数.pdf | `7fba94bfabe681d3` |
-| 意识与时间研究-05-隐藏节点.pdf | `1325ead8de1b33f3` |
-| 意识与时间研究-06-同步副本.pdf | `a42789f00abc5820` |
-| 意识与时间研究-07-双手反应.pdf | `60b469a1c2395b54` |
-| 意识与时间研究-08-记忆与时间反演.pdf | `1414363c1828a86f` |
-| 意识与时间研究-09-共同记录.pdf | `a975bee88328baae` |
-| 意识与时间研究-10-通路干预.pdf | `a37602795708684b` |
-| 意识与时间研究-11-记忆的可靠性.pdf | `b8325732d5ae79e7` |
-| 意识与时间研究-12-十一份报告.pdf | `50764cca2fc3e4ff` |
-| 意识与时间研究-13-共同体验与副本.pdf | `aa92bc016350f7c6` |
-| 意识与时间研究-14-一帧里的时间方向.pdf | `c6700618d1fbd607` |
-| 意识与时间研究-15-随机抽出的十一份记忆.pdf | `8c4e579929cff711` |
-| 意识与时间研究-16-记住一件事需要多少顺序.pdf | `21a7db1435d89a69` |
-| 意识与时间研究-17-外部真值.pdf | `60b769d41f5f3909` |
-| 意识与时间研究-18-测量空间维数.pdf | `e15b19fb60901f5a` |
-| 意识与时间研究-19-共同事件.pdf | `69ac2836fd36c67d` |
-| 意识与时间研究-20-两次回答.pdf | `e65988e618bc6ee4` |
-| 意识与时间研究-21-逐刻记录.pdf | `74f2c0d66c30da51` |
-| 意识与时间研究-22-测量顺序.pdf | `77fa6fd00940b8b3` |
-| 意识与时间研究-23-最后一盏灯.pdf | `5b776befa6659337` |
+| ID | English guide to the original paper | SHA-256 prefix |
+|---|---|---|
+| 01 | Records and the subject | `eb4fc6a1b8e56b88` |
+| 02 | Temporal order | `4d44d6acffcbb7f7` |
+| 03 | Comparing two sides | `3dca726fe4a224b4` |
+| 04 | Spatial dimensions | `7fba94bfabe681d3` |
+| 05 | Hidden nodes | `1325ead8de1b33f3` |
+| 06 | Synchronized copies | `a42789f00abc5820` |
+| 07 | Two-hand responses | `60b469a1c2395b54` |
+| 08 | Memory and time reversal | `1414363c1828a86f` |
+| 09 | Shared records | `a975bee88328baae` |
+| 10 | Interventions on pathways | `a37602795708684b` |
+| 11 | The reliability of memory | `b8325732d5ae79e7` |
+| 12 | Eleven reports | `50764cca2fc3e4ff` |
+| 13 | Shared experience and copies | `aa92bc016350f7c6` |
+| 14 | Direction in a single frame | `c6700618d1fbd607` |
+| 15 | Fifteen randomly selected memories | `8c4e579929cff711` |
+| 16 | Recording sequence | `21a7db1435d89a69` |
+| 17 | An external reference | `60b769d41f5f3909` |
+| 18 | Measuring spatial dimension | `e15b19fb60901f5a` |
+| 19 | Common events | `69ac2836fd36c67d` |
+| 20 | Two answers | `e65988e618bc6ee4` |
+| 21 | Records at successive moments | `74f2c0d66c30da51` |
+| 22 | Order of measurement | `77fa6fd00940b8b3` |
+| 23 | The last light | `5b776befa6659337` |
 
-## 后续关于连续性、观察和时空的专题
+## Continuity, observation and geometry
 
-| 文件名 | SHA‑256 前 16 位 |
-|---|---|
-| A-时间判断与身体归属.pdf | `126c693cda4dde95` |
-| AGE-同一对事件钟能走出多少时间.pdf | `1b3bc08c2c7bc304` |
-| B-轮换与共同访问.pdf | `2ea16d0b9de927f0` |
-| C-合流之后的两份过去.pdf | `91a8bd54108de6fb` |
-| D-拼回过去还缺多少信息.pdf | `6c8930adc97e6e85` |
-| E-只凭记忆能排除重建吗.pdf | `97ff3cf9020c67c9` |
-| G-猜中之后还能改变吗.pdf | `25aa1e8d1af4290c` |
-| H-认出同一条轨迹有多难.pdf | `82664d6068367625` |
-| I-未来能改写封存的过去吗.pdf | `ffc7ecb2a18d2697` |
-| J-谁先作出选择.pdf | `c796fcd97a32afe7` |
-| K-历史已经完整反思还有用吗.pdf | `8decee8d09e0f773` |
-| L-把时间倒放能看出区别吗.pdf | `18ad0e4548c1b6af` |
-| M-猜中剧情还是猜中时刻.pdf | `ec37a1118fbcd86c` |
-| N-记录为什么有时更会预测.pdf | `c08071d9601f5372` |
-| O-认得先后还认得同一次吗.pdf | `d2d4679d36fcf94d` |
-| P-哪一条会是我.pdf | `3a713361474b8b91` |
-| Q-空白两端还能接上吗.pdf | `28eab75071d7df5c` |
-| R-把积分的名字擦掉.pdf | `5a6efc8863c3936e` |
-| S-只剩下现在还能读出多少过去.pdf | `bc519223a0791880` |
-| T-认得时刻就认得早晚吗.pdf | `fcb9fc54471dc65c` |
-| U-能报时为什么拼不回过去.pdf | `1982cb48fa82b85a` |
-| V-各自都说得通为什么合不起来.pdf | `8381c291d85d206c` |
-| W-能认出方向就有一条预定的路吗.pdf | `66c4468d9097992b` |
-| X-只看距离能读出时间吗.pdf | `0ecd26a2a75f2f82` |
-| Y-同一份记录来自哪里.pdf | `918964f23bbdb006` |
-| Z-一只钟能走过所有事件吗.pdf | `bf374d053b85b8e7` |
+| ID | English guide to the original paper | SHA-256 prefix |
+|---|---|---|
+| A | Time judgments and body ownership | `126c693cda4dde95` |
+| AGE | Elapsed time between the same two events | `1b3bc08c2c7bc304` |
+| B | Rotation and shared access | `2ea16d0b9de927f0` |
+| C | Two pasts after a merger | `91a8bd54108de6fb` |
+| D | How much information is missing from a reconstructed past? | `6c8930adc97e6e85` |
+| E | Can memory exclude reconstruction? | `97ff3cf9020c67c9` |
+| G | Can an event be changed after it has been predicted? | `25aa1e8d1af4290c` |
+| H | Recognizing the same trajectory | `82664d6068367625` |
+| I | Can the future rewrite a sealed record? | `ffc7ecb2a18d2697` |
+| J | Who chooses first? | `c796fcd97a32afe7` |
+| K | Reflection in a complete history | `8decee8d09e0f773` |
+| L | Detecting reversed time | `18ad0e4548c1b6af` |
+| M | Predicting the plot or predicting the time? | `ec37a1118fbcd86c` |
+| N | When records improve prediction | `c08071d9601f5372` |
+| O | Recognizing order and identifying the same event | `d2d4679d36fcf94d` |
+| P | Which path will be mine? | `3a713361474b8b91` |
+| Q | Connecting the two sides of a gap | `28eab75071d7df5c` |
+| R | Removing the parameter name from an integral | `5a6efc8863c3936e` |
+| S | Recovering the past from a present state | `bc519223a0791880` |
+| T | Recognizing a moment and knowing its order | `fcb9fc54471dc65c` |
+| U | Telling time without reconstructing the past | `1982cb48fa82b85a` |
+| V | Local compatibility and global inconsistency | `8381c291d85d206c` |
+| W | Does recognizing direction imply a predetermined path? | `66c4468d9097992b` |
+| X | Inferring time from distance alone | `0ecd26a2a75f2f82` |
+| Y | Where did the same record come from? | `918964f23bbdb006` |
+| Z | Can a single clock traverse every event? | `bf374d053b85b8e7` |

@@ -1,25 +1,27 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# E　物质波干涉
+# E · Matter-wave interference
 
-- [E.1　质量、速度和两套校准](1.md)　原始扫描
-- [E.2　保留相位与傅里叶符号](2.md)　光学传播
-- [E.3　对未见扫描的预测](3.md)　留出检验
-- [E.4　模型败在哪些功率](4.md)　负面结果
-- [E.5　绝对通量能排除什么](5.md)　光学条件
-- [E.6　所有谐波的共同替代](6.md)　随机冲量
-- [E.7　重算宏观性指标](7.md)　后验分位
-- [E.8　技术比例的影响](8.md)　形状信息
-- [E.9　衰减反而增强信号](9.md)　混合条纹
-- [E.10　几乎相同的完整预测](10.md)　两种成因
-- [E.11　成功率为何低于 51%](11.md)　统计界限
-- [E.12　质量切换与谱唯一性](12.md)　时间反演
-- [E.13　不同动力学的相同读数](13.md)　不可见区间
-- [E.14　消去共同损失和扩散](14.md)　三档分离
-- [E.15　足以推翻整类解释的界](15.md)　四档检验
-- [E.16　有限阶和全部整数档](16.md)　间距折叠
-- [E.17　临界带宽与歧义维数](17.md)　多组步长
-- [E.18　哪些间距值得测](18.md)　实验建议
-- [E.19　同时控制三档的误报](19.md)　联合规则
-- [E.20　必要与充分的读出数](20.md)　有效样本
-- [E.21　能否同时推回粒子分布](21.md)　相位反转
+Each title opens the original technical section in Chinese.
+
+- [E.1 · Mass, velocity and two calibrations](1.md)
+- [E.2 · Phase retention and the Fourier sign convention](2.md)
+- [E.3 · Predicting a held-out scan](3.md)
+- [E.4 · Powers at which the model fails](4.md)
+- [E.5 · What absolute flux can rule out](5.md)
+- [E.6 · An alternative across all harmonics](6.md)
+- [E.7 · Recomputing the macroscopicity measure](7.md)
+- [E.8 · Sensitivity to technical scale factors](8.md)
+- [E.9 · When attenuation strengthens a signal](9.md)
+- [E.10 · Nearly identical full predictions](10.md)
+- [E.11 · Why success stays below 51%](11.md)
+- [E.12 · Switching masses and spectral uniqueness](12.md)
+- [E.13 · Different dynamics with identical readings](13.md)
+- [E.14 · Eliminating common loss and diffusion](14.md)
+- [E.15 · A bound that rules out a family of explanations](15.md)
+- [E.16 · Finite orders and all integer settings](16.md)
+- [E.17 · Critical bandwidth and the dimension of ambiguity](17.md)
+- [E.18 · Choosing spacings to measure](18.md)
+- [E.19 · Controlling false alarms across three settings](19.md)
+- [E.20 · How many readings are necessary and sufficient?](20.md)
+- [E.21 · Recovering particle distributions at the same time](21.md)

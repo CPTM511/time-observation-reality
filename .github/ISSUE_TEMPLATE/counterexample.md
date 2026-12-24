@@ -1,16 +1,16 @@
 ---
-name: 提出反例或竞争解释
-about: 指出哪个前提不足或哪些观测可由更简单的机制得到
-title: "[反例] "
+name: Counterexample or rival explanation
+about: Identify a missing premise or a simpler explanation of the same observations
+title: "[Counterexample] "
 labels: falsification
 ---
 
-**针对的版本、章节和命题**
+**Tag, section and exact proposition**
 
-**最小反例及其满足的前提**
+**Smallest counterexample and the assumptions it satisfies**
 
-**哪一步失效，仍可保留什么**
+**Step that fails and the narrower claim that survives**
 
-**能够区分两种解释的观测、误差界或证明**
+**Observation, error bound or argument separating the explanations**
 
-**原始资料与复算步骤**
+**Original sources and reproduction instructions**

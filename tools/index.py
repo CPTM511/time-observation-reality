@@ -1,4 +1,4 @@
-"""Compile the navigable research register, without any network or third-party library."""
+"""Build the English research guides from the stable source identifiers."""
 import json
 import re
 import sys
@@ -6,16 +6,28 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 E = ROOT / "evidence"
+ARCHIVE = "https://github.com/CPTM511/time-observation-reality/blob/v0.1.0/evidence"
 CATEGORIES = {
-    "G": "时空、引力与宇宙学", "T": "钟、时间与热力学", "Q": "量子测量与记录",
-    "F": "因果、边界与决策", "C": "意识、记忆与自我", "O": "本体、计算与解释",
-    "U": "跨领域联系与候选机制",
+    "G": "Spacetime, gravity and cosmology",
+    "T": "Clocks, time and thermodynamics",
+    "Q": "Quantum measurement and records",
+    "F": "Causation, boundary conditions and decisions",
+    "C": "Consciousness, memory and the self",
+    "O": "Ontology, computation and explanation",
+    "U": "Connections across fields and candidate mechanisms",
 }
 CHAPTERS = {
-    "A": "从先后关系恢复几何", "B": "膨胀史与有限阶资料", "C": "实测光钟与量子钟",
-    "M": "记录、几何和读出", "D": "宇宙学距离与历时", "E": "物质波干涉",
-    "F": "热浴中的时间方向", "G": "整体历时与局部历史", "J": "双信使与射电源",
-    "H": "一个场能否同时解释钟率和相位", "K": "光束聚焦与标量场的路径",
+    "A": "Geometry from causal order",
+    "B": "Expansion history and finite-order data",
+    "C": "Optical clock measurements and quantum clocks",
+    "M": "Records, geometry and readout",
+    "D": "Cosmological distances and elapsed time",
+    "E": "Matter-wave interference",
+    "F": "The arrow of time in a thermal bath",
+    "G": "Global duration and local histories",
+    "J": "Multimessenger observations and radio sources",
+    "H": "Can one field govern clock rate and phase?",
+    "K": "Beam focusing and scalar field excursions",
 }
 BRIDGES = {
     "H01": ["A.1","A.3","J.1","K.13b","K.13c"],
@@ -27,80 +39,138 @@ BRIDGES = {
     "H18":["A.1","B.1"],
 }
 
+
+def citation(r):
+    author = r["author"]
+    for term, english in (
+        ("田纳西大学数学系所载讲义", "Lecture notes hosted by the University of Tennessee, Department of Mathematics"),
+        ("，标注 DESI DR2 来源", " (DESI DR2)"),
+        ("，粒子数据组", " (Particle Data Group)"), (" 署名提交", " (submitter)"),
+        ("、", ", "), (" 与 ", " and "), ("等", "et al."),
+    ):
+        author = author.replace(term, english)
+    parts = [author]
+    year = re.search(r"\b(?:19|20)[0-9]{2}", r["year"])
+    if year:
+        parts.append(year.group())
+    if r["id"] in ("G24", "G25"):
+        parts.append("revision bb0c1c9")
+    if "未核实" in r["kind"]:
+        parts.append("**Unverified lead. Excluded from evidential support.**")
+    elif "预印本" in r["kind"] or "预印本" in r["year"]:
+        parts.append("Preprint in archive")
+    elif "未评审" in r["kind"]:
+        parts.append("Unreviewed manuscript")
+    elif "数据" in r["kind"] or r["id"] in ("G24", "G25"):
+        parts.append("Data record")
+    return " · ".join(parts)
+
+
 def indexed():
     files = {}
-    q = json.loads((E/"questions.json").read_text())
-    rivals = json.loads((E/"competition.json").read_text())
-    src = [json.loads(l) for l in (E/"sources.jsonl").read_text().splitlines()]
-    reg = {v["id"]:v for v in src}
-    cat = json.loads((ROOT/"appendix/catalog.json").read_text())
-    lookup = {v["code"]:v for v in cat}
-    sections = re.split(r"^## (H\d{2})　[^\n]+\n", (ROOT/"paper/十八项假说的裁决.md").read_text(),flags=re.M)
-    judgments = dict(zip(sections[1::2], sections[2::2]))
+    q = json.loads((E / "questions.json").read_text())
+    rivals = json.loads((E / "competition.json").read_text())
+    src = [json.loads(line) for line in (E / "sources.jsonl").read_text().splitlines()]
+    reg = {v["id"]: v for v in src}
+    cat = json.loads((ROOT / "appendix/catalog.json").read_text())
+    lookup = {v["code"]: v for v in cat}
+    titles = json.loads((ROOT / "appendix/titles.en.json").read_text())
+    guide = json.loads((E / "register.en.json").read_text())
+    paper = (ROOT / "paper/十八项假说的裁决.md").read_text()
+    judgments = re.findall(r"^## (H\d{2})　", paper, flags=re.M)
     keys = [x["key"] for t in q for x in t["questions"]]
-    assert len(src)==len(reg) and set(s[0] for s in reg)==set(CATEGORIES)
-    assert [v["id"] for v in q]==[f"H{i:02}" for i in range(1,19)]
-    assert set(judgments)==set(BRIDGES) and len(keys)==len(rivals)==len(set(keys)) and set(rivals)==set(keys)
-    assert len(lookup)==len(cat)==len(set(z['chapter'] for z in cat))
-    assert all((ROOT/v["chapter"]).is_file() for v in cat)
-    assert all(set(r["refs"])<=set(reg) and r["pro"] and r["con"] and r["test"] for r in rivals.values())
-    assert all(s['url'].startswith('https://') and s['location'] and s['support'] and s['limit'] for s in src)
-    index = ["# 假说与证据  ·  Hypotheses & evidence",
-         f"原始 18 项猜想拆成 {len(keys)} 个子问题。每个子问题都保留支持理由、最强反例或竞争假说、检验条件和文献入口。阶段判断来自[综合卷](../paper/十八项假说的裁决.md)，后续更新见[进展合刊](../STATUS.md)。",
-         "E1–E7 区分证据性质，L1–L9 标明具体子命题的工作层次。两者都不表示为真的概率。参见[研究约定](../paper/研究约定-V1.0.md)。",
-         "## 研究问题\n\n|编号|原始猜想|阶段判断|\n|---|---|---|"]
-    rows=[]
-    for i,item in enumerate(q):
-        hid=item["id"]
-        verdict=judgments[hid].strip().split('\n\n')[0]
-        verdict=re.sub(r"\]\((?!https?://)", "](../../paper/",verdict)
-        short=verdict.split("**")[1].rstrip("。")
-        rows.append(f"|[{hid}](claims/{hid}.md)|{item['title']}|{short}|")
-        head = ["[全部假说](../README.md) · [最新判断](../../STATUS.md)",
-                f"# {hid}　{item['title']}", "## 综合卷的阶段判断", verdict]
+    assert len(src) == len(reg) and {s[0] for s in reg} == set(CATEGORIES)
+    assert [v["id"] for v in q] == [f"H{i:02}" for i in range(1, 19)]
+    assert set(judgments) == set(BRIDGES) == set(guide)
+    assert len(keys) == len(rivals) == len(set(keys)) and set(rivals) == set(keys)
+    assert len(lookup) == len(cat) == len({z["chapter"] for z in cat})
+    assert set(lookup) == set(titles) and {c[0] for c in lookup} == set(CHAPTERS)
+    assert all((ROOT / v["chapter"]).is_file() for v in cat)
+    assert all(set(r["refs"]) <= set(reg) and r["pro"] and r["con"] and r["test"] for r in rivals.values())
+    assert all(s["url"].startswith("https://") and s["location"] and s["support"] and s["limit"] for s in src)
+
+    overview = [
+        "# Hypotheses and evidence",
+        f"[Home](../README.md) · [Current assessment](../STATUS.md) · [Research standards](../paper/README.md#evidence-standards)",
+        f"Each of the {len(guide)} hypotheses opens into a set of questions. The {len(keys)} entries distinguish a supporting argument, a rival explanation and a test that can separate them. A possible test is a proposal unless a calculation or an observation is explicitly reported.",
+        "## Research questions",
+        "| ID | Question | Present assessment |\n|---|---|---|",
+    ]
+    for item in q:
+        hid = item["id"]
+        g = guide[hid]
+        assert [v["key"] for v in item["questions"]] == list(g["questions"])
+        overview[-1] += f"\n| [{hid}](claims/{hid}.md) | {g['title']} | {g['verdict']} |"
+        page = [
+            "[All hypotheses](../README.md) · [Current assessment](../../STATUS.md)",
+            f"# {hid} · {g['title']}", f"**Assessment** · {g['verdict']}",
+        ]
         if BRIDGES[hid]:
-            head += ["技术附录中的相关问题　"+" · ".join(f"[{k}　{lookup[k]['title']}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid]),
-                     "这些章节可能只涉及物理前提或信息访问，不能直接充当意识的证据。"]
-        for x in item["questions"]:
-            key=x["key"]
-            v=rivals[key]
-            links=" · ".join(f"[{k}](../sources/{k[0]}.md#{k.lower()})" for k in v["refs"])
-            head += [f"## {key}　{x['question']}",x["check"],"**支持理由**　"+v["pro"],
-                     "**最强挑战**　"+v["con"],"**区分方法**　"+v["test"],"来源　"+links]
-        head += ["## 删去新增假设后",item["cut"]]
-        files[f"evidence/claims/{hid}.md"]="\n\n".join(head)
-    index[-1]+="\n"+"\n".join(rows)
-    index += ["## 文献与数据",f"{len(src)} 条记录。编号用于追溯，包含数据、预印本、理论先例、相邻工作和未核实线索。每条注明所支持的范围与不能推出的结论。未按独立证据数计数。"]
-    for c,name in CATEGORIES.items():
-        refs=sorted((r for r in src if r['id'][0]==c),key=lambda x:x['id'])
-        index.append(f"- [{c}　{name}](sources/{c}.md)　{len(refs)}")
-        group = ["[返回索引](../README.md)",f"# {c}　{name}"]
+            sections = " · ".join(
+                f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])
+            page += ["**Technical sections in the original manuscripts**", sections,
+                     "A constraint on physical records or access to information alone cannot establish the presence of experience."]
+        for key, text in g["questions"].items():
+            assert all(text[v] for v in ("question", "support", "rival", "test"))
+            links = " · ".join(f"[{k}](../sources/{k[0]}.md#{k.lower()})" for k in rivals[key]["refs"])
+            page += [f"## {key} · {text['question']}", text["support"],
+                     "**Competing explanation** · " + text["rival"],
+                     "**Discriminating test** · " + text["test"], "Sources and context · " + links]
+        page += ["## Removing the extra assumption", g["control"],
+                 f"[Original assessment and detailed notes in Chinese]({ARCHIVE}/claims/{hid}.md)"]
+        files[f"evidence/claims/{hid}.md"] = "\n\n".join(page)
+
+    overview += ["## Source register",
+                 f"{len(src)} entries include datasets, theory, reviews and research leads. Several entries can refer to the same observations. The count measures the size of the catalog. It cannot measure independent confirmation."]
+    for code, name in CATEGORIES.items():
+        refs = sorted((v for v in src if v["id"][0] == code), key=lambda x: x["id"])
+        overview += [f"- [{code} · {name}](sources/{code}.md) · {len(refs)}"]
+        group = ["[All hypotheses and sources](../README.md)", f"# {code} · {name}",
+                 "The title opens the primary record. Hypothesis links identify where each source is discussed. The original Chinese notes give the precise location, scope of support and limits of each citation."]
         for r in refs:
-            tags=" · ".join(f"[H{k}](../claims/H{k}.md)"for k in r["scope"].split())
-            group.extend(["## "+r["id"],f"**[{r['title']}]({r['url']})**  \n{r['author']}　·　{r['year']}　·　{r['kind']}",
-                          r["location"],r["support"],"**边界**　"+r["limit"],tags])
-        files[f"evidence/sources/{c}.md"]="\n\n".join(group)
-    files["evidence/README.md"]="\n\n".join(index)+"\n\n## 可复用数据\n\n[问题](questions.json) · [竞争解释](competition.json) · [逐条文献记录](sources.jsonl) · [生成程序](../tools/index.py)"
-    toc=["# 数学与技术附录  ·  Technical companion",
-         f"{len(cat)} 节。这里的 A–K 及 M 是技术附录编号，和[综合卷 A–T](../paper/复核路径.md)分开。H.1 是技术章节，H01 是研究假说。B.0、B.7 对应离线版 B 组的导言与算例。",
-         "从[拼接定理](M/3.md)到[新增物理假设](H/2.md)，再看[数据排除](H/31.md)、[相容性](H/33.md)与[删除试验](H/35.md)。[交互图](../readers/README.md) · [计算程序](../experiments/README.md) · [文献](../evidence/README.md)"]
-    for k,title in CHAPTERS.items():
-        subs=[r for r in cat if r['code'][0]==k]
-        lines=[f"## {k}　{title}\n"]
-        lines.extend("- [{}　{}]({})　{}".format(x["code"],x["title"],x["chapter"][9:],x["topic"])for x in subs)
-        files[f"appendix/{k}/README.md"]="[返回附录目录](../README.md)\n\n"+"\n".join(lines).replace('## ','# ',1).replace(']('+k+'/','](')
-        toc+=["\n".join(lines)]
-    files['appendix/README.md']="\n\n".join(toc)
-    return {ROOT/k:v.rstrip()+"\n" for k,v in files.items()}
+            rid = r["id"]
+            tags = " · ".join(f"[H{k}](../claims/H{k}.md)" for k in r["scope"].split())
+            url = r["url"].replace("(", "%28").replace(")", "%29")
+            title = r["title"].replace("[", r"\[").replace("]", r"\]")
+            group += [f"## {rid}", f"**[{title}]({url})**", citation(r),
+                      tags + f" · [Evidence notes]({ARCHIVE}/sources/{code}.md#{rid.lower()})"]
+        files[f"evidence/sources/{code}.md"] = "\n\n".join(group)
+    overview += ["## Source files",
+                 "[English register](register.en.json) · [Index generator](../tools/index.py)",
+                 "Original records in Chinese · [Questions](questions.json) · [Competing accounts](competition.json) · [Annotated sources](sources.jsonl)"]
+    files["evidence/README.md"] = "\n\n".join(overview)
+
+    toc = ["# Technical companion",
+           "[English overview](../paper/README.md) · [Evidence](../evidence/README.md) · [Programs](../experiments/README.md) · [Offline editions](../readers/README.md)",
+           f"The {len(cat)} entries below open the original mathematical manuscripts in Chinese. Each English title describes the question or calculation in that section. H.1 is a section, H01 is a hypothesis and study H belongs to the earlier paper. B.0 and B.7 index the introduction and worked example in the offline edition.",
+           "## A short reading sequence",
+           "Start with [additivity](M/3.md), identify the [extra physical assumption](H/2.md), then examine the [failed extrapolation](H/31.md), [revised model](H/33.md) and [removal test](H/35.md). For a separate route through the three-clock example, see [the physical setup](H/1.md), [integer bounds](H/23.md) and [limited access](H/29.md).",
+           "## Browse by subject",
+           "\n".join(f"- [{k} · {v}]({k}/README.md)" for k, v in CHAPTERS.items())]
+    for k, heading in CHAPTERS.items():
+        subs = [r for r in cat if r["code"].startswith(k + ".")]
+        def section_list(prefix):
+            return "\n".join(f"- [{v['code']} · {titles[v['code']]}]({v['chapter'][len(prefix):]})" for v in subs)
+        files[f"appendix/{k}/README.md"] = "\n\n".join([
+            "[Technical companion](../README.md) · [English overview](../../paper/README.md)",
+            f"# {k} · {heading}", "Each title opens the original technical section in Chinese.",
+            section_list(f"appendix/{k}/")])
+        toc += [f"## {k} · {heading}", section_list("appendix/")]
+    files["appendix/README.md"] = "\n\n".join(toc)
+    for path, content in files.items():
+        assert not re.search(r"[\u3400-\u9fff]", content), path
+    return {ROOT/k: v.rstrip() + "\n" for k, v in files.items()}
+
 
 def main(write=False):
-    for path,s in indexed().items():
+    for path, content in indexed().items():
         if write:
-            path.parent.mkdir(exist_ok=True,parents=True)
-            path.write_text(s)
-        elif not path.is_file() or s!=path.read_text():
+            path.parent.mkdir(exist_ok=True, parents=True)
+            path.write_text(content)
+        elif not path.is_file() or content != path.read_text():
             raise SystemExit(f"Stale index {path.relative_to(ROOT)}. Run python3 tools/index.py --write")
     print("Evidence and chapter indexes agree with source records.")
 
-if __name__=="__main__":
-    main('--write' in sys.argv)
+
+if __name__ == "__main__":
+    main("--write" in sys.argv)

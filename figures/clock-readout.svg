@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="482" viewBox="0 0 1120 482" role="img" aria-labelledby="title desc">
+<title id="title">Three clocks, two ways to read them</title>
+<desc id="desc">Equal-prior model identification in six synthetic cases. With 508 levels per clock, optimal joint success is about 77.452 percent. One phase reading per clock gives at most 50.069 percent.</desc>
+<rect width="1120" height="482" fill="#0e2435" rx="16"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="40" y="52" fill="#f4fafb" font-size="31" font-weight="700" text-anchor="start">Three clocks, two ways to read them</text>
+<text x="40" y="86" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="start">Probability of identifying the correct model</text>
+<circle cx="682" cy="42" r="8.5" fill="#5fe1c5"/>
+<text x="705" y="49" fill="#5fe1c5" font-size="20" font-weight="600" text-anchor="start">Optimal joint measurement</text>
+<path d="M682 71l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="705" y="85" fill="#ffc074" font-size="20" font-weight="600" text-anchor="start">Phase readout, upper bound</text>
+<text x="91" y="371.0" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="end">50%</text>
+<path d="M109 364.0H1078" stroke="#456171" stroke-width="1.2"/>
+<text x="91" y="290.0" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="end">60%</text>
+<path d="M109 283.0H1078" stroke="#456171" stroke-width="1.2"/>
+<text x="91" y="209.0" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="end">70%</text>
+<path d="M109 202.0H1078" stroke="#456171" stroke-width="1.2"/>
+<text x="91" y="128.0" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="end">80%</text>
+<path d="M109 121.0H1078" stroke="#456171" stroke-width="1.2"/>
+<path d="M162 364.0V364.0" stroke="#49838b" stroke-width="3"/>
+<circle cx="162" cy="364.0" r="8.5" fill="#5fe1c5"/>
+<path d="M162 357.0l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="162" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">12</text>
+<path d="M294 335.501V359.475" stroke="#49838b" stroke-width="3"/>
+<circle cx="294" cy="335.501" r="8.5" fill="#5fe1c5"/>
+<path d="M294 352.475l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="294" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">30</text>
+<path d="M426 295.847V361.378" stroke="#49838b" stroke-width="3"/>
+<circle cx="426" cy="295.847" r="8.5" fill="#5fe1c5"/>
+<path d="M426 354.378l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="426" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">60</text>
+<path d="M558 253.267V362.142" stroke="#49838b" stroke-width="3"/>
+<circle cx="558" cy="253.267" r="8.5" fill="#5fe1c5"/>
+<path d="M558 355.142l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="558" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">126</text>
+<path d="M690 190.57V362.773" stroke="#49838b" stroke-width="3"/>
+<circle cx="690" cy="190.57" r="8.5" fill="#5fe1c5"/>
+<path d="M690 355.773l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="690" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">250</text>
+<path d="M822 141.638V363.449" stroke="#49838b" stroke-width="3"/>
+<circle cx="822" cy="141.638" r="8.5" fill="#5fe1c5"/>
+<path d="M822 356.449l7 7-7 7-7-7z" fill="#ffc074" stroke="#0e2435" stroke-width="1.5"/>
+<text x="822" y="402" fill="#f4fafb" font-size="21" font-weight="600" text-anchor="middle">508</text>
+<text x="847" y="149.638" fill="#5fe1c5" font-size="26" font-weight="700" text-anchor="start">≈ 77.452%</text>
+<text x="847" y="351.449" fill="#ffc074" font-size="26" font-weight="700" text-anchor="start">≤ 50.069%</text>
+<text x="494" y="446" fill="#bdcfdb" font-size="20" font-weight="400" text-anchor="middle">Levels per clock in each construction</text>
+<text x="1078" y="446" fill="#bdcfdb" font-size="18" font-weight="400" text-anchor="end">Equal priors  ·  H.23</text>
+</g></svg>

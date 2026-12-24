@@ -1,26 +1,26 @@
-# 怎样复核一个结论
+# Reproducing the results
 
-[首页](README.md) · [输入](data/README.md) · [技术程序](experiments/README.md) · [综合卷各章](paper/复核路径.md) · [提交差异](CONTRIBUTING.md)
+[Home](README.md) · [Data and licenses](data/README.md) · [Code map](experiments/README.md) · [Working paper studies](paper/STUDIES.md) · [Report a discrepancy](CONTRIBUTING.md)
 
-## 一、无需下载或安装依赖的检查
+## 1. Check the saved results offline
 
-在仓库根目录，使用 Python 3.11 或以上版本，保留断言。用标签锁定首次发布可在克隆时添加 `--branch v0.1.0`。
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For an exact copy of this English edition, clone with `--branch v0.1.1`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-[检查程序](tools/verify.py)核对本地文档路径、来源锚点、JSON 与 Python 语法、证据编号、索引、首页图和清单内已存在的输入。它还用标准库检查以下三个量，不导入原分析程序。
+The [verifier](tools/verify.py) checks internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It performs three checks with the standard library, without importing the original analysis programs.
 
-| 对象 | 从什么重算 | v0.1.0 的预期结果 |
+| Study | Inputs and procedure | Expected result |
 |---|---|---|
-| [H.31](appendix/H/31.md) | 从两个 DESI 原始输入读取前三组横纵距离，以两者协方差计算每个线性约束的标准化偏差，再求正部的联合范数。 | 27.114779，大于六维 95% 半径 3.548463。该数值不能直接解释为发现显著性。 |
-| [H.23](appendix/H/23.md) | 用已保存的整数上下界、平方和、归一化质量与舍入误差重算成功率。 | 等先验联合测量约 0.77452049，指定相位读法低于 0.500681。生成整数的步骤在第二层。 |
-| [综合卷 S](paper/时间感与时长/是否只有一只主观钟.md) | 从原始十进制资料构造有理数区间。检查可行排序，再用两两冲突且覆盖全部样本的分组限制上界。 | 估时比 ±20%、评分 ±1 分时，两个取向分别容纳 27 和 23 人，总计 43 份配对报告。 |
+| [H.31](paper/README.md#the-distance-test) | Read three pairs of DESI DR2 means. Standardize each linear inequality using the covariance of both components. Combine only positive violations. | Distance 27.114779, above the six-dimensional 95% radius 3.548463. This statistic tests a specified region. |
+| [H.23](paper/README.md#three-clocks) | Use integer sums, normalization mass, root bounds and a rounding correction. The next step regenerates the integers. | Optimal joint success about 0.77452049. One ideal phase readout per clock yields less than 0.500681. |
+| [Study S](paper/README.md#direction-memory-and-experience) | Parse decimal inputs as rationals. Verify feasible chains and partitions of conflicting pairs independently. | At ±20% and ±1 rating point, the two orientations accommodate 27 and 23 of 43 pairs. |
 
-## 二、重新运行核心计算
+## 2. Regenerate the core calculations
 
-首版在 macOS、CPython 3.12.16 上核验。以下以新虚拟环境为例。安装包需要网络或本地镜像。复算本身不请求外部数据，使用临时副本。不要开启 `-O` 或 `PYTHONOPTIMIZE`。
+The recorded environment used macOS and CPython 3.12.16. Installing the pinned packages requires a package index or local mirror. The [replay](tools/replay.py) runs in disposable copies without fetching data. Do not enable `-O` or `PYTHONOPTIMIZE`.
 
 ```sh
 python3.12 -m venv .venv
@@ -28,18 +28,18 @@ python3.12 -m venv .venv
 .venv/bin/python tools/replay.py --peaks
 ```
 
-| 范围 | 实际检查 | 不能据此声称 |
+| Scope | Recomputed | Limits |
 |---|---|---|
-| H.31、H.33 | 读取压缩距离、核对下界、积分、拟合与删除耦合后的位移 | 完整星系分析或事前样本外预报 |
-| H.23、H.29 | 重建 7 份整数记录，复算区间、短窗和峰值。省去 `--peaks` 会跳过峰值 | 制成了相干量子钟或完成了真实仪器检验 |
-| K.11、K.13c | 重算聚焦条件与 163 组隐藏方向边界 | 发现高维空间 |
-| K.21–29 中的三个案例 | 从已有候选轨迹重新验证代价或极限 | 从头搜索最优轨迹 |
-| 综合卷 S、T | 重建单调性检验和指定报时表，比较离散结果与浮点容差 | 获得新受试者、新的读数或第三方复现 |
+| H.31 and H.33 | Distance bounds, integrals, benchmark fit and coupling removal | Compressed data, retrospective test |
+| H.23 and H.29 | Seven integer records, interval bounds, short aperture and peaks | Omitting `--peaks` skips peak checks. No new instrument experiment was run. |
+| K.11 and K.13c | Focusing criterion and 163 hidden-direction cases | Synthetic geometry |
+| Three cases in K.21 to K.29 | Costs and limits of saved candidate schedules | The search for the schedules is not repeated. |
+| Studies S and T | Monotone constraints and selected clock decision tables | Same data and implementation family |
 
-[完整执行清单、容差和输入](tools/replay.py)及[依赖版本](requirements.txt)随标签固定。Python 库为直接依赖版本，不包含操作系统、编译器或全部间接依赖的锁定。不同平台末位可能变化，保留失败输出并检查误差界。
+[Core versions](requirements.txt) pin direct dependencies. Operating system, compiler and transitive dependency differences can affect the last few digits. Check the tolerances in the replay script and preserve mismatches.
 
-## 三、扩展研究与归档边界
+## 3. Other studies
 
-[额外库](requirements-archive.txt)供其他章节参考。请在独立副本中按各章顺序操作。部分历史程序依赖原始资料、专用求解器或独立的分析环境。大文件按[输入说明](data/README.md)恢复。综合卷 Q 的十个外部采集文件另见[原始清单](paper/物理轨迹中的方向/数据/files.csv)。这些文件不在 37 项恢复清单内。未对全部归档程序做干净环境的逐一运行。
+Use separate copies and follow the [study guide](paper/STUDIES.md) or [technical companion](appendix/README.md). [Additional dependencies](requirements-archive.txt) support parts of the historical archive. Some studies require solvers, larger inputs or intermediate files. The [external manifest](data/inputs.json) covers 37 items. Study Q lists ten separate optical-trap files in its own manifest.
 
-首版由同一研究流程复算，仍需外部人员用不同实现核对。自动检查不验证外部网页是否仍可访问、定理前提是否符合物理、论点是否原创，或主观体验是否由模型产生。
+Replaying the original program, implementing a calculation independently, analyzing a new sample and obtaining experimental confirmation are different forms of evidence. The archive reports internal replays. Offline checks do not establish that web citations remain accessible, that mathematical assumptions hold in nature or that a result is original.

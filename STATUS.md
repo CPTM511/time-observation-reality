@@ -1,76 +1,37 @@
-[项目主页](README.md) · [研究议题](https://github.com/CPTM511/time-observation-reality/milestone/1) · [版本历史](CHANGELOG.md)
+# Research assessment
 
-# 时间、观察与现实的统一性研究进展
+**24 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
-2026 年 12 月 24 日上午，上海时间　｜　[研究约定 V1.0](paper/研究约定-V1.0.md)　｜　内部阶段评估
+The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
-**当前最强结论是局部统一和一组可证明的限制。** 在一定的物理模型中，钟走过多久、事件怎样分布、量子仪器读到什么，可以由同一组参数计算。现有观测仍允许把这几件事分开解释。没有一项结果证明第一人称体验必须参与其中。
+## Progress against the research charter
 
-## 一、三层目标走到了哪里
-
-| V1.0 的目标 | 当前证据 | 还缺什么 |
+| Objective | Evidence in hand | What remains |
 |---|---|---|
-| 厘清现有认知 | 八个方向都有阶段判断。18 项猜想已拆成 57 个子问题，逐项保留支持和反对理由。 | 把新增证据逐项并回裁决，标明已到哪一级、原有判断哪里要改。 |
-| 发现新的理论联系 | 已得到有条件的数学关系、反例和可被推翻的定量预报。结果可以在模型内部被检查。 | 与最接近的已有工作逐条对照，独立复算关键证明及数值。模型中的新组合仍须核查原创性。 |
-| 建立新的基础理论 | 已写出能计算的候选机制。一个直接外推失败，修订版与部分观测相容。 | 锁定参数后在新观测上胜过竞争解释。说明一次结果如何确定、体验如何出现，并给出能区分替代说法的检验。 |
+| Clarify existing knowledge | The eight research directions have working assessments. Eighteen hypotheses have been split into 57 questions with rival explanations. | Revisit each assessment as new evidence arrives. Identify where a narrower claim survives a failed test. |
+| Find new theoretical connections | Conditional arguments, counterexamples and quantitative predictions exist. Several can be recomputed from stored inputs. | Compare the arguments against their closest precedents. Independent implementations, external review and an assessment of originality are still needed. |
+| Test a common foundation | A candidate relates a volume density, phase probability and clock rate. Its first late-time extrapolation fails. One revised background fits the selected observations. | Predict independent measurements without retuning. Explain the selection of an outcome and the origin of experience with tests that rival accounts cannot match. |
 
-共享数学形式、由同一物理过程产生、拥有同一本体是三个强度不同的主张。完成一篇论文的工作量可以列清，后两种主张能否成立不能用完成百分比估计。
+These objectives have different standards of proof. Counting papers or assigning a completion percentage would give a misleading impression of the distance to a fundamental theory.
 
-## 二、对初始猜想影响最大的五项结果
+## Five findings that narrow the search
 
-### 1　瞬时变化与历史累积可以写成严格的计时关系
+1. **Adding records can yield a duration formula.** Under a particular composition rule, a guaranteed coherent signal has a Lorentzian form. The rule presupposes directed steps. It leaves the origin of order and the feeling of passage open. [Conditional argument](paper/README.md#from-records-to-duration)
+2. **Two-event statistics can miss global duration.** In a synthetic four-dimensional pair the ratio of maximal proper times lies between 1.8584 and 1.8691. A different measurement on three quantum clocks separates the candidates. A short aperture suppresses the effect. [Three-clock calculation](paper/README.md#three-clocks)
+3. **The distance test rejects one extrapolation.** At three redshifts the first model imposes excessive distance ratios. For the revision, the effect of the new coupling lies far below the measurement scale at the specified benchmark. [Distance test and removal control](paper/README.md#the-distance-test)
+4. **Additional dimensions can be constrained conditionally.** The synthetic beam requires different amounts of hidden deformation depending on whether the whole cross-section is known to avoid a focus. Visible directions alone do not certify that premise. [Geometry and hidden degrees of freedom](paper/README.md#hidden-directions)
+5. **Duration and passage reports test a restricted model.** Even the more permissive ordering accommodates at most 27 of 43 pairs with the stated tolerances. The data leave room for individual scales and stochastic mechanisms. Symmetric branching separately challenges unique personal continuation based on memory alone. [Reports and identity](paper/README.md#direction-memory-and-experience)
 
-在给定有向步骤、两种相反记录、量子概率规则和一类拼接可加性的条件下，记录可保留的共同幅度服从洛伦兹型时长公式。沿路径累积可消去任意的参数名。把这项读数解释为物质钟的固有时仍要加物理假设。积分已使用有向步骤，所以它本身没有解释先后从何而来、过去为何能被记住、当下为何有流逝感。
+## What could move the assessment?
 
-依据为条件推导 E2。[拼接定理 M.3](appendix/M/3.md) · [从记录到物质钟 H.2](appendix/H/2.md)
-
-### 2　相同的局部记录允许不同的整体历时
-
-在一个四维合成例子里，从两个候选宇宙各自按物理体积独立抽取两个事件，所得相对坐标和因果先后分布完全相同。两张指定切片间能积累的最长固有时之比却约为 1.86。这是跨所有可行路径的最长值，不能解读成任何人的年龄相差 86%。
-
-同一例子给两个候选相等先验。三只共用未知初始相位的 508 能级量子钟，若各读一次理想相位，即使汇总全部读数，猜对率至多 50.069%。若能保存完整相干并联合测量三只钟，最优值约 77.452%。只收到很短的波形时，优势又几乎消失。可获得的信息取决于记录方式，也取决于观察者实际拥有的操作。
-
-依据为数学构造与计算 E2、E4。[问题与假设 H.1](appendix/H/1.md) · [数值误差 H.23](appendix/H/23.md) · [同一算例 H.29](appendix/H/29.md)
-
-### 3　最接近统一物理的模型经受了一次失败检验
-
-候选规则把相对体积密度、特定量子相位概率密度写成同一个无量纲函数 $f$。在光锥相同、按物质时空体积均匀取样等前提下，四维物质钟相对参考钟的速率倍率为 $f^{1/4}$。四次方来自四维体积的缩放。把相位和体积认作同一个函数，是尚待检验的新假设。
-
-用 DESI DR2 压缩距离表和协方差作事后核对。按相同共动标尺等假设，第一版在三个低红移点失败。例如红移 0.510 处，横向与径向距离之比的观测中心约 0.6215，模型要求至少 0.7699。修订版加入不同的背景动力学后，可以与六个红移点相容。不过在给出的基准参数下，去掉新增钟率耦合，整张预测表按观测误差和相关性折算后的位移小于 $2.25\times10^{-6}$。这张表没有显示出新增机制的必要性。
-
-依据为公开资料、模型推导及数值复核 E1、E2、E4，跨量之间的识别是假说 E5。[第一版失败 H.31](appendix/H/31.md) · [修订版 H.33](appendix/H/33.md) · [删除检验 H.35](appendix/H/35.md) · [输入均值](evidence/sources/G.md#g24) · [协方差](evidence/sources/G.md#g25)
-
-### 4　高维解释开始有了可计算的排除条件
-
-在指定场耦合上限的三截面合成光束中，任意两处记录都容许该四维模型，三处合起来不容许。五维模型只需容许三个位置上看不见的有效对数半径有约 0.405% 的最大偏差，就能解释可见数据。再确认光束全部横向方向继续一个仿射单位都未出现焦点，最低容许偏差升至约 2.414%。额外观测自身要求全截面的信息。只凭可见方向还不能完成这个检验。
-
-这是 E2、E4 的实验设计依据，未观测到额外维度。[改变误差 K.11](appendix/K/11.md) · [五维反例 K.13c](appendix/K/13c.md)
-
-### 5　时间报告、个人连续性和意识仍须分开
-
-公开虚拟高处行走资料有 43 人同时给出估时和快慢报告。即使允许估时比上下偏移 20%，快慢评分偏移 1 分，并选择最有利的评分方向，跨人固定单调规则最多同时容纳 27 人。允许个人刻度或其他噪声后，仍然可能只有一种底层心理机制。一人一次的资料无法决定这个问题。
-
-记忆、信息共享和后继者的任务表现能约束谁可以读到什么。它们还不能在完美复制或对称分支中唯一指定哪个主体延续。当前也缺乏将意识设为量子坍缩必要原因、跨时间读出未来或宇宙整体主体的独立证据。
-
-前一段为 E1、E2、E4 的公开资料再分析。主体与本体仍含 E6、E7。[原始表核对](paper/时间感与时长/两种时间报告的原表复核.md) · [共同刻度检验](paper/时间感与时长/是否只有一只主观钟.md) · [主体和未来](paper/干预与主体.md)
-
-## 三、什么证据最可能改变判断
-
-| 关键问题 | 有判别力的下一步 | 什么结果会让我们放弃或收窄假说 |
+| Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
-| 同一个场真的控制几何和相位吗 | 用一个通道独立标定，在另一批位置预报钟速比。另测源强、时钟漂移和抽样效率。 | 四次方关系稳定失效，或只改抽样效率就能同样预报独立钟读数。 |
-| 量子态本身能否反过来决定经典几何 | 对同一局域混态的不同远端制备，比较全部局部可读钟值的分布，计算保留原态和输出噪声的取舍。 | 若在保留通常纠缠和测量规则时允许远方选择控制本地无条件记录，放弃该版本。目前这一步仅有研究方案。 |
-| 时间报告是否由同一记忆通路生成 | 同一人、多次任务、独立记忆测量。用一组条件锁定参数，在其他条件预测时长与快慢两项报告。 | 排除代理误差后，统一通路仍无法预测新条件，则收窄机制。即使通过，第一人称为何存在仍是开放问题。 |
+| Does one field govern geometry and phase? | Predict independent clock ratios while controlling source strength, efficiency and drift. | A persistent failure of the fourth-power relation, or equal performance from an efficiency-only control. |
+| Can a single quantum state source a classical field? | Compare local clock statistics for two remote preparations of the same mixed state. | If remote choices control unconditional local records under the stated rules, reject that version. This is currently a proposal. |
+| Do both time reports depend on one pathway? | Test a model on repeated, independently measured, held-out conditions within people. | Failure after accounting for proxy error would narrow that mechanism. Prediction of reports alone would still leave experience unexplained. |
 
-## 四、首版的验收边界
+## Verification status
 
-两卷保留各自的成稿时间和编号。综合卷的十八项裁决仍是当时的判断。附录的新证据是否改变每一项裁决，需要在后续版本逐项登记。现有材料未经历外部同行评议。没有实施新的仪器或人体实验。
+The two volumes retain distinct dates and numbering. The working paper records its original conclusions. Later technical sections must be assessed individually before revising those conclusions. [Reproduction checks](REPRODUCING.md) cover selected cases, including the failure of the first extrapolation. Full independent replication, a comprehensive originality review, external peer review and final acceptance under the charter remain outstanding.
 
-| 研究约定的验收项 | v0.1.0 的状态 |
-|---|---|
-| 1–2　范围和双向审查 | [18 项假说与 57 个子问题](evidence/README.md)分别列出支持、挑战和区分方法。 |
-| 3–5　形式化、复算和追溯 | [定理、反例与计算](appendix/README.md)覆盖部分联系。共同起源缺乏闭合机制。 |
-| 6–8　原创性、失败与障碍 | [首个失败版本](appendix/H/31.md)保留原输入和推导。最接近的既有定理及原创性待逐项审查。 |
-| 9–10　可复现与内部验收 | [重点复算](REPRODUCING.md)覆盖选定数值和证书。全量独立复现、外部评议及逐项终验均未完成。 |
-
-[综合工作论文](paper/working-paper-20261223.pdf) · [反方意见与实验](paper/反方审查与实验.md) · [下一版里程碑](https://github.com/CPTM511/time-observation-reality/milestone/1)
+[Charter and evidence categories](paper/README.md#evidence-standards) · [Version history](CHANGELOG.md)

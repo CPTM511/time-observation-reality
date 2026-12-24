@@ -1,17 +1,19 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# C　实测光钟与量子钟
+# C · Optical clock measurements and quantum clocks
 
-- [C.1　从梯度到相对位置](1.md)　真实光钟
-- [C.2　哪些时长能当经典随机量](2.md)　两段演化
-- [C.3　三参数家族的充要条件](3.md)　全部相位
-- [C.4　所有输入的可见度锐界](4.md)　任意四能级
-- [C.5　同一替代适应所有试验](5.md)　更强的比较
-- [C.6　最优判别与联合操作反例](6.md)　多次使用
-- [C.7　记录强度和相干门槛](7.md)　时间换序
-- [C.8　从相位偏差到试验次数](8.md)　实验误差
-- [C.9　独立探针与真实量级](9.md)　一个二能级钟
-- [C.10　只保留一个经典比特](10.md)　早测反例
-- [C.11　漏检与错报的精确界](11.md)　晚选读出
-- [C.12　怎样选择后续读取](12.md)　统计设计
-- [C.13　钟差微小时的必要代价](13.md)　总制备预算
+Each title opens the original technical section in Chinese.
+
+- [C.1 · From frequency gradients to relative position](1.md)
+- [C.2 · When durations admit a classical random variable](2.md)
+- [C.3 · Necessary and sufficient conditions for a three-parameter family](3.md)
+- [C.4 · Sharp visibility bounds across all inputs](4.md)
+- [C.5 · A single alternative for every trial](5.md)
+- [C.6 · Optimal discrimination and a joint-operation counterexample](6.md)
+- [C.7 · Record strength and the coherence threshold](7.md)
+- [C.8 · From phase bias to trial counts](8.md)
+- [C.9 · Independent probes at physical scales](9.md)
+- [C.10 · Retaining a single classical bit](10.md)
+- [C.11 · Exact bounds for missed detections and false reports](11.md)
+- [C.12 · Choosing the next readout](12.md)
+- [C.13 · The cost of detecting a small clock offset](13.md)

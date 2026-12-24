@@ -1,14 +1,16 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# A　从先后关系恢复几何
+# A · Geometry from causal order
 
-- [A.1　至少需要几维](1.md)　事件先后
-- [A.2　小钻石与大相对速度](2.md)　真空反例
-- [A.3　同一张表，删掉一段](3.md)　最少读数
-- [A.4　两条界能越过多少](4.md)　定量极限
-- [A.5　从时间差读出潮汐](5.md)　局部检验
-- [A.6　整圈数的歧义](6.md)　相位回归
-- [A.7　哪些时段要保留记录](7.md)　重叠区间
-- [A.8　校准与能量代价](8.md)　二值量子钟
-- [A.9　变化的几何与误判](9.md)　联合检验
-- [A.10　盲调节和失效条件](10.md)　自校准
+Each title opens the original technical section in Chinese.
+
+- [A.1 · Minimum dimension consistent with the observations](1.md)
+- [A.2 · Small causal diamonds at high relative speed](2.md)
+- [A.3 · Deleting a segment of the same record](3.md)
+- [A.4 · How far two bounds can be exceeded](4.md)
+- [A.5 · Reading tidal effects from time differences](5.md)
+- [A.6 · Ambiguity in the number of complete cycles](6.md)
+- [A.7 · Choosing observation windows](7.md)
+- [A.8 · Calibration and energy costs](8.md)
+- [A.9 · Changing geometry and false classifications](9.md)
+- [A.10 · Blind adaptation and failure conditions](10.md)

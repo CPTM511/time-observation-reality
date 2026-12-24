@@ -1,28 +1,30 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# G　整体历时与局部历史
+# G · Global duration and local histories
 
-- [G.1　有限阶到底遗漏了什么](1.md)　整体与局部
-- [G.2　按当地密度决定终点](2.md)　尘埃解
-- [G.3　最大时长与静质量](3.md)　共同初始面
-- [G.4　如何给出完整的比例资料](4.md)　局部历史
-- [G.5　恰在下一阶显现](5.md)　幂和匹配
-- [G.6　至少需要多少处变化](6.md)　几何代价
-- [G.7　取整和位置调整](7.md)　达到下限
-- [G.8　有限种校准也可能不够](8.md)　加装仪器
-- [G.9　补充哪类读数可以区分](9.md)　破坏条件
-- [G.10　一个比特和一条连续进度](10.md)　配对读数
-- [G.11　长时段比例的锐界](11.md)　有限切片
-- [G.12　从唯一到实际可读](12.md)　固定尺度
-- [G.13　用概率实现解析分离](13.md)　连续调速
-- [G.14　任意选择速率的下界](14.md)　反方构造
-- [G.15　频率数与跨度的共同限制](15.md)　相位资源
-- [G.16　如何控制保存的量子信息](16.md)　联合测量
-- [G.17　维数怎样影响外推](17.md)　下界证明
-- [G.18　相消投影与最高次幂](18.md)　读出方案
-- [G.19　何时达到抽样极限](19.md)　资源放宽
-- [G.20　三种尾部比例的有限样本](20.md)　同题比较
-- [G.21　覆盖每一个允许的时长](21.md)　调速方案
-- [G.22　一只或多能级钟的读数](22.md)　相位方案
-- [G.23　底噪与时间偏移](23.md)　误差反转
-- [G.24　知道一个整体量还缺什么](24.md)　复算与局限
+Each title opens the original technical section in Chinese.
+
+- [G.1 · What finite-order records miss](1.md)
+- [G.2 · Local density as an endpoint rule](2.md)
+- [G.3 · Maximum duration and rest mass](3.md)
+- [G.4 · Specifying the full set of ratios](4.md)
+- [G.5 · A difference that first appears at the next order](5.md)
+- [G.6 · A lower bound on the number of changes](6.md)
+- [G.7 · Rounding and repositioning](7.md)
+- [G.8 · The limits of finitely many calibrations](8.md)
+- [G.9 · Which additional readings separate the models?](9.md)
+- [G.10 · One bit and a continuous progress variable](10.md)
+- [G.11 · Sharp bounds for the proportion of long durations](11.md)
+- [G.12 · From uniqueness to practical resolution](12.md)
+- [G.13 · Analytic separation by probabilities](13.md)
+- [G.14 · A lower bound when rates can be chosen freely](14.md)
+- [G.15 · Joint constraints on frequency count and span](15.md)
+- [G.16 · Controlling retained quantum information](16.md)
+- [G.17 · How dimension affects extrapolation](17.md)
+- [G.18 · Cancellation by projection and the highest power](18.md)
+- [G.19 · Attaining the sampling limit](19.md)
+- [G.20 · Finite samples for three tail proportions](20.md)
+- [G.21 · Covering every admissible duration](21.md)
+- [G.22 · Readouts from clocks with different level counts](22.md)
+- [G.23 · Background noise and time shifts](23.md)
+- [G.24 · What remains unknown after a global measurement](24.md)

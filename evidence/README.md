@@ -1,50 +1,52 @@
-# 假说与证据  ·  Hypotheses & evidence
+# Hypotheses and evidence
 
-原始 18 项猜想拆成 57 个子问题。每个子问题都保留支持理由、最强反例或竞争假说、检验条件和文献入口。阶段判断来自[综合卷](../paper/十八项假说的裁决.md)，后续更新见[进展合刊](../STATUS.md)。
+[Home](../README.md) · [Current assessment](../STATUS.md) · [Research standards](../paper/README.md#evidence-standards)
 
-E1–E7 区分证据性质，L1–L9 标明具体子命题的工作层次。两者都不表示为真的概率。参见[研究约定](../paper/研究约定-V1.0.md)。
+Each of the 18 hypotheses opens into a set of questions. The 57 entries distinguish a supporting argument, a rival explanation and a test that can separate them. A possible test is a proposal unless a calculation or an observation is explicitly reported.
 
-## 研究问题
+## Research questions
 
-|编号|原始猜想|阶段判断|
+| ID | Question | Present assessment |
 |---|---|---|
-|[H01](claims/H01.md)|宇宙存在比当前可感知时空更加基础的高维结构|证据不足|
-|[H02](claims/H02.md)|时间可能是涌现属性|限定版本有数学证明，物理起源未定|
-|[H03](claims/H03.md)|时间流逝可能依赖观察者的内部结构|部分支持，单一共同刻度需要修正|
-|[H04](claims/H04.md)|宇宙整体可能不存在通常意义上的时间流逝|与竞争理论暂不能区分|
-|[H05](claims/H05.md)|自我与历史信息积累及路径依赖有关|功能层面部分支持，严格身份版本有反例|
-|[H06](claims/H06.md)|意识可以通过某种数学结构进行表征|可测的功能可以，体验的充分必要条件未获证|
-|[H07](claims/H07.md)|观察者的意识可能参与量子坍缩|证据不足，尚无引入的实证必要|
-|[H08](claims/H08.md)|现实的确定可能与信息获取存在基础联系|记录层面支持，唯一客观结局需要修正|
-|[H09](claims/H09.md)|量子纠缠可能参与意识的形成|证据不足|
-|[H10](claims/H10.md)|高维意识可能具有跨时间的信息访问能力|未获得可重复的支持|
-|[H11](claims/H11.md)|未来可能通过某种机制约束现在|作为条件约束成立，作为可控逆因果证据不足|
-|[H12](claims/H12.md)|自由意志可能源于系统的自我建模与调节|功能自主性部分成立，形而上版本未定|
-|[H13](claims/H13.md)|多个意识主体可能发生融合、分裂或重叠|信息边界可变，主体数量暂时无法判断|
-|[H14](claims/H14.md)|意识可能独立于特定生物载体|尚不能区分功能主义和特定载体必要论|
-|[H15](claims/H15.md)|宇宙可能具有某种整体意识|原表述目前不可检验|
-|[H16](claims/H16.md)|物质与意识可能来源于共同的基础结构|可在逻辑上构造，经验上未区分|
-|[H17](claims/H17.md)|时间、意识与现实确定可能具有统一数学机制|共享数学关系已建立，共同物理机制未建立|
-|[H18](claims/H18.md)|宇宙可能具有某种底层算法或生成规则|具体生成规则可检验，任意算法说法无法据此确认|
+| [H01](claims/H01.md) | Is there a physical dimension beyond the spacetime we observe? | Insufficient evidence for an extra direction. |
+| [H02](claims/H02.md) | Can time emerge from relations? | Conditional reconstructions exist. The origin of the ordering assumptions remains open. |
+| [H03](claims/H03.md) | Does felt time depend on the observer’s internal state? | Reports can vary. A single fixed scale across people fails a bounded-error test. |
+| [H04](claims/H04.md) | Could the universe lack a global passage of time? | Current evidence leaves competing interpretations open. |
+| [H05](claims/H05.md) | Is a self constituted by accumulated history? | Path dependence has operational support. A copied history need not select one successor. |
+| [H06](claims/H06.md) | Can a mathematical object characterize consciousness? | Some functional observables admit models. Necessary and sufficient conditions for experience remain unknown. |
+| [H07](claims/H07.md) | Does consciousness contribute to quantum collapse? | The records examined so far do not require a consciousness-dependent term. |
+| [H08](claims/H08.md) | How does acquiring information constrain a physical outcome? | Record formation is constrained. Uniqueness of a global outcome needs an additional argument. |
+| [H09](claims/H09.md) | Does entanglement contribute to conscious experience? | A relevant nonclassical resource and its causal role remain unconfirmed. |
+| [H10](claims/H10.md) | Could a higher-dimensional observer access information across time? | No reproducible evidence for extraordinary temporal access. |
+| [H11](claims/H11.md) | Can future conditions constrain the present? | Conditioning changes inference. Evidence for controllable backward causation is lacking. |
+| [H12](claims/H12.md) | Can self-modelling explain agency? | There is a functional account of control. Its implications for metaphysical freedom remain open. |
+| [H13](claims/H13.md) | Can subjects merge, divide or overlap? | Access boundaries can change. Their relation to the number of experiencing subjects is unresolved. |
+| [H14](claims/H14.md) | Could consciousness be independent of its biological substrate? | Current evidence does not settle whether a particular substrate is necessary. |
+| [H15](claims/H15.md) | Could the universe as a whole have experience? | The unrestricted proposal currently lacks a distinguishing test. |
+| [H16](claims/H16.md) | Could matter and consciousness share a deeper basis? | A common structure is logically possible. Empirical discrimination is missing. |
+| [H17](claims/H17.md) | Can one mechanism explain time, definite records and consciousness? | Several mathematical relations are established within models. A common physical cause remains unconfirmed. |
+| [H18](claims/H18.md) | Could the universe follow an underlying algorithm? | A specified rule can be tested. Unrestricted computation claims are underdetermined. |
 
-## 文献与数据
+## Source register
 
-440 条记录。编号用于追溯，包含数据、预印本、理论先例、相邻工作和未核实线索。每条注明所支持的范围与不能推出的结论。未按独立证据数计数。
+440 entries include datasets, theory, reviews and research leads. Several entries can refer to the same observations. The count measures the size of the catalog. It cannot measure independent confirmation.
 
-- [G　时空、引力与宇宙学](sources/G.md)　99
+- [G · Spacetime, gravity and cosmology](sources/G.md) · 99
 
-- [T　钟、时间与热力学](sources/T.md)　94
+- [T · Clocks, time and thermodynamics](sources/T.md) · 94
 
-- [Q　量子测量与记录](sources/Q.md)　68
+- [Q · Quantum measurement and records](sources/Q.md) · 68
 
-- [F　因果、边界与决策](sources/F.md)　33
+- [F · Causation, boundary conditions and decisions](sources/F.md) · 33
 
-- [C　意识、记忆与自我](sources/C.md)　30
+- [C · Consciousness, memory and the self](sources/C.md) · 30
 
-- [O　本体、计算与解释](sources/O.md)　24
+- [O · Ontology, computation and explanation](sources/O.md) · 24
 
-- [U　跨领域联系与候选机制](sources/U.md)　92
+- [U · Connections across fields and candidate mechanisms](sources/U.md) · 92
 
-## 可复用数据
+## Source files
 
-[问题](questions.json) · [竞争解释](competition.json) · [逐条文献记录](sources.jsonl) · [生成程序](../tools/index.py)
+[English register](register.en.json) · [Index generator](../tools/index.py)
+
+Original records in Chinese · [Questions](questions.json) · [Competing accounts](competition.json) · [Annotated sources](sources.jsonl)

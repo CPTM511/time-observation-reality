@@ -1,39 +1,41 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# H　一个场能否同时解释钟率和相位
+# H · Can one field govern clock rate and phase?
 
-- [H.1　一个场，四种读法](1.md)　共同问题
-- [H.2　从体积读出到钟率](2.md)　局部几何
-- [H.3　同一应力的紧致宇宙](3.md)　场方程
-- [H.4　波的周期与体积](4.md)　空间闭合
-- [H.5　一个极大值与全部先后表](5.md)　因果时长
-- [H.6　记录阶数乘上时空维数](6.md)　代价下限
-- [H.7　低阶为何没有差别](7.md)　显式构造
-- [H.8　统一角度的平坦估计](8.md)　峰与符号
-- [H.9　增加一个事件会怎样](9.md)　双向界
-- [H.10　同一个谱怎样制备钟](10.md)　守恒读出
-- [H.11　多一只钟或多一格相干](11.md)　参照带宽
-- [H.12　信号放大和失谐](12.md)　参照误差
-- [H.13　从完全相同到几乎正交](13.md)　能量扇区
-- [H.14　保留每一个读数仍会损失什么](14.md)　相位记录
-- [H.15　未知原点的代价](15.md)　样本数
-- [H.16　下一次可以看着上次来测](16.md)　适应性
-- [H.17　有多少只钟必须一起保留](17.md)　相干记忆
-- [H.18　不知道哪一些钟可用](18.md)　失相干
-- [H.19　稀疏极限中的台阶](19.md)　未知位置
-- [H.20　哪些极限严格居中](20.md)　临界位置
-- [H.21　用二值投影分析任意联合测量](21.md)　完全混合
-- [H.22　上下界和连续过渡](22.md)　有限噪声
-- [H.23　三只钟与四个能级的反例](23.md)　计算检验
-- [H.24　到九成正确要多少份](24.md)　误差保证
-- [H.25　窗外的波去了哪里](25.md)　短窗限制
-- [H.26　两段幂律和一次饱和](26.md)　局部记录
-- [H.27　何时几乎保留全部信息](27.md)　命中计数
-- [H.28　最小特征值与时间分辨率](28.md)　恢复整只钟
-- [H.29　对照时长、先后、计数和相干](29.md)　同一宇宙
-- [H.30　能量条件和微扰风险](30.md)　检验一
-- [H.31　红移资料淘汰直接外推](31.md)　检验二
-- [H.32　容纳晚期背景的代价](32.md)　修订方案
-- [H.33　消去标尺后还剩多少信号](33.md)　实测比较
-- [H.34　太阳系与双信使约束](34.md)　局域限制
-- [H.35　哪些观察能迫使我们恢复它](35.md)　删去新机制
+Each title opens the original technical section in Chinese.
+
+- [H.1 · One field and four ways to read it](1.md)
+- [H.2 · From physical volume to clock rate](2.md)
+- [H.3 · Compact universes with the same stress tensor](3.md)
+- [H.4 · Wave period and volume](4.md)
+- [H.5 · A maximum and the full set of ordering statistics](5.md)
+- [H.6 · Record order times spacetime dimension](6.md)
+- [H.7 · Why lower orders coincide](7.md)
+- [H.8 · Uniform estimates over phase](8.md)
+- [H.9 · Adding one more event](9.md)
+- [H.10 · Preparing clocks from the same spectrum](10.md)
+- [H.11 · One more clock or one more step of coherence](11.md)
+- [H.12 · Signal amplification and detuning](12.md)
+- [H.13 · From identical states to near orthogonality](13.md)
+- [H.14 · What is lost even when every reading is kept?](14.md)
+- [H.15 · The cost of an unknown origin](15.md)
+- [H.16 · Adaptive measurement using earlier outcomes](16.md)
+- [H.17 · How many clocks must be retained together?](17.md)
+- [H.18 · Uncertainty about which clocks are available](18.md)
+- [H.19 · Steps in the sparse limit](19.md)
+- [H.20 · Strictly intermediate limits](20.md)
+- [H.21 · Binary projections for general joint measurements](21.md)
+- [H.22 · Upper and lower bounds through a continuous transition](22.md)
+- [H.23 · Three clocks and a four-level counterexample](23.md)
+- [H.24 · Copies required for 90% success](24.md)
+- [H.25 · The part of the wave outside the window](25.md)
+- [H.26 · Two power laws and saturation](26.md)
+- [H.27 · Conditions for retaining almost all information](27.md)
+- [H.28 · The smallest eigenvalue and time resolution](28.md)
+- [H.29 · Duration, order, counting and coherence in one example](29.md)
+- [H.30 · Energy conditions and perturbation risks](30.md)
+- [H.31 · Redshift data reject the direct extrapolation](31.md)
+- [H.32 · The cost of allowing a late-time background](32.md)
+- [H.33 · What remains after eliminating the ruler scale?](33.md)
+- [H.34 · Solar System and multimessenger constraints](34.md)
+- [H.35 · Which measurements require the coupling?](35.md)

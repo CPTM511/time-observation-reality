@@ -1,265 +1,283 @@
-# 数学与技术附录  ·  Technical companion
+# Technical companion
 
-227 节。这里的 A–K 及 M 是技术附录编号，和[综合卷 A–T](../paper/复核路径.md)分开。H.1 是技术章节，H01 是研究假说。B.0、B.7 对应离线版 B 组的导言与算例。
+[English overview](../paper/README.md) · [Evidence](../evidence/README.md) · [Programs](../experiments/README.md) · [Offline editions](../readers/README.md)
 
-从[拼接定理](M/3.md)到[新增物理假设](H/2.md)，再看[数据排除](H/31.md)、[相容性](H/33.md)与[删除试验](H/35.md)。[交互图](../readers/README.md) · [计算程序](../experiments/README.md) · [文献](../evidence/README.md)
+The 227 entries below open the original mathematical manuscripts in Chinese. Each English title describes the question or calculation in that section. H.1 is a section, H01 is a hypothesis and study H belongs to the earlier paper. B.0 and B.7 index the introduction and worked example in the offline edition.
 
-## A　从先后关系恢复几何
+## A short reading sequence
 
-- [A.1　至少需要几维](A/1.md)　事件先后
-- [A.2　小钻石与大相对速度](A/2.md)　真空反例
-- [A.3　同一张表，删掉一段](A/3.md)　最少读数
-- [A.4　两条界能越过多少](A/4.md)　定量极限
-- [A.5　从时间差读出潮汐](A/5.md)　局部检验
-- [A.6　整圈数的歧义](A/6.md)　相位回归
-- [A.7　哪些时段要保留记录](A/7.md)　重叠区间
-- [A.8　校准与能量代价](A/8.md)　二值量子钟
-- [A.9　变化的几何与误判](A/9.md)　联合检验
-- [A.10　盲调节和失效条件](A/10.md)　自校准
+Start with [additivity](M/3.md), identify the [extra physical assumption](H/2.md), then examine the [failed extrapolation](H/31.md), [revised model](H/33.md) and [removal test](H/35.md). For a separate route through the three-clock example, see [the physical setup](H/1.md), [integer bounds](H/23.md) and [limited access](H/29.md).
 
-## B　膨胀史与有限阶资料
+## Browse by subject
 
-- [B.0　资料与单位](B/0.md)　宇宙钟
-- [B.1　时序仍遗漏的自由](B/1.md)　任意有限阶
-- [B.2　独立改变三种读数](B/2.md)　两点全分布
-- [B.3　唯一性的临界线](B/3.md)　有限动量层
-- [B.4　一对共同上下界](B/4.md)　任意正谱
-- [B.5　边界与单交叉](B/5.md)　真空项未知
-- [B.6　精确资料的分辨率](B/6.md)　误差上界
-- [B.7　补测位置与真实误差](B/7.md)　算例与反查
+- [A · Geometry from causal order](A/README.md)
+- [B · Expansion history and finite-order data](B/README.md)
+- [C · Optical clock measurements and quantum clocks](C/README.md)
+- [M · Records, geometry and readout](M/README.md)
+- [D · Cosmological distances and elapsed time](D/README.md)
+- [E · Matter-wave interference](E/README.md)
+- [F · The arrow of time in a thermal bath](F/README.md)
+- [G · Global duration and local histories](G/README.md)
+- [J · Multimessenger observations and radio sources](J/README.md)
+- [H · Can one field govern clock rate and phase?](H/README.md)
+- [K · Beam focusing and scalar field excursions](K/README.md)
 
-## C　实测光钟与量子钟
+## A · Geometry from causal order
 
-- [C.1　从梯度到相对位置](C/1.md)　真实光钟
-- [C.2　哪些时长能当经典随机量](C/2.md)　两段演化
-- [C.3　三参数家族的充要条件](C/3.md)　全部相位
-- [C.4　所有输入的可见度锐界](C/4.md)　任意四能级
-- [C.5　同一替代适应所有试验](C/5.md)　更强的比较
-- [C.6　最优判别与联合操作反例](C/6.md)　多次使用
-- [C.7　记录强度和相干门槛](C/7.md)　时间换序
-- [C.8　从相位偏差到试验次数](C/8.md)　实验误差
-- [C.9　独立探针与真实量级](C/9.md)　一个二能级钟
-- [C.10　只保留一个经典比特](C/10.md)　早测反例
-- [C.11　漏检与错报的精确界](C/11.md)　晚选读出
-- [C.12　怎样选择后续读取](C/12.md)　统计设计
-- [C.13　钟差微小时的必要代价](C/13.md)　总制备预算
+- [A.1 · Minimum dimension consistent with the observations](A/1.md)
+- [A.2 · Small causal diamonds at high relative speed](A/2.md)
+- [A.3 · Deleting a segment of the same record](A/3.md)
+- [A.4 · How far two bounds can be exceeded](A/4.md)
+- [A.5 · Reading tidal effects from time differences](A/5.md)
+- [A.6 · Ambiguity in the number of complete cycles](A/6.md)
+- [A.7 · Choosing observation windows](A/7.md)
+- [A.8 · Calibration and energy costs](A/8.md)
+- [A.9 · Changing geometry and false classifications](A/9.md)
+- [A.10 · Blind adaptation and failure conditions](A/10.md)
 
-## M　记录、几何和读出
+## B · Expansion history and finite-order data
 
-- [M.1　重叠何以等于时长](M/1.md)　二元分布
-- [M.2　固定输入和共同保证](M/2.md)　相干实现
-- [M.3　由可加性到洛伦兹几何](M/3.md)　拼接定理
-- [M.4　仍可有三种计时读数](M/4.md)　相同光锥
-- [M.5　四轴门槛和近似恢复](M/5.md)　稳健检验
-- [M.6　哪些方向允许相对运动](M/6.md)　观察者互换
-- [M.7　锂离子与 μ 子检验](M/7.md)　真实运动钟
-- [M.8　知道先验能改变什么](M/8.md)　决策次序
-- [M.9　相同时长的精确范围](M/9.md)　判断收益
-- [M.10　一个可越过的通过率上限](M/10.md)　三种问题
-- [M.11　坐标与物理操作的区别](M/11.md)　主动变换
-- [M.12　统一交还的维数代价](M/12.md)　量子记忆
-- [M.13　四轴和五轴的精确界](M/13.md)　三能级极限
-- [M.14　回答与交还的差别](M/14.md)　晚选一道题
+- [B.0 · Data and units](B/0.md)
+- [B.1 · What chronological order leaves undetermined](B/1.md)
+- [B.2 · Varying three observables independently](B/2.md)
+- [B.3 · The threshold for uniqueness](B/3.md)
+- [B.4 · A common pair of upper and lower bounds](B/4.md)
+- [B.5 · Boundary conditions and single crossings](B/5.md)
+- [B.6 · Resolution with exact data](B/6.md)
+- [B.7 · Where to measure next under realistic uncertainty](B/7.md)
 
-## D　宇宙学距离与历时
+## C · Optical clock measurements and quantum clocks
 
-- [D.1　从光路到固有时](D/1.md)　宇宙学读数
-- [D.2　一次交叉与两个极端](D/2.md)　固定距离
-- [D.3　有限读数的共同极值](D/3.md)　广义矩
-- [D.4　中间值和光滑近似](D/4.md)　非线性问题
-- [D.5　什么时候历史唯一](D/5.md)　声速限制
-- [D.6　在哪里补测一次](D/6.md)　合成宇宙
-- [D.7　先问中心是否相容](D/7.md)　巡天数据
-- [D.8　误差与物质假设](D/8.md)　时长范围
-- [D.9　怎样验证数值端点](D/9.md)　连续历史
-- [D.10　曲率与红移窗口](D/10.md)　系统偏差
-- [D.11　从宇宙历史到不等式](D/11.md)　无加速假设
-- [D.12　同一表的强弱信号](D/12.md)　检验力
-- [D.13　联合限制与源的歧义](D/13.md)　高能光子
-- [D.14　从叠加光谱到斜率](D/14.md)　星系年龄
-- [D.15　怎样换算单点速率](D/15.md)　年龄窗口
-- [D.16　声学尺与年龄的联合解](D/16.md)　绝对物理钟
-- [D.17　两组能否共用同一偏移](D/17.md)　共同标定
+- [C.1 · From frequency gradients to relative position](C/1.md)
+- [C.2 · When durations admit a classical random variable](C/2.md)
+- [C.3 · Necessary and sufficient conditions for a three-parameter family](C/3.md)
+- [C.4 · Sharp visibility bounds across all inputs](C/4.md)
+- [C.5 · A single alternative for every trial](C/5.md)
+- [C.6 · Optimal discrimination and a joint-operation counterexample](C/6.md)
+- [C.7 · Record strength and the coherence threshold](C/7.md)
+- [C.8 · From phase bias to trial counts](C/8.md)
+- [C.9 · Independent probes at physical scales](C/9.md)
+- [C.10 · Retaining a single classical bit](C/10.md)
+- [C.11 · Exact bounds for missed detections and false reports](C/11.md)
+- [C.12 · Choosing the next readout](C/12.md)
+- [C.13 · The cost of detecting a small clock offset](C/13.md)
 
-## E　物质波干涉
+## M · Records, geometry and readout
 
-- [E.1　质量、速度和两套校准](E/1.md)　原始扫描
-- [E.2　保留相位与傅里叶符号](E/2.md)　光学传播
-- [E.3　对未见扫描的预测](E/3.md)　留出检验
-- [E.4　模型败在哪些功率](E/4.md)　负面结果
-- [E.5　绝对通量能排除什么](E/5.md)　光学条件
-- [E.6　所有谐波的共同替代](E/6.md)　随机冲量
-- [E.7　重算宏观性指标](E/7.md)　后验分位
-- [E.8　技术比例的影响](E/8.md)　形状信息
-- [E.9　衰减反而增强信号](E/9.md)　混合条纹
-- [E.10　几乎相同的完整预测](E/10.md)　两种成因
-- [E.11　成功率为何低于 51%](E/11.md)　统计界限
-- [E.12　质量切换与谱唯一性](E/12.md)　时间反演
-- [E.13　不同动力学的相同读数](E/13.md)　不可见区间
-- [E.14　消去共同损失和扩散](E/14.md)　三档分离
-- [E.15　足以推翻整类解释的界](E/15.md)　四档检验
-- [E.16　有限阶和全部整数档](E/16.md)　间距折叠
-- [E.17　临界带宽与歧义维数](E/17.md)　多组步长
-- [E.18　哪些间距值得测](E/18.md)　实验建议
-- [E.19　同时控制三档的误报](E/19.md)　联合规则
-- [E.20　必要与充分的读出数](E/20.md)　有效样本
-- [E.21　能否同时推回粒子分布](E/21.md)　相位反转
+- [M.1 · When overlap measures duration](M/1.md)
+- [M.2 · Fixed inputs and a common guarantee](M/2.md)
+- [M.3 · From additivity to Lorentzian geometry](M/3.md)
+- [M.4 · Three distinct readings of duration](M/4.md)
+- [M.5 · The four-axis threshold and approximate recovery](M/5.md)
+- [M.6 · Directions that admit relative motion](M/6.md)
+- [M.7 · Tests with lithium ions and muons](M/7.md)
+- [M.8 · How a known prior changes the problem](M/8.md)
+- [M.9 · The exact range at equal duration](M/9.md)
+- [M.10 · Exceeding a proposed success ceiling](M/10.md)
+- [M.11 · Coordinates and physical operations](M/11.md)
+- [M.12 · The dimension cost of returning a common state](M/12.md)
+- [M.13 · Exact bounds for four and five axes](M/13.md)
+- [M.14 · Reporting an answer and returning a state](M/14.md)
 
-## F　热浴中的时间方向
+## D · Cosmological distances and elapsed time
 
-- [F.1　可逆过程能否保留历史](F/1.md)　预测与方向
-- [F.2　九份位置轨迹](F/2.md)　光镊实测
-- [F.3　一步预测的替代解释](F/3.md)　保留历史
-- [F.4　有限样本的假箭头](F/4.md)　倒放检验
-- [F.5　完整三点表的充要条件](F/5.md)　平衡链
-- [F.6　离真实表最近的平衡解释](F/6.md)　最小结构
-- [F.7　第四次的预测范围](F/7.md)　再读一次
-- [F.8　固定边缘的联合实现](F/8.md)　隐藏流
-- [F.9　最小散度与最大重叠](F/9.md)　二值观测
-- [F.10　能隐藏到什么程度](F/10.md)　方向判断
-- [F.11　方向与耗散的精确权衡](F/11.md)　两色环
-- [F.12　哪些变量需要反号](F/12.md)　反演条件
-- [F.13　可见概率固定的空间](F/13.md)　六项读数
-- [F.14　哪些连续过程存在](F/14.md)　速率间隙
-- [F.15　正谱仍不够](F/15.md)　一个半步
-- [F.16　未观测的维数不限](F/16.md)　误差界
-- [F.17　用绝对值检查中间时刻](F/17.md)　三个标签
-- [F.18　看不出方向仍有约束](F/18.md)　相位环
-- [F.19　三档方案的充分次数](F/19.md)　检验力
-- [F.20　必要次数与散度率下限](F/20.md)　近邻模型
+- [D.1 · From light paths to proper time](D/1.md)
+- [D.2 · One crossing and two extremes](D/2.md)
+- [D.3 · Joint extrema from finitely many observations](D/3.md)
+- [D.4 · Intermediate values and smooth approximation](D/4.md)
+- [D.5 · When a history is unique](D/5.md)
+- [D.6 · Choosing one more measurement](D/6.md)
+- [D.7 · Compatibility of the central estimates](D/7.md)
+- [D.8 · Uncertainty and assumptions about matter](D/8.md)
+- [D.9 · Verifying numerical endpoints](D/9.md)
+- [D.10 · Curvature and redshift windows](D/10.md)
+- [D.11 · From expansion histories to inequalities](D/11.md)
+- [D.12 · Strong and weak signals in the same table](D/12.md)
+- [D.13 · Joint constraints and uncertainty about the source](D/13.md)
+- [D.14 · From stacked spectra to slopes](D/14.md)
+- [D.15 · Converting a local rate](D/15.md)
+- [D.16 · Joint solutions for ages and the acoustic ruler](D/16.md)
+- [D.17 · Can two groups share one offset?](D/17.md)
 
-## G　整体历时与局部历史
+## E · Matter-wave interference
 
-- [G.1　有限阶到底遗漏了什么](G/1.md)　整体与局部
-- [G.2　按当地密度决定终点](G/2.md)　尘埃解
-- [G.3　最大时长与静质量](G/3.md)　共同初始面
-- [G.4　如何给出完整的比例资料](G/4.md)　局部历史
-- [G.5　恰在下一阶显现](G/5.md)　幂和匹配
-- [G.6　至少需要多少处变化](G/6.md)　几何代价
-- [G.7　取整和位置调整](G/7.md)　达到下限
-- [G.8　有限种校准也可能不够](G/8.md)　加装仪器
-- [G.9　补充哪类读数可以区分](G/9.md)　破坏条件
-- [G.10　一个比特和一条连续进度](G/10.md)　配对读数
-- [G.11　长时段比例的锐界](G/11.md)　有限切片
-- [G.12　从唯一到实际可读](G/12.md)　固定尺度
-- [G.13　用概率实现解析分离](G/13.md)　连续调速
-- [G.14　任意选择速率的下界](G/14.md)　反方构造
-- [G.15　频率数与跨度的共同限制](G/15.md)　相位资源
-- [G.16　如何控制保存的量子信息](G/16.md)　联合测量
-- [G.17　维数怎样影响外推](G/17.md)　下界证明
-- [G.18　相消投影与最高次幂](G/18.md)　读出方案
-- [G.19　何时达到抽样极限](G/19.md)　资源放宽
-- [G.20　三种尾部比例的有限样本](G/20.md)　同题比较
-- [G.21　覆盖每一个允许的时长](G/21.md)　调速方案
-- [G.22　一只或多能级钟的读数](G/22.md)　相位方案
-- [G.23　底噪与时间偏移](G/23.md)　误差反转
-- [G.24　知道一个整体量还缺什么](G/24.md)　复算与局限
+- [E.1 · Mass, velocity and two calibrations](E/1.md)
+- [E.2 · Phase retention and the Fourier sign convention](E/2.md)
+- [E.3 · Predicting a held-out scan](E/3.md)
+- [E.4 · Powers at which the model fails](E/4.md)
+- [E.5 · What absolute flux can rule out](E/5.md)
+- [E.6 · An alternative across all harmonics](E/6.md)
+- [E.7 · Recomputing the macroscopicity measure](E/7.md)
+- [E.8 · Sensitivity to technical scale factors](E/8.md)
+- [E.9 · When attenuation strengthens a signal](E/9.md)
+- [E.10 · Nearly identical full predictions](E/10.md)
+- [E.11 · Why success stays below 51%](E/11.md)
+- [E.12 · Switching masses and spectral uniqueness](E/12.md)
+- [E.13 · Different dynamics with identical readings](E/13.md)
+- [E.14 · Eliminating common loss and diffusion](E/14.md)
+- [E.15 · A bound that rules out a family of explanations](E/15.md)
+- [E.16 · Finite orders and all integer settings](E/16.md)
+- [E.17 · Critical bandwidth and the dimension of ambiguity](E/17.md)
+- [E.18 · Choosing spacings to measure](E/18.md)
+- [E.19 · Controlling false alarms across three settings](E/19.md)
+- [E.20 · How many readings are necessary and sufficient?](E/20.md)
+- [E.21 · Recovering particle distributions at the same time](E/21.md)
 
-## J　双信使与射电源
+## F · The arrow of time in a thermal bath
 
-- [J.1　到达差与振幅距离](J/1.md)　两种信使
-- [J.2　怎样还原条件似然](J/2.md)　测距先验
-- [J.3　标准传播仍在峰顶附近](J/3.md)　真实样本
-- [J.4　朝向与标定的影响](J/4.md)　竞争解释
-- [J.5　从标定表重建射电读数](J/5.md)　复可见度
-- [J.6　把两个时刻叠在一起](J/6.md)　点源近似
-- [J.7　光心为什么不一定可读](J/7.md)　有限基线
-- [J.8　未知亮度下的单侧保证](J/8.md)　非负图像
-- [J.9　指定两个位置窗口](J/9.md)　范围敏感性
-- [J.10　单一位置阈值的失败](J/10.md)　共同天区
-- [J.11　高斯测量的最优功效](J/11.md)　两期总量已知
-- [J.12　凸接受域的限制](J/12.md)　总量完全未知
-- [J.13　两个端点与无限多亮度](J/13.md)　只限比例
-- [J.14　同一记录的另一种判法](J/14.md)　非线性检验
-- [J.15　观测设计与数值复验](J/15.md)　功效范围
-- [J.16　从基线到扫描和整天](J/16.md)　误差相关
-- [J.17　有限方向的速度集合](J/17.md)　真实运动
-- [J.18　光从哪里来与何时来](J/18.md)　两期光心
-- [J.19　轨迹能携带的最少信息](J/19.md)　多个时刻
-- [J.20　共用参照误差的影响](J/20.md)　三期实测
-- [J.21　减速和发光标签的替代](J/21.md)　反方复查
-- [J.22　把位移放回引力波样本](J/22.md)　条件筛选
-- [J.23　下一次观测缺什么](J/23.md)　解释范围
+- [F.1 · Can a reversible process retain a history?](F/1.md)
+- [F.2 · Nine position trajectories](F/2.md)
+- [F.3 · An alternative explanation for one-step prediction](F/3.md)
+- [F.4 · An apparent arrow of time in finite samples](F/4.md)
+- [F.5 · Conditions for a complete three-point table](F/5.md)
+- [F.6 · The closest equilibrium account of an observed table](F/6.md)
+- [F.7 · Prediction intervals for a fourth observation](F/7.md)
+- [F.8 · Joint realizations with fixed marginals](F/8.md)
+- [F.9 · Minimum divergence and maximum overlap](F/9.md)
+- [F.10 · How much structure can remain hidden?](F/10.md)
+- [F.11 · The exact trade-off between direction and dissipation](F/11.md)
+- [F.12 · Variables that must reverse sign](F/12.md)
+- [F.13 · Models with fixed visible probabilities](F/13.md)
+- [F.14 · Which continuous processes exist?](F/14.md)
+- [F.15 · Why a positive spectrum is insufficient](F/15.md)
+- [F.16 · Unbounded hidden dimension](F/16.md)
+- [F.17 · Checking an intermediate time with absolute values](F/17.md)
+- [F.18 · Constraints that survive a loss of directional information](F/18.md)
+- [F.19 · Sufficient trials for a three-setting design](F/19.md)
+- [F.20 · Necessary trials and a lower bound on the divergence rate](F/20.md)
 
-## H　一个场能否同时解释钟率和相位
+## G · Global duration and local histories
 
-- [H.1　一个场，四种读法](H/1.md)　共同问题
-- [H.2　从体积读出到钟率](H/2.md)　局部几何
-- [H.3　同一应力的紧致宇宙](H/3.md)　场方程
-- [H.4　波的周期与体积](H/4.md)　空间闭合
-- [H.5　一个极大值与全部先后表](H/5.md)　因果时长
-- [H.6　记录阶数乘上时空维数](H/6.md)　代价下限
-- [H.7　低阶为何没有差别](H/7.md)　显式构造
-- [H.8　统一角度的平坦估计](H/8.md)　峰与符号
-- [H.9　增加一个事件会怎样](H/9.md)　双向界
-- [H.10　同一个谱怎样制备钟](H/10.md)　守恒读出
-- [H.11　多一只钟或多一格相干](H/11.md)　参照带宽
-- [H.12　信号放大和失谐](H/12.md)　参照误差
-- [H.13　从完全相同到几乎正交](H/13.md)　能量扇区
-- [H.14　保留每一个读数仍会损失什么](H/14.md)　相位记录
-- [H.15　未知原点的代价](H/15.md)　样本数
-- [H.16　下一次可以看着上次来测](H/16.md)　适应性
-- [H.17　有多少只钟必须一起保留](H/17.md)　相干记忆
-- [H.18　不知道哪一些钟可用](H/18.md)　失相干
-- [H.19　稀疏极限中的台阶](H/19.md)　未知位置
-- [H.20　哪些极限严格居中](H/20.md)　临界位置
-- [H.21　用二值投影分析任意联合测量](H/21.md)　完全混合
-- [H.22　上下界和连续过渡](H/22.md)　有限噪声
-- [H.23　三只钟与四个能级的反例](H/23.md)　计算检验
-- [H.24　到九成正确要多少份](H/24.md)　误差保证
-- [H.25　窗外的波去了哪里](H/25.md)　短窗限制
-- [H.26　两段幂律和一次饱和](H/26.md)　局部记录
-- [H.27　何时几乎保留全部信息](H/27.md)　命中计数
-- [H.28　最小特征值与时间分辨率](H/28.md)　恢复整只钟
-- [H.29　对照时长、先后、计数和相干](H/29.md)　同一宇宙
-- [H.30　能量条件和微扰风险](H/30.md)　检验一
-- [H.31　红移资料淘汰直接外推](H/31.md)　检验二
-- [H.32　容纳晚期背景的代价](H/32.md)　修订方案
-- [H.33　消去标尺后还剩多少信号](H/33.md)　实测比较
-- [H.34　太阳系与双信使约束](H/34.md)　局域限制
-- [H.35　哪些观察能迫使我们恢复它](H/35.md)　删去新机制
+- [G.1 · What finite-order records miss](G/1.md)
+- [G.2 · Local density as an endpoint rule](G/2.md)
+- [G.3 · Maximum duration and rest mass](G/3.md)
+- [G.4 · Specifying the full set of ratios](G/4.md)
+- [G.5 · A difference that first appears at the next order](G/5.md)
+- [G.6 · A lower bound on the number of changes](G/6.md)
+- [G.7 · Rounding and repositioning](G/7.md)
+- [G.8 · The limits of finitely many calibrations](G/8.md)
+- [G.9 · Which additional readings separate the models?](G/9.md)
+- [G.10 · One bit and a continuous progress variable](G/10.md)
+- [G.11 · Sharp bounds for the proportion of long durations](G/11.md)
+- [G.12 · From uniqueness to practical resolution](G/12.md)
+- [G.13 · Analytic separation by probabilities](G/13.md)
+- [G.14 · A lower bound when rates can be chosen freely](G/14.md)
+- [G.15 · Joint constraints on frequency count and span](G/15.md)
+- [G.16 · Controlling retained quantum information](G/16.md)
+- [G.17 · How dimension affects extrapolation](G/17.md)
+- [G.18 · Cancellation by projection and the highest power](G/18.md)
+- [G.19 · Attaining the sampling limit](G/19.md)
+- [G.20 · Finite samples for three tail proportions](G/20.md)
+- [G.21 · Covering every admissible duration](G/21.md)
+- [G.22 · Readouts from clocks with different level counts](G/22.md)
+- [G.23 · Background noise and time shifts](G/23.md)
+- [G.24 · What remains unknown after a global measurement](G/24.md)
 
-## K　光束聚焦与标量场的路径
+## J · Multimessenger observations and radio sources
 
-- [K.1　距离能否限制场的变化](K/1.md)　问题
-- [K.2　四维正标量与聚焦](K/2.md)　光束
-- [K.3　带精确余项的有限区间](K/3.md)　第一条界
-- [K.4　两端膨胀率和经过的刻度](K/4.md)　过零
-- [K.5　完整边界与恢复](K/5.md)　再加倍率
-- [K.6　怎样实现可行的边界数据](K/6.md)　等号与反例
-- [K.7　斜率消去、噪声和凸检验](K/7.md)　有限取样
-- [K.8　钟和光分别读到什么](K/8.md)　物理刻度
-- [K.9　从零半径出发的额外约束](K/9.md)　观测起点
-- [K.10　由起点到整串实测量](K/10.md)　多次记录
-- [K.11　可被推翻的合成例子](K/11.md)　误差检验
-- [K.12　一条曲线还是几个点](K/12.md)　连续读数
-- [K.13　哪些假设一撤就不成立](K/13.md)　条件审查
-- [K.13a　整个光束的形状](K/13a.md)　维数
-- [K.13b　只见一部分屏幕能否推断全体](K/13b.md)　隐藏轴
-- [K.13c　允许隐藏方向变化多少](K/13c.md)　可检验代价
-- [K.14　把时长与场程放在同一坐标](K/14.md)　背景
-- [K.15　倒数仿射速度的最优性](K/15.md)　固定历时
-- [K.16　随终点变化的值函数](K/16.md)　证明
-- [K.17　最小场程与所有中间值](K/17.md)　可达性
-- [K.18　如何实现这些膨胀史](K/18.md)　场方程
-- [K.19　从有限距离到联合检验](K/19.md)　观测量
-- [K.20　防止漏过陡峭的变化](K/20.md)　连续上界
-- [K.21　没有独立物质下限](K/21.md)　首轮数据
-- [K.22　包围整个曲线族](K/22.md)　复核
-- [K.23　物质占去多少动能](K/23.md)　无压物质
-- [K.24　一条历史给邻近参数的上界](K/24.md)　共同约束
-- [K.25　从物质假设到场程余量](K/25.md)　第二轮数据
-- [K.26　怎样复核微分方程和舍入](K/26.md)　区间计算
-- [K.27　查找在边界上相切的背景](K/27.md)　最后的物质比例
-- [K.28　用正权排除一切更大的物质项](K/28.md)　全局证明
-- [K.29　为什么是平方根](K/29.md)　临界律
-- [K.30　引力波与电磁光度](K/30.md)　换回物质钟
-- [K.31　有限耦合下的容许偏离](K/31.md)　实用界
-- [K.32　不允许任意改变红移标签](K/32.md)　边界邻域
-- [K.33　为何临界信号的指数为 1.5](K/33.md)　单点仪器
-- [K.34　斜率受限后的信号](K/34.md)　速率连续性
-- [K.35　空间平均怎样改变导数信息](K/35.md)　有限窗口
-- [K.36　平方与一个对数因子](K/36.md)　两端的效应
-- [K.37　窗口和响应一起缩小](K/37.md)　极限顺序
-- [K.38　用相同协方差重算](K/38.md)　窗口复核
-- [K.39　等效解释、局限和下一项测量](K/39.md)　证据上限
+- [J.1 · Arrival-time differences and amplitude distance](J/1.md)
+- [J.2 · Reconstructing a conditional likelihood](J/2.md)
+- [J.3 · Standard propagation near the likelihood peak](J/3.md)
+- [J.4 · Orientation and calibration](J/4.md)
+- [J.5 · Reconstructing radio measurements from calibration tables](J/5.md)
+- [J.6 · Combining two epochs](J/6.md)
+- [J.7 · When the brightness centroid is inaccessible](J/7.md)
+- [J.8 · A one-sided guarantee for unknown brightness](J/8.md)
+- [J.9 · Two specified position windows](J/9.md)
+- [J.10 · Failure of a single position threshold](J/10.md)
+- [J.11 · Optimal power under Gaussian measurements](J/11.md)
+- [J.12 · Limits of convex acceptance regions](J/12.md)
+- [J.13 · Two endpoints and infinitely many brightness profiles](J/13.md)
+- [J.14 · Another decision rule for the same record](J/14.md)
+- [J.15 · Observation design and numerical checks](J/15.md)
+- [J.16 · From baselines to scans and full observing days](J/16.md)
+- [J.17 · Velocity sets from finitely many directions](J/17.md)
+- [J.18 · Where and when the light originated](J/18.md)
+- [J.19 · Minimum information carried by a trajectory](J/19.md)
+- [J.20 · Shared reference errors](J/20.md)
+- [J.21 · Alternatives involving deceleration and emission labels](J/21.md)
+- [J.22 · Returning displacement to the gravitational-wave samples](J/22.md)
+- [J.23 · What the next observation needs](J/23.md)
+
+## H · Can one field govern clock rate and phase?
+
+- [H.1 · One field and four ways to read it](H/1.md)
+- [H.2 · From physical volume to clock rate](H/2.md)
+- [H.3 · Compact universes with the same stress tensor](H/3.md)
+- [H.4 · Wave period and volume](H/4.md)
+- [H.5 · A maximum and the full set of ordering statistics](H/5.md)
+- [H.6 · Record order times spacetime dimension](H/6.md)
+- [H.7 · Why lower orders coincide](H/7.md)
+- [H.8 · Uniform estimates over phase](H/8.md)
+- [H.9 · Adding one more event](H/9.md)
+- [H.10 · Preparing clocks from the same spectrum](H/10.md)
+- [H.11 · One more clock or one more step of coherence](H/11.md)
+- [H.12 · Signal amplification and detuning](H/12.md)
+- [H.13 · From identical states to near orthogonality](H/13.md)
+- [H.14 · What is lost even when every reading is kept?](H/14.md)
+- [H.15 · The cost of an unknown origin](H/15.md)
+- [H.16 · Adaptive measurement using earlier outcomes](H/16.md)
+- [H.17 · How many clocks must be retained together?](H/17.md)
+- [H.18 · Uncertainty about which clocks are available](H/18.md)
+- [H.19 · Steps in the sparse limit](H/19.md)
+- [H.20 · Strictly intermediate limits](H/20.md)
+- [H.21 · Binary projections for general joint measurements](H/21.md)
+- [H.22 · Upper and lower bounds through a continuous transition](H/22.md)
+- [H.23 · Three clocks and a four-level counterexample](H/23.md)
+- [H.24 · Copies required for 90% success](H/24.md)
+- [H.25 · The part of the wave outside the window](H/25.md)
+- [H.26 · Two power laws and saturation](H/26.md)
+- [H.27 · Conditions for retaining almost all information](H/27.md)
+- [H.28 · The smallest eigenvalue and time resolution](H/28.md)
+- [H.29 · Duration, order, counting and coherence in one example](H/29.md)
+- [H.30 · Energy conditions and perturbation risks](H/30.md)
+- [H.31 · Redshift data reject the direct extrapolation](H/31.md)
+- [H.32 · The cost of allowing a late-time background](H/32.md)
+- [H.33 · What remains after eliminating the ruler scale?](H/33.md)
+- [H.34 · Solar System and multimessenger constraints](H/34.md)
+- [H.35 · Which measurements require the coupling?](H/35.md)
+
+## K · Beam focusing and scalar field excursions
+
+- [K.1 · Can distances constrain field variation?](K/1.md)
+- [K.2 · Focusing and a positive scalar in four dimensions](K/2.md)
+- [K.3 · Finite intervals with an exact remainder](K/3.md)
+- [K.4 · Endpoint expansion rates and elapsed affine parameter](K/4.md)
+- [K.5 · Complete boundary data and recovery](K/5.md)
+- [K.6 · Realizing admissible boundary data](K/6.md)
+- [K.7 · Eliminating slopes under noise and convex constraints](K/7.md)
+- [K.8 · What clocks and light each measure](K/8.md)
+- [K.9 · An extra constraint at zero initial radius](K/9.md)
+- [K.10 · From an initial point to a sequence of measurements](K/10.md)
+- [K.11 · A falsifiable synthetic example](K/11.md)
+- [K.12 · A continuous curve or a few samples?](K/12.md)
+- [K.13 · Which assumptions carry the result?](K/13.md)
+- [K.13a · The shape of the full beam](K/13a.md)
+- [K.13b · Inferring the full screen from a visible part](K/13b.md)
+- [K.13c · Allowed variation in a hidden direction](K/13c.md)
+- [K.14 · A shared coordinate for duration and field excursion](K/14.md)
+- [K.15 · Optimality of reciprocal affine speed](K/15.md)
+- [K.16 · The value function as the endpoint varies](K/16.md)
+- [K.17 · Minimum field excursion and intermediate values](K/17.md)
+- [K.18 · Realizing expansion histories](K/18.md)
+- [K.19 · From finite distances to a joint test](K/19.md)
+- [K.20 · Resolving steep changes](K/20.md)
+- [K.21 · No independent lower bound on matter](K/21.md)
+- [K.22 · Enclosing the entire family of curves](K/22.md)
+- [K.23 · How much kinetic energy does matter absorb?](K/23.md)
+- [K.24 · An upper bound for neighboring parameters from one history](K/24.md)
+- [K.25 · How matter assumptions constrain the remaining field excursion](K/25.md)
+- [K.26 · Auditing differential equations and rounding](K/26.md)
+- [K.27 · Searching for a background tangent to the boundary](K/27.md)
+- [K.28 · Positive weights that exclude all larger matter terms](K/28.md)
+- [K.29 · The origin of the square root](K/29.md)
+- [K.30 · Gravitational-wave and electromagnetic luminosity distances](K/30.md)
+- [K.31 · Allowed deviations at finite coupling](K/31.md)
+- [K.32 · Constraints on relabeling redshifts](K/32.md)
+- [K.33 · Why the threshold signal has exponent 1.5](K/33.md)
+- [K.34 · Signals under bounded slope](K/34.md)
+- [K.35 · How spatial averaging changes derivative information](K/35.md)
+- [K.36 · A square and a logarithmic factor](K/36.md)
+- [K.37 · Shrinking the window and the response together](K/37.md)
+- [K.38 · Recomputing with the same covariance](K/38.md)
+- [K.39 · Equivalent explanations, limitations and the next measurement](K/39.md)

@@ -1,39 +1,107 @@
-# 时间、观察与现实
-**Time, Observation & Reality**　·　[English](README.en.md)　·　[阶段评估](STATUS.md)　·　[工作论文 PDF](paper/working-paper-20261223.pdf)　·　[离线阅读](readers/README.md)　·　[版本记录](CHANGELOG.md)
+# Time, Observation & Reality
 
-> 如果两个宇宙给观察者留下完全相同的局部记录，它们经历的时间也必须相同吗？再多测一个量，能否区分它们？
+[Research brief (PDF)](paper/time-observation-reality-en.pdf) · [Mathematical overview](paper/README.md) · [18 hypotheses](evidence/README.md) · [Technical companion](appendix/README.md) · [Reproduce the results](REPRODUCING.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
-这个问题可以计算，也能构造反例。它是一个更大问题的入口。**宇宙的物理结构、时间、信息、观察行为和意识，能否从同一组数学关系中得到解释？**
+**Could two universes leave exactly the same records of pairs of events, yet allow radically different amounts of time to elapse?**
 
-目前找到了一些有条件的联系。它们能限制哪些观测足以恢复几何、哪些读法会丢失时间信息。它们还没有说明为什么一次观测会出现确定的结果，也没有说明主观体验如何产生。**统一理论仍是开放问题。** 这里保存工作论文、计算、失败的预测和准备接受的反驳。尚未经过外部同行评议。
+In one four-dimensional construction, they can. Draw two events independently by physical volume. Their relative coordinates and causal order have the same distribution in both models. Yet between two specified slices, the longest possible proper time in one model is about **1.86 times** that in the other.
 
-## 先看一次失败的预测
+What would it take for an observer inside such a universe to tell which one they inhabit?
 
-假定同一个函数 $f$ 同时决定事件的相对体积密度与特定相位的概率密度。在[给定的物理条件](appendix/H/2.md)下，四维物质钟的速率倍率是 $f^{1/4}$。四次方来自体积缩放。让两种密度相同，则是额外的物理假设。
+![Six synthetic three-clock tests. With 508 levels per clock, joint measurement reaches about 77.452 percent success. Reading each phase once permits at most 50.069 percent.](figures/clock-readout.svg)
 
-![第一版晚期膨胀模型在三个红移处要求的最低距离比均高于 DESI DR2 的观测均值之比](figures/desi.svg)
+*Each column represents a different construction. The green dot gives the optimal joint success probability. The amber diamond bounds the success of one specified phase readout. At 12 levels the markers almost coincide.*
 
-在红移 0.510 处，观测均值之比约为 **0.6215**，模型要求至少 **0.7699**。图中的线连接观测值与模型下界。正式比较使用三个红移处的六个距离量及其协方差。固定共动标尺等前提下，第一种晚期膨胀外推与这组数据冲突。这是看过数据后的检验。
+In the final case, three clocks share an unknown initial phase. Each model is equally likely. Read each clock’s phase once and even the best use of the three answers barely improves on a coin flip. Preserve the quantum state of the three clocks and measure them together, and the optimal success probability rises to **77.452%**. Restrict the receiver to a short segment of each wave and almost all of that advantage disappears.
 
-[修改背景动力学](appendix/H/33.md)后，模型可以容纳六个红移点。但删去新增钟率耦合，给定基准下的整组预报沿观测误差折算后的位移小于 $2.25\times10^{-6}$。**这些数据能排除第一种外推，却不能证明新增机制有必要。**
+This is a mathematical example. It requires coherent access to the signal. The 1.86 ratio compares maximal proper times between slices, and says nothing about the ages of particular observers.
 
-[前提与证明](appendix/H/31.md) · [均值](evidence/sources/G.md#g24) · [协方差](evidence/sources/G.md#g25) · [计算](experiments/arc_bao.py) · [删除试验](appendix/H/35.md) · [下一次检验 ↗](https://github.com/CPTM511/time-observation-reality/issues/1)
+[Read the argument](paper/README.md#three-clocks) · [Inspect the integer bounds](experiments/arc_cert.json) · [Run the calculation](experiments/arc_cert.py) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/3)
 
-## 另外四个可以追问的问题
+## The larger question
 
-| 问题 | 目前能说到哪里 | 最重要的限制 |
+Do spacetime geometry, physical time, information, quantum measurement and conscious experience have a common mathematical origin? We approach the question by asking **what an observer can infer from a restricted set of physical operations**.
+
+Three claims call for increasingly demanding evidence.
+
+| Claim | What would support it? | Where the work stands |
 |---|---|---|
-| [局部记录能决定整体历时吗？](appendix/H/1.md) | 一个四维构造中，两事件相对坐标和先后关系的分布相同，两张指定切片间的最长固有时之比却约为 1.86。 | 比较的是最长路径。不能据此推断个人年龄，或把两事件扩展为全部观测。 |
-| [读取的方式有多重要？](appendix/H/23.md) | 在同一对合成模型、等先验下，三只 508 能级钟各读一次理想相位，成功率至多 50.069%。相干联合测量可达约 77.452%。 | 比较的两类操作有明确限制。[缩短接收窗口](appendix/H/29.md)会让优势几乎消失。 |
-| [高维解释能否被约束？](appendix/K/13c.md) | 合成光束中，对不可见方向的对数半径偏差要求从约 0.405% 升至 2.414%。 | 新增条件要求知道全部横向方向是否聚焦。没有观测到额外维度。 |
-| [“过了多久”和“过得多快”共用一把尺吗？](paper/时间感与时长/是否只有一只主观钟.md) | 放宽估时比 ±20%、评分 ±1 分后，43 人中至多 27 人可服从同一固定单调排序。 | 一人一次。个人刻度、额外噪声或其他机制仍有可能。 |
+| A shared mathematical structure | The same formal relation follows from explicit assumptions in different settings. | Conditional results connect the composition of records, elapsed time and measurement statistics. |
+| A shared physical mechanism | Parameters calibrated on one observable predict another, and removing the proposed link spoils the prediction. | A concrete candidate exists. A key observational test has little power to distinguish it from simpler alternatives. |
+| A common origin of matter and experience | The theory explains which systems have experiences and yields a test that separates rival accounts. | Open. The present models describe accessible records and reports. They leave the existence of experience unexplained. |
 
-## 怎样阅读和复查
+**Research status** · Working papers, mathematical constructions and reanalyses of published data. Selected calculations have been rerun internally. External replication and peer review remain open. No new instrument or human-subject experiments were conducted.
 
-- **第一次来**　[五分钟简报](paper/研究简报.md) → [全局判断和缺口](STATUS.md) → [综合卷](paper/README.md)
-- **想找反例**　[18 项假说与 57 个子问题](evidence/README.md) → [竞争解释及实验](paper/反方审查与实验.md) → [新建议](CONTRIBUTING.md)
-- **核对推导**　[从记录到时长](appendix/M/3.md) → [技术附录 227 节](appendix/README.md) → [实验及数值证书](experiments/README.md)
-- **追溯来源**　[研究约定 V1.0](paper/研究约定-V1.0.md) · [分析计划](plans/README.md) · [数据出处](data/README.md) · [历史稿](history/README.md) · [引用与权利](NOTICE.md)
+## When can a record determine a fact?
+
+Let $\omega$ denote a candidate physical model and its preparation. An observer $O$ has access to a family of procedures $\mathcal A_O$. For each procedure $a$, the observer can in principle learn a distribution over records $r$, including failures and missed detections.
+
+$$
+F_O(\omega) = \bigl(P_\omega(r\mid\operatorname{do}(a))\bigr)_{a\in\mathcal A_O}.
+$$
+
+A target quantity $T$ is identifiable over the candidate family exactly when
+
+$$
+F_O(\omega_1)=F_O(\omega_2)
+\quad\Longrightarrow\quad
+T(\omega_1)=T(\omega_2).
+$$
+
+This gives a practical way to challenge a theory. Construct two models that agree on every available record. Make the proposed quantity differ. Then ask which new measurement would separate them. The opening example uses maximal proper time as the target. A different experiment might target a hidden spatial direction, a phase relation or a condition for observers to agree.
+
+Even an identifiable quantity can require an impractical number of observations. [The short-window example](paper/README.md#finite-access) shows how large the gap between mathematical possibility and experimental access can be.
+
+## A cosmological prediction that failed
+
+Suppose a single function $f$ controls both the relative density of sampled events and a specified phase probability density. If the physical metric shares the reference light cones and sampling is uniform in physical volume, a conformal clock multiplier $A$ in $d$ spacetime dimensions obeys
+
+$$
+\widehat g=A^2g,\qquad dV_{\widehat g}=A^d\,dV_g,\qquad A=f^{1/d}.
+$$
+
+The volume element explains the exponent. The proposed equality between the event and phase densities is a separate physical assumption. That distinction matters when the model meets data.
+
+![At each of three redshifts the DESI DR2 mean distance ratio lies below the lower limit of the first expansion model.](figures/desi.svg)
+
+*The horizontal segments show the gap between each observed ratio of means and its model floor. The uncertainty enters the calculation through the covariance of the original distance components.*
+
+At redshift 0.510 the measured ratio of means is **0.6215**. The first extrapolation requires **at least 0.7699**. Across the six distance components at three redshifts, the distance to the region allowed by these inequalities is 27.115 in covariance units. The corresponding six-dimensional 95% Gaussian radius is 3.548.
+
+That rules out this extrapolation under the fixed comoving ruler assumptions. This was a retrospective check against compressed DESI DR2 distances. We did not reconstruct the galaxy survey likelihood.
+
+A revised expansion history accommodates six redshifts. Yet at the stated benchmark, removing the proposed clock coupling changes the entire prediction by less than $2.25\times10^{-6}$ in the covariance-weighted norm. **The revised fit survives the removal of the very mechanism it was meant to test.**
+
+[Read the derivation](paper/README.md#the-distance-test) · [Means](evidence/sources/G.md#g24) · [Covariance](evidence/sources/G.md#g25) · [First model](experiments/arc_bao.py) · [Revised model](experiments/arc_late.py)
+
+## From physical time to experienced time
+
+A clock reading, a durable measurement record and a person’s report answer different questions. The distinction becomes especially clear in a published dataset where people judged both **how much time had passed** and **how quickly it seemed to pass**.
+
+Of 43 paired reports, at most 27 can fit one fixed monotone ordering across people, even allowing a 20% adjustment to each duration ratio, a one-point adjustment to each passage rating and the more favorable scoring direction. A feasible ordering establishes the lower bound. Groups of mutually incompatible reports establish the matching upper bound.
+
+The dataset contains one such observation per person. Individual scales and noisy responses remain plausible. A meaningful follow-up would use repeated observations and independent memory measures to predict both reports in conditions held back from calibration.
+
+[Original dataset](https://doi.org/10.24377/LJMU.d.00000195) · [Exact check](tools/verify.py) · [Memory and time study](https://github.com/CPTM511/time-observation-reality/issues/4)
+
+## Explore the research
+
+| Research direction | A question that could change the conclusion |
+|---|---|
+| [Spacetime and extra dimensions](evidence/claims/H01.md) | Which measurements distinguish a hidden dimension from a change in coupling or calibration? |
+| [The origin of time](evidence/claims/H02.md) | Which assumptions turn ordered events into a measurable duration? |
+| [Quantum measurement](evidence/claims/H08.md) | When do stable local records justify a claim about one global outcome? |
+| [Mathematics of consciousness](evidence/claims/H06.md) | Which proposed measures generalize to new tasks, subjects and interventions? |
+| [Memory and personal identity](evidence/claims/H05.md) | If two successors inherit exactly the same history, what selects a unique continuation? |
+| [Access across time](evidence/claims/H10.md) | How could access to another time be distinguished from ordinary memory or inference? |
+| [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
+| [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
+
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 440 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+
+## Reproduce the calculations
+
+With repository access and Python 3.11 or later, the first check requires only the standard library.
 
 ```sh
 git clone https://github.com/CPTM511/time-observation-reality.git
@@ -41,12 +109,24 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-需要仓库访问权限和 Python 3.11 以上版本。以上检查离线运行。要从原始输入重算选定模型，请看[复算指南](REPRODUCING.md)。
+The check reconstructs the distance comparison, evaluates the clock bounds from stored integers and verifies the time-report result with exact rational arithmetic. To regenerate the selected simulations and numerical certificates, use Python 3.12.
 
-## 下一版要做什么
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python tools/replay.py --peaks
+```
 
-[v0.2.0 研究里程碑](https://github.com/CPTM511/time-observation-reality/milestone/1)优先寻找能区分两种解释的新观测。每次改变判断，都要说明旧说法、改变判断的证据、剩余的竞争解释，以及什么结果会让我们再次改判。
+[Verification scope](REPRODUCING.md) · [Data provenance](data/README.md) · [Code and outputs](experiments/README.md) · [Analysis plans](plans/README.md)
 
-[钟率独立预报 #1](https://github.com/CPTM511/time-observation-reality/issues/1) · [量子态与几何 #2](https://github.com/CPTM511/time-observation-reality/issues/2) · [三钟复算 #3](https://github.com/CPTM511/time-observation-reality/issues/3) · [记忆与时间报告 #4](https://github.com/CPTM511/time-observation-reality/issues/4) · [隐藏维度 #5](https://github.com/CPTM511/time-observation-reality/issues/5)
+## The next decisive test
 
-[版本与下载](https://github.com/CPTM511/time-observation-reality/releases)　·　[引用本版本](CITATION.cff)　·　[后续研究流程](CONTRIBUTING.md)
+Can event counts at two locations predict the ratio of independently calibrated clock rates? In four dimensions, the candidate model predicts a fourth-power relation. A detector with variable efficiency could reproduce the same counts while leaving the clocks unchanged. The test needs independent estimates of source intensity, detector efficiency and clock drift **before** the target clock readings are examined.
+
+[Independent clock test](https://github.com/CPTM511/time-observation-reality/issues/1) · [Quantum back-action](https://github.com/CPTM511/time-observation-reality/issues/2) · [Three-clock replication](https://github.com/CPTM511/time-observation-reality/issues/3) · [Time reports](https://github.com/CPTM511/time-observation-reality/issues/4) · [Hidden geometry](https://github.com/CPTM511/time-observation-reality/issues/5)
+
+---
+
+**Reading the archive** · The [English research overview](paper/README.md) and [chapter guide](appendix/README.md) lead to the original Chinese manuscripts, preserved with their equations, citations and data. Hypothesis **H01**, technical section **H.1** and paper study **H** use separate numbering systems.
+
+[Current assessment](STATUS.md) · [Version history](CHANGELOG.md) · [Report a counterexample](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Attribution](NOTICE.md)

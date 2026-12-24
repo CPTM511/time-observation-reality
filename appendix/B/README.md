@@ -1,12 +1,14 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# B　膨胀史与有限阶资料
+# B · Expansion history and finite-order data
 
-- [B.0　资料与单位](0.md)　宇宙钟
-- [B.1　时序仍遗漏的自由](1.md)　任意有限阶
-- [B.2　独立改变三种读数](2.md)　两点全分布
-- [B.3　唯一性的临界线](3.md)　有限动量层
-- [B.4　一对共同上下界](4.md)　任意正谱
-- [B.5　边界与单交叉](5.md)　真空项未知
-- [B.6　精确资料的分辨率](6.md)　误差上界
-- [B.7　补测位置与真实误差](7.md)　算例与反查
+Each title opens the original technical section in Chinese.
+
+- [B.0 · Data and units](0.md)
+- [B.1 · What chronological order leaves undetermined](1.md)
+- [B.2 · Varying three observables independently](2.md)
+- [B.3 · The threshold for uniqueness](3.md)
+- [B.4 · A common pair of upper and lower bounds](4.md)
+- [B.5 · Boundary conditions and single crossings](5.md)
+- [B.6 · Resolution with exact data](6.md)
+- [B.7 · Where to measure next under realistic uncertainty](7.md)

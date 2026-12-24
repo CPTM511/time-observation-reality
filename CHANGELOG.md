@@ -1,17 +1,28 @@
-# 研究版本记录
+# Research history
 
-[最新判断](STATUS.md) · [GitHub Releases](https://github.com/CPTM511/time-observation-reality/releases) · [更新方法](CONTRIBUTING.md)
+[Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
+
+## v0.1.1 · 2026-12-24
+
+**English edition.** This patch changes how the work is presented. The physical models, data, archived results and assessment of the unification hypothesis remain unchanged.
+
+- Expanded the [homepage](README.md) around the two-event counterexample, three-clock comparison and failure of the first cosmological extrapolation.
+- Added an [English research brief](paper/time-observation-reality-en.pdf), [mathematical overview](paper/README.md) and [clock figure](figures/clock-readout.svg) computed from the stored certificates.
+- Provided English guides to the [20 working-paper studies](paper/STUDIES.md), [18 hypotheses and 57 questions](evidence/README.md), [227 technical sections](appendix/README.md) and seven bibliographies. Preserved the original source-language documents and stable IDs.
+- Updated the repository description, issues, milestone, templates and reproduction instructions in English.
+
+[Release notes](releases/v0.1.1.md) · [Attachment manifest](releases/v0.1.1.json)
 
 ## v0.1.0 · 2026-12-24
 
-首次把 12 月 23 日综合工作论文与后续数学附录纳入同一份可追溯档案。此前的工作按成稿时的内容保留。Git 历史从本次导入开始。
+First versioned archive of the working paper and later technical companion. The historical papers retain their original dates. Git history begins at import.
 
-| 问题 | 当前判断 | 以后如何推翻或收窄 |
+| Question | Initial result | Follow-up |
 |---|---|---|
-| 体积、相位与钟率是否共用一个场 | [第一种晚期外推失败](appendix/H/31.md)。[修订版](appendix/H/33.md)可容纳部分数据，删除新耦合后的变化很小。 | [独立测量与对照 #1](https://github.com/CPTM511/time-observation-reality/issues/1) |
-| 两事件记录能否决定最长历时 | [四维合成反例](appendix/H/1.md)否定普遍充分性。三只钟的判别力依赖读出条件。 | [独立实现 #3](https://github.com/CPTM511/time-observation-reality/issues/3) |
-| 能否用一个固定排序解释两种时间报告 | [综合卷 S](paper/时间感与时长/是否只有一只主观钟.md)只限制一类跨人模型。 | [同一人多次测量 #4](https://github.com/CPTM511/time-observation-reality/issues/4) |
+| Are volume, phase and clock rate linked by one field? | The [initial extrapolation](appendix/H/31.md) fails. The [revision](appendix/H/33.md) fits selected distances even after removing the new coupling. | [Independent calibration](https://github.com/CPTM511/time-observation-reality/issues/1) |
+| Can records of event pairs determine the longest duration? | A [four-dimensional counterexample](appendix/H/1.md) shows that they cannot in general. | [Independent implementation](https://github.com/CPTM511/time-observation-reality/issues/3) |
+| Can two time reports share a fixed ordering across people? | Study S constrains one class of common-scale models. | [Repeated measurements](https://github.com/CPTM511/time-observation-reality/issues/4) |
 
-- 加入[逐项支持、反例和来源](evidence/README.md)、[离线检查与核心复算](REPRODUCING.md)以及[历史稿文件指纹](history/README.md)。
-- 保留物理记录、数学模型与第一人称体验的解释边界。八个方向尚未由同一基础理论贯通。
-- [首版说明](releases/v0.1.0.md) · [附件清单](releases/v0.1.0.json) · [下一版问题](https://github.com/CPTM511/time-observation-reality/milestone/1)
+The initial archive includes original papers, evidence, analysis programs and selected internal checks. A single theory spanning the eight research directions remains an open goal.
+
+[Original release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.1.0) · [Original attachments](releases/v0.1.0.json) · [Next research milestone](https://github.com/CPTM511/time-observation-reality/milestone/1)

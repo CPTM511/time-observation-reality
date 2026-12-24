@@ -1,24 +1,26 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# F　热浴中的时间方向
+# F · The arrow of time in a thermal bath
 
-- [F.1　可逆过程能否保留历史](1.md)　预测与方向
-- [F.2　九份位置轨迹](2.md)　光镊实测
-- [F.3　一步预测的替代解释](3.md)　保留历史
-- [F.4　有限样本的假箭头](4.md)　倒放检验
-- [F.5　完整三点表的充要条件](5.md)　平衡链
-- [F.6　离真实表最近的平衡解释](6.md)　最小结构
-- [F.7　第四次的预测范围](7.md)　再读一次
-- [F.8　固定边缘的联合实现](8.md)　隐藏流
-- [F.9　最小散度与最大重叠](9.md)　二值观测
-- [F.10　能隐藏到什么程度](10.md)　方向判断
-- [F.11　方向与耗散的精确权衡](11.md)　两色环
-- [F.12　哪些变量需要反号](12.md)　反演条件
-- [F.13　可见概率固定的空间](13.md)　六项读数
-- [F.14　哪些连续过程存在](14.md)　速率间隙
-- [F.15　正谱仍不够](15.md)　一个半步
-- [F.16　未观测的维数不限](16.md)　误差界
-- [F.17　用绝对值检查中间时刻](17.md)　三个标签
-- [F.18　看不出方向仍有约束](18.md)　相位环
-- [F.19　三档方案的充分次数](19.md)　检验力
-- [F.20　必要次数与散度率下限](20.md)　近邻模型
+Each title opens the original technical section in Chinese.
+
+- [F.1 · Can a reversible process retain a history?](1.md)
+- [F.2 · Nine position trajectories](2.md)
+- [F.3 · An alternative explanation for one-step prediction](3.md)
+- [F.4 · An apparent arrow of time in finite samples](4.md)
+- [F.5 · Conditions for a complete three-point table](5.md)
+- [F.6 · The closest equilibrium account of an observed table](6.md)
+- [F.7 · Prediction intervals for a fourth observation](7.md)
+- [F.8 · Joint realizations with fixed marginals](8.md)
+- [F.9 · Minimum divergence and maximum overlap](9.md)
+- [F.10 · How much structure can remain hidden?](10.md)
+- [F.11 · The exact trade-off between direction and dissipation](11.md)
+- [F.12 · Variables that must reverse sign](12.md)
+- [F.13 · Models with fixed visible probabilities](13.md)
+- [F.14 · Which continuous processes exist?](14.md)
+- [F.15 · Why a positive spectrum is insufficient](15.md)
+- [F.16 · Unbounded hidden dimension](16.md)
+- [F.17 · Checking an intermediate time with absolute values](17.md)
+- [F.18 · Constraints that survive a loss of directional information](18.md)
+- [F.19 · Sufficient trials for a three-setting design](19.md)
+- [F.20 · Necessary trials and a lower bound on the divergence rate](20.md)

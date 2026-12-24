@@ -1,46 +1,48 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# K　光束聚焦与标量场的路径
+# K · Beam focusing and scalar field excursions
 
-- [K.1　距离能否限制场的变化](1.md)　问题
-- [K.2　四维正标量与聚焦](2.md)　光束
-- [K.3　带精确余项的有限区间](3.md)　第一条界
-- [K.4　两端膨胀率和经过的刻度](4.md)　过零
-- [K.5　完整边界与恢复](5.md)　再加倍率
-- [K.6　怎样实现可行的边界数据](6.md)　等号与反例
-- [K.7　斜率消去、噪声和凸检验](7.md)　有限取样
-- [K.8　钟和光分别读到什么](8.md)　物理刻度
-- [K.9　从零半径出发的额外约束](9.md)　观测起点
-- [K.10　由起点到整串实测量](10.md)　多次记录
-- [K.11　可被推翻的合成例子](11.md)　误差检验
-- [K.12　一条曲线还是几个点](12.md)　连续读数
-- [K.13　哪些假设一撤就不成立](13.md)　条件审查
-- [K.13a　整个光束的形状](13a.md)　维数
-- [K.13b　只见一部分屏幕能否推断全体](13b.md)　隐藏轴
-- [K.13c　允许隐藏方向变化多少](13c.md)　可检验代价
-- [K.14　把时长与场程放在同一坐标](14.md)　背景
-- [K.15　倒数仿射速度的最优性](15.md)　固定历时
-- [K.16　随终点变化的值函数](16.md)　证明
-- [K.17　最小场程与所有中间值](17.md)　可达性
-- [K.18　如何实现这些膨胀史](18.md)　场方程
-- [K.19　从有限距离到联合检验](19.md)　观测量
-- [K.20　防止漏过陡峭的变化](20.md)　连续上界
-- [K.21　没有独立物质下限](21.md)　首轮数据
-- [K.22　包围整个曲线族](22.md)　复核
-- [K.23　物质占去多少动能](23.md)　无压物质
-- [K.24　一条历史给邻近参数的上界](24.md)　共同约束
-- [K.25　从物质假设到场程余量](25.md)　第二轮数据
-- [K.26　怎样复核微分方程和舍入](26.md)　区间计算
-- [K.27　查找在边界上相切的背景](27.md)　最后的物质比例
-- [K.28　用正权排除一切更大的物质项](28.md)　全局证明
-- [K.29　为什么是平方根](29.md)　临界律
-- [K.30　引力波与电磁光度](30.md)　换回物质钟
-- [K.31　有限耦合下的容许偏离](31.md)　实用界
-- [K.32　不允许任意改变红移标签](32.md)　边界邻域
-- [K.33　为何临界信号的指数为 1.5](33.md)　单点仪器
-- [K.34　斜率受限后的信号](34.md)　速率连续性
-- [K.35　空间平均怎样改变导数信息](35.md)　有限窗口
-- [K.36　平方与一个对数因子](36.md)　两端的效应
-- [K.37　窗口和响应一起缩小](37.md)　极限顺序
-- [K.38　用相同协方差重算](38.md)　窗口复核
-- [K.39　等效解释、局限和下一项测量](39.md)　证据上限
+Each title opens the original technical section in Chinese.
+
+- [K.1 · Can distances constrain field variation?](1.md)
+- [K.2 · Focusing and a positive scalar in four dimensions](2.md)
+- [K.3 · Finite intervals with an exact remainder](3.md)
+- [K.4 · Endpoint expansion rates and elapsed affine parameter](4.md)
+- [K.5 · Complete boundary data and recovery](5.md)
+- [K.6 · Realizing admissible boundary data](6.md)
+- [K.7 · Eliminating slopes under noise and convex constraints](7.md)
+- [K.8 · What clocks and light each measure](8.md)
+- [K.9 · An extra constraint at zero initial radius](9.md)
+- [K.10 · From an initial point to a sequence of measurements](10.md)
+- [K.11 · A falsifiable synthetic example](11.md)
+- [K.12 · A continuous curve or a few samples?](12.md)
+- [K.13 · Which assumptions carry the result?](13.md)
+- [K.13a · The shape of the full beam](13a.md)
+- [K.13b · Inferring the full screen from a visible part](13b.md)
+- [K.13c · Allowed variation in a hidden direction](13c.md)
+- [K.14 · A shared coordinate for duration and field excursion](14.md)
+- [K.15 · Optimality of reciprocal affine speed](15.md)
+- [K.16 · The value function as the endpoint varies](16.md)
+- [K.17 · Minimum field excursion and intermediate values](17.md)
+- [K.18 · Realizing expansion histories](18.md)
+- [K.19 · From finite distances to a joint test](19.md)
+- [K.20 · Resolving steep changes](20.md)
+- [K.21 · No independent lower bound on matter](21.md)
+- [K.22 · Enclosing the entire family of curves](22.md)
+- [K.23 · How much kinetic energy does matter absorb?](23.md)
+- [K.24 · An upper bound for neighboring parameters from one history](24.md)
+- [K.25 · How matter assumptions constrain the remaining field excursion](25.md)
+- [K.26 · Auditing differential equations and rounding](26.md)
+- [K.27 · Searching for a background tangent to the boundary](27.md)
+- [K.28 · Positive weights that exclude all larger matter terms](28.md)
+- [K.29 · The origin of the square root](29.md)
+- [K.30 · Gravitational-wave and electromagnetic luminosity distances](30.md)
+- [K.31 · Allowed deviations at finite coupling](31.md)
+- [K.32 · Constraints on relabeling redshifts](32.md)
+- [K.33 · Why the threshold signal has exponent 1.5](33.md)
+- [K.34 · Signals under bounded slope](34.md)
+- [K.35 · How spatial averaging changes derivative information](35.md)
+- [K.36 · A square and a logarithmic factor](36.md)
+- [K.37 · Shrinking the window and the response together](37.md)
+- [K.38 · Recomputing with the same covariance](38.md)
+- [K.39 · Equivalent explanations, limitations and the next measurement](39.md)

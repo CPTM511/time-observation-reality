@@ -1,27 +1,29 @@
-[返回附录目录](../README.md)
+[Technical companion](../README.md) · [English overview](../../paper/README.md)
 
-# J　双信使与射电源
+# J · Multimessenger observations and radio sources
 
-- [J.1　到达差与振幅距离](1.md)　两种信使
-- [J.2　怎样还原条件似然](2.md)　测距先验
-- [J.3　标准传播仍在峰顶附近](3.md)　真实样本
-- [J.4　朝向与标定的影响](4.md)　竞争解释
-- [J.5　从标定表重建射电读数](5.md)　复可见度
-- [J.6　把两个时刻叠在一起](6.md)　点源近似
-- [J.7　光心为什么不一定可读](7.md)　有限基线
-- [J.8　未知亮度下的单侧保证](8.md)　非负图像
-- [J.9　指定两个位置窗口](9.md)　范围敏感性
-- [J.10　单一位置阈值的失败](10.md)　共同天区
-- [J.11　高斯测量的最优功效](11.md)　两期总量已知
-- [J.12　凸接受域的限制](12.md)　总量完全未知
-- [J.13　两个端点与无限多亮度](13.md)　只限比例
-- [J.14　同一记录的另一种判法](14.md)　非线性检验
-- [J.15　观测设计与数值复验](15.md)　功效范围
-- [J.16　从基线到扫描和整天](16.md)　误差相关
-- [J.17　有限方向的速度集合](17.md)　真实运动
-- [J.18　光从哪里来与何时来](18.md)　两期光心
-- [J.19　轨迹能携带的最少信息](19.md)　多个时刻
-- [J.20　共用参照误差的影响](20.md)　三期实测
-- [J.21　减速和发光标签的替代](21.md)　反方复查
-- [J.22　把位移放回引力波样本](22.md)　条件筛选
-- [J.23　下一次观测缺什么](23.md)　解释范围
+Each title opens the original technical section in Chinese.
+
+- [J.1 · Arrival-time differences and amplitude distance](1.md)
+- [J.2 · Reconstructing a conditional likelihood](2.md)
+- [J.3 · Standard propagation near the likelihood peak](3.md)
+- [J.4 · Orientation and calibration](4.md)
+- [J.5 · Reconstructing radio measurements from calibration tables](5.md)
+- [J.6 · Combining two epochs](6.md)
+- [J.7 · When the brightness centroid is inaccessible](7.md)
+- [J.8 · A one-sided guarantee for unknown brightness](8.md)
+- [J.9 · Two specified position windows](9.md)
+- [J.10 · Failure of a single position threshold](10.md)
+- [J.11 · Optimal power under Gaussian measurements](11.md)
+- [J.12 · Limits of convex acceptance regions](12.md)
+- [J.13 · Two endpoints and infinitely many brightness profiles](13.md)
+- [J.14 · Another decision rule for the same record](14.md)
+- [J.15 · Observation design and numerical checks](15.md)
+- [J.16 · From baselines to scans and full observing days](16.md)
+- [J.17 · Velocity sets from finitely many directions](17.md)
+- [J.18 · Where and when the light originated](18.md)
+- [J.19 · Minimum information carried by a trajectory](19.md)
+- [J.20 · Shared reference errors](20.md)
+- [J.21 · Alternatives involving deceleration and emission labels](21.md)
+- [J.22 · Returning displacement to the gravitational-wave samples](22.md)
+- [J.23 · What the next observation needs](23.md)

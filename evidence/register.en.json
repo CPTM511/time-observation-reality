@@ -1,0 +1,470 @@
+{
+  "H01": {
+    "title": "Is there a physical dimension beyond the spacetime we observe?",
+    "verdict": "Insufficient evidence for an extra direction.",
+    "control": "Remove every inaccessible coordinate. If all allowed predictions survive, the data constrain a representation or a lower bound on dimension.",
+    "questions": {
+      "H01a": {
+        "question": "Can an extra spatial direction leave a distinctive signal?",
+        "support": "A compact direction can impose a pattern on masses and couplings.",
+        "rival": "Several ordinary fields can imitate the same spectrum.",
+        "test": "Fix the scale and selection rules on one set of lines and predict another."
+      },
+      "H01b": {
+        "question": "How many degrees of freedom do the data require?",
+        "support": "A preparation and measurement table can bound the dimension of a realization.",
+        "rival": "An uncoupled subsystem can be arbitrarily large and completely invisible.",
+        "test": "Hold the allowed resources and shared randomness fixed while minimizing the dimension."
+      },
+      "H01c": {
+        "question": "Can geometry be reconstructed from relations?",
+        "support": "Causal order and scale can determine geometry in restricted smooth classes.",
+        "rival": "Finite-order distributions can leave whole families indistinguishable.",
+        "test": "Match volume and sample order, then compare curvature or elapsed time."
+      }
+    }
+  },
+  "H02": {
+    "title": "Can time emerge from relations?",
+    "verdict": "Conditional reconstructions exist. The origin of the ordering assumptions remains open.",
+    "control": "Remove the external time label and list the ordering, scale and boundary conditions that the construction still needs.",
+    "questions": {
+      "H02a": {
+        "question": "Can unlabelled relations specify an order?",
+        "support": "Directed adjacency can specify a traversal without an external clock.",
+        "rival": "Reversing an undirected chain can preserve all of its relations.",
+        "test": "Shuffle labels and remove physical arrows. Test whether the reverse is distinguishable."
+      },
+      "H02b": {
+        "question": "Does order determine duration and synchronization?",
+        "support": "A metric gives each worldline a proper duration.",
+        "rival": "Conformal changes can preserve causal cones while changing clock rates.",
+        "test": "Use reunion clocks, gravitational redshift and distance constraints to fix the missing scale."
+      },
+      "H02c": {
+        "question": "Can a global constraint produce internal quantum evolution?",
+        "support": "Correlations in a state of fixed total energy can encode change relative to a clock.",
+        "rival": "Periodic clocks lose cycle counts, and different clock choices change the description.",
+        "test": "Compare single and sequential readings under changes of clock and spectrum."
+      },
+      "H02d": {
+        "question": "How does an arrow of time arise?",
+        "support": "Boundary conditions and environmental interactions can support stable memories.",
+        "rival": "A reversible process can still have long correlations and useful forecasts.",
+        "test": "Measure gains in prediction and in forward-versus-reverse discrimination separately."
+      }
+    }
+  },
+  "H03": {
+    "title": "Does felt time depend on the observer’s internal state?",
+    "verdict": "Reports can vary. A single fixed scale across people fails a bounded-error test.",
+    "control": "Control physical duration, response format and retrieval independently before attributing a change to experienced passage.",
+    "questions": {
+      "H03a": {
+        "question": "Can equal intervals elicit different reports?",
+        "support": "Attention and event segmentation can influence estimates.",
+        "rival": "Motor demands and strategies for retrieving a memory can shift the same answers.",
+        "test": "Cross response format, physical duration and retrieval delay."
+      },
+      "H03b": {
+        "question": "Must an observer remember the past to recognize direction?",
+        "support": "Remembered order can reveal direction without external cues.",
+        "rival": "An external clock or a changing environment can suffice given a prior.",
+        "test": "Vary access to internal and external records separately. Score direction and time identification independently."
+      },
+      "H03c": {
+        "question": "Does temporal updating explain the experience of passage?",
+        "support": "Updating and self-location suggest measurable functional signatures.",
+        "rival": "A sequence classifier could implement those operations without settling whether it has experiences.",
+        "test": "Specify an independent indicator beyond duration estimation and test a prediction at fixed performance."
+      }
+    }
+  },
+  "H04": {
+    "title": "Could the universe lack a global passage of time?",
+    "verdict": "Current evidence leaves competing interpretations open.",
+    "control": "Replace a static description with a dynamical one and check whether any internal record changes.",
+    "questions": {
+      "H04a": {
+        "question": "Can a static constraint encode an evolving observer?",
+        "support": "A history state can contain many correlations between clocks and systems.",
+        "rival": "A table that simply lists the trajectory does the same.",
+        "test": "Supply only the boundary, local rule and clock. Predict a withheld relation."
+      },
+      "H04b": {
+        "question": "Can a complete history accommodate counterfactuals?",
+        "support": "A single probability space can represent several possible histories.",
+        "rival": "A joint distribution alone need not specify the effect of an intervention.",
+        "test": "Construct models with identical observations and different responses to a replaced action."
+      },
+      "H04c": {
+        "question": "Is passage absent from the universe itself?",
+        "support": "Global solutions can represent events without a universal present.",
+        "rival": "An account in which events arise locally can preserve the same facts.",
+        "test": "Ask for an extra generation rule that would change an observable relation between events."
+      }
+    }
+  },
+  "H05": {
+    "title": "Is a self constituted by accumulated history?",
+    "verdict": "Path dependence has operational support. A copied history need not select one successor.",
+    "control": "Keep the recorded past fixed while changing the causal route to each possible successor.",
+    "questions": {
+      "H05a": {
+        "question": "Does the order of the past affect the present?",
+        "support": "Noncommuting updates can retain order even at an identical visible endpoint.",
+        "rival": "A more complete present state can carry the missing information.",
+        "test": "Swap two operations, reset visible variables identically and compare subsequent responses."
+      },
+      "H05b": {
+        "question": "Is memory necessary or sufficient for reports of self-continuity?",
+        "support": "Autobiographical knowledge and habits help sustain a self-description.",
+        "rival": "Some judgments survive impaired recall, and a matching archive can be copied.",
+        "test": "Separate episodic recall, traits, agency and ownership before intervention."
+      },
+      "H05c": {
+        "question": "Does perfect memory identify a unique successor?",
+        "support": "A single unbroken physical trajectory supplies a plausible continuity rule.",
+        "rival": "Two symmetric successors can inherit every classical record.",
+        "test": "Compare rules on unbranched, copied and symmetric histories. Identify any observation that breaks the symmetry."
+      }
+    }
+  },
+  "H06": {
+    "title": "Can a mathematical object characterize consciousness?",
+    "verdict": "Some functional observables admit models. Necessary and sufficient conditions for experience remain unknown.",
+    "control": "Hold observable performance fixed and ask what extra prediction follows from the proposed measure.",
+    "questions": {
+      "H06a": {
+        "question": "Which measures predict conscious-perception reports in new settings?",
+        "support": "Decoding, availability and metacognition yield measurable quantities.",
+        "rival": "Stimulus strength and motor preparation can support the same predictions.",
+        "test": "Hold out entire tasks and participants and compare against matched behavioral baselines."
+      },
+      "H06b": {
+        "question": "Are integration, broadcasting or recurrence required?",
+        "support": "A precise theory can specify a time window or a range of access.",
+        "rival": "The same operations can implement simple controllers.",
+        "test": "Perturb one mechanism at a time while preserving the input and output interfaces."
+      },
+      "H06c": {
+        "question": "Does the mathematical description uniquely determine experience?",
+        "support": "A proposed correspondence could tie changes in a system to changes in experience.",
+        "rival": "Experience labels with no observable consequences can be reassigned.",
+        "test": "Specify the allowed transformations and test whether the correspondence is invariant within observationally equivalent cases."
+      }
+    }
+  },
+  "H07": {
+    "title": "Does consciousness contribute to quantum collapse?",
+    "verdict": "The records examined so far do not require a consciousness-dependent term.",
+    "control": "Remove the proposed consciousness variable while holding physical couplings fixed. Identify a surviving difference in unconditional outcomes.",
+    "questions": {
+      "H07a": {
+        "question": "Can an unattended instrument form a durable record?",
+        "support": "Ordinary system, apparatus and environment interactions can store correlations.",
+        "rival": "Agreement among records leaves more than one interpretation of the global state.",
+        "test": "Separate interaction, information leakage, verification and human inspection in time."
+      },
+      "H07b": {
+        "question": "Is there a physical collapse process?",
+        "support": "Modified dynamics could suppress interference in a mass-dependent way.",
+        "rival": "Vibration, collisions and absorption also reduce visibility.",
+        "test": "Compare rival mechanisms against the same raw counts under calibrated changes in noise."
+      },
+      "H07c": {
+        "question": "Does awareness add a measurable effect?",
+        "support": "An independently calibrated variable and rate could yield a new prediction.",
+        "rival": "A rate built from physical state variables may account for the same observations.",
+        "test": "Specify a difference under a change of physical implementation before reading the outcomes."
+      }
+    }
+  },
+  "H08": {
+    "title": "How does acquiring information constrain a physical outcome?",
+    "verdict": "Record formation is constrained. Uniqueness of a global outcome needs an additional argument.",
+    "control": "Remove access to a record while retaining the interaction, then distinguish changes in knowledge from changes in physical state.",
+    "questions": {
+      "H08a": {
+        "question": "When does information require disturbance?",
+        "support": "A path record can trade interference for distinguishability.",
+        "rival": "Orthogonal labels can be copied without changing them.",
+        "test": "Fix the preparation set and measure both information gain and recoverability."
+      },
+      "H08b": {
+        "question": "When will independent observers agree?",
+        "support": "Several fragments of the environment may encode the same label.",
+        "rival": "Common noise can make every observer agree on an incorrect answer.",
+        "test": "Retain joint trial data and known inputs, then test fragments independently."
+      },
+      "H08c": {
+        "question": "Does loss of interference select one global fact?",
+        "support": "Environmental records can make alternatives inaccessible to local operations.",
+        "rival": "Distinct branches of a coherent state can each contain internally consistent records.",
+        "test": "Increase control of the environment and compare unconditional with conditional predictions."
+      },
+      "H08d": {
+        "question": "Does a local observation eliminate the rest of the universe?",
+        "support": "Conditioning changes the weight assigned to incompatible records.",
+        "rival": "A complete local operation with the outcome ignored preserves the remote marginal.",
+        "test": "Track energy including the apparatus, and compare the full ensemble with the selected branch."
+      }
+    }
+  },
+  "H09": {
+    "title": "Does entanglement contribute to conscious experience?",
+    "verdict": "A relevant nonclassical resource and its causal role remain unconfirmed.",
+    "control": "Replace the proposed quantum resource with a classical model matched on observable noise and task performance.",
+    "questions": {
+      "H09a": {
+        "question": "Are the relevant carriers demonstrably nonclassical?",
+        "support": "Electronic excitations and nuclear spins offer candidate carriers.",
+        "rival": "Collective responses and conventional chemistry can resemble the proposed signatures.",
+        "test": "Define a separability bound, geometry and noise model for a common preparation."
+      },
+      "H09b": {
+        "question": "Could the correlations affect cognition in time?",
+        "support": "Coherence that survives to a control or amplification step could affect a response.",
+        "rival": "Lifetime estimates depend on physical assumptions and competing pathways.",
+        "test": "Quantify coherence, coupling, amplification and noise across the whole path to behavior."
+      },
+      "H09c": {
+        "question": "Would the mechanism be necessary for experience?",
+        "support": "An independently tested theory might require a specific resource during a time window.",
+        "rival": "Even a quantum implementation of a cognitive function may admit alternatives.",
+        "test": "Restrict the claim to one carrier, content and window. Test the consequence of removing the resource."
+      }
+    }
+  },
+  "H10": {
+    "title": "Could a higher-dimensional observer access information across time?",
+    "verdict": "No reproducible evidence for extraordinary temporal access.",
+    "control": "Match memory, communication, available signals and prediction resources before claiming access beyond ordinary records.",
+    "questions": {
+      "H10a": {
+        "question": "Can one system read records of many times together?",
+        "support": "A synchronized archive makes many past events accessible at once.",
+        "rival": "Ordinary multichannel storage is sufficient.",
+        "test": "Challenge the system with information unavailable from the matched archive and any allowed forecast."
+      },
+      "H10b": {
+        "question": "Can an observer compare coherent histories while retaining them?",
+        "support": "Interference reveals a relative phase when coherence survives.",
+        "rival": "Complete path labels restrict accessible phase information.",
+        "test": "Specify who reads the path and who measures phase on the same trials."
+      },
+      "H10c": {
+        "question": "Can entanglement select a history or send a message backward?",
+        "support": "Remote results allow informative conditional groupings.",
+        "rival": "The local party cannot choose a distant outcome through that grouping.",
+        "test": "Require a prediction of an independently selected message before the remote result is disclosed."
+      }
+    }
+  },
+  "H11": {
+    "title": "Can future conditions constrain the present?",
+    "verdict": "Conditioning changes inference. Evidence for controllable backward causation is lacking.",
+    "control": "Remove all labels arriving later. Test whether the earlier unconditioned record still depends on the later choice.",
+    "questions": {
+      "H11a": {
+        "question": "Can a final observation change an inference about the past?",
+        "support": "A final readout can sharply change intermediate conditional probabilities.",
+        "rival": "Selection and common causes can explain that shift.",
+        "test": "Report the full table, success rate and breakdown by every final outcome."
+      },
+      "H11b": {
+        "question": "Is a future boundary law distinguishable from an initial distribution?",
+        "support": "A universal boundary rule could constrain all trials.",
+        "rival": "Some final weights can be absorbed into the initial preparation.",
+        "test": "Specify the full set of preparations and interventions and search for one prediction that cannot be absorbed."
+      },
+      "H11c": {
+        "question": "Can a later choice change an independently sealed record?",
+        "support": "Restricted spacetime models can impose global consistency conditions.",
+        "rival": "Without later labels, ordinary complete operations preserve the earlier distribution.",
+        "test": "Compare explicit consistency rules under the same controlled change, retaining all failures."
+      }
+    }
+  },
+  "H12": {
+    "title": "Can self-modelling explain agency?",
+    "verdict": "There is a functional account of control. Its implications for metaphysical freedom remain open.",
+    "control": "Remove the self-model and compare against a controller with the same feedback, inputs and resources.",
+    "questions": {
+      "H12a": {
+        "question": "Does reflection causally affect decisions?",
+        "support": "Confidence and forecasts of one’s own performance can change policy.",
+        "rival": "Reward, difficulty and feedback can produce similar behavior.",
+        "test": "Perturb self-estimates with objective inputs, feedback and options held fixed."
+      },
+      "H12b": {
+        "question": "Is agency compatible with a complete history?",
+        "support": "A controller can be part of a deterministic rule.",
+        "rival": "Fixing every external input may leave only one trajectory.",
+        "test": "Distinguish holding the laws fixed from holding the entire realized path fixed."
+      },
+      "H12c": {
+        "question": "Does control establish freedom or responsibility?",
+        "support": "Responsiveness to reasons and self-correction are measurable.",
+        "rival": "Adding randomness increases unpredictability without necessarily increasing control.",
+        "test": "Compare intervention gains, responsiveness and unpredictability under the same loss function."
+      }
+    }
+  },
+  "H13": {
+    "title": "Can subjects merge, divide or overlap?",
+    "verdict": "Access boundaries can change. Their relation to the number of experiencing subjects is unresolved.",
+    "control": "Preserve observable information flow while varying how a model partitions the subjects.",
+    "questions": {
+      "H13a": {
+        "question": "Can access and control change continuously between systems?",
+        "support": "Bandwidth and delay constrain what two systems can coordinate.",
+        "rival": "Common inputs, matching archives or turn-taking can mimic shared access.",
+        "test": "Inject independent unknown inputs on both sides with explicit communication limits."
+      },
+      "H13b": {
+        "question": "Can observations uniquely count subjects?",
+        "support": "A precise causal partition rule could predict the boundaries of a system.",
+        "rival": "Different assignments of subjects may preserve all observed interventions.",
+        "test": "Demand an additional prediction from each partition that was not used to define it."
+      },
+      "H13c": {
+        "question": "After a merger and split, who continues whom?",
+        "support": "Distinctive memories or physical markers can track causal paths.",
+        "rival": "Erasing provenance at the merger may leave symmetric successors.",
+        "test": "Compare adjacent-stage statistics with complete records spanning all three stages."
+      }
+    }
+  },
+  "H14": {
+    "title": "Could consciousness be independent of its biological substrate?",
+    "verdict": "Current evidence does not settle whether a particular substrate is necessary.",
+    "control": "Keep the proposed organization fixed while changing the implementation and specifying which measurements should differ.",
+    "questions": {
+      "H14a": {
+        "question": "Can different biological systems implement similar functions?",
+        "support": "Different nervous systems exhibit comparable perceptual behaviors.",
+        "rival": "Equivalent tasks may rely on different sensory or motor resources.",
+        "test": "Calibrate stimuli and response resources, then compare timing and intervention effects."
+      },
+      "H14b": {
+        "question": "Can artificial systems reproduce the same causal organization?",
+        "support": "Many finite memory and update rules admit alternate implementations.",
+        "rival": "Matching outputs alone can hide different resources and mechanisms.",
+        "test": "Specify the necessary architecture, timing and intervention responses in advance."
+      },
+      "H14c": {
+        "question": "Does functional equivalence imply identical or transferable experience?",
+        "support": "A theory based on causal invariants could imply equivalence.",
+        "rival": "An abstract model can omit a biological or nonclassical property.",
+        "test": "State separate criteria for existence, qualitative similarity and identity through a transfer."
+      }
+    }
+  },
+  "H15": {
+    "title": "Could the universe as a whole have experience?",
+    "verdict": "The unrestricted proposal currently lacks a distinguishing test.",
+    "control": "Remove the global subject label and compare all internal observations and interventions.",
+    "questions": {
+      "H15a": {
+        "question": "Can distributed systems form a jointly accessible state?",
+        "support": "Time, communication and a common code can support integration.",
+        "rival": "Common initial conditions can align records without any subsequent exchange.",
+        "test": "Inject fresh independent inputs across regions and calculate the earliest possible joint response."
+      },
+      "H15b": {
+        "question": "Could a local subject be part of another subject?",
+        "support": "Multiscale control provides a model of nested access.",
+        "rival": "A coarse summary may discard the very details that distinguish subjects.",
+        "test": "Specify two-way effects between scales, overlap rules and an additional prediction."
+      },
+      "H15c": {
+        "question": "Does the universe itself experience anything?",
+        "support": "A proposed intrinsic property might be linked to global organization.",
+        "rival": "An inert label attached to the entire universe changes no local observations.",
+        "test": "Require a quantitative restriction on correlations or interventions across regions or scales."
+      }
+    }
+  },
+  "H16": {
+    "title": "Could matter and consciousness share a deeper basis?",
+    "verdict": "A common structure is logically possible. Empirical discrimination is missing.",
+    "control": "Separate the physical dynamics, record formation and the proposed link to experience. Remove each in turn.",
+    "questions": {
+      "H16a": {
+        "question": "Can underlying relations generate measurable matter dynamics?",
+        "support": "Local update rules can produce constrained effective propagation.",
+        "rival": "Dimension, lattice structure and unitarity may have been supplied at the outset.",
+        "test": "Keep long-wavelength behavior fixed and vary higher-order terms and locality."
+      },
+      "H16b": {
+        "question": "Can the same principle generate observation, memory and experience?",
+        "support": "One dynamics can produce records, control and memory.",
+        "rival": "The presence of reports leaves the origin of experience open.",
+        "test": "Remove the coupling, memory channel, controller and experience rule separately and compare predicted changes."
+      },
+      "H16c": {
+        "question": "Can rival accounts of what is fundamental be distinguished?",
+        "support": "Physical, mental and neutral foundations may motivate different laws.",
+        "rival": "Reinterpreting the same intervention probabilities changes no observable.",
+        "test": "List dependencies, temporal order and initial conditions, then demand one incompatible prediction."
+      }
+    }
+  },
+  "H17": {
+    "title": "Can one mechanism explain time, definite records and consciousness?",
+    "verdict": "Several mathematical relations are established within models. A common physical cause remains unconfirmed.",
+    "control": "Delete the coupling while preserving the background and predictions of each component. Test the proposed advantage on held-out observables.",
+    "questions": {
+      "H17a": {
+        "question": "Can one structure constrain both clocks and readouts?",
+        "support": "Path-dependent phase and an internal clock can share parameters.",
+        "rival": "Classical jitter and conventional interactions can reproduce some of the same statistics.",
+        "test": "Calibrate the time scale independently and predict interference without refitting."
+      },
+      "H17b": {
+        "question": "Can the same process explain time direction and stable, shared outcomes?",
+        "support": "Environmental coupling can transfer coherence and form records.",
+        "rival": "Reversible copying also produces agreement, and equilibrium processes can retain memory.",
+        "test": "Vary boundary conditions, environmental control and coarse-graining independently."
+      },
+      "H17c": {
+        "question": "Can that mechanism also predict experience and subject boundaries?",
+        "support": "A shared scale might constrain binding, persistence and access.",
+        "rival": "Task-specific criteria, noise and internal state can vary separately.",
+        "test": "Estimate shared parameters on one task and predict another under independent controls."
+      },
+      "H17d": {
+        "question": "What does the unified theory predict beyond its components?",
+        "support": "A common constraint could exclude an otherwise possible combination of results.",
+        "rival": "Flexible mappings and extra fitting freedom can manufacture apparent agreement.",
+        "test": "Equalize resources and fitting opportunities. Include a control with the proposed mechanism removed."
+      }
+    }
+  },
+  "H18": {
+    "title": "Could the universe follow an underlying algorithm?",
+    "verdict": "A specified rule can be tested. Unrestricted computation claims are underdetermined.",
+    "control": "Include the cost of initial conditions, parameters and exceptions. Identify predictions lost when the rule is removed.",
+    "questions": {
+      "H18a": {
+        "question": "Can a compact rule generate a finite history?",
+        "support": "A short rule and boundary data can produce a long trajectory.",
+        "rival": "A lookup table can reproduce any finite record by embedding the answers.",
+        "test": "Count rule selection, parameter precision and random inputs, then predict unseen observations."
+      },
+      "H18b": {
+        "question": "Does a particular computational law have unique consequences?",
+        "support": "A discrete update can recover familiar long-wavelength behavior and suggest corrections.",
+        "rival": "A continuous effective theory can also generate higher-order terms.",
+        "test": "Derive the dispersion relation and compare against alternatives at preselected scales."
+      },
+      "H18c": {
+        "question": "Is reality computed by an external generator?",
+        "support": "A restricted generator might connect internal laws to resource limits.",
+        "rival": "An external agent that never changes internal data adds no observable constraint.",
+        "test": "Specify a consequence measurable from inside the model. Without one, retain the claim as philosophy."
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
-# 引用、归属与资料使用
+# Attribution and use
 
-本项目为私有研究工作档案。未为项目整体授予开放许可。公开发表、对外共享、增加参与者与变更可见性须另行确认。此说明不限制第三方原已授予的权利。
+This is a private working archive. The project as a whole has no open license. Public release, redistribution, new collaborators and visibility changes require separate authorization. Third-party materials retain the rights and permissions granted by their original providers.
 
-- 引用研究快照时记录 [CITATION.cff](CITATION.cff) 中的版本、Git 提交、假说编号或章节名。CPTM511 是档案维护账号。版本元数据不判定论文署名、成果原创性或同行评议状态。
-- 研究材料由人提出问题并由 AI 辅助整理、建模和复算。每项推导与数据解释仍需审查。外部论文作者与资料提供者没有为本项目背书。
-- 引用原始数据和定理时请直接引用[资料提供者](data/README.md)及[逐项文献记录](evidence/README.md)。随卷资料沿用各自的声明、原始说明和许可证。部分光钟资料有不同的许可元数据，详见[原样档案与权利说明](paper/真实的钟/复算与资料.md)。保留原件与派生表的区别。
-- 离线阅读器内附 KaTeX 与 Temml 的许可声明。历史稿按成稿时的表述保留。未经验证的线索不能当作独立支持证据。
+- Cite the [version](CITATION.cff), commit and hypothesis or section identifier. CPTM511 is the archive maintainer. The metadata makes no claim about manuscript authorship, priority or peer review.
+- The research questions were proposed by a human. The project uses AI assistance in organization, modelling, writing and computation. The arguments and interpretations remain subject to review. Citation does not imply endorsement.
+- Cite the [data providers](data/README.md) and [original works](evidence/README.md) directly. Preserve the distinction between an unchanged input and a derived table. The PTB clock archive includes licensing metadata that differs between its repository listing and its internal notice. See the [data guide](data/README.md).
+- The original offline editions include the KaTeX and Temml notices. Earlier papers retain the claims made at the time. Unverified leads are marked separately from evidential support.
