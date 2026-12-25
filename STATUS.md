@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 9](research/09-shared-past.md) tests whether a physical rule that concentrates information at one end of a history also supplies different observers with reliable evidence of the same past. The endpoint theorem holds under a strong mixing condition, available purity and exact preservation of a particular relative entropy after discarding the setting label. These assumptions remain to be explained.
+
+Even granting them, high local accuracy can fail. In a full two-qubit sector with common input and complete mixing on average, the less accurate reader of a fair event bit cannot exceed 75%. The exact optimum is about 60.31% in the uniform Clifford example. In a different encoding, two separated carriers can reveal the same logical variable, including the same mistakes. A constraint that protects a common value can also obstruct writing it by local gates.
+
+The physical theory must specify what counts as a region, which transformations act locally and which correlations the preparation supplies. Shared evidence, a common direction of recording and subjective experience remain distinct targets.
+
+## Why distinguish a reliable past from its continuation?
+
 [Research note 8](research/08-record-forecasts.md) gives the spatial links themselves a memory. In a reversible universe with no preferred orientation, a checked link can reveal its source perfectly while saying nothing about the visible signal at exit. An additional output restores the missing information. The direction depends on which channel an observer can access. A fixed grid with ordinary routing reproduces these responses.
 
 Three consistent laws of entire histories give identical probabilities for every state of the visible half of the track. After a perfect batch, they permit any chance of another perfect batch. Their per-track distances from the uniform law can even vanish as the display grows. The perfectly checked branch then becomes rare. A local Gibbs distribution with the matching marginals forces the uniform answer. Local evolution alone leaves the alternatives open.
@@ -40,7 +48,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-The next comparison should hold the accuracy of each recorder fixed and predict which separated directions align. It must confront a shared preparation, the effect of removing the interactions and the selection of observers. A physical law for the probability of histories remains essential.
+Next derive the physical division into readers and the interactions available to them independently of the desired outcome. Compare propagation and shared evidence with a common preparation. Test whether the results survive removal of preassigned pairings and external controls.
 
 ## Candidate foundations under test
 
@@ -55,6 +63,7 @@ The next comparison should hold the accuracy of each recorder fixed and predict 
 | Finite coordination and agreement of paths and records | Spatial entropy defeats a fixed bounded reward per site in the tested reference. An end chosen globally by record quality mimics an explicit boundary mixture. | Supply a physical measure and an observable difference under matched preparations, allowing for the cost of reusing records. |
 | Repeated reversible exchange with finite storage | Recurrent histories can be optimal. In the tested family they defeat spatial selection at all durations. Outside a tie there is little additional mobile information per cell in the large, long limit. | Show that evolving the links under a shared conservation constraint escapes these competitors and predicts a new observable. |
 | Reversible histories with records in changing links | Local recording is possible. Even an entirely verified display need not select the law of the next records. A second channel removes the directional advantage. | Predict reliable, aligned records and a spatial geometry from the same physical constraint and distinguish the result from a shared preparation. |
+| Mixing inside a conserved sector concentrates evidence at one end | The conditional theorem holds. Shared evidence can fail even then. Separately imposed constraints can restore agreement while preventing local writing. | Derive both the accessible regions and the ability to write shared records without prearranged blanks or a common controller. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

@@ -760,6 +760,146 @@ M. Hohmann et al. · 2017
 
 **Limits** · No quality formula can be used without inspection when there is a position or shield.
 
+## U140
+
+**[On the energy-momentum spectrum of a homogeneous Fermi gas](https://arxiv.org/abs/1111.0787)**
+
+J. Dereziński, K. A. Meissner and M. Napiórkowski · 2011
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Section 2, subadditivity of excitation spectra.
+
+**Supports** · Explores excitation spectra and how energies of separated excitations combine.
+
+**Limits** · No universal dispersion or time direction follows for the sectors in note 9.
+
+## U141
+
+**[Absorbing the Arrow of Electromagnetic Radiation](https://arxiv.org/abs/2205.14233)**
+
+M. Hubert and C. T. Sebens · 2022
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of accounts of the radiation arrow.
+
+**Supports** · Develops a low-entropy boundary and statistical explanation for the arrow of radiation.
+
+**Limits** · Does not derive the boundary condition or the uniform ensemble used in the two-reader test.
+
+## U142
+
+**[Recoverability in quantum information theory](https://arxiv.org/abs/1505.04661)**
+
+M. M. Wilde · 2015
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and relative entropy difference.
+
+**Supports** · Relates the loss of relative entropy under a quantum channel to recovery of states.
+
+**Limits** · An isolated evolution need not preserve distinguishability when the control label is discarded.
+
+## U143
+
+**[Quantum Darwinism: Entanglement, branches, and the emergent classicality of redundantly stored quantum information](https://arxiv.org/abs/quant-ph/0505031)**
+
+R. Blume-Kohout and W. H. Zurek · 2005
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of random and branching states.
+
+**Supports** · Redundant information depends on the structure of the state of the environment.
+
+**Limits** · The ensembles and information measure differ from the balanced question about a joint operation in note 9.
+
+## U144
+
+**[Consensus About Classical Reality in a Quantum Universe](https://arxiv.org/abs/2503.14791)**
+
+A. Touil, B. Yan and W. H. Zurek · 2025
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and information available to different observers.
+
+**Supports** · Relates information carried by distinct fragments to observer consensus.
+
+**Limits** · Agreement may include shared mistakes. Note 9 also scores answers against a fixed event bit.
+
+## U145
+
+**[One Bit, Many Records: Information Replication in Quantum Many-Body Dynamics](https://arxiv.org/abs/2611.11446)**
+
+D.-B. Zhang and Y.-M. Chen · 2026
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Preprint abstract and dynamical selection mechanism.
+
+**Supports** · Studies the spread of locally readable records when one branch retains a recognizable nonthermal reference.
+
+**Limits** · A nonthermal reference and distinct branch dynamics are separate resources from uniform mixing of a whole sector.
+
+## U146
+
+**[Exact and Approximate Unitary 2-Designs: Constructions and Applications](https://arxiv.org/abs/quant-ph/0606161)**
+
+C. Dankert, R. Cleve, J. Emerson and E. Livine · 2006
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Theorem 1.
+
+**Supports** · Establishes the uniform Clifford group as an exact unitary two-design.
+
+**Limits** · The property alone gives no mechanism for selecting which physical interactions or histories are likely.
+
+## U147
+
+**[Accessible Information and Informational Power of Quantum 2-designs](https://arxiv.org/abs/1409.0341)**
+
+M. Dall’Arno · 2014
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and entropic bounds on the accessible information of designs.
+
+**Supports** · Shows that high symmetry can constrain the classical information accessible in a measurement.
+
+**Limits** · The two local success probabilities in note 9 are a different optimization from accessible mutual information.
+
+## U148
+
+**[Remarks on entanglement entropy for gauge fields](https://arxiv.org/abs/1312.1183)**
+
+H. Casini, M. Huerta and J. A. Rosabal · 2013
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and regional observable algebras.
+
+**Supports** · Constraints can obstruct a tensor factorization by spatial regions.
+
+**Limits** · The finite sector in note 9 is embedded in a tensor product. No specific gauge theory is simulated.
+
+## U149
+
+**[Demystifying Objectivity with Operator Algebra Quantum Error Correction](https://arxiv.org/abs/2606.06588)**
+
+M. Girard, G. Cheng and C. Cao · 2026
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Preprint abstract and algebraic local recovery.
+
+**Supports** · Relates redundancy to which observables are recoverable in different regions.
+
+**Limits** · The local gate bound in note 9 additionally imposes preservation of a specified sector at each step.
+
 ## U15
 
 **[A test of general relativity using radio links with the Cassini spacecraft](https://www.nature.com/articles/nature01997)**
@@ -773,6 +913,20 @@ B. Bertotti, L. Iess, P. Tortora · 2003
 **Supports** · The spacecraft's solar approach signal indicates γ−1 equals (2.1±2.3)×10⁻⁵, and it represents a weak field deviation under strong constraints.
 
 **Limits** · This constraint applies only to the propagation effects within an environment and should not be considered as a scalar upper limit for any arbitrary spatial position.
+
+## U150
+
+**[Hilbert Space Fragmentation and Commutant Algebras](https://arxiv.org/abs/2108.10324)**
+
+S. Moudgalya and O. I. Motrunich · 2021
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and local commutant formulation.
+
+**Supports** · Studies operators commuting with every elementary term or gate of a many-body evolution.
+
+**Limits** · The obstruction in note 9 concerns duplicating one fair answer under specific mixing hypotheses. It does not establish fragmentation in nature.
 
 ## U16
 

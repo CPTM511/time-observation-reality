@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–8 clone with `--branch v0.2.0-alpha.8`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–9 clone with `--branch v0.2.0-alpha.9`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples and conditional forecasts from verified records. It performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples, conditional forecasts and the bounds for two readers. It performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 9](research/09-shared-past.md) | Generate 11,520 two-qubit Clifford operations, check conjugation moments, classify the orbit and optimize a common binary question. Change the allocation of four carriers. | The smaller optimal accuracy is 60.3078% in the uniform Clifford example. With different setting weights and a constrained encoding, routing alone changes the second reader from 50% to 90%. |
 | [Research note 8](research/08-record-forecasts.md) | Compare three stationary laws on a rewritable grid. Check all error words through 14 slots, all sampling orders through eight slots and noisy audits. | Identical distributions on the displayed half allow any probability of a second perfect batch after the first. Results concern model histories. |
 | [Research note 7](research/07-recurrent-records.md) | Test the reversible rule, two-mask reconstruction and response bounds. Trace 343,000 states on one four-cell network. | The 28,590 cycles include 64 cycles of length twelve with optimal score throughout at equal rewards. |
 | [Research note 6](research/06-space-and-records.md) | Enumerate permutation triples through five cells and 1,024 gate histories. Compare two counts of the endpoint probabilities. | At 96 links the total variation is about 3.241 × 10⁻¹¹. The geometry bounds assume uniform moves before weighting. |

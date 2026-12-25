@@ -1,0 +1,153 @@
+{
+  "clifford": {
+    "operations": 11520,
+    "states": 60,
+    "products": 36,
+    "multiplicity": 192,
+    "signed_sums": [
+      [
+        2304,
+        0,
+        576
+      ],
+      [
+        1536,
+        1536,
+        960
+      ]
+    ],
+    "squared_bias": "17/400",
+    "success": 0.60307764064,
+    "certificate": {
+      "edges": 256,
+      "best_squared": "153/16",
+      "fixed_cell_optima": 4,
+      "example": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "3/4"
+      ]
+    }
+  },
+  "routing": [
+    {
+      "full_fraction": "0",
+      "first": "1",
+      "partner_after_inversion": "1",
+      "other_pair": "1/2",
+      "partner_agreement": "1"
+    },
+    {
+      "full_fraction": "1/100",
+      "first": "249/250",
+      "partner_after_inversion": "249/250",
+      "other_pair": "1/2",
+      "partner_agreement": "1"
+    },
+    {
+      "full_fraction": "1/4",
+      "first": "9/10",
+      "partner_after_inversion": "9/10",
+      "other_pair": "1/2",
+      "partner_agreement": "1"
+    },
+    {
+      "full_fraction": "1",
+      "first": "3/5",
+      "partner_after_inversion": "3/5",
+      "other_pair": "1/2",
+      "partner_agreement": "1"
+    }
+  ],
+  "first_moment": [
+    "3/4",
+    "3/4"
+  ],
+  "sectors": [
+    {
+      "n": 2,
+      "states": 2,
+      "baseline_agreement": "1",
+      "pair_upper": "1",
+      "deficit": 1.0
+    },
+    {
+      "n": 4,
+      "states": 6,
+      "baseline_agreement": "2/3",
+      "pair_upper": "5/6",
+      "deficit": 1.4150374993
+    },
+    {
+      "n": 8,
+      "states": 70,
+      "baseline_agreement": "4/7",
+      "pair_upper": "11/14",
+      "deficit": 1.8707169831
+    },
+    {
+      "n": 12,
+      "states": 924,
+      "baseline_agreement": "6/11",
+      "pair_upper": "17/22",
+      "deficit": 2.1482509586
+    },
+    {
+      "n": 100,
+      "states": 100891344545564193334812497256,
+      "baseline_agreement": "50/99",
+      "pair_upper": "149/198",
+      "deficit": 3.6512828371
+    },
+    {
+      "n": 1000,
+      "states": 270288240945436569515614693625975275496152008446548287007392875106625428705522193898612483924502370165362606085021546104802209750050679917549894219699518475423665484263751733356162464079737887344364574161119497604571044985756287880514600994219426752366915856603136862602484428109296905863799821216320,
+      "baseline_agreement": "500/999",
+      "pair_upper": "1499/1998",
+      "deficit": 5.3090008808
+    }
+  ],
+  "input_cost": [
+    {
+      "error": "0",
+      "required_agreement": "1",
+      "bits": 1.0
+    },
+    {
+      "error": "1/100",
+      "required_agreement": "49/50",
+      "bits": 0.858559457458
+    },
+    {
+      "error": "1/20",
+      "required_agreement": "9/10",
+      "bits": 0.531004406411
+    },
+    {
+      "error": "1/10",
+      "required_agreement": "4/5",
+      "bits": 0.278071905113
+    },
+    {
+      "error": "3/20",
+      "required_agreement": "7/10",
+      "bits": 0.118709100769
+    },
+    {
+      "error": "1/5",
+      "required_agreement": "3/5",
+      "bits": 0.029049405545
+    },
+    {
+      "error": "1/4",
+      "required_agreement": "1/2",
+      "bits": 0.0
+    }
+  ]
+}

@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.9 · 2026-12-25
+
+[Can two observers read the same past?](research/09-shared-past.md) · [Release notes](releases/v0.2.0-alpha.9.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Separated the conditional theorem about information at one end of a history from the ability of local observers to answer the same fair question. Derived an agreement bound including nonzero input correlations.
+- Checked the exact optimum for the less successful reader in a uniform two-qubit Clifford model. Changed which physical carriers the readers receive while keeping the event and evolution fixed in a separate constrained example.
+- Bounded the number of readers and the gate count under explicit sector assumptions. Added 11 sources and an offline verification of all 2,304 edges of the optimization cube. No new experimental data.
+
 ## v0.2.0-alpha.8 · 2026-12-25
 
 [What does a reliable past predict?](research/08-record-forecasts.md) · [Release notes](releases/v0.2.0-alpha.8.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

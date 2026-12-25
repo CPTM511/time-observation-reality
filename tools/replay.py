@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    readers = model("shared_past")
+    assert readers == json.loads((base / "shared_past.json").read_text())
+    print("Research note 9 | two-qubit orbit, optimal local readouts and changed access reproduced")
     forecasts = model("record_forecasts")
     assert forecasts == json.loads((base / "record_forecasts.json").read_text())
     print("Research note 8 | link memory, orbit selection and conditional forecasts reproduced")

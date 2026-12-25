@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import record_figure
 import history_figure
 import space_figure
+import past_figure
 import forecast_figure
 import recurrent_figure
 import clock_figure
@@ -66,6 +67,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert past_figure.render() == past_figure.OUT.read_text(), "Run python3 tools/past_figure.py"
     assert forecast_figure.render() == forecast_figure.OUT.read_text(), "Run python3 tools/forecast_figure.py"
     assert recurrent_figure.render() == recurrent_figure.OUT.read_text(), "Run python3 tools/recurrent_figure.py"
     assert space_figure.render() == space_figure.OUT.read_text(), "Run python3 tools/space_figure.py"
@@ -419,6 +421,61 @@ def record_forecasts():
     print("Research note 8 | occurrence, conditional success, noisy reports and odds checked")
 
 
+def shared_past():
+    from math import comb, log2
+    d = read(EXP / "shared_past.json")
+    c = d["clifford"]
+    assert c["states"] == 60 and c["products"] == 36
+    assert c["operations"] == c["states"]*c["multiplicity"] == 11520
+    assert d["first_moment"] == ["3/4", "3/4"]
+    # Inspect all edges. Along each edge the two objectives are a+(m+t)^2
+    # and b+(n-t)^2. Test feasibility at the claimed threshold by the sum
+    # of required lengths. There is a strict improvement only if both can
+    # exceed the threshold with one and the same t in [0,1].
+    cut = Fraction(c["certificate"]["best_squared"])
+    assert cut == Fraction(153, 16)
+    ties = edges = 0
+    for mask in range(512):
+        rows = [(mask & (7 << (3*i))).bit_count() for i in range(3)]
+        cols = [3-(mask & (73 << i)).bit_count() for i in range(3)]
+        for pos in range(9):
+            if mask & (1 << pos):
+                continue
+            edges += 1
+            i, j = divmod(pos, 3)
+            a = sum(v*v for u, v in enumerate(rows) if u != i)
+            b = sum(v*v for u, v in enumerate(cols) if u != j)
+            m, n = rows[i], cols[j]
+            if a+(m+1)**2 < cut or b+n*n < cut:
+                continue
+            # sqrt(max(0,cut-a)) + sqrt(max(0,cut-b)) >= m+n
+            # checked by squaring nonnegative quantities twice.
+            x, y = max(0, cut-a), max(0, cut-b)
+            diff = (m+n)**2-x-y
+            assert diff <= 0 or 4*x*y >= diff*diff
+            ties += int(diff >= 0 and 4*x*y == diff*diff)
+    assert edges == 9*c["certificate"]["edges"] and ties == 9*c["certificate"]["fixed_cell_optima"]
+    bias2 = cut/225
+    assert bias2 == Fraction(c["squared_bias"]) == Fraction(17, 400)
+    for v in c["signed_sums"]:
+        assert sum(a*a for a in v) == bias2*c["operations"]**2
+    assert abs(c["success"]-(0.5+sqrt(17)/40)) < 1e-12
+    for row in d["routing"]:
+        f = Fraction(row["full_fraction"])
+        assert Fraction(row["first"]) == Fraction(row["partner_after_inversion"]) == 1-2*f/5
+        assert row["other_pair"] == "1/2" and row["partner_agreement"] == "1"
+    for row in d["sectors"]:
+        n = row["n"]
+        assert row["states"] == comb(n, n//2)
+        assert Fraction(row["baseline_agreement"]) == Fraction(n, 2*(n-1))
+        assert Fraction(row["pair_upper"]) == Fraction(3*n-2, 4*(n-1))
+    for row in d["input_cost"]:
+        x = 2*Fraction(row["error"])
+        assert Fraction(row["required_agreement"]) == 1-x
+        assert abs(row["bits"]-1-sum(t*log2(t) for t in (x, 1-x) if t)) < 1e-12
+    print("Research note 9 | all 2,304 cube edges, access and input information bounds checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -434,6 +491,7 @@ def main():
     space_records()
     recurrent_records()
     record_forecasts()
+    shared_past()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## If all records point one way, can two observers read the same past?
+
+Suppose a reversible interaction leaves information about an event entirely at one end of a history. Give two readers different parts of that record. Can they each tell whether the same fair coin landed heads?
+
+**Even a record with two bits of quantum information about the full setting can be a poor source of shared answers.** In one model each reader gets one qubit. Across 11,520 equally likely joint operations, the best possible accuracy of the less successful reader is **60.31%**. That is after optimizing both local measurements and even which balanced question to ask.
+
+A second model changes the weights of the operations and stores each logical bit in two carriers with opposite occupations. Now change only which carrier reaches the second reader.
+
+![The first reader remains at 90% accuracy. Sending the second reader the opposite member of the same pair raises accuracy from 50% to 90%. Both then make the same mistakes.](figures/shared-past.svg)
+
+Two readers can now agree every time and be wrong together once in ten. The constraint allows both to access the same physical variable. Stronger constraints can also prevent local interactions from writing the record at all. These are finite mathematical models. Neither the spatial division into readers nor the origin of conscious experience is derived.
+
+[Read the proofs](research/09-shared-past.md) · [Reproduce the calculation](experiments/shared_past.py) · [Inspect the results](experiments/shared_past.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.9)
+
 ## Does a reliable past give us reason to trust the next record?
 
 Imagine an observer inside a universe with no preferred direction of time. It can read sixteen records and check each one against its source. They all agree. The device even responds correctly when the source changes. How likely is it to record the next sixteen signals correctly?
@@ -208,7 +222,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 487 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 498 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -232,7 +246,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Why do distant observers agree on a direction of time? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will test whether a common physical constraint can predict spatial structure, reliable records and agreement between separated observers. A competing explanation gives the observers a shared preparation. The comparison must preserve individual record accuracy and specify how observers are selected.
+Can a single physical principle predict both which regions can interact and which of them will receive reliable evidence of the same past? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare an independently specified interaction law with a common preparation. The key check is whether shared evidence survives when prearranged pairings and blank memories are removed.
 
 ### A separate test of the clock model
 
