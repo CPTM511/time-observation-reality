@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 11](research/11-record-window.md) asks when ordered matter can record a fresh event. If only a bounded number of answers can change together, a new common value may have to pass through states in which the readers disagree. A bound links recording time, the frequency of those divided states and the cost of the preparation. A unitary version permits coherent evolution between readings.
+
+One closed model goes beyond the late recovery failure in note 10. A single moving bit can write to an entire ordered cycle. For one ideal clock, 49.01% of all positions give every reader the earlier source value and another 49.01% give the later one in the fixed comparison. Without the clock the two cases have identical distributions of the current displays and source. Increasing the wait raises coverage while lowering the rate of writing. After two independent bits there is no new information.
+
+This is a partial result for physical records, with an explicit price. The cycle follows from minimizing the links needed to survive the loss of any one comparison. The home, moving register, ideal clock and ordered sector are extra inputs. A boundary preparation reproduces every prediction. No subjective arrow or unique origin follows.
+
+## Why the time available for retrieval matters
+
 [Research note 10](research/10-moving-relations.md) starts with the smallest sets of binary comparisons sufficient to relate all sites. These sets are trees. A change of attachment that preserves the comparison fixes a local interaction. Each move is reversible. Uniform counting gives a typical distance of order the square root of the number of sites. The model supplies the sites and the order of attempts. It derives neither three-dimensional space nor the laws of matter in our universe.
 
 A local change can affect almost every answer in about half the histories in the stated limit. Two readers can also agree almost perfectly. Yet a reader with a single sign and the entire attempt history can still be almost unable to identify the input. The crucial difference is between influencing an outcome and leaving evidence that can be read in one run. In the independent comparison model a typical path samples order √N edges, while decoding the earlier sign typically involves order N sites.
@@ -56,7 +64,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-Next test whether one autonomous law protects particular readable records for long enough to reach separated regions and identify a common temporal side. Include the clock and storage in the system. Compare with common preparation and a special boundary, then remove the recording mechanism.
+Next remove the shared phase reference and the distinguished home. Require separate regions to identify the informative temporal side themselves across independent events. Compare the full resource use with an ordered preparation and a preloaded history.
 
 ## Candidate foundations under test
 
@@ -73,6 +81,7 @@ Next test whether one autonomous law protects particular readable records for lo
 | Reversible histories with records in changing links | Local recording is possible. Even an entirely verified display need not select the law of the next records. A second channel removes the directional advantage. | Predict reliable, aligned records and a spatial geometry from the same physical constraint and distinguish the result from a shared preparation. |
 | Mixing inside a conserved sector concentrates evidence at one end | The conditional theorem holds. Shared evidence can fail even then. Separately imposed constraints can restore agreement while preventing local writing. | Derive both the accessible regions and the ability to write shared records without prearranged blanks or a common controller. |
 | Moving comparisons determine distance, interaction and a shared past | The restricted edit determines a reversible interaction. Even near-total response and agreement can coexist with vanishing local evidence. | Predict an interval of reliable writing and retrieval with a physical clock and no preselected source, special endpoint or external schedule. |
+| An ordered phase and an internal clock provide a common past | An entire board can register one side at a fixed lag. The side is hidden from the board, the finite stream repeats and high order can obstruct writing. | Derive locally accessible orientation and a supply of new events without prescribing the order, a common clock signal or a special source. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

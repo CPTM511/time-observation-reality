@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.11 · 2026-12-25
+
+[When can a universe rewrite a shared past?](research/11-record-window.md) · [Release notes](releases/v0.2.0-alpha.11.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived bounds on the time and preparation required for a common answer to change, including a unitary version and a rate bound for disjoint classical writing intervals.
+- Constructed a reversible clock and a moving register on a cycle. Tested both temporal sides at the same lag. Removing clock access erases evidence of the side. The simplest transcript repeats after two values.
+- Checked 107,616 states, changed the ordering and waiting time, removed writing, and priced an additional store of independent values. Added five primary references. No new observational data.
+
 ## v0.2.0-alpha.10 · 2026-12-25
 
 [When a change reaches everyone, who remembers it?](research/10-moving-relations.md) · [Release notes](releases/v0.2.0-alpha.10.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

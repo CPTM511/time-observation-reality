@@ -2,6 +2,22 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## When can a universe rewrite a shared past?
+
+A medium stable enough to keep a public record may be very hard to update. Suppose a new event must change a hundred displays. If they can change one at a time, the system must spend time with the displays divided. How often does the law of the universe allow that to happen?
+
+**We can bound how long it takes to write a new answer from how rarely the readers disagree.** The bound applies to finite reversible systems and has a quantum version. It counts the cost of choosing a favourable moment to start. It needs no prior spatial metric.
+
+A closed example gives the bound a concrete test. A mobile bit visits 100 displays on a ring, then waits at home. At the same distance in time on either side of a reading, change the source alone. At qualifying moments the change on one side reaches every display. On the other it reaches none.
+
+![In a 10,000-step clock cycle, all readers recover the earlier source at 49.01% of positions and the later source at another 49.01%.](figures/record-window.svg)
+
+The result has a catch. Hide the clock and even the entire board plus the current source give no clue to which side supplied the answer. The system reuses just two independent bits. Waiting longer increases the fraction of readable moments while slowing the arrival of the next record.
+
+The model supplies an ideal clock and a highly ordered medium. It has no first moment. It still leaves open how observers learn the same direction of time or acquire a succession of genuinely new memories.
+
+[Read the proof and challenges](research/11-record-window.md) · [Repeat the census](experiments/record_window.py) · [Check the fractions](experiments/record_window.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.11)
+
 ## When a change reaches everyone, who remembers it?
 
 Imagine a universe in which two things can interact because they share a comparison. Keep just enough comparisons to relate every pair. Now allow one link to move at a time, carrying its comparison with it. This gives a changing network, a distance and a reversible rule for what happens to the matter on it. There is no preferred starting moment.
@@ -236,7 +252,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 504 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 509 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -260,7 +276,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-What lets a signal travel far while keeping the event readable in several places? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will test whether an autonomous law produces an interval of reliable, aligned records. It must account for the cost of its clock and its initial correlations. A frozen common answer and a low-entropy boundary remain serious rivals.
+Can observers in different regions infer the same temporal side from local evidence and learn independent events without a common clock signal? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare an autonomous mechanism with an ordered boundary and a preloaded sequence. The distinction requires keeping track of the storage, waiting time and parallel changes each explanation needs.
 
 ### A separate test of the clock model
 

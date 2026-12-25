@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    window = model("record_window")
+    assert window == json.loads((base / "record_window.json").read_text())
+    print("Research note 11 | reversible contacts, clock positions and writing limits reproduced")
     moving = model("moving_relations")
     assert moving == json.loads((base / "moving_relations.json").read_text())
     print("Research note 10 | tree moves, sign maps, transient response and late memory reproduced")

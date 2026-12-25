@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–10 clone with `--branch v0.2.0-alpha.10`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–11 clone with `--branch v0.2.0-alpha.11`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples, conditional forecasts, bounds for two readers and physical sectors of the moving tree model. It performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples, conditional forecasts, bounds for two readers, physical sectors of the moving tree model, and the clock and writing bounds. It performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 11](research/11-record-window.md) | Check reversible contacts, a symmetric comparison at a fixed lag, hidden clock information, stationary weights, noise and resource limits. The verifier counts home positions independently and checks count transitions through 13 displays. | The census covers 107,616 phase and sign states. The separate 100-display example has 49.01% earlier and 49.01% later records. These are model frequencies under a selected ordered law. |
 | [Research note 10](research/10-moving-relations.md) | Enumerate tree and sign maps through five sites, compute four-site transients from integer path counts, and evaluate the distance distribution. A separate verifier enumerates 4,000 physical states and sums the tail probabilities. | At five sites the census covers 24,000 pairs of tree and map. The large examples evaluate the long-time formulas. They give no estimate of the time to converge. |
 | [Research note 9](research/09-shared-past.md) | Generate 11,520 two-qubit Clifford operations, check conjugation moments, classify the orbit and optimize a common binary question. Change the allocation of four carriers. | The smaller optimal accuracy is 60.3078% in the uniform Clifford example. With different setting weights and a constrained encoding, routing alone changes the second reader from 50% to 90%. |
 | [Research note 8](research/08-record-forecasts.md) | Compare three stationary laws on a rewritable grid. Check all error words through 14 slots, all sampling orders through eight slots and noisy audits. | Identical distributions on the displayed half allow any probability of a second perfect batch after the first. Results concern model histories. |

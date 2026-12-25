@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="644" viewBox="0 0 1220 644" role="img" aria-labelledby="title desc">
+<title id="title">Which source value is on the board?</title>
+<desc id="desc">At a fixed lag in a closed clock model, all 100 readers recover the earlier source at 49.01 percent of the clock positions and the later one at another 49.01 percent. More waiting increases coverage and reduces how often the displays are written.</desc>
+<rect width="1220" height="644" rx="16" fill="#0b2032"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="43" y="54" fill="#f6faff" font-size="34" font-weight="700" text-anchor="start">Which source value can all 100 readers recover?</text>
+<text x="43" y="94" fill="#bfd2e0" font-size="19" font-weight="400" text-anchor="start">Test readings against the source 5,000 steps earlier and later, using the same rule at every clock position.</text>
+<path d="M43 120 H1177" stroke="#3d6178" stroke-width="1.3"/>
+<text x="43" y="161" fill="#bfd2e0" font-size="20" font-weight="400" text-anchor="start">Earlier only</text>
+<text x="43" y="213" fill="#76e7ca" font-size="44" font-weight="700" text-anchor="start">49.01%</text>
+<text x="461" y="161" fill="#bfd2e0" font-size="20" font-weight="400" text-anchor="start">Later only</text>
+<text x="461" y="213" fill="#9cc9ff" font-size="44" font-weight="700" text-anchor="start">49.01%</text>
+<text x="875" y="161" fill="#bfd2e0" font-size="20" font-weight="400" text-anchor="start">Outside the test</text>
+<text x="875" y="213" fill="#f8ca85" font-size="44" font-weight="700" text-anchor="start">1.98%</text>
+<rect x="43" y="238" width="555.7734" height="20" fill="#76e7ca"/>
+<rect x="598.7733999999999" y="238" width="555.7734" height="20" fill="#9cc9ff"/>
+<rect x="1154.5467999999998" y="238" width="22.4532" height="20" fill="#f8ca85"/>
+<text x="43" y="294" fill="#bfd2e0" font-size="18" font-weight="400" text-anchor="start">Shares of all clock positions with 9,900 idle steps and 100 writing steps per turn.</text>
+<path d="M43 316 H1177" stroke="#3d6178" stroke-width="1.3"/>
+<text x="43" y="359" fill="#f6faff" font-size="24" font-weight="650" text-anchor="start">Waiting increases coverage and slows writing</text>
+<text x="43" y="399" fill="#bfd2e0" font-size="18" font-weight="400" text-anchor="start">Idle steps</text>
+<text x="258" y="399" fill="#bfd2e0" font-size="18" font-weight="400" text-anchor="start">All displays record one side</text>
+<text x="1175" y="399" fill="#bfd2e0" font-size="18" font-weight="400" text-anchor="end">Writes per 10,000 steps</text>
+<text x="43" y="436" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">0</text>
+<rect x="258" y="421" width="463.0000" height="14" fill="#3d6178"/>
+<rect x="258" y="421" width="0.0000" height="14" fill="#76e7ca"/>
+<rect x="258.0" y="421" width="0.0000" height="14" fill="#9cc9ff"/>
+<text x="752" y="436" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">0.00%</text>
+<text x="1174" y="436" fill="#f6faff" font-size="19" font-weight="400" text-anchor="end">100</text>
+<text x="43" y="474" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">300</text>
+<rect x="258" y="459" width="463.0000" height="14" fill="#3d6178"/>
+<rect x="258" y="459" width="116.9075" height="14" fill="#76e7ca"/>
+<rect x="374.9075" y="459" width="116.9075" height="14" fill="#9cc9ff"/>
+<text x="752" y="474" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">50.50%</text>
+<text x="1174" y="474" fill="#f6faff" font-size="19" font-weight="400" text-anchor="end">25</text>
+<text x="43" y="512" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">900</text>
+<rect x="258" y="497" width="463.0000" height="14" fill="#3d6178"/>
+<rect x="258" y="497" width="185.6630" height="14" fill="#76e7ca"/>
+<rect x="443.663" y="497" width="185.6630" height="14" fill="#9cc9ff"/>
+<text x="752" y="512" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">80.20%</text>
+<text x="1174" y="512" fill="#f6faff" font-size="19" font-weight="400" text-anchor="end">10</text>
+<text x="43" y="550" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">9,900</text>
+<rect x="258" y="535" width="463.0000" height="14" fill="#3d6178"/>
+<rect x="258" y="535" width="226.9163" height="14" fill="#76e7ca"/>
+<rect x="484.9163" y="535" width="226.9163" height="14" fill="#9cc9ff"/>
+<text x="752" y="550" fill="#f6faff" font-size="19" font-weight="400" text-anchor="start">98.02%</text>
+<text x="1174" y="550" fill="#f6faff" font-size="19" font-weight="400" text-anchor="end">1</text>
+<path d="M43 575 H1177" stroke="#3d6178" stroke-width="1.3"/>
+<text x="43" y="616" fill="#f8ca85" font-size="18" font-weight="400" text-anchor="start">The ordered model reuses two bits. Without the clock, the current displays and source give no clue to the side.</text>
+</g></svg>

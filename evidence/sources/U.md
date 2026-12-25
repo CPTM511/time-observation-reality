@@ -1012,6 +1012,48 @@ X. Mi et al. · 2021
 
 **Limits** · The experiment provides context. It did not test the tree law, its stationary measure or the predictions of note 10.
 
+## U157
+
+**[Speed Limits for Macroscopic Transitions](https://arxiv.org/abs/2110.09716)**
+
+R. Hamazaki · 2021
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and bounds on variations of macroscopic observables.
+
+**Supports** · Relates the speed of changes in observables to differences across allowed transitions.
+
+**Limits** · The clock intervals and fresh binary input criterion of note 11 require additional conditions.
+
+## U158
+
+**[Bottlenecks in quantum channels and finite temperature phases of matter](https://arxiv.org/abs/2412.09598)**
+
+T. Rakovszky, B. Placke, N. P. Breuckmann and V. Khemani · 2024
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and formulation of the quantum bottleneck bound.
+
+**Supports** · Shows how separation by regions of small stationary weight can obstruct quantum channel mixing.
+
+**Limits** · The calculation in note 11 bounds acquisition of a new answer at a given time. The system need never approach a mixing limit.
+
+## U159
+
+**[Slowdowns from Phase Coexistence for Quasi-local Quantum Gibbs Samplers](https://arxiv.org/abs/2612.39095)**
+
+A. Artymowicz, M. Ragone and S. O. Scalet · 2026
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Preprint abstract and setting of the phase coexistence problem.
+
+**Supports** · Connects macroscopic phase coexistence to slow mixing for a class of quasi-local quantum Gibbs samplers.
+
+**Limits** · The discrete writing test in note 11 has a strict limit on count changes and permits a general invariant reference.
+
 ## U16
 
 **[Horndeski and the Sirens](https://arxiv.org/pdf/1912.06117)**
@@ -1025,6 +1067,34 @@ C. Dalang, P. Fleury, L. Lombriser · 2020
 **Supports** · Under the stated propagation and source terms assumptions, the ratio of gravitational wave to electromagnetic luminosity distance is determined by the effective Planck mass ratio at the observer and source ends.
 
 **Limits** · Only constrain the endpoints. Generalized multi-field model, waveform generation, and interconversion should be further investigated.
+
+## U160
+
+**[Stimulated wave of polarization in 1D Ising chain](https://arxiv.org/abs/quant-ph/0501022)**
+
+J.-S. Lee and A. K. Khitrin · 2005
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and spin amplification mechanism.
+
+**Supports** · Shows how a spin flip can trigger a propagating change in a driven Ising chain.
+
+**Limits** · The applied field and arrangement differ from the ideal internal clock and moving register of note 11.
+
+## U161
+
+**[Experimental demonstration of stimulated polarization wave in a chain of nuclear spins](https://arxiv.org/abs/quant-ph/0701056)**
+
+J.-S. Lee, T. Adams and A. K. Khitrin · 2007
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and four-spin demonstration.
+
+**Supports** · Reports the propagation of a stimulated polarization change in a driven chain of coupled nuclear spins.
+
+**Limits** · The observed amplification does not establish repeated writing, a common arrow or the gate law in note 11.
 
 ## U17
 

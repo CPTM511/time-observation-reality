@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import record_figure
 import history_figure
 import space_figure
+import window_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -68,6 +69,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert window_figure.render() == window_figure.OUT.read_text(), "Run python3 tools/window_figure.py"
     assert relations_figure.render() == relations_figure.OUT.read_text(), "Run python3 tools/relations_figure.py"
     assert past_figure.render() == past_figure.OUT.read_text(), "Run python3 tools/past_figure.py"
     assert forecast_figure.render() == forecast_figure.OUT.read_text(), "Run python3 tools/forecast_figure.py"
@@ -584,6 +586,76 @@ def moving_relations():
     print("Research note 10 | physical components, inverse parity, response and accuracy checked")
 
 
+def record_window():
+    """Independent phase and band counts, plus exact tests of one-step bounds."""
+    from math import comb
+    d = read(EXP / "record_window.json")
+    census = d["census"]
+    assert len(census) == 24
+    assert sum(r["full_states"] for r in census) == 107616
+    assert sum(r["ordered_states"] for r in census) == 1992
+    for row in census+d["windows"]:
+        n, w = row["n"], row["wait"]
+        period = w+n
+        lag = period//2
+        assert 2*lag == period
+        # Count pairs of home phases geometrically, with no gate simulation.
+        times = set(range(w+1))
+        paired = {r for r in times if (r+lag) % period in times}
+        early = sum(r < lag for r in paired)
+        assert len(paired) == 2*early
+        a = row.get("a", (n+1)//4)
+        m = n-2*a
+        q = Fraction(m+1, 2*period)
+        assert q == Fraction(row["band_frequency"])
+        if "earlier" in row:
+            assert row["earlier"] == row["later"] == early
+            assert row["excluded"] == period-len(paired)
+        else:
+            assert row["lag"] == lag
+            assert Fraction(row["either"]) == 2*Fraction(row["one_side"]) == Fraction(2*early, period)
+            assert Fraction(row["lower_time"]) == Fraction(m*early, m+1) <= lag
+            assert Fraction(row["nonoverlap_rate"]) == Fraction(1, period)
+            assert Fraction(row["rate_ceiling"]) == Fraction(m+1, m*period)
+            assert row["period_with_two_values"] == 2*period
+    row = d["comparison"]
+    n, a, error = row["n"], row["a"], Fraction(row["error"])
+    # Form the display law as a sum over both weighted phases.
+    band = sum(Fraction(comb(n,k)*(99**k+99**(n-k)), 2*100**n)
+               for k in range(a, n-a+1))
+    assert band == Fraction(row["ordered_band"])
+    assert Fraction(row["fair_tail"]) == 1-Fraction(sum(comb(n,k) for k in range(a+1,n-a)), 2**n)
+    assert Fraction(row["endpoint_mass_required"]) == 1-n*error/(a+1)
+    delta = Fraction(row["delta"])
+    assert delta == Fraction(13, 30)
+    assert Fraction(row["classical_time_at_density_1"])*band == delta*(n-2*a)
+    assert 2*Fraction(row["quantum_time_at_density_1"])*band == delta*(n-2*a)
+
+    # Enumerate all count transitions for small thresholds. Include b > m.
+    for size in range(3, 14):
+        for cut in range((size-1)//2+1):
+            width = size-2*cut
+            ramp = [Fraction(min(width, max(0, k-cut)), width) for k in range(size+1)]
+            for k, g in enumerate(ramp):
+                assert 1-ramp[size-k] == g <= Fraction(k, size-cut)
+                for step in range(1, size+1):
+                    count = sum(j-step <= k < j+step for j in range(cut+1, size-cut+1))
+                    inside = cut+1-step <= k <= size-cut+step-1
+                    assert count <= min(2*step, width)*inside
+                    for end in (max(0,k-step), min(size,k+step)):
+                        assert abs(ramp[end]-g) <= Fraction(step*inside, width)
+
+    for row in d["noise"]:
+        p = Fraction(row["p"])
+        even = sum(comb(99,k)*p**k*(1-p)**(99-k) for k in range(0,100,2))
+        assert row["best"] == "1" and Fraction(row["worst"]) == even
+        assert Fraction(row["all_correct"]) == (1-p)**99
+    for row in d["queue"]:
+        assert row["distinct_transcripts"] == 2**row["total_bits"]
+        assert row["additional_values_next_round"] == 0
+    print("Research note 11 | clock coverage, count bands, noise and presentation limits checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -601,6 +673,7 @@ def main():
     record_forecasts()
     shared_past()
     moving_relations()
+    record_window()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 
