@@ -96,11 +96,11 @@ J. G. Lee et al. · 2020
 
 [H01](../claims/H01.md) · [H18](../claims/H18.md)
 
-**Location** · Abstract, Figure 5, and page 4–5 are presented for illustration.
+**Location** · Abstract and Figure 5.
 
-**Supports** · The distance between the balance points is 52 micrometers to 3.0 millimeters. The author's relative gravity is one Yukawa The correction gives a process less than 38.6 It's micro 95% Limits.
+**Supports** · A torsion balance tested separations from 52 micrometers to 3.0 millimeters. The data fit Newtonian gravity. The reported 95% upper limit on the range of a gravitational-strength Yukawa interaction is 38.6 micrometers.
 
-**Limits** · This restriction is specific to the potential energy term and is not an exclusion of any additional spatial direction.
+**Limits** · This limit depends on the force profile and strength. It cannot rule out every extra spatial dimension.
 
 ## G08
 

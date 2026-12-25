@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 14 · Do observers need three dimensions?](../research/14-observer-dimension.md) | [Networks, heat, signals and a reversible junction](observer_dimension.py) · [Results](observer_dimension.json) · [Figure](../tools/dimension_figure.py) |
 | [Research note 13 · Clocks from collisions](../research/13-collision-order.md) | [Contacts, record phases and quantum masks](collision_order.py) · [Results](collision_order.json) · [Figure](../tools/collision_figure.py) |
 | [Research note 12 · Order from overlapping records](../research/12-overlap-order.md) | [Pulse comparisons and transport](overlap_order.py) · [Results](overlap_order.json) · [Figure](../tools/orientation_figure.py) |
 | [Research note 11 · Rewriting a shared past](../research/11-record-window.md) | [Clock and display census](record_window.py) · [Results](record_window.json) · [Figure](../tools/window_figure.py) |

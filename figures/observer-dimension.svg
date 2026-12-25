@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="716" viewBox="0 0 1220 716" role="img" aria-labelledby="title desc">
+<title id="title">Reading a constant sign and receiving new messages</title>
+<desc id="desc">When distance doubles in three dimensions, squared evidence from a steady source doubles with white noise. For a transfer between nearby locations it halves. The bound on the flow of new information from a source also halves.</desc>
+<rect width="1220" height="716" rx="16" fill="#0b2032"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="44" y="57" font-size="36" font-weight="700" fill="#f6faff" text-anchor="start">What changes when the distance doubles?</text>
+<text x="46" y="101" font-size="22" font-weight="400" fill="#bed3e0" text-anchor="start">Compare a steady signal with a stream of new messages in a model of diffusion.</text>
+<rect x="46" y="128" width="1128" height="2" rx="0" fill="#37576b"/>
+<text x="48" y="181" font-size="21" font-weight="700" fill="#f6faff" text-anchor="start">Space</text>
+<text x="275" y="173" font-size="22" font-weight="700" fill="#f6faff" text-anchor="start">Steady source</text>
+<text x="275" y="204" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Snapshot evidence</text>
+<text x="585" y="173" font-size="22" font-weight="700" fill="#f6faff" text-anchor="start">Local transfer</text>
+<text x="585" y="204" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Snapshot evidence</text>
+<text x="895" y="173" font-size="22" font-weight="700" fill="#f6faff" text-anchor="start">New messages</text>
+<text x="895" y="204" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Upper bound on rate</text>
+<rect x="40" y="229" width="1140" height="75" rx="10" fill="#19394b"/>
+<text x="50" y="271" font-size="21" font-weight="700" fill="#f6faff" text-anchor="start">3 dimensions</text>
+<rect x="275" y="256" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="275" y="256" width="184.0" height="16" rx="4" fill="#76e7ca"/>
+<rect x="366" y="248" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="477" y="272" font-size="22" font-weight="700" fill="#76e7ca" text-anchor="start">2×</text>
+<rect x="585" y="256" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="585" y="256" width="46.0" height="16" rx="4" fill="#ffd088"/>
+<rect x="676" y="248" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="787" y="272" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/2×</text>
+<rect x="895" y="256" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="895" y="256" width="46.0" height="16" rx="4" fill="#ffd088"/>
+<rect x="986" y="248" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="1097" y="272" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/2×</text>
+<text x="50" y="354" font-size="21" font-weight="700" fill="#f6faff" text-anchor="start">4 dimensions</text>
+<rect x="275" y="339" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="275" y="339" width="92.0" height="16" rx="4" fill="#9cc9ff"/>
+<rect x="366" y="331" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="477" y="355" font-size="22" font-weight="700" fill="#9cc9ff" text-anchor="start">1×</text>
+<rect x="585" y="339" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="585" y="339" width="23.0" height="16" rx="4" fill="#ffd088"/>
+<rect x="676" y="331" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="787" y="355" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/4×</text>
+<rect x="895" y="339" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="895" y="339" width="23.0" height="16" rx="4" fill="#ffd088"/>
+<rect x="986" y="331" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="1097" y="355" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/4×</text>
+<text x="50" y="437" font-size="21" font-weight="700" fill="#f6faff" text-anchor="start">5 dimensions</text>
+<rect x="275" y="422" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="275" y="422" width="46.0" height="16" rx="4" fill="#ffd088"/>
+<rect x="366" y="414" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="477" y="438" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/2×</text>
+<rect x="585" y="422" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="585" y="422" width="11.5" height="16" rx="4" fill="#ffd088"/>
+<rect x="676" y="414" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="787" y="438" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/8×</text>
+<rect x="895" y="422" width="184" height="16" rx="4" fill="#35566a"/>
+<rect x="895" y="422" width="11.5" height="16" rx="4" fill="#ffd088"/>
+<rect x="986" y="414" width="2" height="32" rx="0" fill="#f6faff"/>
+<text x="1097" y="438" font-size="22" font-weight="700" fill="#ffd088" text-anchor="start">1/8×</text>
+<rect x="46" y="480" width="1128" height="2" rx="0" fill="#37576b"/>
+<text x="46" y="523" font-size="19" font-weight="400" fill="#bed3e0" text-anchor="start">Each white tick marks the value at the original distance.</text>
+<text x="46" y="568" font-size="21" font-weight="400" fill="#f6faff" text-anchor="start">A steady source adds a quantity. A local transfer adds it in one place and removes it nearby.</text>
+<text x="46" y="609" font-size="21" font-weight="400" fill="#f6faff" text-anchor="start">The first two columns compare squared signal relative to independent noise in a growing shell.</text>
+<text x="46" y="650" font-size="19" font-weight="400" fill="#f6faff" text-anchor="start">The last compares the information bound for a driven source with conserved noise, at fixed input budget.</text>
+<text x="46" y="688" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Continuum scaling laws for the model. The bars compare ratios within each column.</text>
+</g></svg>

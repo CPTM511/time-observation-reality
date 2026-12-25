@@ -16,6 +16,7 @@ import space_figure
 import window_figure
 import orientation_figure
 import collision_figure
+import dimension_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -71,6 +72,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert dimension_figure.render() == dimension_figure.OUT.read_text(), "Run python3 tools/dimension_figure.py"
     assert collision_figure.render() == collision_figure.OUT.read_text(), "Run python3 tools/collision_figure.py"
     assert orientation_figure.render() == orientation_figure.OUT.read_text(), "Run python3 tools/orientation_figure.py"
     assert window_figure.render() == window_figure.OUT.read_text(), "Run python3 tools/window_figure.py"
@@ -786,6 +788,61 @@ def collision_order():
     print("Research note 13 | parallel contacts, circuit clocks, phase counts and parity scores checked")
 
 
+def observer_dimension():
+    d = read(EXP / "observer_dimension.json")
+    q = d["networks"]
+    assert len(q["cuts"]) == 23 and q["samples"] == 276
+    a = {"path": 1, "branch": 5, "cycle": 2, "cube": 3, "square": 4, "intersecting circuits": 4}
+    last = {}
+    for row in q["cuts"]:
+        graph = row["graph"]
+        tail = Fraction(row["tail"])
+        assert tail > 0 and (graph not in last or tail < last[graph])
+        last[graph] = tail
+        for version in ("continuous", "discrete"):
+            assert len(row[version]) == 6 and row[version][0] == 1
+            assert all(0 <= gain <= 1 for gain in row[version])
+            if len(row["hidden"]) == 1:
+                # Eliminate the one missing trajectory using the precision
+                # of the full path. No exterior matrix inversion is needed.
+                diag = a[graph]
+                g = tail + Fraction(1, diag)
+                step = Fraction(row["step"])
+                for freq, value in zip(q["frequencies"], row[version]):
+                    w = Fraction(freq)
+                    c, s = 0, w
+                    if version == "discrete":
+                        c, s = -2*w*w/(1+w*w)/step, 2*w/(1+w*w)/step
+                    expected = diag/(diag+2*c+(c*c+s*s)*g)
+                    assert abs(value-float(expected)) < 6e-13
+    assert set(last) == set(a)
+    assert d["finite_path_tails"] == list(range(8, 0, -1))
+    assert d["exposure"][0]["fraction"] == 0 and d["exposure"][-1]["fraction"] > 0.99
+    for row in d["shells"]:
+        assert Fraction(row["static_ratio"]) == 4*Fraction(row["response_gap_ratio"])
+    for row in d["junctions"]:
+        p = Fraction(row["error"])
+        assert Fraction(row["best"]) == 1-p and Fraction(row["both_first"]) == (1-p)**2
+        assert row["paired_both"] == "1" and row["bypass_first"] == "1/2"
+        for obs in row["lane_error"]:
+            # Probability generating polynomial for the difference in
+            # counts on the two lanes, with exponents shifted up by k.
+            k = obs["window"]
+            poly = [1]
+            for _ in range(k):
+                tmp = [0]*(len(poly)+2)
+                for i, v in enumerate(poly):
+                    for j, coef in enumerate((p.denominator-p.numerator, p.denominator, p.numerator)):
+                        tmp[i+j] += v*coef
+                poly = tmp
+            prob = Fraction(2*sum(poly[k+1:])+poly[k], 2*(2*p.denominator)**k)
+            assert prob == Fraction(obs["probability"])
+            if k == 32:
+                assert Fraction(row["blind_score_32"]) == (1-prob)*(1-p)+prob/2
+    assert all(r["restored"] == 128 and r["return_step"] == 2*r["lap"] for r in d["delays"])
+    print("Research note 14 | exterior precision, dimension ratios and record direction checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -806,6 +863,7 @@ def main():
     record_window()
     overlap_order()
     collision_order()
+    observer_dimension()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

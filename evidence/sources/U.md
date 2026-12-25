@@ -1278,6 +1278,90 @@ G. García-Pérez, D. A. Chisholm, M. A. C. Rossi, G. M. Palma and S. Maniscalco
 
 **Limits** · Its interaction and environment differ from the reversible parity example. No conclusion about subjective awareness follows.
 
+## U174
+
+**[On the dimensionality of spacetime](https://arxiv.org/abs/gr-qc/9702052)**
+
+M. Tegmark · 1997
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and sections on prediction and stable structures.
+
+**Supports** · Argues for a link between the dimensions of spacetime, physical predictability and constraints on observers.
+
+**Limits** · The argument varies dimensions within specified laws. The viability of other laws or unfamiliar observers is a separate question.
+
+## U175
+
+**[Existence of Life in 2 + 1 Dimensions](https://arxiv.org/abs/1906.05336)**
+
+J. H. C. Scargill · 2020
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract, proposed scalar gravity and planar networks.
+
+**Supports** · Challenges two arguments against complex systems in two spatial dimensions by varying the dynamics and the network.
+
+**Limits** · A candidate interaction and examples of networks do not establish that life or conscious subjects arise.
+
+## U176
+
+**[No stable gravitationally or electrostatically bound atoms in n-space for n > 3](https://arxiv.org/abs/physics/0302098)**
+
+M. Rabinowitz · 2003
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and analysis of classical binding.
+
+**Supports** · Discusses the dependence of orbit stability on spatial dimension under a specified force law.
+
+**Limits** · Only the classical radial test is used here. Other forces and microscopic regularizations change the question.
+
+## U177
+
+**[Gaussian free fields for mathematicians](https://arxiv.org/abs/math/0312099)**
+
+S. Sheffield · 2006
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Green functions, discrete fields and the Markov property.
+
+**Supports** · Develops the relation between a quadratic energy, covariance and conditioning on a domain boundary.
+
+**Limits** · Equilibrium covariance alone supplies no driven communication rate or empirical model of memories.
+
+## U178
+
+**[An Introduction to Stochastic PDEs](https://arxiv.org/abs/0907.4178)**
+
+M. Hairer · 2023
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Sections on Gaussian measure theory, translation and linear evolution.
+
+**Supports** · Gives mathematical background for Gaussian shifts and stochastic convolutions in a linear medium.
+
+**Limits** · The finite network calculation uses elementary Gaussian densities. The identification of a field with an observed physical medium needs separate evidence.
+
+## U179
+
+**[Lecture Notes on Information Theory](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/5d8f16adc3385c9ff2975b121bd620e4_MIT6_441S16_course_notes.pdf)**
+
+Y. Polyanskiy and Y. Wu · 2016
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · MIT 6.441 course notes, mutual information, data processing and Fano inequality.
+
+**Supports** · Provides the entropy and estimation inequalities used to turn path distinguishability into a bound on recoverable messages.
+
+**Limits** · These inequalities alone say nothing about which histories occur or which systems have subjective experiences.
+
 ## U18
 
 **[Properties of the binary neutron star merger GW170817](https://dcc.ligo.org/LIGO-P1800061/public/)**
@@ -1291,6 +1375,20 @@ LIGO Scientific Collaboration, Virgo Collaboration · Data record
 **Supports** · Providing joint parameter samples related to Table II and Figure 4–12 can preserve the correlation between orientation, distance, and mass.
 
 **Limits** · The posterior of the model for a single event cannot be used as an estimate of the number of independent celestial bodies.
+
+## U180
+
+**[Physical constraints in intracellular signaling: the cost of sending a bit](https://arxiv.org/abs/2205.15356)**
+
+S. Bryant and B. Machta · 2022
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of communication costs with thermal fluctuations.
+
+**Supports** · Relates signal cost, noise, distance and latency across physical channels.
+
+**Limits** · Its finite sender and receiver costs differ from the all-exterior bound in note 14. The input norm in that note is not a calibrated metabolic energy.
 
 ## U19
 
@@ -1356,11 +1454,11 @@ K. Pardo et al. · 2018
 
 [H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
 
-**Location** · Abstract and Distance Damping Model
+**Location** · Abstract and gravitational-wave distance damping model.
 
-**Supports** · The use of gravitational waves and electromagnetic distance measurements to constrain specific extra-dimensional leakage has been previously reported.
+**Supports** · Gravitational and electromagnetic distances for GW170817 favor about four spacetime dimensions under the specified model of leakage.
 
-**Limits** · The dimensionality depends on the selected decay and shielding rules. Alteration of the scalar coupling can also manifest as a distance deviation.
+**Limits** · The inference depends on propagation, screening and the distance calibration. It gives no selection rule for observers.
 
 ## U24
 

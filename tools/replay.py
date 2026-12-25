@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    dimensions = model("observer_dimension")
+    assert dimensions == json.loads((base / "observer_dimension.json").read_text())
+    print("Research note 14 | exterior signals, long drives and internal records reproduced")
     collisions = model("collision_order")
     assert collisions == json.loads((base / "collision_order.json").read_text())
     print("Research note 13 | collision order, winding times, record phases and interventions reproduced")

@@ -94,6 +94,20 @@ These are proofs and finite calculations for specified ensembles. They leave the
 
 [Read the study and its failure tests](06-space-and-records.md) · [Reproduce the counts](../experiments/space_records.py) · [Inspect the results](../experiments/space_records.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.6)
 
+### Do observers need three dimensions?
+
+A hot instrument has to lose heat. A distant instrument has to collect enough of a signal to recognize it. Could the same physics let both instruments work only in a three-dimensional world?
+
+In a simple model, steady cooling requires more than two dimensions. Stable circular orbits under a particular force require fewer than four. A very large array of independent readers also singles out three if the readers have to become arbitrarily accurate at recognizing the sign of a steady source.
+
+![Three tests at twice the distance. In three dimensions a steady source gives twice the squared evidence, a conserved transfer gives half as much and the upper bound on the rate of new information halves.](../figures/observer-dimension.svg)
+
+The distinction is familiar from watching a light in the distance. Detecting that it is on can be easier than reading a rapidly changing message. In the diffusion model the difference persists even if every distant reader shares every measurement. We can bound the rate of news without first assigning the world any spatial dimension.
+
+A one-dimensional counterexample separates two other questions. With a stored copy of what they sent, two readers can both recover the same event even with completely random input signals. Comparing the original and returned signals works equally well in either order. An asymmetry in the incoming signals can tell them which side contains the records, but the interaction alone cannot explain that asymmetry.
+
+[Read the derivation](14-observer-dimension.md) · [Run the tests](../experiments/observer_dimension.py) · [Check the results](../experiments/observer_dimension.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.14)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## How does a common past form?

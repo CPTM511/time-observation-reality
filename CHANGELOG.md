@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.14 · 2026-12-25
+
+[Do observers need three dimensions?](research/14-observer-dimension.md) · [Release notes](releases/v0.2.0-alpha.14.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a conditional selection of three spatial dimensions. Compared the distant evidence for a steady source, a conserved transfer and a stream of events.
+- Bounded information over the whole exterior history in a passive noisy network. Checked 276 frequency cases. A reversible junction on a line separates shared evidence, stored references and a direction of recording.
+- Added seven references and clarified the observational limits in G07 and U23. All calculations are synthetic. The origin of the resource gradient and the laws of matter remain open.
+
 ## v0.2.0-alpha.13 · 2026-12-25
 
 [Can collisions make a clock and a common past?](research/13-collision-order.md) · [Release notes](releases/v0.2.0-alpha.13.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

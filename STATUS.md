@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 14](research/14-observer-dimension.md) tests whether the need to bind matter, remove heat and retain evidence selects three extended spatial dimensions. Steady diffusion away from a compact heater requires more than two dimensions in the unbounded homogeneous model. Stable circular orbits under attraction from the same spatial response require fewer than four. The narrow intersection depends on the choice of heat transport, force, inertia and integer dimension.
+
+**A steady sign and an ongoing history pull in different directions.** In three dimensions a shell of independent measurements gains squared evidence for a held source as it grows. A conserved transfer loses evidence. On any network in the specified passive noise model, finite local heating under sustained input forces the upper bound on fresh information per squared drive to vanish with distance. This last result allows the reader every exterior site at every time.
+
+A reversible junction on a line lets two local devices read the same fresh event. Ordered inputs allow the devices to identify the record side. With fair inputs a saved reference restores perfect retrieval and leaves the direction ambiguous. A boundary supply, transport and matching are still given. The next attempt must explain why different modes of one interaction could sustain stable matter, communication and a shared direction of recording.
+
+## What collisions can explain about clocks and records
+
 [Research note 13](research/13-collision-order.md) obtains a circle from an irreducible return of the smallest balanced changes. Preserving the sum and sum of squares forces an exchange along an allowed pair. Adding an approach condition fixes the order of local encounters up to independent rearrangements. A tracer returns after as many local ticks as there are carriers moving in its direction. This yields a speed in counts, alongside a one-dimensional geometry that cannot describe the observed spatial world on its own.
 
 **Motion alone leaves no copies.** A separate reversible writing interaction with blank registers lets distant pairs recover one collective fact. The same contacts erase it. With 100 balanced carriers and a random contact across two sweeps, four incoming bits give only 50.25% accuracy without a timing cue. In the quantum extension, two preparations give identical dephasing while only one leaves an accessible record. No single experienced outcome follows.
@@ -100,6 +108,7 @@ Three separate tests limit the claim.
 | An ordered phase and an internal clock provide a common past | An entire board can register one side at a fixed lag. The side is hidden from the board, the finite stream repeats and high order can obstruct writing. | Derive locally accessible orientation and a supply of new events without prescribing the order, a common clock signal or a special source. |
 | Local histories constrained by overlapping events | Under a bounded shift, the network can sustain relative orientation. The selected histories can still violate a common clock description. Filtering for consistency changes which routes carry evidence. | Derive the opportunity to compare, predict delays on unused routes and show why the same new event leaves persistent records on one temporal side. |
 | Irreducible returns and local collisions | Local counts determine winding delays. A separate register law yields an exact recurrence, a narrow interval of common evidence and no preferred side. | Recover a higher-dimensional interaction structure and durable records of a new event without a designated time, external source or prepared registers. |
+| A common spatial response for binding, cooling and communication | Conditionally selects three integer dimensions. Fails to maintain a uniform flow of new information to arbitrary distances under passive thermal current noise and a fixed input budget. | Derive the necessary modes, resource supply and response exponents from a single microscopic rule and test them against a model with separate mechanisms. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
@@ -138,6 +147,7 @@ This narrows H08 and the conditional H17 model. A hidden preparation label defea
 
 | Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
+| Do observers select a common geometry and a direction of recording? | Infer dimension from volume, heat return and force separately. Predict the rate and duration of identifiable new records with the same parameters. | Different dimensions working at matched cost or success only after selecting an ordered boundary would weaken the claim. |
 | Can one interaction explain both a clock and the retention of a fact? | Predict the return delay and the fraction of unannounced local encounters that identify a new event. Compare both time directions. | Free passage or a fixed track producing all the same predictions at matched cost would defeat an independent physical explanation. |
 | Can consistent overlaps account for the direction of a shared history? | Predict closure frequencies, travel times and the side of retention on unused paths. Include the preparation and selection of readers. | Systematic timing residuals after delay correction, or identical predictions from a matched prepared signal, would weaken the proposal. |
 | Does one field govern geometry and phase? | Predict independent clock ratios while controlling source strength, efficiency and drift. | A persistent failure of the fourth-power relation, or equal performance from an efficiency-only control. |

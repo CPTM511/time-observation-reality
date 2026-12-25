@@ -54,13 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Could the same collisions give observers a clock and a common past?**
+**Does a universe need three dimensions to remember its past?**
 
-Take away the grid, the master clock and the broadcaster. In [our latest model](research/13-collision-order.md), a rule about which changes can cancel one another makes the possible interactions form a circle. A second rule specifies when two carriers can meet. Counting those meetings predicts how long a signal takes to return.
+Imagine a world where the same physical process binds matter, carries away waste heat and delivers news. If heat escapes by ordinary diffusion, a continuously operating device in an unbounded medium needs more than two dimensions to stay cool. If the same spatial law governs attraction, stable circular orbits require fewer than four. **Only three survives both tests.**
 
-The surprising part is what happens to memory. Give every carrier a blank register and let passing carriers write to each other. At one stage, distant pairs can all answer the same question about the whole system. Later the same process erases the answer. In the 100-carrier example, a reader at a random encounter with no timing cue gets just **50.25%** right. [See how the record appears and disappears](research/README.md#can-collisions-make-a-clock-and-a-common-past).
+Then we tried to break the argument. A distant reader might get better at detecting a steady source and still learn less and less about each new event. In [the noisy model we tested](research/14-observer-dimension.md), the very condition that lets heat escape prevents a compact sender from maintaining a fixed rate of news at arbitrarily large distances with a fixed input budget. Even pooling every distant reading cannot remove that limit.
 
-The model gives a time scale in local counts. It leaves open why our world has three large spatial dimensions and why records point toward a common past. The next test asks whether the interactions themselves can create a new event and leave lasting evidence of it without preparing blank memory in advance.
+A different mechanism lets two readers on a line recover the same new event. It needs directed carriers and either an ordered supply or a stored reference. [See what changes when the distance doubles](research/README.md#do-observers-need-three-dimensions).
+
+The next question is whether one microscopic interaction could produce stable matter, signals and heat flow together, and explain why distant records point toward the same past.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
