@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import record_figure
 import history_figure
 import space_figure
+import recurrent_figure
 import clock_figure
 import figure
 import index
@@ -64,6 +65,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert recurrent_figure.render() == recurrent_figure.OUT.read_text(), "Run python3 tools/recurrent_figure.py"
     assert space_figure.render() == space_figure.OUT.read_text(), "Run python3 tools/space_figure.py"
     assert history_figure.render() == history_figure.OUT.read_text(), "Run python3 tools/history_figure.py"
     assert record_figure.render() == record_figure.OUT.read_text(), "Run python3 tools/record_figure.py"
@@ -313,6 +315,62 @@ def space_records():
     print("Research note 6 | graph counts, entropy budget and two-end distributions checked")
 
 
+def recurrent_records():
+    from math import comb, factorial, fsum, log2
+    d = read(EXP / "recurrent_records.json")
+    for item in d["counts"]:
+        n = item["n"]
+        assert item["quiet_triples"] == factorial(n//2)**6
+        assert item["active_triples"]*(n//2) == item["quiet_triples"]
+        assert item["cycle_moment_sum"] == factorial(2*n-1)//factorial(n-1)
+    for row in d["bounds"]:
+        n, f = row["n"], row["frames"]
+
+        def central_bits(k):
+            return fsum(log2(k+i)-log2(i) for i in range(1, k+1))
+
+        cost = 3*(central_bits(n//2)+central_bits(n))
+        higher = cost + log2(n//2)
+        quiet = (2*(f-1)+cost)/(3*n*f)
+        assert abs(row["quiet_cost"]-cost) < 5.1e-10
+        assert abs(row["active_cost"]-higher) < 5.1e-10
+        for name, value in (("quiet_response_upper", quiet), ("quiet_error_upper", quiet/2),
+                            ("active_response_lower", 1-higher/(3*n*f)),
+                            ("active_lag_four_lower", max(0, 1-5*higher/(n*(f-4)))),
+                            ("active_agreement_upper", .5+higher/(6*n*f))):
+            assert abs(value-row[name]) < 5.1e-13
+
+    # Pull incoming bits from their two senders rather than pushing from each cell.
+    ex = d["examples"]
+    tie = ex["tie"]
+    graph = tie["graph"]
+    state = tuple(map(int, tie["bits"]))
+    seen = []
+    for t, (m, a) in enumerate(zip(tie["m"], tie["d"])):
+        assert sum(b != int(j >= 12) for j, b in enumerate(state)) == m
+        assert sum(x ^ y for x, y in zip(state[::2], state[1::2])) == a == m
+        seen.append(state)
+        def send(v, i, side):
+            ones = sum(state[6*v:6*v+6])
+            flip = ones >= 4 if v >= 2 else ones <= 3
+            return state[6*v+2*i+(side ^ flip)]
+        state = tuple(send(p[v] if side else p.index(v), i, side)
+                      for v in range(4) for i, p in enumerate(graph) for side in (0, 1))
+    assert len(set(seen)) == tie["period"] == 12 and seen[-1] == seen[0]
+    assert len(seen) == 13
+    census = d["census"]
+    assert census["states"] == comb(8, 4)**3
+    assert sum(int(p)*k for p, k in census["all_tie_optimal_by_period"].items()) == 2304
+    assert d["perturbations"]["with_lag_four_change"] == 240
+    for case in ex["families"]:
+        low, high = case["aligned"], case["responsive"]
+        assert low["period"] == 2 and high["period"] == 4
+        assert all(k == case["n"]*3 for k in high["d"])
+        assert sum(low["m"][:6]) == sum(low["m"][1:7])
+        assert 2**(sum(low["m"][1:8])-sum(low["m"][:7])) == 16
+    print("Research note 7 | time windows, twelve-step exception and finite response bounds checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -326,6 +384,7 @@ def main():
     primitive_changes()
     neutral_histories()
     space_records()
+    recurrent_records()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

@@ -4,8 +4,8 @@ title: "Time, Observation & Reality"
 type: software
 authors:
   - name: "CPTM511"
-version: "0.2.0-alpha.6"
-date-released: 2026-12-24
+version: "0.2.0-alpha.7"
+date-released: 2026-12-25
 repository-code: "https://github.com/CPTM511/time-observation-reality"
 abstract: "A working archive of mathematical derivations, counterexamples, quantitative tests and reproducible programs on spacetime, information, observation and conscious experience. The unification hypothesis remains open."
 keywords:

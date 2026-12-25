@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.7 · 2026-12-25
+
+[Repeated interactions and finite memory](research/07-recurrent-records.md) · [Release notes](releases/v0.2.0-alpha.7.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Tested an arbitrary number of reversible exchanges without replacing any memory registers. Proved a spatial counting obstruction independent of duration, including a search over subgraphs.
+- Derived bounds on response, four-step repetition and conditional information. Distinguished fixed-duration preparations from consistent time windows and the stationary limit.
+- Found a twelve-step exception at equal rewards. Added a census of 343,000 moving fields for one network, perturbation tests, six sources and a figure. No new experimental observations.
+
 ## v0.2.0-alpha.6 · 2026-12-24
 
 [Can the same law make space and a past?](research/06-space-and-records.md) · [Release notes](releases/v0.2.0-alpha.6.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

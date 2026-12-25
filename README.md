@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## Can a universe earn a past by repeating its local interactions?
+
+Imagine a closed universe that has to reuse the same six moving bits at every cell. Signals travel, collide and return. No one outside the system supplies a blank memory. Give extra weight to whole histories that leave accurate records. Would enough time produce a spatial world full of observers with a reliable past?
+
+**The rule rewards repetition.** In one finite example, agreement alone makes a record match its reference at least 99.817% of the time, but a change to that reference affects at most 0.366% of the channel pairs. Giving a large reward for sensitivity nearly reverses the result. Now at least 99.701% of pairs respond, yet at least 95.49% of the ordered pairs repeat their state four steps later.
+
+![Response bounds and examples of two-step, four-step and twelve-step histories.](figures/recurrent-records.svg)
+
+Those are bounds for 1,000 cells and 1,000 reversible steps. The longer-run result is more revealing. Away from a precise tie between the two rewards, even a reader with access to **every moving register** has vanishing capacity per cell for additional independent bits at fixed accuracy. At the tie we found a twelve-step counterexample to universal four-step repetition. The spatial obstruction survives throughout.
+
+The study tests one family of closed models. It leaves open other interaction laws, memories encoded in the network itself and the presence of conscious experience.
+
+[Read the proofs and counterexample](research/07-recurrent-records.md) · [Reproduce the calculations](experiments/recurrent_records.py) · [Inspect the numbers](experiments/recurrent_records.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.7)
+
 ## Can the same law make space and a past?
 
 Give each cell in a possible universe only three reversible moves and their inverses. Reward routes that meet and records that agree. Can one rule produce both a spatial neighbourhood and an arrow of time?
@@ -180,7 +194,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 477 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 483 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -204,7 +218,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Can a local rule operating over many steps predict a spatial geometry and persistent, independently verifiable records without comparing the ends of the universe or supplying fresh blank memories at each step? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare the full history probabilities and permitted interventions with an ordinary special boundary under the same dynamics.
+Can the same conserved exchanges that carry records also determine which links exist? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will count the information stored in the changing network itself, test consistency across observation windows and compare predictions with a physically specified initial condition.
 
 ### A separate test of the clock model
 

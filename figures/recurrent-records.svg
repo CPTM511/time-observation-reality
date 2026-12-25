@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="547" viewBox="0 0 1220 547" role="img" aria-labelledby="t d">
+<title id="t">A responsive system can repeat itself every four steps</title>
+<desc id="d">Bounds at 1,000 cells. In 1,001 frames the response probability is at most 0.366 percent with agreement alone, and at least 99.701 percent with double reward for response. Examples have periods 2 and 4. At equal weights an optimal example has period 12.</desc>
+<rect width="1220" height="547" rx="16" fill="#0e2435"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="51.00" text-anchor="start" fill="#f3faff" font-size="32" font-weight="700">A responsive system can repeat itself every four steps</text>
+<text x="42.00" y="89.00" text-anchor="start" fill="#bed3df" font-size="20" font-weight="400">One reversible rule, six reusable bits per cell. The reward changes which histories are likely.</text>
+<path d="M592 124v375" stroke="#426174" stroke-width="1" fill="none" />
+<text x="42.00" y="149.00" text-anchor="start" fill="#f3faff" font-size="21" font-weight="700">Chance of responding to a changed input</text>
+<text x="42.00" y="179.00" text-anchor="start" fill="#bed3df" font-size="17" font-weight="400">Ensemble bounds for 1,000 cells</text>
+<text x="86.00" y="406.00" text-anchor="end" fill="#bed3df" font-size="16" font-weight="400">0%</text>
+<path d="M99.0 400h424" stroke="#426174" stroke-width="1" fill="none" />
+<text x="86.00" y="357.75" text-anchor="end" fill="#bed3df" font-size="16" font-weight="400">25%</text>
+<path d="M99.0 351.75h424" stroke="#426174" stroke-width="1" fill="none" />
+<text x="86.00" y="309.50" text-anchor="end" fill="#bed3df" font-size="16" font-weight="400">50%</text>
+<path d="M99.0 303.5h424" stroke="#426174" stroke-width="1" fill="none" />
+<text x="86.00" y="261.25" text-anchor="end" fill="#bed3df" font-size="16" font-weight="400">75%</text>
+<path d="M99.0 255.25h424" stroke="#426174" stroke-width="1" fill="none" />
+<text x="86.00" y="213.00" text-anchor="end" fill="#bed3df" font-size="16" font-weight="400">100%</text>
+<path d="M99.0 207h424" stroke="#426174" stroke-width="1" fill="none" />
+<text x="99.00" y="426.00" text-anchor="middle" fill="#bed3df" font-size="17" font-weight="400">10</text>
+<text x="240.33" y="426.00" text-anchor="middle" fill="#bed3df" font-size="17" font-weight="400">100</text>
+<text x="381.67" y="426.00" text-anchor="middle" fill="#bed3df" font-size="17" font-weight="400">1,000</text>
+<path d="M381.67 203v197" stroke="#bed3df" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="523.00" y="426.00" text-anchor="middle" fill="#bed3df" font-size="17" font-weight="400">10,000</text>
+<path d="M99.00 347.44 L104.85 351.80 L104.85 351.80 L110.19 355.51 L115.10 358.67 L115.10 358.67 L119.65 361.42 L123.89 363.82 L127.85 365.95 L131.57 367.82 L135.08 369.52 L138.40 371.03 L141.55 372.41 L144.54 373.65 L147.40 374.80 L152.74 376.80 L155.24 377.68 L159.97 379.27 L162.20 379.98 L166.43 381.27 L170.39 382.39 L172.28 382.91 L175.89 383.85 L180.94 385.08 L184.09 385.80 L187.09 386.46 L191.32 387.33 L193.99 387.85 L197.79 388.56 L201.36 389.19 L204.74 389.75 L208.98 390.42 L211.97 390.86 L215.75 391.39 L219.31 391.86 L222.68 392.28 L225.86 392.66 L229.63 393.09 L233.18 393.46 L236.54 393.80 L240.33 394.16 L243.91 394.48 L247.29 394.77 L251.01 395.06 L254.52 395.33 L257.84 395.57 L261.42 395.81 L265.22 396.05 L268.41 396.24 L272.18 396.46 L275.73 396.65 L279.08 396.82 L282.88 397.00 L286.17 397.15 L289.84 397.31 L293.30 397.45 L296.82 397.58 L300.38 397.71 L303.97 397.83 L307.56 397.95 L310.96 398.05 L314.54 398.15 L318.10 398.25 L321.63 398.34 L325.12 398.43 L328.71 398.51 L332.24 398.58 L335.71 398.65 L339.24 398.72 L342.81 398.79 L346.30 398.85 L349.90 398.91 L353.40 398.96 L356.90 399.01 L360.47 399.06 L364.01 399.10 L367.51 399.15 L371.04 399.19 L374.58 399.22 L378.13 399.26 L381.67 399.30 L385.19 399.33 L388.73 399.36 L392.29 399.39 L395.80 399.41 L399.36 399.44 L402.89 399.46 L406.39 399.49 L409.94 399.51 L413.47 399.53 L416.99 399.55 L420.54 399.57 L424.06 399.58 L427.59 399.60 L431.14 399.61 L434.66 399.63 L438.20 399.64 L441.74 399.65 L445.26 399.67 L448.79 399.68 L452.33 399.69 L455.87 399.70 L459.40 399.71 L462.93 399.72 L466.47 399.73 L470.00 399.73 L473.54 399.74 L477.07 399.75 L480.60 399.76 L484.14 399.76 L487.66 399.77 L491.20 399.77 L494.74 399.78 L498.26 399.79 L501.80 399.79 L505.33 399.79 L508.86 399.80 L512.40 399.80 L515.94 399.81 L519.47 399.81 L523.00 399.81" stroke="#ffc173" stroke-width="3" fill="none" />
+<circle cx="381.67" cy="399.30" r="5" fill="#ffc173"/>
+<text x="367.67" y="387.30" text-anchor="end" fill="#ffc173" font-size="17" font-weight="700">At most 0.366%</text>
+<path d="M99.00 259.49 L104.85 255.12 L104.85 255.12 L110.19 251.42 L115.10 248.25 L115.10 248.25 L119.65 245.50 L123.89 243.09 L127.85 240.97 L131.57 239.08 L135.08 237.39 L138.40 235.87 L141.55 234.50 L144.54 233.25 L147.40 232.11 L152.74 230.10 L155.24 229.21 L159.97 227.62 L162.20 226.91 L166.43 225.63 L170.39 224.50 L172.28 223.98 L175.89 223.04 L180.94 221.81 L184.09 221.08 L187.09 220.43 L191.32 219.55 L193.99 219.03 L197.79 218.32 L201.36 217.69 L204.74 217.13 L208.98 216.47 L211.97 216.02 L215.75 215.49 L219.31 215.02 L222.68 214.60 L225.86 214.22 L229.63 213.79 L233.18 213.42 L236.54 213.08 L240.33 212.72 L243.91 212.40 L247.29 212.11 L251.01 211.81 L254.52 211.55 L257.84 211.31 L261.42 211.07 L265.22 210.82 L268.41 210.63 L272.18 210.42 L275.73 210.23 L279.08 210.06 L282.88 209.87 L286.17 209.72 L289.84 209.57 L293.30 209.43 L296.82 209.29 L300.38 209.16 L303.97 209.04 L307.56 208.92 L310.96 208.82 L314.54 208.72 L318.10 208.62 L321.63 208.53 L325.12 208.45 L328.71 208.37 L332.24 208.29 L335.71 208.22 L339.24 208.15 L342.81 208.09 L346.30 208.03 L349.90 207.97 L353.40 207.91 L356.90 207.86 L360.47 207.81 L364.01 207.77 L367.51 207.73 L371.04 207.69 L374.58 207.65 L378.13 207.61 L381.67 207.58 L385.19 207.54 L388.73 207.51 L392.29 207.49 L395.80 207.46 L399.36 207.43 L402.89 207.41 L406.39 207.39 L409.94 207.36 L413.47 207.34 L416.99 207.32 L420.54 207.31 L424.06 207.29 L427.59 207.27 L431.14 207.26 L434.66 207.24 L438.20 207.23 L441.74 207.22 L445.26 207.20 L448.79 207.19 L452.33 207.18 L455.87 207.17 L459.40 207.16 L462.93 207.15 L466.47 207.15 L470.00 207.14 L473.54 207.13 L477.07 207.12 L480.60 207.12 L484.14 207.11 L487.66 207.10 L491.20 207.10 L494.74 207.09 L498.26 207.09 L501.80 207.08 L505.33 207.08 L508.86 207.07 L512.40 207.07 L515.94 207.06 L519.47 207.06 L523.00 207.06" stroke="#65e4bf" stroke-width="3" fill="none" />
+<circle cx="381.67" cy="207.58" r="5" fill="#65e4bf"/>
+<text x="367.67" y="235.58" text-anchor="end" fill="#65e4bf" font-size="17" font-weight="700">At least 99.701%</text>
+<text x="311.00" y="456.00" text-anchor="middle" fill="#bed3df" font-size="16" font-weight="400">Number of steps, logarithmic scale</text>
+<path d="M47 494h24" stroke="#ffc173" stroke-width="4" fill="none" />
+<text x="79.00" y="500.00" text-anchor="start" fill="#ffc173" font-size="16" font-weight="600">Agreement only</text>
+<path d="M283 494h24" stroke="#65e4bf" stroke-width="4" fill="none" />
+<text x="315.00" y="500.00" text-anchor="start" fill="#65e4bf" font-size="16" font-weight="600">Double response reward</text>
+<text x="631.00" y="149.00" text-anchor="start" fill="#f3faff" font-size="21" font-weight="700">Three histories with optimal scores</text>
+<text x="631.00" y="179.00" text-anchor="start" fill="#bed3df" font-size="17" font-weight="400">Within a row, the same letter means the same full state.</text>
+<text x="632.00" y="220.00" text-anchor="start" fill="#ffc173" font-size="18" font-weight="700">Agreement only</text>
+<text x="1174.00" y="220.00" text-anchor="end" fill="#f3faff" font-size="17" font-weight="500">Period 2</text>
+<rect x="632" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="650.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="674" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="692.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="716" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="734.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="758" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="776.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="800" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="818.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="842" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="860.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="884" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="902.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="926" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="944.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="968" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="986.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="1010" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="1028.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="1052" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="1070.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="1094" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="0.14"/>
+<text x="1112.50" y="258.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="1136" y="232" width="37" height="38" rx="6" fill="#ffc173" fill-opacity="1"/>
+<text x="1154.50" y="258.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<text x="632.00" y="314.00" text-anchor="start" fill="#65e4bf" font-size="18" font-weight="700">Double response reward</text>
+<text x="1174.00" y="314.00" text-anchor="end" fill="#f3faff" font-size="17" font-weight="500">Period 4</text>
+<rect x="632" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="1"/>
+<text x="650.50" y="352.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="674" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="692.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="716" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="734.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">C</text>
+<rect x="758" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="776.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">D</text>
+<rect x="800" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="1"/>
+<text x="818.50" y="352.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="842" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="860.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="884" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="902.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">C</text>
+<rect x="926" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="944.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">D</text>
+<rect x="968" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="1"/>
+<text x="986.50" y="352.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="1010" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="1028.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="1052" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="1070.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">C</text>
+<rect x="1094" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="0.14"/>
+<text x="1112.50" y="352.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">D</text>
+<rect x="1136" y="326" width="37" height="38" rx="6" fill="#65e4bf" fill-opacity="1"/>
+<text x="1154.50" y="352.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<text x="632.00" y="408.00" text-anchor="start" fill="#cbb1fe" font-size="18" font-weight="700">Equal weights</text>
+<text x="1174.00" y="408.00" text-anchor="end" fill="#f3faff" font-size="17" font-weight="500">Period 12</text>
+<rect x="632" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="1"/>
+<text x="650.50" y="446.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<rect x="674" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="692.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">B</text>
+<rect x="716" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="734.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">C</text>
+<rect x="758" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="776.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">D</text>
+<rect x="800" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="818.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">E</text>
+<rect x="842" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="860.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">F</text>
+<rect x="884" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="902.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">G</text>
+<rect x="926" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="944.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">H</text>
+<rect x="968" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="986.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">I</text>
+<rect x="1010" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="1028.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">J</text>
+<rect x="1052" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="1070.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">K</text>
+<rect x="1094" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="0.14"/>
+<text x="1112.50" y="446.00" text-anchor="middle" fill="#f3faff" font-size="18" font-weight="650">L</text>
+<rect x="1136" y="420" width="37" height="38" rx="6" fill="#cbb1fe" fill-opacity="1"/>
+<text x="1154.50" y="446.00" text-anchor="middle" fill="#0e2435" font-size="18" font-weight="650">A</text>
+<text x="632.00" y="500.00" text-anchor="start" fill="#bed3df" font-size="16" font-weight="400">Four-cell examples over 12 steps. No observations or fits.</text>
+</g></svg>

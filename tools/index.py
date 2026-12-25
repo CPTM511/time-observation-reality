@@ -96,6 +96,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17"):
             page.append("[Research note 6 · Can the same law make space and a past?]"
                         "(../../research/06-space-and-records.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 7 · Repeated interactions and finite memory]"
+                        "(../../research/07-recurrent-records.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

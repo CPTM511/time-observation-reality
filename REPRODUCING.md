@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–6 clone with `--branch v0.2.0-alpha.6`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–7 clone with `--branch v0.2.0-alpha.7`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts and endpoint distributions and performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows and recurrence examples. It performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 7](research/07-recurrent-records.md) | Test the reversible rule, two-mask reconstruction and response bounds. Trace 343,000 states on one four-cell network. | The 28,590 cycles include 64 cycles of length twelve with optimal score throughout at equal rewards. |
 | [Research note 6](research/06-space-and-records.md) | Enumerate permutation triples through five cells and 1,024 gate histories. Compare two counts of the endpoint probabilities. | At 96 links the total variation is about 3.241 × 10⁻¹¹. The geometry bounds assume uniform moves before weighting. |
 | [Research note 5](research/05-neutral-histories.md) | Sum sign fields, compare the reflected and balanced cases, test memory and counterfeit snapshots, reproduce plot data | In a balanced ring, 12 independent cues give 0.938821 for a 32-step run. One repeated cue gives 0.000002687. Results are conditional on the specified measure. |
 | [Research note 4](research/04-primitive-changes.md) | Recover three weighted graphs and the triangle obstruction, propagate four memories and evaluate a five-ion summary | One of four equally readable records declines while total correlation grows. The 90% trigger has a 0.36 coherence ceiling at the published central population. |

@@ -1,0 +1,359 @@
+{
+  "examples": {
+    "families": [
+      {
+        "n": 4,
+        "aligned": {
+          "m": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "d": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "period": 2,
+          "lag_four_misses": 0
+        },
+        "responsive": {
+          "m": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "d": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "period": 4,
+          "lag_four_misses": 0
+        }
+      },
+      {
+        "n": 8,
+        "aligned": {
+          "m": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "d": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "period": 2,
+          "lag_four_misses": 0
+        },
+        "responsive": {
+          "m": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "d": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "period": 4,
+          "lag_four_misses": 0
+        }
+      },
+      {
+        "n": 16,
+        "aligned": {
+          "m": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "d": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "period": 2,
+          "lag_four_misses": 0
+        },
+        "responsive": {
+          "m": [
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "d": [
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "period": 4,
+          "lag_four_misses": 0
+        }
+      }
+    ],
+    "tie": {
+      "graph": [
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "bits": "100110011001100101101001",
+      "m": [
+        12,
+        8,
+        12,
+        8,
+        10,
+        10,
+        12,
+        6,
+        12,
+        10,
+        10,
+        8,
+        12
+      ],
+      "d": [
+        12,
+        8,
+        12,
+        8,
+        10,
+        10,
+        12,
+        6,
+        12,
+        10,
+        10,
+        8,
+        12
+      ],
+      "period": 12,
+      "lag_four_misses": 42
+    }
+  },
+  "counts": [
+    {
+      "n": 4,
+      "quiet_triples": 64,
+      "active_triples": 32,
+      "cycle_moment_sum": 840
+    },
+    {
+      "n": 6,
+      "quiet_triples": 46656,
+      "active_triples": 15552,
+      "cycle_moment_sum": 332640
+    },
+    {
+      "n": 8,
+      "quiet_triples": 191102976,
+      "active_triples": 47775744,
+      "cycle_moment_sum": 259459200
+    }
+  ],
+  "census": {
+    "states": 343000,
+    "cycles": 28590,
+    "max_period": 318,
+    "all_tie_optimal_by_period": {
+      "1": 4,
+      "2": 126,
+      "4": 224,
+      "6": 64,
+      "12": 64
+    },
+    "all_responsive_by_period": {}
+  },
+  "perturbations": {
+    "cases": 256,
+    "with_lag_four_change": 240,
+    "total_equal_pairs": 12576,
+    "total_lag_four_misses": 7992
+  },
+  "bounds": [
+    {
+      "n": 1000,
+      "frames": 11,
+      "quiet_cost": 8966.646535726,
+      "active_cost": 8975.612320011,
+      "quiet_error_upper": 0.136161311147,
+      "quiet_response_upper": 0.272322622295,
+      "active_response_lower": 0.728011747878,
+      "active_agreement_upper": 0.635994126061,
+      "active_lag_four_lower": 0
+    },
+    {
+      "n": 1000,
+      "frames": 101,
+      "quiet_cost": 8966.646535726,
+      "active_cost": 8975.612320011,
+      "quiet_error_upper": 0.015126479432,
+      "quiet_response_upper": 0.030252958864,
+      "active_response_lower": 0.970377517096,
+      "active_agreement_upper": 0.514811241452,
+      "active_lag_four_lower": 0.537339571133
+    },
+    {
+      "n": 1000,
+      "frames": 1001,
+      "quiet_cost": 8966.646535726,
+      "active_cost": 8975.612320011,
+      "quiet_error_upper": 0.001825948474,
+      "quiet_response_upper": 0.003651896948,
+      "active_response_lower": 0.997011118109,
+      "active_agreement_upper": 0.501494440946,
+      "active_lag_four_lower": 0.954986899097
+    },
+    {
+      "n": 1000,
+      "frames": 10001,
+      "quiet_cost": 8966.646535726,
+      "active_cost": 8975.612320011,
+      "quiet_error_upper": 0.000482729169,
+      "quiet_response_upper": 0.000965458339,
+      "active_response_lower": 0.999700842838,
+      "active_agreement_upper": 0.500149578581,
+      "active_lag_four_lower": 0.995510847094
+    }
+  ]
+}

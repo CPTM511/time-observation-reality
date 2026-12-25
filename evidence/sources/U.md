@@ -606,6 +606,90 @@ T. Damour, G. Esposito-Farèse · 1995
 
 **Limits** · Unstable, slow, and weak self-gravity conditions will affect the applicability of local constraints.
 
+## U130
+
+**[Universal Cellular Automata Based on the Collisions of Soft Spheres](https://arxiv.org/abs/0806.0127)**
+
+N. Margolus · 2008
+
+[H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and discussion of reversible computation using a lattice gas.
+
+**Supports** · Reversible collision and propagation rules can implement information processing with local interactions.
+
+**Limits** · The majority switch and variable graph in note 7 are separate assumptions. Its counts do not establish mechanical energy conservation.
+
+## U131
+
+**[First-order dynamical phase transition in models of glasses: an approach based on ensembles of histories](https://arxiv.org/abs/0810.5298)**
+
+J. P. Garrahan et al. · 2009
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and trajectory ensembles in kinetically constrained models.
+
+**Supports** · Statistical weights on whole trajectories can select active or inactive behaviour.
+
+**Limits** · The activity observables and microscopic dynamics differ from the response to a local control in note 7.
+
+## U132
+
+**[Exact large deviation statistics and trajectory phase transition of a deterministic boundary driven cellular automaton](https://arxiv.org/abs/1901.00845)**
+
+B. Buča, J. P. Garrahan, T. Prosen and M. Vanicat · 2019
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and exact time-extensive statistics for rule 54.
+
+**Supports** · Provides an exactly analysed example of biased histories in a reversible cellular automaton with boundary driving.
+
+**Limits** · Stochastic reservoirs supply input at the boundaries. The closed model has a different source of history probabilities.
+
+## U133
+
+**[Finding the effective dynamics to make rare events typical in chaotic maps](https://arxiv.org/abs/2304.13754)**
+
+R. Gutiérrez, A. Canella-Ortiz and C. Pérez-Espigares · 2024
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and construction of effective maps for atypical deterministic trajectories.
+
+**Supports** · Illustrates the distinction between special trajectories under one law and typical trajectories under a changed map.
+
+**Limits** · Conjugate chaotic maps are different from reweighting the finite initial state with the same dynamics.
+
+## U134
+
+**[Feller coupling of cycles and Poisson spacings](https://arxiv.org/abs/1907.09587)**
+
+J. Najnudel and J. Pitman · 2020
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and Feller construction for cycles of random permutations.
+
+**Supports** · Provides independent mathematical context for counting cycles under the uniform permutation measure.
+
+**Limits** · The history weighting used here changes that measure. Note 7 derives its own moment bound under selection.
+
+## U135
+
+**[Optimal lower bounds for quantum automata and random access codes](https://arxiv.org/abs/quant-ph/9904093)**
+
+A. Nayak · 1999
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and random access code bound using quantum entropy.
+
+**Supports** · Bounds the information required when an individual classical bit can be requested from a quantum encoding.
+
+**Limits** · Note 7 also assumes a specific diagonal, independence from classical side information and no additional quantum memory.
+
 ## U14
 
 **[Post-Newtonian parameter γ for multiscalar-tensor gravity with a general potential](https://arxiv.org/pdf/1607.02356)**

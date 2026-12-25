@@ -29,7 +29,7 @@ Each of the 18 hypotheses opens into a set of questions. The 57 entries distingu
 
 ## Source register
 
-477 entries include datasets, theory, reviews and research leads. Several entries can refer to the same observations. The count measures the size of the catalog. It cannot measure independent confirmation.
+483 entries include datasets, theory, reviews and research leads. Several entries can refer to the same observations. The count measures the size of the catalog. It cannot measure independent confirmation.
 
 - [G · Spacetime, gravity and cosmology](sources/G.md) · 99
 
@@ -43,7 +43,7 @@ Each of the 18 hypotheses opens into a set of questions. The 57 entries distingu
 
 - [O · Ontology, computation and explanation](sources/O.md) · 24
 
-- [U · Connections across fields and candidate mechanisms](sources/U.md) · 129
+- [U · Connections across fields and candidate mechanisms](sources/U.md) · 135
 
 ## Source files
 

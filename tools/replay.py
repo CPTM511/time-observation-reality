@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    recurrent = model("recurrent_records")
+    assert recurrent == json.loads((base / "recurrent_records.json").read_text())
+    print("Research note 7 | closed dynamics, counts and exhaustive four-cell census reproduced")
     spaces = model("space_records")
     assert spaces == json.loads((base / "space_records.json").read_text())
     print("Research note 6 | move triples, gate challenges and boundary comparisons reproduced")

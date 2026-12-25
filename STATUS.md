@@ -1,10 +1,16 @@
 # Research assessment
 
-**24 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**25 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 7](research/07-recurrent-records.md) closes the system and reuses its registers over arbitrarily many reversible steps. Simple repeating histories can earn the best possible score for long enough to defeat the proposed selection of spatial networks. The obstruction covers choosing an extended lattice among the actual links after observing their use. It depends on the uniform starting law over connected triples of moves.
+
+Away from a tie, the additional information per cell available from the moving field tends to zero as system size and duration grow. This conditions on the fixed network and tags. In the separate stationary limit at fixed size, the selected periods divide two or four. Equal rewards admit an optimal period of twelve. The finite-duration measures also fail consistency when interpreted as windows of a single universe. No result excludes a small observer or a different law.
+
+## Why a longer history was worth testing
 
 [Research note 6](research/06-space-and-records.md) tests a common reward for paths that close and records that agree. Three reversible moves per site cap the degree. Starting from uniform moves, the log probability cost of a connected graph with uniformly polynomial volume growth is still about twice the number of sites times the base-two logarithm of their number, to leading order. A fixed reward per site cannot overcome this cost. Requiring exact path closure and connectivity can restore local lattice volumes at the price of both assumptions.
 
@@ -26,7 +32,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-The next comparison must allow many steps and account for every memory register. Determine whether a local conserved process can jointly select finite-dimensional neighbourhoods and successive reliable records. Test for an equivalent endpoint weighting under matched dynamics, interventions and sampling.
+Next let the elementary links and records evolve under the same conserved dynamics. Count any information stored in the links, test for a consistent distribution across observation windows, and compare with an explicit boundary preparation before interpreting a new signal as evidence about the whole universe.
 
 ## Candidate foundations under test
 
@@ -39,6 +45,7 @@ The next comparison must allow many steps and account for every memory register.
 | An untimed response determines elementary changes and record direction | A conditional graph and recording cost survive. The symmetric law fails to choose a history or orient it. | Predict a joint budget and the prevalence of stable records with no fitted direction. |
 | Symmetric agreement on whole histories | A local recording direction can be typical. Neither spatial locality nor a unique past follows. | Predict the graph and the prevalence of trustworthy recording devices without putting them in by hand. |
 | Finite coordination and agreement of paths and records | Spatial entropy defeats a fixed bounded reward per site in the tested reference. An end chosen globally by record quality mimics an explicit boundary mixture. | Supply a physical measure and an observable difference under matched preparations, allowing for the cost of reusing records. |
+| Repeated reversible exchange with finite storage | Recurrent histories can be optimal. In the tested family they defeat spatial selection at all durations. Outside a tie there is little additional mobile information per cell in the large, long limit. | Show that evolving the links under a shared conservation constraint escapes these competitors and predicts a new observable. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
