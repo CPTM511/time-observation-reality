@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 8](research/08-record-forecasts.md) gives the spatial links themselves a memory. In a reversible universe with no preferred orientation, a checked link can reveal its source perfectly while saying nothing about the visible signal at exit. An additional output restores the missing information. The direction depends on which channel an observer can access. A fixed grid with ordinary routing reproduces these responses.
+
+Three consistent laws of entire histories give identical probabilities for every state of the visible half of the track. After a perfect batch, they permit any chance of another perfect batch. Their per-track distances from the uniform law can even vanish as the display grows. The perfectly checked branch then becomes rare. A local Gibbs distribution with the matching marginals forces the uniform answer. Local evolution alone leaves the alternatives open.
+
+The earlier counting obstruction survives arbitrary bijective rewiring at a uniformly sampled time under the specified uniform reference. The explicit recording model supplies its spatial structure separately. Independent orientations and a shared orientation agree on all single-track tests and predict different alignment across tracks. The common origin of the geometry, preparation and agreement is open.
+
+## Why let the network store information?
+
 [Research note 7](research/07-recurrent-records.md) closes the system and reuses its registers over arbitrarily many reversible steps. Simple repeating histories can earn the best possible score for long enough to defeat the proposed selection of spatial networks. The obstruction covers choosing an extended lattice among the actual links after observing their use. It depends on the uniform starting law over connected triples of moves.
 
 Away from a tie, the additional information per cell available from the moving field tends to zero as system size and duration grow. This conditions on the fixed network and tags. In the separate stationary limit at fixed size, the selected periods divide two or four. Equal rewards admit an optimal period of twelve. The finite-duration measures also fail consistency when interpreted as windows of a single universe. No result excludes a small observer or a different law.
@@ -32,7 +40,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-Next let the elementary links and records evolve under the same conserved dynamics. Count any information stored in the links, test for a consistent distribution across observation windows, and compare with an explicit boundary preparation before interpreting a new signal as evidence about the whole universe.
+The next comparison should hold the accuracy of each recorder fixed and predict which separated directions align. It must confront a shared preparation, the effect of removing the interactions and the selection of observers. A physical law for the probability of histories remains essential.
 
 ## Candidate foundations under test
 
@@ -46,6 +54,7 @@ Next let the elementary links and records evolve under the same conserved dynami
 | Symmetric agreement on whole histories | A local recording direction can be typical. Neither spatial locality nor a unique past follows. | Predict the graph and the prevalence of trustworthy recording devices without putting them in by hand. |
 | Finite coordination and agreement of paths and records | Spatial entropy defeats a fixed bounded reward per site in the tested reference. An end chosen globally by record quality mimics an explicit boundary mixture. | Supply a physical measure and an observable difference under matched preparations, allowing for the cost of reusing records. |
 | Repeated reversible exchange with finite storage | Recurrent histories can be optimal. In the tested family they defeat spatial selection at all durations. Outside a tie there is little additional mobile information per cell in the large, long limit. | Show that evolving the links under a shared conservation constraint escapes these competitors and predicts a new observable. |
+| Reversible histories with records in changing links | Local recording is possible. Even an entirely verified display need not select the law of the next records. A second channel removes the directional advantage. | Predict reliable, aligned records and a spatial geometry from the same physical constraint and distinguish the result from a shared preparation. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

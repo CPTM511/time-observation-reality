@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    forecasts = model("record_forecasts")
+    assert forecasts == json.loads((base / "record_forecasts.json").read_text())
+    print("Research note 8 | link memory, orbit selection and conditional forecasts reproduced")
     recurrent = model("recurrent_records")
     assert recurrent == json.loads((base / "recurrent_records.json").read_text())
     print("Research note 7 | closed dynamics, counts and exhaustive four-cell census reproduced")

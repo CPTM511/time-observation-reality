@@ -690,6 +690,62 @@ A. Nayak · 1999
 
 **Limits** · Note 7 also assumes a specific diagonal, independence from classical side information and no additional quantum memory.
 
+## U136
+
+**[Reversible Causal Graph Dynamics](https://arxiv.org/abs/1502.04368)**
+
+P. Arrighi, S. Martiel and S. Perdrix · 2015
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and definitions of local evolution and reversibility.
+
+**Supports** · Formalizes reversible changes of a bounded-degree graph with a locality requirement.
+
+**Limits** · The switches in note 8 use a fixed scaffold and distinguished interfaces. They do not establish the emergence of a continuum metric.
+
+## U137
+
+**[Memory Systems, the Epistemic Arrow of Time, and the Second Law](https://arxiv.org/abs/2309.10927)**
+
+D. H. Wolpert and J. Kipper · 2023
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and classification of memory systems.
+
+**Supports** · Distinguishes memories that can reveal both temporal directions from records relying on additional physical conditions.
+
+**Limits** · The entrance and exit of the track are specified channels. Their asymmetry makes no claim about the experience of human observers.
+
+## U138
+
+**[Translation invariant extensions of finite volume measures](https://arxiv.org/abs/1508.04448)**
+
+S. Goldstein, T. Kuna, J. L. Lebowitz and E. R. Speer · 2015
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and treatment of interval marginals and periodic extensions.
+
+**Supports** · Studies how a local probability distribution extends to a translation-invariant law and when entropy distinguishes extensions.
+
+**Limits** · Existence of an extension does not choose the measure for a physical universe. Note 8 checks specific finite extensions and conditional forecasts.
+
+## U139
+
+**[Maximizing the divergence from a hierarchical model of quantum states](https://arxiv.org/abs/1406.0833)**
+
+S. Weis, A. Knauf, N. Ay and M.-J. Zhao · 2014
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of Gibbs families and the maximum entropy principle.
+
+**Supports** · Connects constrained descriptions of many-body states to relative entropy and Gibbs families.
+
+**Limits** · The local uniqueness comparison in note 8 uses finite classical probabilities with a specified interaction range. It assumes no quantum factorization theorem.
+
 ## U14
 
 **[Post-Newtonian parameter γ for multiscalar-tensor gravity with a general potential](https://arxiv.org/pdf/1607.02356)**

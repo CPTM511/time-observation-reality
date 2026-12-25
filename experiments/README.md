@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 8 · A reliable past](../research/08-record-forecasts.md) | [Rewiring and forecasts](record_forecasts.py) · [Results](record_forecasts.json) · [Figure](../tools/forecast_figure.py) |
 | [Research note 7 · Repeated interactions](../research/07-recurrent-records.md) | [Closed dynamics and orbit census](recurrent_records.py) · [Results](recurrent_records.json) · [Figure](../tools/recurrent_figure.py) |
 | [Research note 6 · Space and a past](../research/06-space-and-records.md) | [Counts and responses](space_records.py) · [Results](space_records.json) · [Figure](../tools/space_figure.py) |
 | [Research note 5 · Internal arrows](../research/05-neutral-histories.md) | [Finite sums and exhaustive checks](neutral_histories.py) · [Results](neutral_histories.json) · [Figure](../tools/history_figure.py) |

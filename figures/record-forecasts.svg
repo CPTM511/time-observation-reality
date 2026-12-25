@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="496" viewBox="0 0 1220 496" role="img" aria-labelledby="t d">
+<title id="t">One verified past, three different forecasts</title>
+<desc id="d">All three laws give the same distribution for the last sixteen entries. Conditional on perfect agreement with their sources, the chance of sixteen more correct entries is zero, one in 65,536 or one. Audit errors sharply reduce the last probability.</desc>
+<rect width="1220" height="496" rx="16" fill="#0e2435"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42" y="53" fill="#f6f9ff" font-size="34" font-weight="700" text-anchor="start">One verified past, three different forecasts</text>
+<text x="42" y="91" fill="#bcd2df" font-size="20" font-weight="400" text-anchor="start">The same reversible update governs every track. Only the probabilities of whole histories change.</text>
+<path d="M42 117H1178" fill="none" stroke="#3e6174" stroke-width="1"/>
+<text x="42" y="161" fill="#bcd2df" font-size="19" font-weight="400" text-anchor="start">Current display</text>
+<text x="42" y="202" fill="#f6f9ff" font-size="25" font-weight="700" text-anchor="start">16 correct records</text>
+<circle cx="55" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M49 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="90" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M84 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="125" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M119 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="160" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M154 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="195" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M189 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="230" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M224 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="265" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M259 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="300" cy="237" r="12.5" fill="#69e4bf"/>
+<path d="M294 237l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="55" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M49 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="90" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M84 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="125" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M119 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="160" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M154 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="195" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M189 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="230" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M224 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="265" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M259 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<circle cx="300" cy="270" r="12.5" fill="#69e4bf"/>
+<path d="M294 270l4 4 8 -9" fill="none" stroke="#0e2435" stroke-width="2.5"/>
+<text x="42" y="321" fill="#bcd2df" font-size="17" font-weight="400" text-anchor="start">Chance under each law</text>
+<text x="42" y="354" fill="#f6f9ff" font-size="24" font-weight="700" text-anchor="start">1 in 65,536</text>
+<path d="M332 254H373V211H410M373 254V339H410M373 275H410" fill="none" stroke="#6590a6" stroke-width="2"/>
+<text x="433" y="161" fill="#bcd2df" font-size="19" font-weight="400" text-anchor="start">History law</text>
+<text x="870" y="161" fill="#bcd2df" font-size="19" font-weight="400" text-anchor="end">Next entry correct</text>
+<text x="1170" y="161" fill="#bcd2df" font-size="19" font-weight="400" text-anchor="end">All 16 next entries correct</text>
+<circle cx="410" cy="211" r="5" fill="#ffbe79"/>
+<text x="433" y="219" fill="#ffbe79" font-size="23" font-weight="650" text-anchor="start">Stop</text>
+<text x="870" y="219" fill="#f6f9ff" font-size="23" font-weight="500" text-anchor="end">46.875%</text>
+<text x="1170" y="219" fill="#ffbe79" font-size="24" font-weight="700" text-anchor="end">0%</text>
+<path d="M433 242H1178" fill="none" stroke="#3e6174" stroke-width="1"/>
+<circle cx="410" cy="275" r="5" fill="#abd2ff"/>
+<text x="433" y="283" fill="#abd2ff" font-size="23" font-weight="650" text-anchor="start">Uniform</text>
+<text x="870" y="283" fill="#f6f9ff" font-size="23" font-weight="500" text-anchor="end">50%</text>
+<text x="1170" y="283" fill="#abd2ff" font-size="24" font-weight="700" text-anchor="end">1 in 65,536</text>
+<path d="M433 306H1178" fill="none" stroke="#3e6174" stroke-width="1"/>
+<circle cx="410" cy="339" r="5" fill="#69e4bf"/>
+<text x="433" y="347" fill="#69e4bf" font-size="23" font-weight="650" text-anchor="start">Continue</text>
+<text x="870" y="347" fill="#f6f9ff" font-size="23" font-weight="500" text-anchor="end">100%</text>
+<text x="1170" y="347" fill="#69e4bf" font-size="24" font-weight="700" text-anchor="end">100%</text>
+<path d="M42 390H1178" fill="none" stroke="#3e6174" stroke-width="1"/>
+<text x="42" y="429" fill="#f6f9ff" font-size="20" font-weight="650" text-anchor="start">What if each past check is wrong 10% of the time?</text>
+<text x="42" y="463" fill="#bcd2df" font-size="19" font-weight="400" text-anchor="start">With independent audit errors, Continue gives only 18.53% for all 16 new entries after a perfect report.</text>
+</g></svg>

@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import record_figure
 import history_figure
 import space_figure
+import forecast_figure
 import recurrent_figure
 import clock_figure
 import figure
@@ -65,6 +66,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert forecast_figure.render() == forecast_figure.OUT.read_text(), "Run python3 tools/forecast_figure.py"
     assert recurrent_figure.render() == recurrent_figure.OUT.read_text(), "Run python3 tools/recurrent_figure.py"
     assert space_figure.render() == space_figure.OUT.read_text(), "Run python3 tools/space_figure.py"
     assert history_figure.render() == history_figure.OUT.read_text(), "Run python3 tools/history_figure.py"
@@ -371,6 +373,52 @@ def recurrent_records():
     print("Research note 7 | time windows, twelve-step exception and finite response bounds checked")
 
 
+def record_forecasts():
+    from math import comb, factorial
+    d = read(EXP / "record_forecasts.json")
+    assert d["laws"] == ["stop", "uniform", "continue"]
+    assert d["graph"] == {"vertices": 192, "graph_bits": 32, "settings": 18}
+    assert d["dynamics"] == {"states": 8**4, "single_bit_changes": 2*8**4,
+                             "readouts": 2048, "entrance": 2048, "exit": 1024, "hidden": 2048}
+    assert [r["k"] for r in d["audit"]] == list(range(1, 8))
+    for r in d["audit"]:
+        k = r["k"]
+        n = 2**k
+        mass = n*factorial(k)
+        assert r["word_count"] == n*n and r["mass_denominator"] == mass*n
+        assert r["display_mass"] == [mass]*3
+        assert r["all_next_ok_mass"] == [0, factorial(k), mass]
+        assert r["next_ok_mass"] == [mass*(k-1)//(2*k), mass//2, mass]
+        assert r["ever_mass"] == [(k+1)*mass, k*mass+factorial(k), mass]
+    # Condition on the number of true defects given a clean, noisy report.
+    # With h>0 defects the first coupled 11 has mean rank (k+1)/(h+1).
+    eta = Fraction(d["noise"])
+    assert eta == Fraction(1, 10)
+    half = Fraction(1, 2)
+    for r in d["audit"]+[d["display_example"]]:
+        k = r["k"]
+        p = (1-eta)**k
+        errors = sum(comb(k, h)*eta**h*(1-eta)**(k-h) *
+                     (1+half*(k-Fraction(k+1, h+1))) for h in range(1, k+1))
+        assert list(map(Fraction, r["noisy_next"])) == [half+(eta-half)/k, half, 1-errors/k]
+        assert list(map(Fraction, r["noisy_all"])) == [2*eta*half**k, half**k, p]
+    example = d["display_example"]
+    assert example["tracks"] == 2**example["k"] == 65536
+    assert list(map(Fraction, example["all_next"])) == [0, Fraction(1, 65536), 1]
+    for r in d["distances"]:
+        k = r["k"]
+        stop, ref, keep = map(Fraction, r["tv"])
+        assert stop == Fraction(comb(k, k//2), 2**(k+1))
+        assert ref == 0 and 0 < keep <= 1
+        assert r["bits"][1] == 0 and 0 < r["bits"][2] <= 2
+    assert [r["k"] for r in d["odds_thousandths"]] == [8, 16, 64, 1024]
+    for r in d["odds_thousandths"]:
+        k, lo, hi = r["k"], r["low"], r["high"]
+        assert hi-lo == 1
+        assert Fraction(lo, lo+1000)**k < Fraction(9, 10) <= Fraction(hi, hi+1000)**k
+    print("Research note 8 | occurrence, conditional success, noisy reports and odds checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -385,6 +433,7 @@ def main():
     neutral_histories()
     space_records()
     recurrent_records()
+    record_forecasts()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

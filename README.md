@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## Does a reliable past give us reason to trust the next record?
+
+Imagine an observer inside a universe with no preferred direction of time. It can read sixteen records and check each one against its source. They all agree. The device even responds correctly when the source changes. How likely is it to record the next sixteen signals correctly?
+
+**The same verified past permits every answer from zero to certainty.** In a closed model, a signal changes the route between two places. The route itself holds a record. We keep the laws of motion fixed and compare three ways to assign probabilities to entire histories. They give exactly the same odds for every possible display, including the original signal values.
+
+![Sixteen correct entries have equal likelihood in three models, which give different chances of another perfect batch.](figures/record-forecasts.svg)
+
+Each observer sees only half a track. The laws differ in how the unseen half is related to the visible half. One way to settle the forecast is to require that the probabilities themselves depend only on interactions within observed windows. That is a stronger physical assumption than requiring signals to move locally.
+
+A local direction of recording survives. Access to an extra output removes its advantage. This distinction leaves open why distant observers agree on a past, why one particular history is experienced and whether any device in this example is conscious.
+
+[Read the full argument](research/08-record-forecasts.md) · [Inspect the calculation](experiments/record_forecasts.py) · [Check the probabilities](experiments/record_forecasts.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.8)
+
 ## Can a universe earn a past by repeating its local interactions?
 
 Imagine a closed universe that has to reuse the same six moving bits at every cell. Signals travel, collide and return. No one outside the system supplies a blank memory. Give extra weight to whole histories that leave accurate records. Would enough time produce a spatial world full of observers with a reliable past?
@@ -194,7 +208,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 483 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 487 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -218,7 +232,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Can the same conserved exchanges that carry records also determine which links exist? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will count the information stored in the changing network itself, test consistency across observation windows and compare predictions with a physically specified initial condition.
+Why do distant observers agree on a direction of time? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will test whether a common physical constraint can predict spatial structure, reliable records and agreement between separated observers. A competing explanation gives the observers a shared preparation. The comparison must preserve individual record accuracy and specify how observers are selected.
 
 ### A separate test of the clock model
 

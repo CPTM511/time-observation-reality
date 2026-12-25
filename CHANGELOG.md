@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.8 · 2026-12-25
+
+[What does a reliable past predict?](research/08-record-forecasts.md) · [Release notes](releases/v0.2.0-alpha.8.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Tested time-neutral histories with matter changing the spatial links and the links feeding back into matter. Compared the model with a fixed grid, ordinary preparation and a second output channel.
+- Constructed three stationary laws that agree on every half-track display. After perfect verification they permit any probability of another perfect batch. Distinguished sampling a moment from searching entire orbits and large populations.
+- Proved bounds on distance from the uniform law and on the odds needed for persistent accuracy. Checked noisy verification, a local Gibbs restriction, four additional primary sources and the comparison across all eight directions. No new observational data.
+
 ## v0.2.0-alpha.7 · 2026-12-25
 
 [Repeated interactions and finite memory](research/07-recurrent-records.md) · [Release notes](releases/v0.2.0-alpha.7.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
