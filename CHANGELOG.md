@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.10 · 2026-12-25
+
+[When a change reaches everyone, who remembers it?](research/10-moving-relations.md) · [Release notes](releases/v0.2.0-alpha.10.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a tree of minimal comparisons and a reversible interaction for a moving link. Separated the supplied measure and ordering of attempts from the consequences of the rule.
+- Proved how one event can affect almost every answer while remaining inaccessible to local readers. Bounded the chance of reaching distant readers within a finite number of moves. Compared inherited order, an independent signal, fixed disagreement counts, a frozen law and feedback from signs to links.
+- Checked every reachable pair of tree and sign map through five sites, all 4,000 five-site physical states and the finite four-site dynamics. Added six sources. No new observational data.
+
 ## v0.2.0-alpha.9 · 2026-12-25
 
 [Can two observers read the same past?](research/09-shared-past.md) · [Release notes](releases/v0.2.0-alpha.9.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 10](research/10-moving-relations.md) starts with the smallest sets of binary comparisons sufficient to relate all sites. These sets are trees. A change of attachment that preserves the comparison fixes a local interaction. Each move is reversible. Uniform counting gives a typical distance of order the square root of the number of sites. The model supplies the sites and the order of attempts. It derives neither three-dimensional space nor the laws of matter in our universe.
+
+A local change can affect almost every answer in about half the histories in the stated limit. Two readers can also agree almost perfectly. Yet a reader with a single sign and the entire attempt history can still be almost unable to identify the input. The crucial difference is between influencing an outcome and leaving evidence that can be read in one run. In the independent comparison model a typical path samples order √N edges, while decoding the earlier sign typically involves order N sites.
+
+The unweighted law has no common sign. Even highly ordered weights, a sector with one disagreement, and a feedback variant with hidden proposals leave gaps. At fixed size we take the long-time limit first. The finite interval in which a signal has spread but remains locally readable is a separate physical question.
+
+## Why the endpoint of a record is only part of the problem
+
 [Research note 9](research/09-shared-past.md) tests whether a physical rule that concentrates information at one end of a history also supplies different observers with reliable evidence of the same past. The endpoint theorem holds under a strong mixing condition, available purity and exact preservation of a particular relative entropy after discarding the setting label. These assumptions remain to be explained.
 
 Even granting them, high local accuracy can fail. In a full two-qubit sector with common input and complete mixing on average, the less accurate reader of a fair event bit cannot exceed 75%. The exact optimum is about 60.31% in the uniform Clifford example. In a different encoding, two separated carriers can reveal the same logical variable, including the same mistakes. A constraint that protects a common value can also obstruct writing it by local gates.
@@ -48,7 +56,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-Next derive the physical division into readers and the interactions available to them independently of the desired outcome. Compare propagation and shared evidence with a common preparation. Test whether the results survive removal of preassigned pairings and external controls.
+Next test whether one autonomous law protects particular readable records for long enough to reach separated regions and identify a common temporal side. Include the clock and storage in the system. Compare with common preparation and a special boundary, then remove the recording mechanism.
 
 ## Candidate foundations under test
 
@@ -64,6 +72,7 @@ Next derive the physical division into readers and the interactions available to
 | Repeated reversible exchange with finite storage | Recurrent histories can be optimal. In the tested family they defeat spatial selection at all durations. Outside a tie there is little additional mobile information per cell in the large, long limit. | Show that evolving the links under a shared conservation constraint escapes these competitors and predicts a new observable. |
 | Reversible histories with records in changing links | Local recording is possible. Even an entirely verified display need not select the law of the next records. A second channel removes the directional advantage. | Predict reliable, aligned records and a spatial geometry from the same physical constraint and distinguish the result from a shared preparation. |
 | Mixing inside a conserved sector concentrates evidence at one end | The conditional theorem holds. Shared evidence can fail even then. Separately imposed constraints can restore agreement while preventing local writing. | Derive both the accessible regions and the ability to write shared records without prearranged blanks or a common controller. |
+| Moving comparisons determine distance, interaction and a shared past | The restricted edit determines a reversible interaction. Even near-total response and agreement can coexist with vanishing local evidence. | Predict an interval of reliable writing and retrieval with a physical clock and no preselected source, special endpoint or external schedule. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

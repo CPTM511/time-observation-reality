@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 10 · Moving relations](../research/10-moving-relations.md) | [Local moves and parity census](moving_relations.py) · [Results](moving_relations.json) · [Figure](../tools/relations_figure.py) |
 | [Research note 9 · A shared past](../research/09-shared-past.md) | [Finite groups and reader bounds](shared_past.py) · [Results](shared_past.json) · [Figure](../tools/past_figure.py) |
 | [Research note 8 · A reliable past](../research/08-record-forecasts.md) | [Rewiring and forecasts](record_forecasts.py) · [Results](record_forecasts.json) · [Figure](../tools/forecast_figure.py) |
 | [Research note 7 · Repeated interactions](../research/07-recurrent-records.md) | [Closed dynamics and orbit census](recurrent_records.py) · [Results](recurrent_records.json) · [Figure](../tools/recurrent_figure.py) |

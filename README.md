@@ -2,6 +2,20 @@
 
 [Full paper](paper/working-paper.md) · [PDF](paper/working-paper-en.pdf) · [49 earlier papers](history/README.md) · [227 technical sections](appendix/README.md) · [Evidence](evidence/README.md) · [Reproduction](REPRODUCING.md) · [Releases](https://github.com/CPTM511/time-observation-reality/releases)
 
+## When a change reaches everyone, who remembers it?
+
+Imagine a universe in which two things can interact because they share a comparison. Keep just enough comparisons to relate every pair. Now allow one link to move at a time, carrying its comparison with it. This gives a changing network, a distance and a reversible rule for what happens to the matter on it. There is no preferred starting moment.
+
+Flip one bit and repeat the same moves. In about half of long histories of large systems, **nearly every site changes its answer**. How many of those sites can tell what the original bit was from a single run?
+
+![At 100 million sites two late signs agree 99.87% of the time. Either reader alone recovers the new bit about 50.001% of the time.](figures/moving-relations.svg)
+
+With only about ten background disagreements among 100 million sites, a pair of distant readers is overwhelmingly likely to agree. Give each the full list of attempted moves. Either one still does barely better than a coin toss at identifying a fresh event. The information survives. Recovering the answer without error for every possible input requires reading **50 million signs on average**.
+
+These are long-time predictions of a mathematical model. Treating all signs equally removes the agreement. The high degree of order in the example is an extra assumption, even though no end of time is preferred. A theory of our common past still needs to explain why the world keeps particular events accessible to many observers.
+
+[Read the argument](research/10-moving-relations.md) · [Reproduce the census](experiments/moving_relations.py) · [Check the numbers](experiments/moving_relations.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.10)
+
 ## If all records point one way, can two observers read the same past?
 
 Suppose a reversible interaction leaves information about an event entirely at one end of a history. Give two readers different parts of that record. Can they each tell whether the same fair coin landed heads?
@@ -222,7 +236,7 @@ The dataset contains one such observation per person. Individual scales and nois
 | [Causation and agency](evidence/claims/H11.md) | Can a future boundary condition make a prediction that an initial distribution cannot reproduce? |
 | [Foundations of reality](evidence/claims/H16.md) | What observation would favor a common origin over separate explanations? |
 
-The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 498 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
+The [evidence register](evidence/README.md) maps **18 hypotheses to 57 specific questions**. Each question has a competing explanation and a proposed test. The 504 source entries include datasets, theoretical precedents and unverified leads. They carry different evidential weight.
 
 ## Reproduce the calculations
 
@@ -246,7 +260,7 @@ python3.12 -m venv .venv
 
 ## What would change the overall assessment?
 
-Can a single physical principle predict both which regions can interact and which of them will receive reliable evidence of the same past? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will compare an independently specified interaction law with a common preparation. The key check is whether shared evidence survives when prearranged pairings and blank memories are removed.
+What lets a signal travel far while keeping the event readable in several places? The [foundations study](https://github.com/CPTM511/time-observation-reality/issues/6) will test whether an autonomous law produces an interval of reliable, aligned records. It must account for the cost of its clock and its initial correlations. A frozen common answer and a low-entropy boundary remain serious rivals.
 
 ### A separate test of the clock model
 

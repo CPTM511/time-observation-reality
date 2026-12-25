@@ -928,6 +928,90 @@ S. Moudgalya and O. I. Motrunich · 2021
 
 **Limits** · The obstruction in note 9 concerns duplicating one fair answer under specific mixing hypotheses. It does not establish fragmentation in nature.
 
+## U151
+
+**[Simply generated trees, conditioned Galton–Watson trees, random allocations and condensation](https://arxiv.org/abs/1112.0510)**
+
+S. Janson · 2011
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Section 9, labelled unordered trees and the Cayley count.
+
+**Supports** · Gives the counting measure for labelled trees and explains why counting unlabelled trees would be different.
+
+**Limits** · The counting convention is a premise of the model. Relabelling symmetry alone does not force it.
+
+## U152
+
+**[Generic Ising Trees](https://arxiv.org/abs/1107.2964)**
+
+B. Durhuus and G. M. Napolitano · 2011
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and construction of the Ising tree ensemble.
+
+**Supports** · Studies the geometry and magnetic order of an ensemble of random trees bearing binary spins.
+
+**Limits** · The family of trees, limiting procedure and question of magnetization differ from the dynamical recovery problem.
+
+## U153
+
+**[Information flow on trees](https://arxiv.org/abs/math/0107033)**
+
+E. Mossel and Y. Peres · 2001
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and tree reconstruction problem.
+
+**Supports** · Studies how independent channels on edges convey information from a source to a distant level.
+
+**Limits** · The broadcasting tree has a specified root. In note 10, every candidate root produces the same passive law.
+
+## U154
+
+**[Projections of the Aldous chain on binary trees: Intertwining and consistency](https://arxiv.org/abs/1802.00862)**
+
+N. Forman, S. Pal, D. Rizzolo and M. Winkel · 2018
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and definition of the Markov chain.
+
+**Supports** · Gives a precedent for stochastic tree dynamics by leaf removal and reattachment.
+
+**Limits** · The Aldous chain uses binary trees and different moves. It supplies no rule for transporting the comparisons in note 10.
+
+## U155
+
+**[Chaos in quantum channels](https://arxiv.org/abs/1511.04021)**
+
+P. Hosur, X.-L. Qi, D. A. Roberts and B. Yoshida · 2015
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and relation between scrambling and local mutual information.
+
+**Supports** · Studies loss of locally accessible information when quantum dynamics spreads dependence on an input.
+
+**Limits** · Note 10 uses classical sign permutations and a joint law for evolving trees. Its parity calculation requires separate proof.
+
+## U156
+
+**[Information Scrambling in Computationally Complex Quantum Circuits](https://arxiv.org/abs/2101.08870)**
+
+X. Mi et al. · 2021
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and quantum processor experiment.
+
+**Supports** · Measures aspects of operator growth and information scrambling in controlled quantum circuits.
+
+**Limits** · The experiment provides context. It did not test the tree law, its stationary measure or the predictions of note 10.
+
 ## U16
 
 **[Horndeski and the Sirens](https://arxiv.org/pdf/1912.06117)**

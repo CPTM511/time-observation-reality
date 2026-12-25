@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="600" viewBox="0 0 1220 600" role="img" aria-labelledby="title desc">
+<title id="title">Readers can agree and still miss the event</title>
+<desc id="desc">In a model with moving links, agreement between two late signs rises from 57.68 to 99.87 percent. The chance of recovering the new bit from one late sign remains close to 50 percent.</desc>
+<rect width="1220" height="600" rx="16" fill="#0c2134"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42" y="55" fill="#f3f8ff" font-size="34" font-weight="700" text-anchor="start">Two distant readers can agree and still miss the event</text>
+<text x="42" y="96" fill="#bed0df" font-size="20" font-weight="400" text-anchor="start">One fresh bit enters a changing network. Both readers know the entire sequence of attempted moves.</text>
+<path d="M42 121 H1178 M820 149 V496 M42 518 H1178" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M113 156 H138" fill="none" stroke="#70ead1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="163" fill="#70ead1" font-size="19" font-weight="600" text-anchor="start">Two signs agree</text>
+<path d="M399 156 H424" fill="none" stroke="#ffd083" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="436" y="163" fill="#ffd083" font-size="19" font-weight="600" text-anchor="start">One sign identifies the bit</text>
+<path d="M115 440.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="446.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">50%</text>
+<path d="M115 393.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="399.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">60%</text>
+<path d="M115 346.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="352.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">70%</text>
+<path d="M115 299.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="305.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">80%</text>
+<path d="M115 252.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="258.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">90%</text>
+<path d="M115 205.0 H773" fill="none" stroke="#375568" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="211.0" fill="#bed0df" font-size="17" font-weight="400" text-anchor="end">100%</text>
+<text x="135" y="474" fill="#bed0df" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<text x="333" y="474" fill="#bed0df" font-size="18" font-weight="400" text-anchor="middle">10,000</text>
+<text x="531" y="474" fill="#bed0df" font-size="18" font-weight="400" text-anchor="middle">1 million</text>
+<text x="729" y="474" fill="#bed0df" font-size="18" font-weight="400" text-anchor="middle">100 million</text>
+<text x="435" y="502" fill="#bed0df" font-size="17" font-weight="400" text-anchor="middle">Number of sites</text>
+<path d="M135 403.906 L333 257.281 L531 211.077 L729 205.617" fill="none" stroke="#70ead1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="135" cy="403.906" r="7" fill="#70ead1"/>
+<circle cx="333" cy="257.281" r="7" fill="#70ead1"/>
+<circle cx="531" cy="211.077" r="7" fill="#70ead1"/>
+<circle cx="729" cy="205.617" r="7" fill="#70ead1"/>
+<path d="M135 439.996 L333 439.995 L531 439.995 L729 439.995" fill="none" stroke="#ffd083" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="129" y="433.996" width="12" height="12" fill="#ffd083"/>
+<rect x="327" y="433.995" width="12" height="12" fill="#ffd083"/>
+<rect x="525" y="433.995" width="12" height="12" fill="#ffd083"/>
+<rect x="723" y="433.995" width="12" height="12" fill="#ffd083"/>
+<text x="853" y="163" fill="#9fcfff" font-size="23" font-weight="700" text-anchor="start">At 100 million sites</text>
+<text x="853" y="236" fill="#70ead1" font-size="48" font-weight="700" text-anchor="start">99.87%</text>
+<text x="853" y="271" fill="#f3f8ff" font-size="19" font-weight="400" text-anchor="start">agreement between readers</text>
+<text x="853" y="349" fill="#ffd083" font-size="48" font-weight="700" text-anchor="start">50.001%</text>
+<text x="853" y="383" fill="#f3f8ff" font-size="19" font-weight="400" text-anchor="start">accuracy about the event</text>
+<text x="853" y="442" fill="#bed0df" font-size="18" font-weight="400" text-anchor="start">Exact recovery takes 50 million</text>
+<text x="853" y="469" fill="#bed0df" font-size="18" font-weight="400" text-anchor="start">signs on average.</text>
+<text x="42" y="552" fill="#bed0df" font-size="18" font-weight="400" text-anchor="start">Each point is the long-time limit at fixed size. The background has about ten disagreements on average.</text>
+<text x="42" y="579" fill="#bed0df" font-size="17" font-weight="400" text-anchor="start">The connecting lines guide the eye. These predictions use a highly ordered model. No observations enter the plot.</text>
+</g></svg>

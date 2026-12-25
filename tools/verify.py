@@ -13,6 +13,7 @@ from urllib.parse import unquote, urlsplit
 import record_figure
 import history_figure
 import space_figure
+import relations_figure
 import past_figure
 import forecast_figure
 import recurrent_figure
@@ -67,6 +68,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert relations_figure.render() == relations_figure.OUT.read_text(), "Run python3 tools/relations_figure.py"
     assert past_figure.render() == past_figure.OUT.read_text(), "Run python3 tools/past_figure.py"
     assert forecast_figure.render() == forecast_figure.OUT.read_text(), "Run python3 tools/forecast_figure.py"
     assert recurrent_figure.render() == recurrent_figure.OUT.read_text(), "Run python3 tools/recurrent_figure.py"
@@ -476,6 +478,112 @@ def shared_past():
     print("Research note 9 | all 2,304 cube edges, access and input information bounds checked")
 
 
+def moving_relations():
+    """Independent counts and a direct check of physical sectors without linear maps."""
+    from math import comb, exp, factorial, fsum, log1p, perm
+    from itertools import product
+
+    d = read(EXP / "moving_relations.json")
+    assert [c["n"] for c in d["census"]] == [3, 4, 5]
+    for c in d["census"]:
+        n = c["n"]
+        m = n - 1
+        total = c["states"]
+        assert c["trees"] == n**(n-2) and total == c["maps_per_tree"] * c["trees"]
+        assert c["maps_per_tree"] >= factorial(m) * 2**(m-1)
+        assert c["inverse_counts_by_size"] == [
+            (k % 2)*comb(n, k)*total // 2**m for k in range(1, n+1)]
+        assert c["fixed_w_mean_squared_bias"] == [str(Fraction(1, comb(m, k))) for k in range(n)]
+        for k in range(1, n):
+            assert c["distance_counts"][k-1] * n**k == c["trees"]*(k+1)*perm(n-2, k-1)
+            pairs = comb(n, k) * k**(k-1) * (n-k)**(n-k-1)
+            assert c["changed_counts"][k-1]*2*m*c["trees"] == total*pairs
+
+    # Enumerate concrete edges and signs, without using the experiment program.
+    # Adding feedback with positive probability retains all unconditional moves.
+    n = 5
+    nodes = range(n)
+    unseen = set()
+    for es in combinations(combinations(nodes, 2), n-1):
+        reached = {0}
+        for _ in nodes:
+            for a, b in es:
+                if a in reached or b in reached:
+                    reached.update((a, b))
+        if len(reached) == n:
+            unseen.update((frozenset(es), signs) for signs in product((0, 1), repeat=n))
+    assert len(unseen) == 4000
+    # All uniformly marked edges. Tally proposals and successful crossings.
+    trees = {e for e, z in unseen}
+    marked_leaf = accepted = crossings = 0
+    for tree in trees:
+        degree = [sum(x in e for e in tree) for x in nodes]
+        for mark in tree:
+            marked_leaf += int(1 in (degree[mark[0]], degree[mark[1]]))
+            for x in nodes:
+                if degree[x] != 1:
+                    continue
+                edge, = (e for e in tree if x in e)
+                b, = set(edge)-{x}
+                for step in tree:
+                    if step != edge and b in step:
+                        accepted += 1
+                        crossings += int(step == mark)
+    ell = Fraction(n-1, n)**(n-2)
+    marks = len(trees)*(n-1)
+    assert Fraction(marked_leaf, marks) == n*ell/(n-1)
+    assert Fraction(accepted, 2*n*comb(n-1, 2)*marks) == 2*ell/(n-1)**2
+    assert accepted == crossings*(n-1)
+    components = []
+    while unseen:
+        first = unseen.pop()
+        w = sum(first[1][a] != first[1][b] for a, b in first[0])
+        frontier, size = [first], 0
+        while frontier:
+            edges, z = frontier.pop()
+            size += 1
+            assert sum(z[a] != z[b] for a, b in edges) == w
+            adj = [set() for _ in nodes]
+            for a, b in edges:
+                adj[a].add(b)
+                adj[b].add(a)
+            for x in nodes:
+                if len(adj[x]) != 1:
+                    continue
+                b, = adj[x]
+                for c in adj[b] - {x}:
+                    new = list(z)
+                    new[x] = z[c] if z[x] == z[b] else 1-z[c]
+                    links = (edges - {tuple(sorted((x, b)))}) | {tuple(sorted((x, c)))}
+                    nxt = (links, tuple(new))
+                    if nxt in unseen:
+                        unseen.remove(nxt)
+                        frontier.append(nxt)
+        components.append((w, size))
+    assert sorted(components) == [(0, 125), (0, 125), (1, 1000), (2, 1500), (3, 1000), (4, 250)]
+    result = d["transient_n4"][-1]
+    assert (result["passive"], result["fresh"], result["pair_agreement_fresh"],
+            result["changed_reader"]) == ("91/128", "41/64", "115/192", "1/2")
+    # Summation by parts using the survival function, independent of the saved mass sum.
+    assert [r["n"] for r in d["late"]] == [100, 10**4, 10**6, 10**8]
+    for row in d["late"]:
+        n, p = row["n"], row["p"]
+        assert p == 10/n and row["inverse_mean"] == n//2
+        m = n-1
+        survival = [1.]
+        while survival[-1] > 1e-25:
+            survival.append(survival[-1] * (1-(len(survival)+1)/n))
+        mean = fsum(survival)
+        assert abs(row["mean_distance"]-mean) < 1e-7
+        assert abs(row["response_ge_99pct_bound"]-max(0, .5-mean/(.0396*n))) < 1e-9
+        for label, fresh in (("passive", 0), ("fresh", 1)):
+            mix = fsum(t*exp(j*log1p(-2*p))*(2*p*(1-fresh*j/m)+fresh*(1-2*p)/m)
+                       for j, t in enumerate(survival))
+            assert abs(row[label+"_agreement"] - (1-mix/2)) < 1e-11
+            assert abs(row[label+"_accuracy"] - (.5+exp((m-fresh)*log1p(-p))/(2+2*fresh))) < 1e-11
+    print("Research note 10 | physical components, inverse parity, response and accuracy checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -492,6 +600,7 @@ def main():
     recurrent_records()
     record_forecasts()
     shared_past()
+    moving_relations()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 
