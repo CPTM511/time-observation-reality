@@ -54,13 +54,13 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**How could distant observers learn the same past without a shared clock telling them which direction to look?**
+**If distant observers can agree on the order of their records, do they share a past?**
 
-The [working paper](paper/working-paper.md) began by asking what an observer can infer from local records. We then asked [where the observer's physical boundaries come from](research/03-whole-state.md) and found a case where [a signal can affect nearly every reader while remaining difficult to identify locally](research/10-moving-relations.md).
+Imagine comparing two pulse logs without knowing which end of either log comes first. A distinctive run of pulses can reveal whether one log needs to be reversed. Each observer can pass that information to a neighbor.
 
-[Research note 11](research/11-record-window.md) asks how a medium stable enough to preserve a record can still register a new event. In a reversible model, 100 displays receive a moving signal. We compare their readings with the source 5,000 steps earlier and 5,000 steps later. At 49.01% of clock positions, every display reveals the earlier value. At another 49.01%, every display reveals the later one. Hide the clock and even someone who sees all the displays and the current source cannot tell which side the record came from.
+[Our latest study](research/12-overlap-order.md) finds that the routes available for comparison matter. In a model with independent signals on a square grid, neighboring logs can start up to one pulse apart. With five readings at each end of a link, the ability to tell whether one log needs reversing falls to chance as the distance grows, even with access to every log. With six, an advantage survives at arbitrarily large distances.
 
-The model requires a highly ordered memory and cycles through just two independent values. A long stretch of readable records can therefore contain very little new history. The next test is whether separated observers can learn **several independent events** and infer the same direction from their own local evidence.
+That still leaves the observers with a puzzle. They can agree on which way to read while [disagreeing about when the readings began](research/README.md#can-distant-observers-agree-on-the-order-of-events). Reversing the entire history also leaves their comparisons unchanged. We also found a limit on [how quickly every observer can learn one new fact](research/12-overlap-order.md#7-how-long-before-everyone-can-know-one-fact). The next test asks whether the interactions that carry the news can explain why observers remember the event as past.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

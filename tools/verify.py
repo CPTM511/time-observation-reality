@@ -14,6 +14,7 @@ import record_figure
 import history_figure
 import space_figure
 import window_figure
+import orientation_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -69,6 +70,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert orientation_figure.render() == orientation_figure.OUT.read_text(), "Run python3 tools/orientation_figure.py"
     assert window_figure.render() == window_figure.OUT.read_text(), "Run python3 tools/window_figure.py"
     assert relations_figure.render() == relations_figure.OUT.read_text(), "Run python3 tools/relations_figure.py"
     assert past_figure.render() == past_figure.OUT.read_text(), "Run python3 tools/past_figure.py"
@@ -656,6 +658,72 @@ def record_window():
     print("Research note 11 | clock coverage, count bands, noise and presentation limits checked")
 
 
+def overlap_order():
+    from collections import Counter
+    from math import comb
+
+    d = read(EXP / "overlap_order.json")
+    grid = {}
+    # Hold the first log fixed. Fill only the bits missing at either end
+    # of the second, without constructing the generating tape.
+    for row in d["channels"]+[d["cycle"]["link"]]:
+        w, a = row["w"], row["d"]
+        weight = (2*a+1) * 2**(w+a)
+        forced = tv = unique = 0
+        shifts, pairs = Counter(), Counter()
+        for x in range(2**w):
+            mass = Counter({x: 2**a})
+            candidates = {x: [0]}
+            for k in range(1, a+1):
+                for extra in range(2**k):
+                    for y, sign in [((x >> k) | (extra << (w-k)), -1),
+                                    (((x << k) % 2**w) | extra, 1)]:
+                        mass[y] += 2**(a-k)
+                        candidates.setdefault(y, []).append(sign*k)
+            for y, m in mass.items():
+                other = mass[int(format(y, f"0{w}b")[::-1], 2)]
+                pairs[m, other] += 1
+                tv += max(m-other, 0)
+                if not other:
+                    forced += m
+                    if len(candidates[y]) == 1:
+                        unique += m
+                        shifts[candidates[y][0]] += m
+        r = sum(Fraction(m*(m-b)*n, weight*(m+b)) for (m, b), n in pairs.items())
+        q = Fraction(forced, weight)
+        assert [q, r, Fraction(tv, weight), Fraction(unique, weight)] == [
+            Fraction(row[k]) for k in ("forced", "squared", "tv", "unique")]
+        grid[a, w] = q, r
+        if (a, w) == (1, 6):
+            assert [Fraction(shifts[i], weight) for i in (-1, 0, 1)] == [
+                Fraction(v) for v in d["single_clock"]["shift_mass"]]
+    assert len(grid) == 25 and len(d["square_thresholds"]) == 4
+    for row in d["square_thresholds"]:
+        a = row["d"]
+        assert row["impossible_through"] == min(a+4, 7)
+        assert row["possible_from"] == a+5
+        for w in range(a+1, a+7):
+            q, r = grid[a, w]
+            assert (r <= Fraction(1, 2)) == (w <= row["impossible_through"])
+            assert (q > Fraction(1, 2)) == (w >= row["possible_from"])
+    gap = d["single_clock"]
+    # A zero sum on four edges requires equal counts of positive and negative shifts.
+    good = sum(comb(4, 2*k)*comb(2*k, k)*7**(2*k)*5**(4-2*k) for k in range(3))
+    assert Fraction(19**4-good, 32**4) == Fraction(gap["forced_conflict"])
+    assert Fraction(19**4-good, 19**4) == Fraction(gap["conflict_given_forced"])
+    assert Fraction(gap["conflict_given_forced"]) == Fraction(100590, 130321)
+    assert Fraction(d["controls"][1]["filtered_close"]) == Fraction(19, 45)
+    assert d["transport"]["inputs"] == d["transport"]["changed_downstream"] == 3072
+    board = d["dissemination"]
+    n = board["side"]
+    assert n == 101 and board["all_reached"] == n-1
+    for row in board["samples"]:
+        t = row["rounds"]
+        assert row["reached"] == sum(abs(i-50)+abs(j-50) <= t for i in range(n) for j in range(n))
+        assert row["separated"] == max(1+(t < n-1), (1+(n-1)//(2*t+2))**2)
+    print("Research note 12 | completions, grid thresholds, clock conflicts and propagation checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -674,6 +742,7 @@ def main():
     shared_past()
     moving_relations()
     record_window()
+    overlap_order()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

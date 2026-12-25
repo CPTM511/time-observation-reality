@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="662" viewBox="0 0 1220 662" role="img" aria-labelledby="title desc">
+<title id="title">The same reading direction can hide a clock conflict</title>
+<desc id="desc">A pair of six-bit logs has only one possible alignment. If every edge around a square has a shift of plus one, the shifts sum to four instead of zero. The chart counts conflicts in the specified independent pair model.</desc>
+<rect width="1220" height="662" rx="16" fill="#0b2032"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="44" y="58" fill="#f6faff" font-size="36" font-weight="700" text-anchor="start">One reading direction, four incompatible clock offsets</text>
+<text x="45" y="99" fill="#bed3e0" font-size="21" font-weight="400" text-anchor="start">Each neighboring pair shares a separate pulse stream. Their records can start up to one pulse apart.</text>
+<rect x="45" y="128" width="1130" height="2" rx="0" fill="#37576b"/>
+<rect x="610" y="159" width="2" height="278" rx="0" fill="#37576b"/>
+<text x="45" y="174" fill="#76e7ca" font-size="23" font-weight="700" text-anchor="start">One pair</text>
+<text x="655" y="174" fill="#76e7ca" font-size="23" font-weight="700" text-anchor="start">Around a square</text>
+<text x="45" y="247" fill="#f6faff" font-size="24" font-weight="700" text-anchor="start">A</text>
+<rect x="96" y="211" width="56" height="55" rx="6" fill="#204559"/>
+<text x="124" y="249" fill="#f6faff" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<rect x="160" y="211" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="188" y="249" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<rect x="224" y="211" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="252" y="249" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<rect x="288" y="211" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="316" y="249" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<rect x="352" y="211" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="380" y="249" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<rect x="416" y="211" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="444" y="249" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<text x="45" y="312" fill="#f6faff" font-size="24" font-weight="700" text-anchor="start">B</text>
+<rect x="160" y="276" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="188" y="314" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<rect x="224" y="276" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="252" y="314" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<rect x="288" y="276" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="316" y="314" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">0</text>
+<rect x="352" y="276" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="380" y="314" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<rect x="416" y="276" width="56" height="55" rx="6" fill="#76e7ca"/>
+<text x="444" y="314" fill="#0b2032" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<rect x="480" y="276" width="56" height="55" rx="6" fill="#204559"/>
+<text x="508" y="314" fill="#f6faff" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<text x="45" y="383" fill="#f6faff" font-size="21" font-weight="400" text-anchor="start">Only one match fits. B starts one pulse</text>
+<text x="45" y="415" fill="#f6faff" font-size="21" font-weight="400" text-anchor="start">after A. Both read in the same direction.</text>
+<circle cx="741" cy="226" r="23" fill="#204559"/>
+<text x="741" y="234" fill="#f6faff" font-size="21" font-weight="700" text-anchor="middle">A</text>
+<circle cx="1035" cy="226" r="23" fill="#204559"/>
+<text x="1035" y="234" fill="#f6faff" font-size="21" font-weight="700" text-anchor="middle">B</text>
+<circle cx="1035" cy="331" r="23" fill="#204559"/>
+<text x="1035" y="339" fill="#f6faff" font-size="21" font-weight="700" text-anchor="middle">C</text>
+<circle cx="741" cy="331" r="23" fill="#204559"/>
+<text x="741" y="339" fill="#f6faff" font-size="21" font-weight="700" text-anchor="middle">D</text>
+<path transform="translate(888 226) rotate(0)" d="M-110 0 H110 m-10 -8 l10 8 -10 8" fill="none" stroke="#ffd088" stroke-width="3"/>
+<path transform="translate(1035 278) rotate(90)" d="M-23 0 H23 m-10 -8 l10 8 -10 8" fill="none" stroke="#ffd088" stroke-width="3"/>
+<path transform="translate(888 331) rotate(180)" d="M-110 0 H110 m-10 -8 l10 8 -10 8" fill="none" stroke="#ffd088" stroke-width="3"/>
+<path transform="translate(741 278) rotate(270)" d="M-23 0 H23 m-10 -8 l10 8 -10 8" fill="none" stroke="#ffd088" stroke-width="3"/>
+<text x="888" y="217" fill="#ffd088" font-size="20" font-weight="700" text-anchor="middle">+1</text>
+<text x="1075" y="286" fill="#ffd088" font-size="20" font-weight="700" text-anchor="middle">+1</text>
+<text x="888" y="323" fill="#ffd088" font-size="20" font-weight="700" text-anchor="middle">+1</text>
+<text x="701" y="286" fill="#ffd088" font-size="20" font-weight="700" text-anchor="middle">+1</text>
+<text x="888" y="287" fill="#ffd088" font-size="23" font-weight="700" text-anchor="middle">Sum = +4</text>
+<text x="655" y="383" fill="#f6faff" font-size="21" font-weight="400" text-anchor="start">With one start time per reader, the shifts</text>
+<text x="655" y="415" fill="#f6faff" font-size="21" font-weight="400" text-anchor="start">must add to zero on every closed route.</text>
+<rect x="45" y="456" width="1130" height="2" rx="0" fill="#37576b"/>
+<text x="45" y="503" fill="#f6faff" font-size="23" font-weight="700" text-anchor="start">All four matches are unique in 12.43% of squares. Among those squares</text>
+<rect x="45" y="528" width="872" height="20" rx="0" fill="#ffd088"/>
+<rect x="917" y="528" width="258" height="20" rx="0" fill="#76e7ca"/>
+<text x="45" y="587" fill="#ffd088" font-size="22" font-weight="700" text-anchor="start">77.19% have conflicting offsets</text>
+<text x="1175" y="587" fill="#76e7ca" font-size="22" font-weight="700" text-anchor="end">22.81% fit one set of offsets</text>
+<text x="45" y="631" fill="#bed3e0" font-size="18" font-weight="400" text-anchor="start">The model allows a separate start at every port. An unmeasured delay on a link can also produce a conflict.</text>
+</g></svg>

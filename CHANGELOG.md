@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.12 · 2026-12-25
+
+[Can distant observers agree on the order of events?](research/12-overlap-order.md) · [Release notes](releases/v0.2.0-alpha.12.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Connected finite pulse records to long-distance recovery of relative order. Derived three thresholds on a known square grid and a failure on chains. Removed guaranteed overlap and tested anonymous pairing separately.
+- Found a clock conflict even with unambiguous order. Compared a law with assigned reader conventions against a law that accepts any compatible observations. The two laws predict different rates of completing a circuit.
+- Checked 25 channels and 3,072 paired transport cases. Bounded the cost of disjoint storage and derived a sharp delivery time on a 101-by-101 grid. Added seven references. No new observational data.
+
 ## v0.2.0-alpha.11 · 2026-12-25
 
 [When can a universe rewrite a shared past?](research/11-record-window.md) · [Release notes](releases/v0.2.0-alpha.11.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

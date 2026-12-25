@@ -172,6 +172,24 @@ The model supplies an ideal clock and a highly ordered medium. It has no first m
 
 [Read the proof and challenges](11-record-window.md) · [Repeat the census](../experiments/record_window.py) · [Check the fractions](../experiments/record_window.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.11)
 
+### Can distant observers agree on the order of events?
+
+Take four observatories around a square. Each pair of neighbors receives its own stream of random pulses. They know their recordings began at most one pulse apart, and they have no labels saying which end to read first. Can they work out whether one of them needs to turn a record around?
+
+The two rows below have only one possible match. Now imagine getting the same answer on every side of the square. If each observatory started one pulse later than the previous one, returning to the first would put it **four pulses later than itself**.
+
+![Two local logs have a unique match, yet their inferred shifts can fail to add to zero around a square. The lower bar counts conflicts among squares with four unique matches.](../figures/overlap-order.svg)
+
+This puzzle has ordinary explanations. An observatory may start its two instruments at different times. Travel times may differ. A common reading direction alone cannot tell us how to synchronize the clocks.
+
+Extend the square into a grid and the number of routes matters. With six pulses per end of each link, relative direction remains recoverable above chance at arbitrarily long range. Five lose that advantage. A line of observers loses it for every fixed finite length. All these conclusions depend on how the observers sample shared events. Let the recordings miss one another often enough and even the grid fails.
+
+How much longer does it take for everyone to learn the same event? On a 101-by-101 grid with independent local resources, messages can move one link per round. Until round 100, at least one reader falls short of 90% accuracy on any shared fair bit. A new bit sent from the center reaches every reader exactly at round 100.
+
+A separate test changes a new pulse after it passes one station. A live carrier changes the second record. Fixed recordings miss the change. A theory of a common past must still explain what carries that pulse, who can keep a copy and why the same side of the event is remembered.
+
+[Read the derivation](12-overlap-order.md) · [Repeat the counts](../experiments/overlap_order.py) · [Check the results](../experiments/overlap_order.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.12)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

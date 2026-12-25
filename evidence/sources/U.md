@@ -1096,6 +1096,104 @@ J.-S. Lee, T. Adams and A. K. Khitrin · 2007
 
 **Limits** · The observed amplification does not establish repeated writing, a common arrow or the gate law in note 11.
 
+## U162
+
+**[Group Synchronization on Grids](https://arxiv.org/abs/1706.08561)**
+
+E. Abbe, L. Massoulié, A. Montanari, A. Sly and N. Srivastava · 2017
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and formulation of weak recovery.
+
+**Supports** · Studies recovery of relative group elements at large separation, including recovery on two-dimensional grids for some finite groups at low noise.
+
+**Limits** · The graph and the relative observations are part of the model. A common physical past and the pulse overlap law require separate arguments.
+
+## U163
+
+**[An Information-Percolation Bound for Spin Synchronization on General Graphs](https://arxiv.org/abs/1806.03227)**
+
+E. Abbe and E. Boix · 2018
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Definition 3.5 and Theorem 3.6 in version 2.
+
+**Supports** · Bounds conditional squared information about two signs by the connection probability for independent edges with calibrated probabilities.
+
+**Limits** · The bound needs the channel symmetry and conditional independence. It does not set an exact threshold for arbitrary records.
+
+## U164
+
+**[A short proof of the Harris-Kesten Theorem](https://arxiv.org/abs/math/0410359)**
+
+B. Bollobás and O. Riordan · 2005
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and proof of the square lattice threshold.
+
+**Supports** · Independent nearest-neighbor bonds on the infinite square lattice percolate above one half and have no infinite cluster at one half.
+
+**Limits** · A lattice theorem. Applying it to correlated or finite data requires an additional comparison.
+
+## U165
+
+**[Uniqueness and multiplicity of infinite clusters](https://arxiv.org/abs/math/0504292)**
+
+G. Grimmett · 2006
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md)
+
+**Location** · Abstract and account of the Burton-Keane theorem.
+
+**Supports** · Gives conditions for almost sure uniqueness of the infinite cluster, as used for independent bonds above threshold.
+
+**Limits** · The result does not imply that every site belongs to the cluster or that signals travel instantly.
+
+## U166
+
+**[On the notion of balance of a signed graph](https://doi.org/10.1307/mmj/1028989917)**
+
+F. Harary · 1953–54
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Michigan Mathematical Journal 2, 143–146. Balance characterization.
+
+**Supports** · Positive sign products around cycles characterize a consistent assignment of vertex signs.
+
+**Limits** · Algebraic consistency alone leaves the cause of the signs and the offsets of clocks undetermined.
+
+## U167
+
+**[The Random-Cluster Model](https://arxiv.org/abs/math/0205237)**
+
+G. Grimmett · 2003
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Finite graph definition, version 2.
+
+**Supports** · Defines a probability law with a weight for each connected component. Conditioning local comparisons on consistency gives such a weight.
+
+**Limits** · Only the finite weight formula is used. The cluster weight in note 12 is below one. Positive association for the usual parameter range cannot be assumed.
+
+## U168
+
+**[The length of time's arrow](https://arxiv.org/abs/0809.0025)**
+
+E. H. Feng and G. E. Crooks · 2008
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and definition of time asymmetry for trajectory ensembles.
+
+**Supports** · Compares an experiment and its reverse through the distinguishability of their trajectory distributions.
+
+**Limits** · A comparison between physical protocols differs from matching two records with unknown reading conventions. The latter can succeed in a reversal invariant model.
+
 ## U17
 
 **[Limitations on Standard Sirens tests of gravity from screening](https://arxiv.org/pdf/1906.12333)**

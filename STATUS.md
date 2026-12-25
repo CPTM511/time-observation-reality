@@ -6,6 +6,14 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 12](research/12-overlap-order.md) asks if overlapping local histories can supply both neighbors and a common past. With enough independent pulses the logs can identify their partners under explicit sampling assumptions. For known neighbors, connectivity changes what one can learn about time. On a square grid with starts up to one pulse apart, long-range relative orientation fails at five bits per port and succeeds at six. On a line every fixed finite length fails. Spreading the start times too far apart defeats even the grid.
+
+**Relative orientation, clock synchronization and a shared causal past are separate claims.** At six bits per port all four matches around a square are unique in 12.43% of cases. Among these, 77.19% give shifts incompatible with one start time per observer. Independent port starts explain that conflict. The model also permits global reversal.
+
+The stronger proposal fails. Planting compatible conventions makes different predictions from keeping every compatible set of records under the independent edge law. Both admit ordinary physical explanations. A reversible carrier can write a fresh bit with prepared memory, and a fixed replay fails a controlled change. We still need to derive the overlap, storage, delay and direction of memory from the same dynamics. A decisive next step would predict the arrival and retention of **one event across many routes**, including routes left out of calibration.
+
+## What it costs to rewrite a record
+
 [Research note 11](research/11-record-window.md) asks when ordered matter can record a fresh event. If only a bounded number of answers can change together, a new common value may have to pass through states in which the readers disagree. A bound links recording time, the frequency of those divided states and the cost of the preparation. A unitary version permits coherent evolution between readings.
 
 One closed model goes beyond the late recovery failure in note 10. A single moving bit can write to an entire ordered cycle. For one ideal clock, 49.01% of all positions give every reader the earlier source value and another 49.01% give the later one in the fixed comparison. Without the clock the two cases have identical distributions of the current displays and source. Increasing the wait raises coverage while lowering the rate of writing. After two independent bits there is no new information.
@@ -64,7 +72,7 @@ Three separate tests limit the claim.
 - Four initially blank memories can have identical accuracy while three improve and one fades. Total correlation can increase throughout. This does not establish a reversed thermodynamic arrow.
 - A [retrospective five-ion comparison](data/README.md#five-ion-comparison-in-research-note-4) conflicts with immediate complete dephasing at 90% agreement under the stated preparation assumptions. It places no direct constraint on human experience.
 
-Next remove the shared phase reference and the distinguished home. Require separate regions to identify the informative temporal side themselves across independent events. Compare the full resource use with an ordered preparation and a preloaded history.
+[The subsequent overlap test](research/12-overlap-order.md) removes the shared phase and home for relative order. Delivering one fact to all observers is harder. On a 101-by-101 grid with independent local resources and one hop per round, even the best choice of a fair binary event requires at least 100 rounds for everyone to reach 90% accuracy. A center broadcast achieves perfect delivery in that time by supplying a source.
 
 ## Candidate foundations under test
 
@@ -82,6 +90,7 @@ Next remove the shared phase reference and the distinguished home. Require separ
 | Mixing inside a conserved sector concentrates evidence at one end | The conditional theorem holds. Shared evidence can fail even then. Separately imposed constraints can restore agreement while preventing local writing. | Derive both the accessible regions and the ability to write shared records without prearranged blanks or a common controller. |
 | Moving comparisons determine distance, interaction and a shared past | The restricted edit determines a reversible interaction. Even near-total response and agreement can coexist with vanishing local evidence. | Predict an interval of reliable writing and retrieval with a physical clock and no preselected source, special endpoint or external schedule. |
 | An ordered phase and an internal clock provide a common past | An entire board can register one side at a fixed lag. The side is hidden from the board, the finite stream repeats and high order can obstruct writing. | Derive locally accessible orientation and a supply of new events without prescribing the order, a common clock signal or a special source. |
+| Local histories constrained by overlapping events | Under a bounded shift, the network can sustain relative orientation. The selected histories can still violate a common clock description. Filtering for consistency changes which routes carry evidence. | Derive the opportunity to compare, predict delays on unused routes and show why the same new event leaves persistent records on one temporal side. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
@@ -120,6 +129,7 @@ This narrows H08 and the conditional H17 model. A hidden preparation label defea
 
 | Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
+| Can consistent overlaps account for the direction of a shared history? | Predict closure frequencies, travel times and the side of retention on unused paths. Include the preparation and selection of readers. | Systematic timing residuals after delay correction, or identical predictions from a matched prepared signal, would weaken the proposal. |
 | Does one field govern geometry and phase? | Predict independent clock ratios while controlling source strength, efficiency and drift. | A persistent failure of the fourth-power relation, or equal performance from an efficiency-only control. |
 | Can a single quantum state source a classical field? | Compare local clock statistics for two remote preparations of the same mixed state. | If remote choices control unconditional local records under the stated rules, reject that version. The branch-rule contradiction is now derived. An experimental comparison remains open. |
 | Do both time reports depend on one pathway? | Test a model on repeated, independently measured, held-out conditions within people. | Failure after accounting for proxy error would narrow that mechanism. Prediction of reports alone would still leave experience unexplained. |
