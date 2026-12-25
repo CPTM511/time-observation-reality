@@ -190,6 +190,22 @@ A separate test changes a new pulse after it passes one station. A live carrier 
 
 [Read the derivation](12-overlap-order.md) · [Repeat the counts](../experiments/overlap_order.py) · [Check the results](../experiments/overlap_order.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.12)
 
+### Can collisions make a clock and a common past?
+
+Start with quantities that can change in pairs. We ask which changes can cancel exactly, with every participant included and no smaller group able to cancel on its own. The simplest transfers that satisfy this rule form a circle. Now let carriers traveling in opposite directions exchange places whenever they meet.
+
+A counter at a single location gives a testable prediction. If 50 carriers go each way, a tagged carrier comes back after 50 local encounters. The counters elsewhere can start at different readings. No clock has to tell the whole system when to advance.
+
+There is a catch. A carrier can travel around the entire circle without leaving a single copy of its message. We therefore try a second rule. Each carrier has an input bit and a blank register. Every time it meets a carrier whose input is one, it flips its register.
+
+![A pair can read whether the total number of ones is odd or even after one sweep. Another sweep clears the record. At 100 carriers a random encounter gives 50.25 percent accuracy.](../figures/collision-order.svg)
+
+Once every opposite pair has met exactly once, two passing carriers can tell whether the entire circle contains an odd or even number of input ones. Many pairs can see this fact at the same time. Yet the reader who arrives without a timing cue has very little chance of doing better than guessing. The same answer can also be reconstructed from either of the two blank stages. Start with independent random registers and the chance that 25 disjoint pairs chosen in advance all read the right answer after one sweep is just one in 33,554,432.
+
+A shared fact about the present and a memory of a particular event are different achievements. In a second test, a newly flipped input changed many records. The answer those records supplied still gave no clue to whether that particular flip had occurred.
+
+[Read the derivation](13-collision-order.md) · [Run the collisions](../experiments/collision_order.py) · [Check the results](../experiments/collision_order.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.13)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

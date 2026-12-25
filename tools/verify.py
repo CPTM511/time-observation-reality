@@ -15,6 +15,7 @@ import history_figure
 import space_figure
 import window_figure
 import orientation_figure
+import collision_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -70,6 +71,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert collision_figure.render() == collision_figure.OUT.read_text(), "Run python3 tools/collision_figure.py"
     assert orientation_figure.render() == orientation_figure.OUT.read_text(), "Run python3 tools/orientation_figure.py"
     assert window_figure.render() == window_figure.OUT.read_text(), "Run python3 tools/window_figure.py"
     assert relations_figure.render() == relations_figure.OUT.read_text(), "Run python3 tools/relations_figure.py"
@@ -724,6 +726,66 @@ def overlap_order():
     print("Research note 12 | completions, grid thresholds, clock conflicts and propagation checked")
 
 
+def collision_order():
+    from itertools import combinations
+    from math import comb, factorial
+
+    d = read(EXP / "collision_order.json")
+    assert [v["choices"] for v in d["cycles"]] == [factorial(n-1) for n in range(3, 7)]
+    assert {tuple(g) for g in d["binary"]} == {(0,1,2,3), (0,2,1,3), (3,1,2,0), (3,2,1,0)}
+    assert [v["sites"] for v in d["clocks"]] == list(range(4, 11))
+    for row in d["clocks"]:
+        n = row["sites"]
+        assert row["cuts"] == 2**n-2*n-2
+        assert row["encounters"] == 2*n*(n-1)*(2**(n-2)-2)
+        assert row["phase_readable"] == 2*n*(2**(n-2)-2)
+        # Advance every available contact at once. Stop after each bond
+        # has fired n times. The numbers below count individual visits.
+        for k in range(2, n-1):
+            for pos in combinations(range(n), k):
+                cells = list(range(n))
+                signs = {i: i in pos for i in cells}
+                ticks = [0]*n
+                first = {}
+                for _ in range(n*n):
+                    free = [i for i in range(n) if ticks[i] < n and
+                            signs[cells[i]] and not signs[cells[(i+1) % n]]]
+                    if not free:
+                        break
+                    for i in free:
+                        j = (i+1) % n
+                        for a in (cells[i], cells[j]):
+                            if (i, a) in first:
+                                assert ticks[i]-first[i, a] == (k if signs[a] else n-k)
+                            first[i, a] = ticks[i]
+                        ticks[i] += 1
+                        cells[i], cells[j] = cells[j], cells[i]
+                assert set(ticks) == {n} and len(first) == n*n
+                assert [signs[a] for a in cells] == [i in pos for i in range(n)]
+    for row in d["transcripts"]:
+        n = row["sites"]
+        assert row["cases"] == comb(n, n//2)*2**n*n*n//2
+        assert Fraction(row["correct"], row["cases"]) == Fraction(2*n-1, 4*(n-1))
+    for row in d["examples"]:
+        n = row["sites"]
+        assert row["each_return"] == n//2 and row["sweep"] == n*n//4
+        assert Fraction(row["local"]) == Fraction(2*n-1, 4*(n-1))
+        assert Fraction(row["informed"]) == Fraction(n, 2*(n-1))
+        assert Fraction(row["pairs_at_sweep"]) == Fraction(n*n, 4*(n-1))
+    for row in d["preparation"]:
+        assert row["ready"]**2 == row["tried"] == 2**row["sites"]
+        assert row["any_opposite_pair"] == 2
+    for row in d["reversal"]:
+        n = row["sites"]
+        assert row["responses"] == comb(n, n//2)*n
+    t = d["challenge"]
+    assert t["readers"] == 6*6*2**13 == 2*t["intervention"]
+    assert 12*t["current_parity"] == 11*t["readers"]
+    assert all(Fraction(row["blank_purity"]) == Fraction(row["mixed_purity"]) == Fraction(1, 4)
+               for row in d["probes"])
+    print("Research note 13 | parallel contacts, circuit clocks, phase counts and parity scores checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -743,6 +805,7 @@ def main():
     moving_relations()
     record_window()
     overlap_order()
+    collision_order()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

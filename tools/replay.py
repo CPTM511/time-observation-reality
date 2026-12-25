@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    collisions = model("collision_order")
+    assert collisions == json.loads((base / "collision_order.json").read_text())
+    print("Research note 13 | collision order, winding times, record phases and interventions reproduced")
     overlap = model("overlap_order")
     assert overlap == json.loads((base / "overlap_order.json").read_text())
     print("Research note 12 | pulse overlap, orientation, clock conflicts and fresh writes reproduced")

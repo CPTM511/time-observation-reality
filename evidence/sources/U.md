@@ -1194,6 +1194,20 @@ E. H. Feng and G. E. Crooks · 2008
 
 **Limits** · A comparison between physical protocols differs from matching two records with unknown reading conventions. The latter can succeed in a reversal invariant model.
 
+## U169
+
+**[Root polytopes, triangulations, and the subdivision algebra, I](https://arxiv.org/abs/0904.2194)**
+
+K. Mészáros · 2009
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and type A root configuration.
+
+**Supports** · Relates differences of coordinate vectors to graphs in the study of root polytopes.
+
+**Limits** · This is mathematical context for elementary directions. The selection of one complete return and the contact law are separate physical proposals.
+
 ## U17
 
 **[Limitations on Standard Sirens tests of gravity from screening](https://arxiv.org/pdf/1906.12333)**
@@ -1207,6 +1221,62 @@ C. Dalang, L. Lombriser · 2019
 **Supports** · Source and observation end shielding can eliminate a class of propagation deviations. If the shielding is insufficient, the intrinsic properties of standard candles may also be altered.
 
 **Limits** · The effect cannot be changed by default to only gravitational wave range without changing the substance source.
+
+## U170
+
+**[Concurrency in heavily loaded neighborhood-constrained systems](https://doi.org/10.1145/69558.69560)**
+
+V. C. Barbosa and E. Gafni · 1989
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and resource-sharing formulation.
+
+**Supports** · Provides a precedent for coordinating local activities by reversing incident edges at eligible sites.
+
+**Limits** · The resource-sharing graph is specified. A precedence constraint alone does not provide physical duration or memory.
+
+## U171
+
+**[Height fluctuations of stationary TASEP on a ring in relaxation time scale](https://arxiv.org/abs/1610.04601)**
+
+Z. Liu · 2017
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction, particle current through a bond and uniform fixed-particle configurations.
+
+**Supports** · Relates particle motion on a ring to local counts of crossings. Its allowed exchanges supply a useful comparison for the sign process.
+
+**Limits** · The stochastic time law and fluctuation results are not assumed for the contact order in note 13.
+
+## U172
+
+**[Space-time and special relativity from causal networks](https://arxiv.org/abs/1008.4805)**
+
+G. M. D'Ariano and A. Tosini · 2010
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and one-dimensional event counts.
+
+**Supports** · Derives spacetime relations by counting events on a homogeneous causal network.
+
+**Limits** · The preexisting causal structure and the treatment of frames differ from a finite cycle of exchanges. An event cone by itself cannot establish Lorentz invariance in nature.
+
+## U173
+
+**[Decoherence without entanglement and Quantum Darwinism](https://arxiv.org/abs/1907.12447)**
+
+G. García-Pérez, D. A. Chisholm, M. A. C. Rossi, G. M. Palma and S. Maniscalco · 2019
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of collision models with and without accessible environmental information.
+
+**Supports** · Examines how decoherence and the spread of objective records can differ in a collision model.
+
+**Limits** · Its interaction and environment differ from the reversible parity example. No conclusion about subjective awareness follows.
 
 ## U18
 

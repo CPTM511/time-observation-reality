@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="734" viewBox="0 0 1220 734" role="img" aria-labelledby="title desc">
+<title id="title">When can two passing carriers read a common fact?</title>
+<desc id="desc">Eight carriers begin with blank registers, share the global parity after one sweep and erase it after two. Sampling an encounter without a phase label gives only 50.25 percent accuracy at size 100.</desc>
+<rect width="1220" height="734" rx="16" fill="#0b2032"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="44" y="57" font-size="38" font-weight="700" fill="#f6faff" text-anchor="start">A perfect record can be hard to find</text>
+<text x="46" y="99" font-size="22" font-weight="400" fill="#bed3e0" text-anchor="start">Eight carriers move in opposite directions. In one sweep, every opposite pair meets once.</text>
+<rect x="46" y="128" width="1128" height="2" rx="0" fill="#37576b"/>
+<text x="46" y="185" font-size="20" font-weight="700" fill="#f6faff" text-anchor="start">Input bits</text>
+<rect x="289" y="155" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="315" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="351" y="155" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="377" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="426" y="155" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="452" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="488" y="155" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="514" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="563" y="155" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="589" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="625" y="155" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="651" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="700" y="155" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="726" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="762" y="155" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="788" y="184" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<text x="858" y="183" font-size="20" font-weight="400" fill="#bed3e0" text-anchor="start">Five ones, an odd total</text>
+<text x="46" y="242" font-size="20" font-weight="700" fill="#f6faff" text-anchor="start">Blank memory</text>
+<rect x="289" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="315" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="351" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="377" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="426" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="452" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="488" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="514" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="563" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="589" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="625" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="651" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="700" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="726" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="762" y="212" width="52" height="41" rx="6" fill="#234358"/>
+<text x="788" y="241" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<text x="858" y="240" font-size="20" font-weight="400" fill="#bed3e0" text-anchor="start">No evidence yet</text>
+<text x="46" y="299" font-size="20" font-weight="700" fill="#f6faff" text-anchor="start">After one sweep</text>
+<rect x="289" y="269" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="315" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="351" y="269" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="377" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="426" y="269" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="452" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="488" y="269" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="514" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="563" y="269" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="589" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="625" y="269" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="651" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<rect x="700" y="269" width="52" height="41" rx="6" fill="#76e7ca"/>
+<text x="726" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">0</text>
+<rect x="762" y="269" width="52" height="41" rx="6" fill="#9cc9ff"/>
+<text x="788" y="298" font-size="24" font-weight="700" fill="#0b2032" text-anchor="middle">1</text>
+<text x="858" y="297" font-size="20" font-weight="700" fill="#ffd088" text-anchor="start">Every pair reads odd</text>
+<text x="46" y="356" font-size="20" font-weight="700" fill="#f6faff" text-anchor="start">After two sweeps</text>
+<rect x="289" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="315" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="351" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="377" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="426" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="452" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="488" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="514" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="563" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="589" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="625" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="651" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="700" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="726" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<rect x="762" y="326" width="52" height="41" rx="6" fill="#234358"/>
+<text x="788" y="355" font-size="24" font-weight="700" fill="#f6faff" text-anchor="middle">0</text>
+<text x="858" y="354" font-size="20" font-weight="400" fill="#bed3e0" text-anchor="start">Back to blank</text>
+<text x="46" y="410" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Columns follow individual carriers. Green and blue mark the two directions. A pair compares its two memory bits.</text>
+<rect x="46" y="436" width="1128" height="2" rx="0" fill="#37576b"/>
+<text x="46" y="481" font-size="25" font-weight="700" fill="#f6faff" text-anchor="start">What if the reader has no timing cue?</text>
+<text x="46" y="518" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">Best accuracy at a random encounter across two sweeps, averaged over balanced arrangements and fair inputs.</text>
+<rect x="46" y="548" width="204" height="107" rx="9" fill="#18394e"/>
+<text x="61" y="583" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">4 carriers</text>
+<text x="61" y="632" font-size="32" font-weight="700" fill="#ffd088" text-anchor="start">58.33%</text>
+<rect x="277" y="548" width="204" height="107" rx="9" fill="#18394e"/>
+<text x="292" y="583" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">10 carriers</text>
+<text x="292" y="632" font-size="32" font-weight="700" fill="#ffd088" text-anchor="start">52.78%</text>
+<rect x="508" y="548" width="204" height="107" rx="9" fill="#18394e"/>
+<text x="523" y="583" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">20 carriers</text>
+<text x="523" y="632" font-size="32" font-weight="700" fill="#ffd088" text-anchor="start">51.32%</text>
+<rect x="739" y="548" width="204" height="107" rx="9" fill="#18394e"/>
+<text x="754" y="583" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">50 carriers</text>
+<text x="754" y="632" font-size="32" font-weight="700" fill="#ffd088" text-anchor="start">50.51%</text>
+<rect x="970" y="548" width="204" height="107" rx="9" fill="#18394e"/>
+<text x="985" y="583" font-size="18" font-weight="400" fill="#bed3e0" text-anchor="start">100 carriers</text>
+<text x="985" y="632" font-size="32" font-weight="700" fill="#ffd088" text-anchor="start">50.25%</text>
+<text x="46" y="702" font-size="19" font-weight="400" fill="#f6faff" text-anchor="start">Chance is 50%. A reader sees only the two incoming carriers. The model supplies blank memory at the start.</text>
+</g></svg>

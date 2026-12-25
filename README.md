@@ -54,13 +54,13 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**If distant observers can agree on the order of their records, do they share a past?**
+**Could the same collisions give observers a clock and a common past?**
 
-Imagine comparing two pulse logs without knowing which end of either log comes first. A distinctive run of pulses can reveal whether one log needs to be reversed. Each observer can pass that information to a neighbor.
+Take away the grid, the master clock and the broadcaster. In [our latest model](research/13-collision-order.md), a rule about which changes can cancel one another makes the possible interactions form a circle. A second rule specifies when two carriers can meet. Counting those meetings predicts how long a signal takes to return.
 
-[Our latest study](research/12-overlap-order.md) finds that the routes available for comparison matter. In a model with independent signals on a square grid, neighboring logs can start up to one pulse apart. With five readings at each end of a link, the ability to tell whether one log needs reversing falls to chance as the distance grows, even with access to every log. With six, an advantage survives at arbitrarily large distances.
+The surprising part is what happens to memory. Give every carrier a blank register and let passing carriers write to each other. At one stage, distant pairs can all answer the same question about the whole system. Later the same process erases the answer. In the 100-carrier example, a reader at a random encounter with no timing cue gets just **50.25%** right. [See how the record appears and disappears](research/README.md#can-collisions-make-a-clock-and-a-common-past).
 
-That still leaves the observers with a puzzle. They can agree on which way to read while [disagreeing about when the readings began](research/README.md#can-distant-observers-agree-on-the-order-of-events). Reversing the entire history also leaves their comparisons unchanged. We also found a limit on [how quickly every observer can learn one new fact](research/12-overlap-order.md#7-how-long-before-everyone-can-know-one-fact). The next test asks whether the interactions that carry the news can explain why observers remember the event as past.
+The model gives a time scale in local counts. It leaves open why our world has three large spatial dimensions and why records point toward a common past. The next test asks whether the interactions themselves can create a new event and leave lasting evidence of it without preparing blank memory in advance.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

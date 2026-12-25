@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.13 · 2026-12-25
+
+[Can collisions make a clock and a common past?](research/13-collision-order.md) · [Release notes](releases/v0.2.0-alpha.13.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived circular adjacency under an irreducibility condition. Separated conservation, eligibility and physical timekeeping. Obtained two return counts and a discrete causal cone.
+- Removed the writing interaction and the blank preparation. Distinguished an intervention, a collective fact and the ability to recognize that fact at a random encounter. Compared dephasing with and without a readable record.
+- Checked 1,920 sign arrangements, 597,248 local reports and 294,912 readings under a controlled change. Added five references. No new observational data.
+
 ## v0.2.0-alpha.12 · 2026-12-25
 
 [Can distant observers agree on the order of events?](research/12-overlap-order.md) · [Release notes](releases/v0.2.0-alpha.12.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
