@@ -40,6 +40,7 @@ python tools/collision_figure.py
 python tools/dimension_figure.py
 python tools/expansion_figure.py
 python tools/capture_figure.py
+python tools/volume_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

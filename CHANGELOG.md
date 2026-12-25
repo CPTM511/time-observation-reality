@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.17 · 2026-12-26
+
+[Can a universe fill itself with recorders?](research/17-history-volume.md) · [Release notes](releases/v0.2.0-alpha.17.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived the leading log probability for a fixed fraction of disjoint compact slow pairs at any one time on either dense arm. The proof includes close encounters, all matchings and both angular ensembles. It also gives the typical duration in local bond units.
+- Compared the two repulsive cores at every fixed positive integer rank. A finite mixture conditioned on the pair witness favors its smallest rank. Tested the extra cost of restricting close packing or changing the prior.
+- Sampled 256 complete initial states at the minimum of size. On both arms tested capture and two successive inputs, rotated the velocities subject to moment constraints and removed the force. No pair retained both inputs. Reproduced the summaries at two integration tolerances.
+- Added sources U195–U198, the derivation, an illustrated comparison, all trial summaries and replay checks. Kept the question of sparse communicating groups after dilution open.
+
 ## v0.2.0-alpha.16 · 2026-12-25
 
 [Can a signal create the matter that records it?](research/16-capture-signals.md) · [Release notes](releases/v0.2.0-alpha.16.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

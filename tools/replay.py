@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    history = model("history_volume")
+    assert history == json.loads((base / "history_volume.json").read_text())
+    print("Research note 17 | energy grids and 256 histories with two integration settings reproduced")
     capture = model("expansion_signals")
     def check_capture(a, b, tol=0.):
         if isinstance(a, dict):

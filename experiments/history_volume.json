@@ -1,0 +1,472 @@
+{
+  "rates": [
+    {
+      "d": 1,
+      "p": 2,
+      "base": "log N",
+      "kinetic": "2",
+      "cost": "1",
+      "clock": "-1",
+      "regular": "1/2",
+      "grid_energy": [
+        0.6966917,
+        3.2512046,
+        11.8821918
+      ]
+    },
+    {
+      "d": 1,
+      "p": 3,
+      "base": "log N",
+      "kinetic": "3/2",
+      "cost": "3/4",
+      "clock": "-3/4",
+      "regular": "1/2",
+      "grid_energy": [
+        0.7055045,
+        2.7388611,
+        8.721203
+      ]
+    },
+    {
+      "d": 2,
+      "p": 2,
+      "base": "N",
+      "kinetic": "1",
+      "cost": "1",
+      "clock": "0",
+      "regular": "1/2",
+      "grid_energy": [
+        11.4203762,
+        146.4210381,
+        1912.1901444
+      ]
+    },
+    {
+      "d": 2,
+      "p": 3,
+      "base": "N",
+      "kinetic": "3/4",
+      "cost": "3/4",
+      "clock": "1/8",
+      "regular": "1/2",
+      "grid_energy": [
+        19.1528446,
+        257.0633762,
+        3118.7662695
+      ]
+    },
+    {
+      "d": 3,
+      "p": 2,
+      "base": "N",
+      "kinetic": "1",
+      "cost": "3/2",
+      "clock": "-1/6",
+      "regular": "1",
+      "grid_energy": [
+        391.6036889,
+        25609.2785434,
+        1630885.0277931
+      ]
+    },
+    {
+      "d": 3,
+      "p": 3,
+      "base": "N",
+      "kinetic": "1",
+      "cost": "3/2",
+      "clock": "-1/6",
+      "regular": "1",
+      "grid_energy": [
+        246.8968517,
+        13414.5175952,
+        745664.8164135
+      ]
+    },
+    {
+      "d": 4,
+      "p": 2,
+      "base": "N",
+      "kinetic": "1",
+      "cost": "2",
+      "clock": "-1/4",
+      "regular": "3/2",
+      "grid_energy": [
+        5431.9353599,
+        1380998.7037662,
+        351932337.2967207
+      ]
+    },
+    {
+      "d": 4,
+      "p": 3,
+      "base": "N",
+      "kinetic": "1",
+      "cost": "2",
+      "clock": "-1/4",
+      "regular": "3/2",
+      "grid_energy": [
+        7088.733365,
+        1806575.9128793,
+        459184668.408076
+      ]
+    }
+  ],
+  "diagnostic": {
+    "section": {
+      "proposals": 65536,
+      "accepted": 262
+    },
+    "seed": 172905,
+    "independent": 256,
+    "arms": [
+      {
+        "start": 0.0,
+        "approach": {
+          "law": {
+            "counts": [
+              77,
+              83
+            ],
+            "histories": 119
+          },
+          "rotation": {
+            "counts": [
+              75,
+              62
+            ],
+            "histories": 103
+          },
+          "free": {
+            "counts": [
+              77,
+              83
+            ],
+            "histories": 119
+          },
+          "difference_square_sum": 261
+        },
+        "capture": {
+          "law": {
+            "counts": [
+              26,
+              18
+            ],
+            "histories": 36
+          },
+          "rotation": {
+            "counts": [
+              26,
+              23
+            ],
+            "histories": 39
+          },
+          "free": {
+            "counts": [
+              2,
+              3
+            ],
+            "histories": 4
+          },
+          "difference_square_sum": 109
+        },
+        "initial": {
+          "law": {
+            "counts": [
+              893,
+              893
+            ],
+            "histories": 255
+          },
+          "rotation": {
+            "counts": [
+              840,
+              906
+            ],
+            "histories": 256
+          },
+          "free": {
+            "counts": [
+              893,
+              893
+            ],
+            "histories": 255
+          },
+          "difference_square_sum": 3272
+        },
+        "two_inputs": {
+          "law": {
+            "counts": [
+              5,
+              5
+            ],
+            "histories": 10
+          },
+          "rotation": {
+            "counts": [
+              9,
+              3
+            ],
+            "histories": 12
+          },
+          "free": {
+            "counts": [
+              0,
+              1
+            ],
+            "histories": 1
+          },
+          "difference_square_sum": 22
+        },
+        "one_bit": {
+          "law": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "rotation": {
+            "counts": [
+              2,
+              0
+            ],
+            "histories": 2
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 2
+        },
+        "two_bits": {
+          "law": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "rotation": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 0
+        },
+        "shared": {
+          "law": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "rotation": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 0
+        }
+      },
+      {
+        "start": 0.5,
+        "approach": {
+          "law": {
+            "counts": [
+              79,
+              65
+            ],
+            "histories": 97
+          },
+          "rotation": {
+            "counts": [
+              66,
+              68
+            ],
+            "histories": 99
+          },
+          "free": {
+            "counts": [
+              79,
+              65
+            ],
+            "histories": 97
+          },
+          "difference_square_sum": 308
+        },
+        "capture": {
+          "law": {
+            "counts": [
+              20,
+              20
+            ],
+            "histories": 34
+          },
+          "rotation": {
+            "counts": [
+              20,
+              16
+            ],
+            "histories": 31
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 68
+        },
+        "initial": {
+          "law": {
+            "counts": [
+              926,
+              920
+            ],
+            "histories": 255
+          },
+          "rotation": {
+            "counts": [
+              895,
+              850
+            ],
+            "histories": 256
+          },
+          "free": {
+            "counts": [
+              926,
+              920
+            ],
+            "histories": 255
+          },
+          "difference_square_sum": 2585
+        },
+        "two_inputs": {
+          "law": {
+            "counts": [
+              7,
+              6
+            ],
+            "histories": 13
+          },
+          "rotation": {
+            "counts": [
+              4,
+              4
+            ],
+            "histories": 6
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 25
+        },
+        "one_bit": {
+          "law": {
+            "counts": [
+              1,
+              0
+            ],
+            "histories": 1
+          },
+          "rotation": {
+            "counts": [
+              1,
+              1
+            ],
+            "histories": 2
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 3
+        },
+        "two_bits": {
+          "law": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "rotation": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 0
+        },
+        "shared": {
+          "law": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "rotation": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "free": {
+            "counts": [
+              0,
+              0
+            ],
+            "histories": 0
+          },
+          "difference_square_sum": 0
+        }
+      }
+    ]
+  },
+  "relative_tolerances": [
+    2e-09,
+    2e-11
+  ]
+}

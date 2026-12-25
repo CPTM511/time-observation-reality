@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 1280 840" role="img" aria-labelledby="title desc">
+<title id="title">How many pairs can move together?</title>
+<desc id="desc">The negative log probability of a fixed share of compact slow pairs grows faster in three dimensions than two. Time in the dense interval shrinks in ranks three and four. A separate trial has captures but no repeated receipts.</desc>
+<rect width="1280" height="840" rx="18" fill="#0e2236"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="48" y="61" font-size="38" fill="#f2f8ff" font-weight="700" text-anchor="start">How many pairs can move together?</text>
+<text x="48" y="101" font-size="21" fill="#b9cede" font-weight="400" text-anchor="start">Search both branches at any instant up to the size limit. Allow all pairings and close encounters.</text>
+<line x1="48" x2="1232" y1="128" y2="128" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="169" font-size="25" fill="#60e0c1" font-weight="700" text-anchor="start">Cost of finding f N disjoint pairs</text>
+<text x="735" y="169" font-size="25" fill="#ffcb7c" font-weight="700" text-anchor="start">Time until the size limit</text>
+<text x="48" y="201" font-size="19" fill="#b9cede" font-weight="400" text-anchor="start">Leading coefficient of −log probability / (f N log N)</text>
+<text x="735" y="201" font-size="19" fill="#b9cede" font-weight="400" text-anchor="start">Power of N in bond cycles on each arm</text>
+<text x="48" y="245" font-size="18" fill="#b9cede" font-weight="400" text-anchor="start">Rank</text>
+<text x="143" y="245" font-size="18" fill="#b9cede" font-weight="400" text-anchor="start">Core</text>
+<text x="275" y="245" font-size="17" fill="#b9cede" font-weight="400" text-anchor="start">Less costly</text>
+<text x="656" y="245" font-size="17" fill="#b9cede" font-weight="400" text-anchor="end">More costly</text>
+<text x="735" y="245" font-size="17" fill="#b9cede" font-weight="400" text-anchor="start">Shorter</text>
+<text x="1036" y="245" font-size="17" fill="#b9cede" font-weight="400" text-anchor="middle">0</text>
+<text x="1230" y="245" font-size="17" fill="#b9cede" font-weight="400" text-anchor="end">Longer</text>
+<text x="49" y="291" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">2</text>
+<text x="143" y="291" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">2</text>
+<line x1="522.0" x2="610" y1="284" y2="284" stroke="#375064" stroke-width="4" stroke-linecap="round"/>
+<line x1="277" x2="442.0" y1="284" y2="284" stroke="#60e0c1" stroke-width="10" stroke-linecap="round"/>
+<text x="464.0" y="291" font-size="20" fill="#60e0c1" font-weight="700" text-anchor="start">1</text>
+<line x1="793" x2="1160" y1="301" y2="301" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1036.0" cy="284" r="7" fill="#ffcb7c"/>
+<text x="1051.0" y="291" font-size="20" fill="#ffcb7c" font-weight="700" text-anchor="start">0</text>
+<text x="49" y="342" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">2</text>
+<text x="143" y="342" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">3</text>
+<line x1="480.75" x2="610" y1="335" y2="335" stroke="#375064" stroke-width="4" stroke-linecap="round"/>
+<line x1="277" x2="400.75" y1="335" y2="335" stroke="#60e0c1" stroke-width="10" stroke-linecap="round"/>
+<text x="422.75" y="342" font-size="20" fill="#60e0c1" font-weight="700" text-anchor="start">0.75</text>
+<line x1="793" x2="1160" y1="352" y2="352" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<line x1="1036" x2="1151.0" y1="335" y2="335" stroke="#ffcb7c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1151.0" cy="335" r="7" fill="#ffcb7c"/>
+<text x="1166.0" y="342" font-size="20" fill="#ffcb7c" font-weight="700" text-anchor="start">+1/8</text>
+<rect x="30" y="364" width="1220" height="44" rx="6" fill="#19384d"/>
+<text x="49" y="393" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">3</text>
+<text x="143" y="393" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">2 or 3</text>
+<line x1="604.5" x2="610" y1="386" y2="386" stroke="#375064" stroke-width="4" stroke-linecap="round"/>
+<line x1="277" x2="524.5" y1="386" y2="386" stroke="#60e0c1" stroke-width="10" stroke-linecap="round"/>
+<text x="546.5" y="393" font-size="20" fill="#60e0c1" font-weight="700" text-anchor="start">1.5</text>
+<line x1="793" x2="1160" y1="403" y2="403" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<line x1="1036" x2="882.6666666666667" y1="386" y2="386" stroke="#ffcb7c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="882.6666666666667" cy="386" r="7" fill="#ffcb7c"/>
+<text x="867.6666666666667" y="393" font-size="20" fill="#ffcb7c" font-weight="700" text-anchor="end">−1/6</text>
+<text x="49" y="444" font-size="21" fill="#f2f8ff" font-weight="700" text-anchor="start">4</text>
+<text x="143" y="444" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">2 or 3</text>
+<line x1="277" x2="607.0" y1="437" y2="437" stroke="#60e0c1" stroke-width="10" stroke-linecap="round"/>
+<text x="629.0" y="444" font-size="20" fill="#60e0c1" font-weight="700" text-anchor="start">2</text>
+<line x1="793" x2="1160" y1="454" y2="454" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<line x1="1036" x2="806.0" y1="437" y2="437" stroke="#ffcb7c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="806.0" cy="437" r="7" fill="#ffcb7c"/>
+<text x="791.0" y="444" font-size="20" fill="#ffcb7c" font-weight="700" text-anchor="end">−1/4</text>
+<line x1="1036" x2="1036" y1="258" y2="460" stroke="#b9cede" stroke-dasharray="3 4"/>
+<text x="48" y="494" font-size="19" fill="#b9cede" font-weight="400" text-anchor="start">A line has a smaller cost scale, f N log log N. These leading powers apply at large N under the stated flux law.</text>
+<line x1="48" x2="1232" y1="523" y2="523" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="568" font-size="26" fill="#86c7ff" font-weight="700" text-anchor="start">A separate eight-particle test</text>
+<text x="48" y="608" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">256 histories in three dimensions</text>
+<text x="48" y="640" font-size="20" fill="#b9cede" font-weight="400" text-anchor="start">Both arms, two forecast starts</text>
+<text x="700" y="602" font-size="20" fill="#b9cede" font-weight="400" text-anchor="middle">Capture score</text>
+<text x="700" y="647" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">44</text>
+<text x="700" y="692" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">40</text>
+<text x="935" y="602" font-size="20" fill="#b9cede" font-weight="400" text-anchor="middle">One bit</text>
+<text x="935" y="647" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">0</text>
+<text x="935" y="692" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">1</text>
+<text x="1155" y="602" font-size="20" fill="#b9cede" font-weight="400" text-anchor="middle">Two bits</text>
+<text x="1155" y="647" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">0</text>
+<text x="1155" y="692" font-size="28" fill="#86c7ff" font-weight="700" text-anchor="middle">0</text>
+<text x="441" y="647" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">Start 0.0</text>
+<text x="441" y="692" font-size="20" fill="#f2f8ff" font-weight="400" text-anchor="start">Start 0.5</text>
+<line x1="48" x2="1232" y1="726" y2="726" stroke="#375064" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="767" font-size="19" fill="#b9cede" font-weight="400" text-anchor="start">Counts refer to pair occurrences. One bit requires a separate source to leave two distinguishable energies.</text>
+<text x="48" y="800" font-size="18" fill="#b9cede" font-weight="400" text-anchor="start">Two bits require four distinguishable outcomes in the same pair. Both arms belong to the same history.</text>
+</g>
+</svg>

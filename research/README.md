@@ -250,6 +250,18 @@ Three dimensions look special if we balance available time with opportunities fo
 
 [Read the argument](16-capture-signals.md) · [Run the encounters](../experiments/expansion_signals.py) · [Check the results](../experiments/expansion_signals.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.16)
 
+### Can a universe fill itself with recorders?
+
+An encounter can create a bond. A universe full of independent readers would need many such opportunities. We let the particles choose their partners through the dynamics and ask how many compact pairs can move together at the most favorable instant on either expanding branch.
+
+![The cost of many simultaneous pairs rises from two to four dimensions. The time available shrinks in three dimensions. A separate small test distinguishes binding from recording.](../figures/history-volume.svg)
+
+At fixed global density, a small concentrated group can release a great deal of energy into motion. Choosing partners freely compensates for the difficulty of finding neighbors. The cost of matching their velocities remains. Under the specified way of counting histories it grows more steeply in three dimensions than in two. This comparison survives a ban on close packing at preparation and observation.
+
+A separate test followed 256 eight-particle histories. Many pairs passed a short binding test. Only one pair under the original dynamics distinguished a supplied bit across the two forecast starts combined. None retained both bits. The two arms of each history count as one draw. The test leaves room for a rare, long-lived community after most matter has dispersed.
+
+[Read the proof](17-history-volume.md) · [Repeat the forecasts](../experiments/history_volume.py) · [Inspect the results](../experiments/history_volume.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.17)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

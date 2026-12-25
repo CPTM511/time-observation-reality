@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–16 clone with `--branch v0.2.0-alpha.16`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–17 clone with `--branch v0.2.0-alpha.17`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 17](research/17-history-volume.md) | Recompute compressed grid energies, kinetic and time powers, then draw 256 eight-body histories. Test both orientations and two start times with rotated velocities and no-force controls. Repeat with a hundredfold tighter integration tolerance. All stored summaries must match. | The large-population proof is analytical. The numerical test concerns sampled pair energies, a supplied intervention and a per-history calibration. It cannot estimate frequencies of observers. |
 | [Research note 16](research/16-capture-signals.md) | Integrate the velocity distribution for six grid sizes. Check displacement multiplicities against direct sums on the smaller grids. Run 30 capture histories, six comparisons with another integrator, displaced and uncoupled controls, and six fourteen-body systems. The replay allows 2e-6 absolute difference in stored trajectory and control floats. Other entries must match after rounding. | A common threshold distinguishes both new bonds at 21 sampled times. Both controls fail to bind. Some regions unbind while others capture on the same expanding branch. Grid results are conditional expected counts at one instant. |
 | [Research note 15](research/15-relational-expansion.md) | Check the limiting bond distribution by quadrature in two different coordinates. Compare importance weights at two finite cutoffs. Run the seven-particle trajectories with two integrators, reverse velocities and remove source coupling. The replay allows an absolute difference below 2e-8 for stored trajectory extrema and method differences. Other fields must match after recorded rounding. | Under zero angular momentum the largest compact fractions at one, two and four equilibrium lengths occur at ranks two, three and four. Prepared signals are readable on both branches. Two revised potentials give equal radial coefficients and opposite angular shifts. The S2 comparison uses published results only. |
 | [Research note 14](research/14-observer-dimension.md) | Check 23 hidden regions on six networks, six frequencies and two time models. Enumerate the reversible junction and test gain, delay and calibration errors. The verifier eliminates a single hidden site in 72 cases and checks count differences by polynomial multiplication. | All 276 frequency ratios are at most one. At 10% initial flag probability, 32 calibration pairs give 89.997% accuracy on a separate event. At 50%, the single packet gives chance performance and a matched reference permits perfect recovery. These are synthetic tests. |

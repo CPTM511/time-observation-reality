@@ -1600,6 +1600,62 @@ U. Banik and F. C. van den Bosch · 2020
 
 **Limits** · A study of extended gravitating objects supplies no empirical confirmation for the repulsive singular core tested here.
 
+## U195
+
+**[Thermodynamics of self-gravitating systems](https://arxiv.org/abs/cond-mat/0107345)**
+
+P. H. Chavanis, C. Rosier and C. Sire · 2001
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and analysis of the collapsed phase.
+
+**Supports** · Describes how concentrating part of a gravitating system can open up entropy through a hot core and a diffuse halo.
+
+**Limits** · A relaxation model with specific statistical assumptions gives no crossing probabilities for the unconfined trajectories in note 17.
+
+## U196
+
+**[On the thermodynamical limit of self-gravitating systems](https://arxiv.org/abs/astro-ph/0303301)**
+
+V. Laliena · 2003
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and bounds on the microcanonical partition function.
+
+**Supports** · Shows why a diluted gravitational limit can retain divergent thermodynamic functions and motivates checking concentrated configurations.
+
+**Limits** · The interaction, volume constraint and statistical ensemble differ from the two repulsive cores and history measure studied here.
+
+## U197
+
+**[Dilute and Collapsed Phases of the Self-Gravitating Gas](https://arxiv.org/abs/astro-ph/0605409)**
+
+C. Destri and H. J. de Vega · 2006
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and canonical treatment of the collapsed gas.
+
+**Supports** · Analyzes the influence of short-distance regulation on equilibrium collapse and the large-population limit.
+
+**Limits** · A canonical gas with a short-distance cutoff does not determine a distribution of expanding zero-energy histories.
+
+## U198
+
+**[Minimal Riesz Energy Point Configurations for Rectifiable d-Dimensional Manifolds](https://arxiv.org/abs/math-ph/0311024)**
+
+D. P. Hardin and E. B. Saff · 2003
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Section 2 and the estimates around equation (25).
+
+**Supports** · Gives inverse-power energy scales for point configurations including the logarithm at the critical dimension.
+
+**Limits** · The mathematical problem concerns repulsive Riesz energies on specified compact sets. The attraction, free motion and flux counting are additional ingredients.
+
 ## U20
 
 **[A Precise Distance to the Host Galaxy of the Binary Neutron Star Merger GW170817 Using Surface Brightness Fluctuations](https://arxiv.org/pdf/1801.06080)**

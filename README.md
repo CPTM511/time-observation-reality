@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Could a signal create the matter that remembers it?**
+**Could the need to remember explain why space has three dimensions?**
 
-Imagine two particles passing each other with enough energy to drift apart forever. A third particle rushes past and changes their relative motion. They become a bound pair. How tightly they bind can reveal which way the visitor came.
+Imagine choosing any instant in the early life of a model universe. Look for pairs of particles close enough together and moving slowly enough relative to one another to hold a record. You can choose the partners after seeing everything that happens. How many suitable pairs can you find at once?
 
-In [our latest test](research/16-capture-signals.md), a small change at the center of a seven-particle system leaves the same bit in two newly formed bonds far apart. The mechanism works in two, three and four dimensions. Shift the paths by one bond length and neither pair forms.
+[Our latest study](research/17-history-volume.md) counts complete histories under two reversible forces. An earlier [prepared encounter](research/16-capture-signals.md) left the same bit in two new bonds. When we let the whole system evolve without aiming the particles, finding even a fixed fraction of suitable pairs becomes increasingly unlikely as the population grows. A small group can bind so tightly that much of the remaining motion is too fast for pairs to stay together.
 
-The hardest question is how often a universe could do this on its own. In our three-dimensional model, more particles at fixed density bring more possible encounters and higher speeds. Two nearby particles rarely have the right relative motion to stay together. Even while the whole system expands, a carefully prepared region can undo the record another region is making.
+In this model, choosing histories for abundant pairs alone favors two dimensions over three and four. The calculation covers the period when the overall density is still high. A few long-lived systems might keep exchanging news long after most matter has dispersed.
 
-[See the two outcomes](research/README.md#can-a-signal-create-the-matter-that-records-it). The next test asks whether the interaction itself can produce groups that move together, form lasting structures and receive more than one message.
+[See the comparison](research/README.md#can-a-universe-fill-itself-with-recorders). The next question is whether even one such group can receive successive messages, keep the earlier ones and agree on a past without starting with identical records.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

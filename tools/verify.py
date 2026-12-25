@@ -19,6 +19,7 @@ import collision_figure
 import dimension_figure
 import expansion_figure
 import capture_figure
+import volume_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -74,6 +75,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert volume_figure.render() == volume_figure.OUT.read_text(), "Run python3 tools/volume_figure.py"
     assert capture_figure.render() == capture_figure.OUT.read_text(), 'Run python3 tools/capture_figure.py'
     assert expansion_figure.render() == expansion_figure.OUT.read_text(), "Run python3 tools/expansion_figure.py"
     assert dimension_figure.render() == dimension_figure.OUT.read_text(), "Run python3 tools/dimension_figure.py"
@@ -978,6 +980,56 @@ def expansion_signals():
     print("Research note 16 | density bounds, sphere integrals, impulse energies and opposite events checked")
 
 
+def history_volume():
+    from math import log
+    data = read(EXP / "history_volume.json")
+    assert data["relative_tolerances"] == [2e-9, 2e-11]
+    assert [(r["d"], r["p"]) for r in data["rates"]] == [
+        (d, p) for d in range(1, 5) for p in (2, 3)]
+    for r in data["rates"]:
+        d, p = r["d"], r["p"]
+        cost = Fraction(r["cost"])
+        # Balance attraction and repulsion in the compressed group.
+        if d == 1:
+            assert r["base"] == "log N"
+            assert cost*2*(p-1) == p and Fraction(r["clock"]) == -cost
+        else:
+            assert r["base"] == "N"
+            assert 2*cost == min(d, Fraction(p*(d-1), p-1))
+            assert d*Fraction(r["clock"])+cost == 1
+        assert 2*cost == d*Fraction(r["kinetic"])
+        assert 2*Fraction(r["regular"]) == max(d-1, 1)
+        assert len(r["grid_energy"]) == 3 and min(r["grid_energy"]) > 0
+        if d == 1:
+            for n, saved in zip((4, 8, 16), r["grid_energy"]):
+                step = 8/log(n)**(1/(p-1))
+                xs = [1/((j-i)*step) for i, j in combinations(range(n), 2)]
+                gain = sum(x-x*x/2 if p == 2 else x+x*x-x**3 for x in xs)
+                assert abs(gain-saved) < 5.1e-8
+    x = data["diagnostic"]
+    assert x["seed"] == 172905 and x["independent"] == 256
+    assert x["section"] == {"accepted": 262, "proposals": 65536}
+    assert [r["start"] for r in x["arms"]] == [0, .5]
+    keys = ("initial", "approach", "capture", "two_inputs", "one_bit", "two_bits", "shared")
+    expected = (((1786, 160, 44, 10, 0), (1746, 137, 49, 12, 2), (1786, 160, 5, 1, 0)),
+                ((1846, 144, 40, 13, 1), (1745, 134, 36, 8, 2), (1846, 144, 0, 0, 0)))
+    for i, r in enumerate(x["arms"]):
+        for j, label in enumerate(("law", "rotation", "free")):
+            assert tuple(sum(r[key][label]["counts"]) for key in keys) == expected[i][j]+(0, 0)
+            for key in keys:
+                v = r[key][label]
+                assert len(v["counts"]) == 2 and 0 <= v["histories"] <= min(256, sum(v["counts"]))
+            for a, b in zip(keys[2:], keys[3:]):
+                assert r[a][label]["histories"] >= r[b][label]["histories"]
+                assert all(u >= v for u, v in zip(r[a][label]["counts"], r[b][label]["counts"]))
+        s = r["capture"]
+        assert s["law"]["histories"] == (36, 34)[i]
+        diff = sum(s["law"]["counts"])-sum(s["rotation"]["counts"])
+        assert round(sqrt((256*s["difference_square_sum"]-diff**2)/255), 2) == (10.46, 8.26)[i]
+    assert round(1-.05**(1/256), 5) == .01163
+    print("Research note 17 | checked time and cost powers, line energies and finite trial counts.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1001,6 +1053,7 @@ def main():
     observer_dimension()
     relational_expansion()
     expansion_signals()
+    history_volume()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 
