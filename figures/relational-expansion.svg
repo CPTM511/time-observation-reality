@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="884" viewBox="0 0 1240 884" role="img" aria-labelledby="title desc">
+<title id="title">Can a bond select the dimension of space?</title>
+<desc id="desc">At distance limits of one, two and four times the equilibrium separation, the largest compact pair fractions occur at ranks two, three and four respectively. A prepared signal can be read on either side of the size minimum.</desc>
+<rect width="1240" height="884" fill="#10263b" rx="16"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="50" y="60" fill="#f0f8fe" font-size="37" font-weight="700" text-anchor="start">Which dimension favors a compact pair?</text>
+<text x="50" y="102" fill="#bad3e2" font-size="22" font-weight="400" text-anchor="start">Count pairs at the instant of smallest overall size. Change only the allowed bond length.</text>
+<text x="50" y="170" fill="#f0f8fe" font-size="22" font-weight="700" text-anchor="start">Spatial rank</text>
+<text x="398" y="163" fill="#f0f8fe" font-size="22" font-weight="700" text-anchor="middle">1× bond length</text>
+<rect x="253" y="190" width="290" height="59" fill="#7ae2c7" rx="8"/>
+<text x="398" y="229" fill="#10263b" font-size="25" font-weight="700" text-anchor="middle">22.66%</text>
+<rect x="253" y="257" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="398" y="296" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">17.19%</text>
+<rect x="253" y="324" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="398" y="363" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">12.37%</text>
+<text x="708" y="163" fill="#f0f8fe" font-size="22" font-weight="700" text-anchor="middle">2× bond length</text>
+<rect x="563" y="190" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="708" y="229" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">75.64%</text>
+<rect x="563" y="257" width="290" height="59" fill="#7ae2c7" rx="8"/>
+<text x="708" y="296" fill="#10263b" font-size="25" font-weight="700" text-anchor="middle">77.59%</text>
+<rect x="563" y="324" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="708" y="363" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">75.70%</text>
+<text x="1018" y="163" fill="#f0f8fe" font-size="22" font-weight="700" text-anchor="middle">4× bond length</text>
+<rect x="873" y="190" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="1018" y="229" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">95.37%</text>
+<rect x="873" y="257" width="290" height="59" fill="#28485e" rx="8"/>
+<text x="1018" y="296" fill="#f0f8fe" font-size="25" font-weight="400" text-anchor="middle">97.25%</text>
+<rect x="873" y="324" width="290" height="59" fill="#7ae2c7" rx="8"/>
+<text x="1018" y="363" fill="#10263b" font-size="25" font-weight="700" text-anchor="middle">97.47%</text>
+<text x="52" y="229" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">2 dimensions</text>
+<text x="52" y="296" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">3 dimensions</text>
+<text x="52" y="363" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">4 dimensions</text>
+<text x="50" y="433" fill="#bad3e2" font-size="20" font-weight="400" text-anchor="start">Each column highlights its largest fraction. The reference length is the equilibrium separation.</text>
+<text x="50" y="467" fill="#bad3e2" font-size="20" font-weight="400" text-anchor="start">Seven particles at zero energy and zero angular momentum, in the large cutoff limit.</text>
+<rect x="50" y="504" width="1140" height="2" fill="#28485e" rx="0"/>
+<text x="50" y="564" fill="#f0f8fe" font-size="32" font-weight="700" text-anchor="start">One prepared choice leaves traces on both sides</text>
+<text x="50" y="603" fill="#bad3e2" font-size="21" font-weight="400" text-anchor="start">An initially quiet bond can store a signal. A reader needs to know which rule to use.</text>
+<rect x="50" y="641" width="474" height="142" fill="#28485e" rx="10"/>
+<text x="72" y="677" fill="#ffcf82" font-size="23" font-weight="700" text-anchor="start">Negative branch</text>
+<text x="72" y="720" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">Choice -1       at least 735</text>
+<text x="72" y="755" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">Choice +1       at most 7</text>
+<rect x="715" y="641" width="474" height="142" fill="#28485e" rx="10"/>
+<text x="737" y="677" fill="#7ae2c7" font-size="23" font-weight="700" text-anchor="start">Positive branch</text>
+<text x="737" y="720" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">Choice +1       at least 3343</text>
+<text x="737" y="755" fill="#f0f8fe" font-size="22" font-weight="400" text-anchor="start">Choice -1       at most 37</text>
+<text x="620" y="707" fill="#bad3e2" font-size="19" font-weight="700" text-anchor="middle">Minimum</text>
+<text x="620" y="733" fill="#bad3e2" font-size="19" font-weight="700" text-anchor="middle">size</text>
+<text x="50" y="828" fill="#bad3e2" font-size="20" font-weight="400" text-anchor="start">Readings are energy above the bond minimum in millionths of the model energy unit.</text>
+<text x="50" y="860" fill="#bad3e2" font-size="20" font-weight="400" text-anchor="start">Bounds cover both readers, all three ranks and the 201 sampled times on each branch.</text>
+</g></svg>

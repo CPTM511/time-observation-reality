@@ -17,6 +17,7 @@ import window_figure
 import orientation_figure
 import collision_figure
 import dimension_figure
+import expansion_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -72,6 +73,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert expansion_figure.render() == expansion_figure.OUT.read_text(), "Run python3 tools/expansion_figure.py"
     assert dimension_figure.render() == dimension_figure.OUT.read_text(), "Run python3 tools/dimension_figure.py"
     assert collision_figure.render() == collision_figure.OUT.read_text(), "Run python3 tools/collision_figure.py"
     assert orientation_figure.render() == orientation_figure.OUT.read_text(), "Run python3 tools/orientation_figure.py"
@@ -843,6 +845,72 @@ def observer_dimension():
     print("Research note 14 | exterior precision, dimension ratios and record direction checked")
 
 
+def relational_expansion():
+    from math import sin, cos, asin, pi
+    data = read(EXP / "relational_expansion.json")
+    assert len(data["limits"]) == 6
+    winners = {}
+    for r in data["limits"]:
+        d = r["rank"]
+        p = (6*d-1-(d*(d-1)//2 if r["fixed"] else 0))/2
+        assert p == r["p"] and r["m"] == 6*d and p > d
+        # Substitute x = sin(t)^2 and integrate with Simpson's rule. No scipy.
+        def integral(start):
+            def f(t):
+                return sin(t)**(2*(p-d)-1)*cos(t)**(2*p-1)
+            h = (pi/2-start)/800
+            return (f(start)+f(pi/2)+sum((4 if j%2 else 2)*f(start+j*h)
+                                          for j in range(1,800)))*h/3
+        base = integral(0)
+        values = [integral(asin(1/sqrt(k)))/base for k in [2, 4, 8]]
+        assert max(abs(x-y) for x, y in zip(values, r["compactness"])) < 2e-9
+        assert r["compactness"][1] == r["within_four"]
+        if r["fixed"]:
+            winners[d] = values
+    assert [max(winners, key=lambda d: winners[d][j]) for j in range(3)] == [2, 3, 4]
+    assert len(data["samples"]) == 6
+    for r in data["samples"]:
+        assert r["draws"] == 65536 and len(r["estimates"]) == 4
+        for row in r["estimates"]:
+            assert 0 <= row["any_close"] <= 1 and row["effective_count"] > 0
+            assert 0 <= row["omit_block_range"][0] <= row["omit_block_range"][1] <= 1
+    assert {(x["rank"], x["branch"], x["bit"]) for x in data["readers"]} == {
+        (d, t, b) for d in (2, 3, 4) for t in (1, -1) for b in (1, -1)}
+    for x in data["readers"]:
+        threshold = .002 if x["branch"] == 1 else .0003
+        assert x["lower"] <= x["upper"] and x["peak_pair_energy"] < 0
+        assert (x["lower"] > threshold if x["branch"] == x["bit"] else x["upper"] < threshold)
+        assert x["second_method_error"] < 1.2e-6
+    for d in (2, 3, 4):
+        # Hide the branch, then include both time conventions. Allow bounded error.
+        counts = {}
+        for row in data["readers"]:
+            if row["rank"] != d:
+                continue
+            def label(value):
+                return int(value > .0003)+int(value > .002)
+            obs = label(row["lower"]-.0001)
+            assert obs == label(row["upper"]+.0001)
+            bucket = counts.setdefault(obs, [[0, 0], [0, 0]])
+            for convention in (1, -1):
+                bucket[0][int(row["bit"] > 0)] += 1
+                bucket[1][int(row["branch"]*convention > 0)] += 1
+        assert [sum(max(v[i]) for v in counts.values()) for i in (0, 1)] == [6, 4]
+    for x in data["preparation"]:
+        d = x["rank"]
+        exponent = (6*d-3-d*(d-1)//2)/2
+        bound = 1-(1-2*x["epsilon"]/x["kinetic"]/(1-4/x["inertia"]))**exponent
+        assert abs(bound-x["upper"]) < 2e-11 and bound < .0015
+    bare, pos, neg = data["apsides"]
+    assert abs(2*pi*(sqrt(939/940)-1)-bare["shift_radians"]) < 1e-11
+    assert pos["radial_coefficient"] == neg["radial_coefficient"]
+    assert pos["shift_radians"] < 0 < neg["shift_radians"]
+    ratio = (2*pi+pos["shift_radians"])/(2*pi+neg["shift_radians"])
+    k = pos["radial_coefficient"]
+    assert abs(ratio-sqrt((k-1)/(k+1))) < 1e-11
+    print("Research note 15 | integrated bond fractions, readiness, signals and apsidal angles checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -864,6 +932,7 @@ def main():
     overlap_order()
     collision_order()
     observer_dimension()
+    relational_expansion()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

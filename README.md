@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Does a universe need three dimensions to remember its past?**
+**Could the interaction that holds matter together also give us a common past?**
 
-Imagine a world where the same physical process binds matter, carries away waste heat and delivers news. If heat escapes by ordinary diffusion, a continuously operating device in an unbounded medium needs more than two dimensions to stay cool. If the same spatial law governs attraction, stable circular orbits require fewer than four. **Only three survives both tests.**
+Consider an unconfined universe whose particles attract at long range and resist compression at short range. In [our latest study](research/15-relational-expansion.md), the same force can hold a pair together and make the whole system expand away from a unique minimum of size in both time directions. We can arrange for two distant pairs to record the same event in two, three or four spatial dimensions.
 
-Then we tried to break the argument. A distant reader might get better at detecting a steady source and still learn less and less about each new event. In [the noisy model we tested](research/14-observer-dimension.md), the very condition that lets heat escape prevents a compact sender from maintaining a fixed rate of news at arbitrarily large distances with a fixed input budget. Even pooling every distant reading cannot remove that limit.
+Would those readers form on their own? When we count complete histories at zero energy and let the available space grow with the particle number fixed, **usually just one pair stays together**. It is already bound when the system is smallest. There is a common direction of expansion, yet too little stable matter to make even our two simple readers.
 
-A different mechanism lets two readers on a line recover the same new event. It needs directed carriers and either an ordered supply or a stored reference. [See what changes when the distance doubles](research/README.md#do-observers-need-three-dimensions).
+The proposed force also predicts that an orbit turns the wrong way compared with measurements of the star S2. A revised force can change that prediction while leaving the entire history of orbital distance unchanged. [See the comparison and its limits](research/README.md#can-expansion-give-observers-a-past).
 
-The next question is whether one microscopic interaction could produce stable matter, signals and heat flow together, and explain why distant records point toward the same past.
+Our next question is whether new structures can form fast enough to keep recording and exchanging news while the universe expands.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

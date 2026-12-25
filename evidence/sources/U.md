@@ -1390,6 +1390,118 @@ S. Bryant and B. Machta · 2022
 
 **Limits** · Its finite sender and receiver costs differ from the all-exterior bound in note 14. The input norm in that note is not a calibrated metabolic energy.
 
+## U181
+
+**[The Lie-Poisson structure of the reduced n-body problem](https://arxiv.org/abs/1207.5883)**
+
+H. R. Dullin · 2012
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and construction of invariants.
+
+**Supports** · Pairwise distances, velocity differences and scalar products allow a reduction independent of the ambient coordinate notation.
+
+**Limits** · The reduction preserves constraints. It supplies no probability for the spatial rank.
+
+## U182
+
+**[Formula Method for Bound State Problems](https://arxiv.org/abs/1408.3523)**
+
+B. J. Falaye, S. M. Ikhdair and M. Hamzavi · 2014
+
+[H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section 4.2.4 on the Kratzer potential.
+
+**Supports** · The attractive inverse distance and repulsive inverse square terms form a familiar potential.
+
+**Limits** · This section treats a quantum bound state. Its use here identifies the force family. It provides no evidence for universal gravitation from this potential.
+
+## U183
+
+**[Janus Points and Arrows of Time](https://arxiv.org/abs/1604.03956)**
+
+J. Barbour, T. Koslowski and F. Mercati · 2016
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Argument for two temporal directions in unconfined dynamics. See also T35.
+
+**Supports** · Develops the case for a minimum of scale in a reversible universe without specifying an initial end.
+
+**Limits** · The interpretation of a geometric direction and its typicality depend on the physical setting. The repulsive core and record tests in note 15 are separate assumptions.
+
+## U184
+
+**[Is the Hypothesis About a Low Entropy Initial State of the Universe Necessary for Explaining the Arrow of Time?](https://arxiv.org/abs/1602.05601)**
+
+S. Goldstein, R. Tumulka and N. Zanghì · 2016
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Discussion of unbounded systems, measures and typicality.
+
+**Supports** · Examines whether unbounded motion can give an arrow without a usual low entropy boundary.
+
+**Limits** · An infinite phase volume needs a comparison prescription. It does not define the prevalence of recording devices in a particular model.
+
+## U185
+
+**[Arrow(s) of Time without a Past Hypothesis](https://arxiv.org/abs/1809.04646)**
+
+D. Lazarovici and P. Reichert · 2018
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Comparison of shape complexity, absolute scale and Boltzmann entropy.
+
+**Supports** · Explains the difference between relational gravitational structure and thermodynamic time.
+
+**Limits** · A proposed entropy for gravitational systems cannot simply be identified with the number of readable records.
+
+## U186
+
+**[The Measure Problem in Cosmology](https://arxiv.org/abs/hep-th/0609095)**
+
+G. W. Gibbons and N. Turok · 2006
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Canonical measure and flux of histories.
+
+**Supports** · Hamiltonian solution counting can be expressed as a flux across a surface. Divergences and their treatment affect cosmological comparisons.
+
+**Limits** · The paper concerns relativistic cosmology. Note 15 derives its own finite-particle cutoff and does not use inflationary probabilities.
+
+## U187
+
+**[Gravitational phase transitions with an exclusion constraint in position space](https://arxiv.org/abs/1309.2843)**
+
+P.-H. Chavanis · 2013
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction and discussion of gravitational collapse and binaries.
+
+**Supports** · An energetic pair and a surrounding population are familiar in the statistical mechanics of attractive systems.
+
+**Limits** · The ensemble, short-distance regularization and limiting procedure differ from counting crossings of a scale minimum.
+
+## U188
+
+**[Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole](https://arxiv.org/abs/2004.07187)**
+
+GRAVITY Collaboration · 2020
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of the prograde orbital shift.
+
+**Supports** · S2 shows a prograde periapse shift of about 12 arcminutes per orbit in the published analysis, with a fitted relativistic scale of 1.10 ± 0.19.
+
+**Limits** · This is a retrospective sign comparison. The published fit did not include the proposed pair law as an alternative. No likelihood or exclusion level for that law follows.
+
 ## U19
 
 **[Data release for event GW170817](https://gwosc.org/s/events/GW170817/GW170817.html)**

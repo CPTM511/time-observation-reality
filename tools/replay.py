@@ -44,6 +44,17 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    expansion = model("relational_expansion")
+    expected = json.loads((base / "relational_expansion.json").read_text())
+    assert expansion.keys() == expected.keys()
+    for key in expected:
+        assert len(expansion[key]) == len(expected[key])
+        for old, new in zip(expected[key], expansion[key]):
+            if key == "readers":
+                for field in ("lower", "upper", "peak_pair_energy", "second_method_error"):
+                    assert abs(old.pop(field)-new.pop(field)) < 2e-8, (key, field)
+            assert old == new, (key, old, new)
+    print("Research note 15 | history weights, prepared signals and competing orbital shifts reproduced")
     dimensions = model("observer_dimension")
     assert dimensions == json.loads((base / "observer_dimension.json").read_text())
     print("Research note 14 | exterior signals, long drives and internal records reproduced")

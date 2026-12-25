@@ -4,13 +4,13 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–14 clone with `--branch v0.2.0-alpha.14`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–15 clone with `--branch v0.2.0-alpha.15`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
 ```
 
-The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples, conditional forecasts, bounds for two readers, physical sectors of the moving tree model, clock and writing bounds, pulse comparisons, clock conflicts, collision histories, exterior responses and the direction of records. It performs three additional checks with the standard library, without importing the original analysis programs.
+The [verifier](tools/verify.py) checks English edition coverage, mathematical inventories, internal paths, source anchors, generated indexes, figure consistency, JSON and Python syntax, and the manifest inputs present on disk. It checks the stored clock bounds, common-record witness, state reconstruction, recording cost, five-ion comparison, history probabilities, graph counts, endpoint distributions, time windows, recurrence examples, conditional forecasts, bounds for two readers, physical sectors of the moving tree model, clock and writing bounds, pulse comparisons, clock conflicts, collision histories, exterior responses, the direction of records, bound pair distributions and orbital shifts. It performs three additional checks with the standard library, without importing the original analysis programs.
 
 | Study | Inputs and procedure | Expected result |
 |---|---|---|
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 15](research/15-relational-expansion.md) | Check the limiting bond distribution by quadrature in two different coordinates. Compare importance weights at two finite cutoffs. Run the seven-particle trajectories with two integrators, reverse velocities and remove source coupling. The replay allows an absolute difference below 2e-8 for stored trajectory extrema and method differences. Other fields must match after recorded rounding. | Under zero angular momentum the largest compact fractions at one, two and four equilibrium lengths occur at ranks two, three and four. Prepared signals are readable on both branches. Two revised potentials give equal radial coefficients and opposite angular shifts. The S2 comparison uses published results only. |
 | [Research note 14](research/14-observer-dimension.md) | Check 23 hidden regions on six networks, six frequencies and two time models. Enumerate the reversible junction and test gain, delay and calibration errors. The verifier eliminates a single hidden site in 72 cases and checks count differences by polynomial multiplication. | All 276 frequency ratios are at most one. At 10% initial flag probability, 32 calibration pairs give 89.997% accuracy on a separate event. At 50%, the single packet gives chance performance and a matched reference permits perfect recovery. These are synthetic tests. |
 | [Research note 13](research/13-collision-order.md) | Compare different orders of local exchanges with direct contact predictions. Check 1,920 sign arrangements and 597,248 binary reports. The verifier advances eligible contacts in parallel. Compare both boundary interventions in 3,224 cases. | For 100 balanced carriers a tracer returns after 50 local ticks. Random encounters with four incoming bits give 199/396 accuracy under the stated blank preparation. The quantum check counts bit flips and their traces. |
 | [Research note 12](research/12-overlap-order.md) | Count pulse sequences and shifts, compare two routes, test four clock offsets and reverse all recording runs. The verifier independently counts completions of the second log and the zero-sum cases. | Square grid thresholds at 6, 7 and 8 readings for maximum shifts 1, 2 and 3 under the planted model. Six readings with shift bound one give a 77.19% conflict rate among squares with four unique matches. A separate 101-by-101 broadcast reaches every site at round 100. Synthetic checks. |

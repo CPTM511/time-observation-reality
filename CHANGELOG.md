@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.15 · 2026-12-25
+
+[Can expansion give observers a past?](research/15-relational-expansion.md) · [Release notes](releases/v0.2.0-alpha.15.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Related radial stability to the global change of scale in a reversible unconfined system. Derived a conditional single-pair limit and an energy crossover for a measure on complete histories.
+- Tested a controlled signal in ranks two, three and four on both branches. Compared two numerical integrators, a control without coupling and a bound on the probability of preparing the readers.
+- Found an orbital sign conflict with the reported advance of S2. Constructed rival forces with identical separations over time and opposite precession. Added eight sources. No new observational data.
+
 ## v0.2.0-alpha.14 · 2026-12-25
 
 [Do observers need three dimensions?](research/14-observer-dimension.md) · [Release notes](releases/v0.2.0-alpha.14.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

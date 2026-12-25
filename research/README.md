@@ -108,6 +108,22 @@ A one-dimensional counterexample separates two other questions. With a stored co
 
 [Read the derivation](14-observer-dimension.md) · [Run the tests](../experiments/observer_dimension.py) · [Check the results](../experiments/observer_dimension.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.14)
 
+### Can expansion give observers a past?
+
+In a closed system with no walls, attraction and short-range repulsion can make a bond stable. The same interaction can force the system as a whole to reach its smallest size exactly once and expand away from that point on both sides.
+
+There is a tempting way to turn this into a preference for our three dimensions. Count how often the particles form a close pair. At twice the equilibrium separation, three dimensions win. Change what counts as close and a different dimension wins.
+
+![Three different choices of maximum pair distance favor three different ranks. A separate prepared experiment can store a local choice on either branch of expansion.](../figures/relational-expansion.svg)
+
+We also tried using two pairs as detectors. When we carefully prepared both, a change in the motion of three central particles left a trace in both pairs. At equal conserved quantities, randomizing the velocities made that preparation rare. In the large, dilute, zero-energy limit the usual history under our counting rule has just one surviving pair.
+
+Hide the branch and give each reader three possible energy readings. They identify the input with 75% accuracy under the stated equal weights. Both see the same category, so combining their reports gives no further advantage. Including the equally likely reversed histories leaves the sign of the time coordinate at chance.
+
+The simplest force fails a separate test. It turns the closest point of an orbit in the opposite direction to the [advance observed for the star S2](https://arxiv.org/abs/2004.07187). In a revised family, two orbits can have exactly the same distance at every time while turning in opposite directions. Measuring the angle reveals what the distances hide.
+
+[Read the derivation](15-relational-expansion.md) · [Run the tests](../experiments/relational_expansion.py) · [Check the results](../experiments/relational_expansion.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.15)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## How does a common past form?
