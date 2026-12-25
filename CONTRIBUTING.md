@@ -10,6 +10,12 @@ Identify the tag, hypothesis or section, mathematical and physical premises, clo
 
 For unseen data, record the analysis plan, exclusions, error budget and failure conditions before inspecting results. Mark retrospective checks as such. Label the type of support using the charter. E1 through E7 describe different kinds of evidence. When adding a mechanism, include a control that removes it. Retain earlier failed predictions and state which narrower claims survive.
 
+## Keep the project overview current
+
+Keep the [homepage](README.md) focused on the purpose, evidence, open questions and ways to contribute. When a finding changes the overall picture, revise the relevant conclusion in place. Refresh [Current investigation](README.md#current-investigation) with the question, strongest result, limitation and next test. Check that the collaboration links still lead to useful work.
+
+Put longer explanations and figures under the matching question in the [illustrated guide](research/README.md). Keep the complete derivation in its research note, the changing judgments in [STATUS.md](STATUS.md) and the dated sequence in [CHANGELOG.md](CHANGELOG.md). This keeps the opening useful to a first-time reader as the research grows.
+
 ## Maintain the research record
 
 1. Give sources stable IDs in [sources.jsonl](evidence/sources.jsonl). Include original locations, what each item supports and its limitations. Record licenses, selection criteria, input digests and transformations.

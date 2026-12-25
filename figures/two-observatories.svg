@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="348" viewBox="0 0 1040 348" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to get identical records</title>
+  <desc id="desc">Two stations can agree because both receive a pulse or because both play the same stored sequence. Changing the pulse changes both live readings and neither stored reading.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".5" cy=".26" r=".84">
+      <stop stop-color="#14384b"/>
+      <stop offset="1" stop-color="#091b2d"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffcb7a" stop-opacity=".6"/>
+      <stop offset=".3" stop-color="#ffbc66" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#ffbc66" stop-opacity="0"/>
+    </radialGradient>
+    <g id="source">
+      <circle r="49" fill="url(#glow)"/>
+      <circle r="17" fill="none" stroke="#f3ba73" stroke-dasharray="1.3 4" stroke-width="1.5"/>
+      <path d="M0-23 Q2-3 21 0 Q2 2 0 23 Q-2 3-21 0 Q-2-2 0-23Z" fill="#ffe1a5"/>
+      <circle r="5" fill="#fffced"/>
+    </g>
+    <g id="station" stroke-linejoin="round">
+      <path d="M-21 28 H21 M-13 27 L0-1 L13 27 M-8 18 H8" fill="none" stroke="#c8dce9" stroke-width="3.3"/>
+      <path d="M-22-18 Q-23 17 16 10 Z" fill="#cae4ef" stroke="#e6f5fc" stroke-width="2.6"/>
+      <path d="M-20-16 L9-18 L15 9 M9-18 L-3-3" stroke="#e6f5fc" stroke-width="1.8" fill="none"/>
+      <circle cx="9" cy="-18" r="4" fill="#fff7db"/>
+    </g>
+    <g id="stationPair">
+      <path d="M-210 48 Q0-10 210 48 L210 58 L-210 58Z" fill="#163b50" opacity=".8"/>
+      <path d="M-210 48 Q0-10 210 48" fill="none" stroke="#43647d" stroke-width="1.5"/>
+      <use xlink:href="#station" x="-124"/>
+      <use xlink:href="#station" transform="translate(124 0) scale(-1 1)"/>
+    </g>
+    <g id="stored" stroke="#a6cbff" fill="none" stroke-width="2.2" stroke-linejoin="round">
+      <rect x="-33" y="-15" width="66" height="30" rx="5" fill="#122e49"/>
+      <path d="M-25 6h9V-6h9V6H7V-6H16V6H25"/>
+    </g>
+    <g id="skyMarks" fill="#c7dfef">
+      <circle cx="-185" cy="75" r="1.5"/><circle cx="-151" cy="125" r="1"/><circle cx="163" cy="88" r="1.5"/>
+      <circle cx="205" cy="121" r="1"/><circle cx="-207" cy="187" r="1.3"/><circle cx="-71" cy="81" r="1.1"/>
+      <circle cx="112" cy="115" r="1"/><circle cx="48" cy="163" r="1.2"/><circle cx="76" cy="64" r="1"/>
+      <circle cx="-53" cy="169" r="1.2"/><circle cx="182" cy="197" r="1.4"/><circle cx="-116" cy="64" r=".9"/>
+    </g>
+  </defs>
+  <rect width="1040" height="348" rx="16" fill="url(#sky)"/>
+  <path d="M520 25V323" stroke="#42647b" stroke-width="1.5"/>
+  <g text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" fill="#f4f9fe">
+    <g transform="translate(260 0)">
+      <text y="48" font-size="26" font-weight="700">Live signal</text>
+      <use xlink:href="#skyMarks" opacity=".65"/>
+      <g fill="none" stroke="#72e9c1" stroke-width="2.5">
+        <path d="M-15 116 L-115 206 M15 116 L115 206"/>
+        <path d="M-106 205L-115 206L-113 197 M106 205L115 206L113 197"/>
+        <path d="M-32 134 Q0 157 32 134 M-49 149 Q0 186 49 149 M-66 166 Q0 212 66 166" stroke-width="1.8" opacity=".57"/>
+      </g>
+      <use xlink:href="#source" y="102"/>
+      <use xlink:href="#stationPair" y="225"/>
+      <text y="320" fill="#82edcd" font-size="23" font-weight="600">Both respond to a new pulse</text>
+    </g>
+    <g transform="translate(780 0)">
+      <text y="48" font-size="26" font-weight="700">Shared recording</text>
+      <use xlink:href="#skyMarks" opacity=".65"/>
+      <use xlink:href="#source" y="102"/>
+      <path d="M-115 172V200 M115 172V200 M-121 194L-115 201L-109 194 M109 194L115 201L121 194" stroke="#a6cbff" fill="none" stroke-width="2.5" stroke-linejoin="round"/>
+      <use xlink:href="#stored" x="-115" y="157"/>
+      <use xlink:href="#stored" x="115" y="157"/>
+      <use xlink:href="#stationPair" y="225"/>
+      <text y="320" fill="#afd3ff" font-size="23" font-weight="600">Both replay the old sequence</text>
+    </g>
+  </g>
+</svg>
