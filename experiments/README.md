@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 16 · Can a signal create the matter that records it?](../research/16-capture-signals.md) | [Dense intervals, moving readers and capture](expansion_signals.py) · [Results](expansion_signals.json) · [Figure](../tools/capture_figure.py) |
 | [Research note 15 · Can expansion give observers a past?](../research/15-relational-expansion.md) | [Complete histories, particle trajectories and orbit tests](relational_expansion.py) · [Results](relational_expansion.json) · [Figure](../tools/expansion_figure.py) |
 | [Research note 14 · Do observers need three dimensions?](../research/14-observer-dimension.md) | [Networks, heat, signals and a reversible junction](observer_dimension.py) · [Results](observer_dimension.json) · [Figure](../tools/dimension_figure.py) |
 | [Research note 13 · Clocks from collisions](../research/13-collision-order.md) | [Contacts, record phases and quantum masks](collision_order.py) · [Results](collision_order.json) · [Figure](../tools/collision_figure.py) |

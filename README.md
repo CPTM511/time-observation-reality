@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Could the interaction that holds matter together also give us a common past?**
+**Could a signal create the matter that remembers it?**
 
-Consider an unconfined universe whose particles attract at long range and resist compression at short range. In [our latest study](research/15-relational-expansion.md), the same force can hold a pair together and make the whole system expand away from a unique minimum of size in both time directions. We can arrange for two distant pairs to record the same event in two, three or four spatial dimensions.
+Imagine two particles passing each other with enough energy to drift apart forever. A third particle rushes past and changes their relative motion. They become a bound pair. How tightly they bind can reveal which way the visitor came.
 
-Would those readers form on their own? When we count complete histories at zero energy and let the available space grow with the particle number fixed, **usually just one pair stays together**. It is already bound when the system is smallest. There is a common direction of expansion, yet too little stable matter to make even our two simple readers.
+In [our latest test](research/16-capture-signals.md), a small change at the center of a seven-particle system leaves the same bit in two newly formed bonds far apart. The mechanism works in two, three and four dimensions. Shift the paths by one bond length and neither pair forms.
 
-The proposed force also predicts that an orbit turns the wrong way compared with measurements of the star S2. A revised force can change that prediction while leaving the entire history of orbital distance unchanged. [See the comparison and its limits](research/README.md#can-expansion-give-observers-a-past).
+The hardest question is how often a universe could do this on its own. In our three-dimensional model, more particles at fixed density bring more possible encounters and higher speeds. Two nearby particles rarely have the right relative motion to stay together. Even while the whole system expands, a carefully prepared region can undo the record another region is making.
 
-Our next question is whether new structures can form fast enough to keep recording and exchanging news while the universe expands.
+[See the two outcomes](research/README.md#can-a-signal-create-the-matter-that-records-it). The next test asks whether the interaction itself can produce groups that move together, form lasting structures and receive more than one message.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

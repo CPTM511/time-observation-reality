@@ -18,6 +18,7 @@ import orientation_figure
 import collision_figure
 import dimension_figure
 import expansion_figure
+import capture_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -73,6 +74,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert capture_figure.render() == capture_figure.OUT.read_text(), 'Run python3 tools/capture_figure.py'
     assert expansion_figure.render() == expansion_figure.OUT.read_text(), "Run python3 tools/expansion_figure.py"
     assert dimension_figure.render() == dimension_figure.OUT.read_text(), "Run python3 tools/dimension_figure.py"
     assert collision_figure.render() == collision_figure.OUT.read_text(), "Run python3 tools/collision_figure.py"
@@ -911,6 +913,71 @@ def relational_expansion():
     print("Research note 15 | integrated bond fractions, readiness, signals and apsidal angles checked")
 
 
+def expansion_signals():
+    from math import exp, lgamma, log1p, pi
+    from itertools import product
+    x = read(EXP / "expansion_signals.json")
+    assert [row["side"] for row in x["cubes"]] == [4, 8, 16, 32, 64, 128]
+    for row in x["cubes"]:
+        s = row["side"]
+        n = s**3
+        assert row["particles"] == n
+        k = row["kinetic_per_n53"]*n**(5/3)
+        if s <= 8:
+            # Direct pair enumeration instead of displacement multiplicities.
+            sites = list(product(range(s), repeat=3))
+            energy = 0
+            for i, j in combinations(sites, 2):
+                r2 = sum((u-v)**2 for u, v in zip(i, j))
+                energy += 1/sqrt(r2)-.5/r2
+            assert isclose(energy, k, rel_tol=1e-10)
+        for fixed in (0, 1):
+            inertia = n*(s*s-1)/4
+            m = 3*n-4-3*fixed
+            prefactor = 2*exp(lgamma(m/2)-lgamma(1.5)-lgamma((m-3)/2))
+            def radial(lam):
+                # Substitute t = sqrt(x) in the incomplete beta integral.
+                step = sqrt(.5/(k*lam))/128
+                def f(t):
+                    return t*t*exp(((m-5)/2)*log1p(-t*t))
+                total = f(128*step)+sum((4 if j%2 else 2)*f(j*step) for j in range(1,128))
+                return 3*(s-1)*s**2*step*total*prefactor/3
+            lo, hi = sorted([radial(1-1/(2*inertia)), radial(1-3*fixed/(4*inertia))])
+            assert lo-1e-7 <= row["fixed" if fixed else "free"] <= hi+1e-7
+    assert len(x["scaling"]) == 24
+    for row in x["scaling"]:
+        n, d, p = (row[k] for k in ("particles", "rank", "core"))
+        exponent = (2*p-(d-1)**2)/(2*p*d)
+        assert isclose(row["encounters"], n**exponent, rel_tol=2e-9)
+        assert isclose(row["filtered"], n**(exponent-(d-1)/2), rel_tol=2e-9)
+        time = 2**.75*n**((3-d)/(2*d))/(1-1/n)**.75
+        assert abs(time*(p-1)*sqrt(2)/(2*pi)-row["cycles"]) < 1e-8
+    assert len(x["packets"]) == 30
+    assert {(r["rank"], r["input"], r["speed"]) for r in x["packets"]} == set(
+        product((2, 3, 4), (-1, 1), (64, 256, 1024, 4096, 16384)))
+    for row in x["packets"]:
+        sign = row["input"]
+        offset = (3-sign)/2
+        assert all(abs(z-offset) < .012 for z in row["scaled_b"])
+        kick = pi/(2*offset**2)
+        for tilt in range(max(0, row["rank"]-3), min(2, row["rank"]-1)):
+            # Final speed from the axial and transverse components.
+            speed2 = (1.5*sqrt(1-.04*tilt)-kick)**2+.09*tilt
+            prediction = speed2/4-.5
+            assert row["min_energy"]-row["max_error"]-2e-7 <= prediction
+            assert prediction <= row["max_energy"]+row["max_error"]+2e-7
+        assert row["max_error"] < .6/sqrt(row["speed"])
+        assert row["max_energy"] < -.1
+        assert row["max_energy"] < -.4 if sign == 1 else row["min_energy"] > -.25
+    assert len(x["controls"]) == 6
+    for r in x["controls"]:
+        assert r["miss_min"] > .06 and r["removed_min"] > .06
+        assert r["E"] > 8000 and r["D"] > 120000
+        assert min(r["forward"][0], r["backward"][1]) > .06
+        assert max(r["forward"][1], r["backward"][0]) < -.1
+    print("Research note 16 | density bounds, sphere integrals, impulse energies and opposite events checked")
+
+
 def main():
     index.main()
     edition.check()
@@ -933,6 +1000,7 @@ def main():
     collision_order()
     observer_dimension()
     relational_expansion()
+    expansion_signals()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

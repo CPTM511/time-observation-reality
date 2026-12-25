@@ -1502,6 +1502,20 @@ GRAVITY Collaboration · 2020
 
 **Limits** · This is a retrospective sign comparison. The published fit did not include the proposed pair law as an alternative. No likelihood or exclusion level for that law follows.
 
+## U189
+
+**[Lieb-Robinson bounds for classical anharmonic lattice systems](https://arxiv.org/abs/0902.0025)**
+
+H. Raz and R. Sims · 2009
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and locality estimates for oscillator dynamics.
+
+**Supports** · Gives classical analogues of locality bounds for a specified lattice and interactions.
+
+**Limits** · The oscillators have assigned lattice sites. The moving-particle estimate in note 16 uses a separation assumption on actual trajectories.
+
 ## U19
 
 **[Data release for event GW170817](https://gwosc.org/s/events/GW170817/GW170817.html)**
@@ -1515,6 +1529,76 @@ Gravitational Wave Open Science Center · Data record
 **Supports** · From the event page, it can be traced back to the observation time, the three detectors involved, and the sample parameters of P1800061.
 
 **Limits** · This work reuses public parameters for estimation, without reconstructing the time-domain strain or noise model during the absence of the interferometer.
+
+## U190
+
+**[Spreading of Perturbations in Long-Range Interacting Classical Lattice Models](https://arxiv.org/abs/1405.7556)**
+
+D. Métivier, R. Bachelard and M. Kastner · 2014
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and treatment of long-range coupling.
+
+**Supports** · Studies upper bounds for changes of initial conditions and the role of energy or time normalization.
+
+**Limits** · A bound on a lattice does not automatically apply when positions and distances evolve. A bound alone gives no channel capacity.
+
+## U191
+
+**[A mean field limit for the Vlasov-Poisson system](https://arxiv.org/abs/1502.04608)**
+
+D. Lazarovici and P. Pickl · 2015
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and control of trajectory differences in the convergence proof.
+
+**Supports** · Uses statistical control of close interactions and logarithmic factors in the three-dimensional mean field problem.
+
+**Limits** · The result has its own cutoff and typicality hypotheses. It gives no lower bound on the separation of all particle pairs under the present law.
+
+## U192
+
+**[On Binary Formation from Three Initially Unbound Bodies](https://arxiv.org/abs/2402.12429)**
+
+D. Atallah, N. C. Weatherford, A. A. Trani and F. Rasio · 2024
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and direct scattering experiments in the numerical model.
+
+**Supports** · Examines how three initially unbound objects can produce a bound pair and an escaper under gravitational dynamics.
+
+**Limits** · Its force law and population differ from the aimed collision in note 16. Binding alone does not demonstrate the recording of a controlled variable.
+
+## U193
+
+**[Three-Body Binary Formation in Clusters: Analytical Theory](https://arxiv.org/abs/2404.08040)**
+
+Y. B. Ginat and H. B. Perets · 2024
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and statistical analysis of three-body encounters.
+
+**Supports** · Relates binary formation to the probability law for incoming objects in a cluster.
+
+**Limits** · The assumptions about a gravitational population do not supply the pre-encounter velocity distribution of the candidate universe.
+
+## U194
+
+**[A Fully General, Non-Perturbative Treatment of Impulsive Heating](https://arxiv.org/abs/2010.06632)**
+
+U. Banik and F. C. van den Bosch · 2020
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of penetrating and non-distant encounters.
+
+**Supports** · Examines impulse calculations outside the regime of a distant tide.
+
+**Limits** · A study of extended gravitating objects supplies no empirical confirmation for the repulsive singular core tested here.
 
 ## U20
 

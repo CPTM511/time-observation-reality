@@ -44,6 +44,22 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    capture = model("expansion_signals")
+    def check_capture(a, b, tol=0.):
+        if isinstance(a, dict):
+            assert a.keys() == b.keys()
+            for key in a:
+                check_capture(a[key], b[key], 2e-6 if key in ("packets", "controls") else tol)
+        elif isinstance(a, list):
+            assert len(a) == len(b)
+            for row, reference in zip(a, b):
+                check_capture(row, reference, tol)
+        elif isinstance(a, float) and tol:
+            assert abs(a-b) <= tol, (a, b)
+        else:
+            assert a == b, (a, b)
+    check_capture(json.loads((base / "expansion_signals.json").read_text()), capture)
+    print("Research note 16 | controlled density, capture, path controls and mixed histories reproduced")
     expansion = model("relational_expansion")
     expected = json.loads((base / "relational_expansion.json").read_text())
     assert expansion.keys() == expected.keys()

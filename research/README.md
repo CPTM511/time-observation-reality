@@ -236,6 +236,20 @@ A shared fact about the present and a memory of a particular event are different
 
 [Read the derivation](13-collision-order.md) · [Run the collisions](../experiments/collision_order.py) · [Check the results](../experiments/collision_order.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.13)
 
+### Can a signal create the matter that records it?
+
+Earlier examples gave the universe ready-made detectors. Here a passing particle can do two things at once. It can leave two particles bound together and set the strength of their bond. A second pair far away can preserve the same answer.
+
+![Two distinct ranges of energy encode a central choice. Removing the interaction or displacing the paths leaves both pairs unbound.](../figures/capture-signals.svg)
+
+The inputs change only the central motion and preserve the same total energy and momentum. At 21 sampled times, a single threshold identifies the input at both pairs. The receivers start unbound, but their arrivals are precisely coordinated. The example shows how one bit could survive. It leaves open the prevalence of such arrivals and the supply of fresh messages.
+
+A separate test increases the population at fixed spacing. On a grid with more than two million particles, our velocity distribution gives an expected **1.62 nearest-neighbor pairs** with negative internal energy at the instant of smallest overall size. Counting possible places for a bond overstates the number likely to hold together.
+
+Three dimensions look special if we balance available time with opportunities for fast encounters. The preference disappears when we require an encounter to produce a stable bond in a hot gas of independently moving particles. The critical unknown is how neighboring velocities become correlated before capture.
+
+[Read the argument](16-capture-signals.md) · [Run the encounters](../experiments/expansion_signals.py) · [Check the results](../experiments/expansion_signals.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.16)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

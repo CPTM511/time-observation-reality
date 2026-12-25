@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.16 · 2026-12-25
+
+[Can a signal create the matter that records it?](research/16-capture-signals.md) · [Release notes](releases/v0.2.0-alpha.16.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bounded the time available at controlled density and the response of distant moving readers under a fixed separation hypothesis. Counted candidates for compact binding under the crossing velocity law.
+- Constructed a counterexample outside the separation hypothesis. Two newly bound pairs record a common input. A separate expanding system contains simultaneous capture and release.
+- Tested a proposed selection of three dimensions against a changed force core and an uncorrelated gas. Added six sources. No new observational data.
+
 ## v0.2.0-alpha.15 · 2026-12-25
 
 [Can expansion give observers a past?](research/15-relational-expansion.md) · [Release notes](releases/v0.2.0-alpha.15.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
