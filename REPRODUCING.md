@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–26 clone with `--branch v0.2.0-alpha.26`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–27 clone with `--branch v0.2.0-alpha.27`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 27](research/27-common-history.md) | Invert the staggered spin dynamics. Enumerate the equilibrium, spatial reference, noise and single-switch comparisons. Verify a spectral bound example over 6,561 pairs of rules. | Exact integers and fractions. Formula checks include an independent matching algorithm through eight slots. Physical inputs and observers are idealizations. |
 | [Research note 26](research/26-disjoint-records.md) | Test four reversible collision laws, scan 8,388,608 possible origins and run controlled alternatives from 32,768 matched births. Check complete conditional distributions and bounds on provenance. | Synthetic fields only. Counts compared exactly with the saved run. Transfer probability bounds allow absolute error below 1e-14. No estimate of cosmological incidence. |
 | [Research note 25](research/25-reversible-archive.md) | Enumerate four collision tables and 66,429 interval states. Evolve three 4,096-site slices, reverse three physical rings, test joint responses, a bypass and a protected readout. | Standard library for this calculation. Exact integer comparisons and deterministic summaries at ten significant digits. All trials are synthetic. |
 | [Research note 24](research/24-expansion-repair.md) | Recompute entropy changes, 1,024 reversible turnover paths, 864 unannounced-loss trials, three 64-case convention tests, thermal transfer probabilities, Fresnel quadrature and 128 epochs per aperture law. | Absolute replay tolerances of 1e-9 for the optical integrals and 2e-7 for the minimum entropy margin. Other summaries match at saved precision. Simulations use no new observational inputs. |

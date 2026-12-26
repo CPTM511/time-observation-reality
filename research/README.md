@@ -392,6 +392,18 @@ Two incoming waves, taken separately, leave a question unanswered. Are their fir
 
 [Read the model and the proof](26-disjoint-records.md) · [Inspect the counts](../experiments/disjoint_records.json) · [Test the explanation](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### How much history can two parts of a universe share?
+
+Imagine asking two distant witnesses for a list of all the times a light changed, including the moments when it stayed still. Each witness can see a different part of a reversible line of spins. Both can reconstruct the whole list if the distant parts obey an exact reflection rule. They can even tell when the light will change next, provided the line continues undisturbed.
+
+![One local switch changes a different bit on each side. Both readers miss the same flip. With 16 slots and one hidden switch the best probability of two correct complete reports is 12.45 percent.](../figures/common-history.svg)
+
+**How can one change have such a large effect?** The two lists conceal where it happened. Both can stay almost completely right while the probability that both get every entry right becomes very small. If an outside party tells them the location, both can correct the history. The next physical question is where that information comes from.
+
+**Does the size of a region matter?** It matters which physical variables couple the two regions. When fixing a small boundary makes their states independent, larger interiors alone cannot supply an ever longer common history of new random changes. The reflected universe evades this limit by imposing correlations throughout space.
+
+[Read the proofs](27-common-history.md) · [Inspect the counts](../experiments/common_history.json) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

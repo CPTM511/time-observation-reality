@@ -2790,6 +2790,76 @@ J. Henson, R. Lal and M. F. Pusey · 2014, v2
 
 **Limits** · The microscopic update and the location of interventions must be specified separately.
 
+## U272
+
+**[Exact solution of the Rule 150 reversible cellular automaton](https://arxiv.org/abs/2110.15085)**
+
+J. W. P. Wilkinson, T. Prosen and J. P. Garrahan · 2021, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Bulk rule and quasiparticles, page 4 and Figure 3.
+
+**Supports** · Establishes the reversible staggered update and ballistic wall dynamics used in the example.
+
+**Limits** · The reporting task, spatial reflection law and single-site changes in note 27 require separate arguments.
+
+## U273
+
+**[Guess your neighbour's input: a multipartite non-local game with no quantum advantage](https://arxiv.org/abs/1003.3844)**
+
+M. L. Almeida, J.-D. Bancal, N. Brunner, A. Acín, N. Gisin and S. Pironio · 2010
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Game definition, quantum upper bound and discussion of two parties on page 4.
+
+**Supports** · Provides the guessing-game comparison for two observers who must both succeed.
+
+**Limits** · The conclusions for general numbers of parties are different. The matching argument in note 27 is for two finite classical inputs.
+
+## U274
+
+**[Local simultaneous state discrimination](https://arxiv.org/abs/2111.01209)**
+
+C. Majenz, M. Ozols, C. Schaffner and M. Tahmasbi · 2021
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and task definition.
+
+**Supports** · Frames recovery of a single secret by separated parties as a joint success problem.
+
+**Limits** · General discrimination tasks can show quantum advantages. The reduction to a matching in the present application needs extra structure.
+
+## U275
+
+**[Principal Inertia Components and Applications](https://arxiv.org/abs/1704.00820)**
+
+F. P. Calmon, A. Makhdoumi, M. Médard, M. Varia, M. Christiansen and K. R. Duffy · 2017
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Conditional expectation and singular values, PDF pages 9–10.
+
+**Supports** · Explains how the normalized joint probability table resolves dependence into singular values.
+
+**Limits** · We sum singular values including the constant mode. The event and precision inequalities use additional steps.
+
+## U276
+
+**[Information dynamics and the arrow of time](https://arxiv.org/abs/2109.09709)**
+
+A. Ebtekar · 2022, v2
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and initial conditions for the coarse description.
+
+**Supports** · Examines an emergent asymmetry through coarse observation of reversible cellular dynamics under an initial condition.
+
+**Limits** · The example in note 27 compares stationary laws. Neither model establishes a subjective arrow.
+
 ## U28
 
 **[Key reproduction data for the paper ‘Revisiting GW170817 at milliarcsecond scale: high-precision constraints on jet geometry and H0’ by Gourdji et al. 2026](https://doi.org/10.5281/zenodo.20078339)**

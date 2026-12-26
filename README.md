@@ -52,17 +52,19 @@ A proposed link between event density and clock rates led to an expansion model 
 
 People can judge both how long an interval lasted and how quickly it seemed to pass. In a [published dataset](https://doi.org/10.24377/LJMU.d.00000195), at most **27 of 43** paired reports fit one common ordering across people, even allowing a 20% adjustment in the duration ratio and one point on the passage scale. With only one pair per person, individual differences and noise remain plausible explanations. A theory of reports would still have to explain why there is an experience to report. [Study and sensitivity tests](paper/README.md#direction-memory-and-experience)
 
+### Separate records of the same event
+
+A reversible model can carry one fact into two different pieces of matter. In [one study](research/26-disjoint-records.md), 75 of 8,265 spontaneous encounters met a strict test for transfer and survival on both sides. Every one of those pairs held the right answer. A rival interaction produced perfect agreement about a different fact. Establishing where a record came from takes more evidence than reading it.
+
 ## Current investigation
 
-**Can a reversible universe give separate bodies a common past?**
+**How much history can two parts of a universe share?**
 
-Two waves meet. Neither one alone can tell us whether their incoming bits agree. The encounter creates two small structures that each carry the answer. Can other matter take over both records after all four original carriers have left?
+Can two faraway regions each reconstruct a sequence of events, including the moments when nothing happened? In [a reversible spin model](research/27-common-history.md), adding an exact reflection across space lets each side read the entire sequence. At the same instant, each region also has the information to predict an equally long future sequence. The model gives them no way to identify the past by better access alone.
 
-[Our latest study](research/26-disjoint-records.md) finds **75 such cases among 8,265 spontaneous births** under a fixed timing and separation test in a reversible model. Each new pair gives the right answer on its own. The model has a line, two streams and a specified interaction. It has no designated sender, detector or special starting date.
+**Change one encounter without announcing its location.** Even the best readers working separately now have only a **12.45%** chance of both recovering a complete 16-entry history. Each can still get at least 14 entries right with a simple rule. The calculation distinguishes exact reconstruction from a useful partial record.
 
-**Knowing the answer and knowing its source are different achievements.** Change the law to record a different relation. The two sides still agree in all 337 qualifying trials, yet only 172 describe the original event correctly. We derive a bound on how reliably separate readers can identify a common source when they must also handle false alarms.
-
-[Follow the two records](research/README.md#can-a-reversible-universe-give-separate-bodies-a-common-past). Reversing the history turns a separation into a meeting with equal statistical weight. The next test asks where reliable evidence of origin and a lasting common direction could come from.
+[See how one change affects both accounts](research/README.md#how-much-history-can-two-parts-of-a-universe-share). Our next test asks how the physical connections between regions could grow to carry fresh information and why access to the past would be more reliable than access to the future.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

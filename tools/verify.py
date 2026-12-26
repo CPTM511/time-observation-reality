@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import common_figure
 import disjoint_figure
 import archive_figure
 import repair_figure
@@ -84,6 +85,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert common_figure.render() == common_figure.OUT.read_text(), "Run python3 tools/common_figure.py"
     assert disjoint_figure.render() == disjoint_figure.OUT.read_text(), "Run python3 tools/disjoint_figure.py"
     assert archive_figure.render() == archive_figure.OUT.read_text(), "Run python3 tools/archive_figure.py"
     assert repair_figure.render() == repair_figure.OUT.read_text(), "Run python3 tools/repair_figure.py"
@@ -1496,6 +1498,74 @@ def reversible_archive():
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
 
+
+def common_history():
+    """Verify the upper and lower tests without importing the spin dynamics."""
+    from math import comb
+
+    d = read(EXP / "common_history.json")
+    assert [s["slots"] for s in d["transport"]] == [3,6,9]
+    for s in d["transport"]:
+        t = s["slots"]
+        assert (s["updates"],s["sites"]) == (2*t+4,8*t+32)
+        assert s["independent_words"] == (4**t if t<=6 else None)
+        assert s["mirror_words"] == 2**(t+1)
+        assert s["switched_pairs"] == s["both_deny_flip"] == s["frozen_unchanged"] == t*2**t
+        assert s["net_slot"] == s["switched_pairs"] and not s["both_net"]
+
+    def matching(t):
+        # Generic augmenting paths. No fixed pair partition or parity decomposition.
+        assignment = {}
+        def augment(a, visited):
+            for j in range(t):
+                if ((a >> j) & 3) not in (0,3):
+                    continue
+                b = a ^ (3 << j)
+                if b not in visited:
+                    visited.add(b)
+                    if b not in assignment or augment(assignment[b],visited):
+                        assignment[b] = a
+                        return True
+            return False
+        return sum(augment(a,set()) for a in range(2**(t+1)))
+
+    assert [s["slots"] for s in d["perturbation"]] == [1,2,4,8,12,16]
+    for s in d["perturbation"]:
+        t = s["slots"]
+        assert s["cases"] == t*2**t
+        assert s["multiplicities"] == [2*comb(t,k) for k in range(1,t+1)]
+        assert s["best_hits"] == s["observed_inputs"] == 2**(t+1)-2
+        assert s["both_hits"] == s["parity_bound"] == 2**(t+1)-2**((t+2)//2)
+        if t<=8:
+            assert matching(t) == s["both_hits"]
+    assert d["axis"] == dict(slots=10, offsets=4, trials=65536, best_hits=16456,
+                             candidate_collisions=96, joint_ambiguous=136)
+    assert d["axis"]["best_hits"] <= 2**14 + comb(4,2)*2**4
+    assert [s["epsilon"] for s in d["noise"]] == ["0","1/100","1/8","1/2"]
+    for s in d["noise"]:
+        u = 1-Fraction(s["epsilon"])
+        assert s["slots"] == 6 and s["histories"] == 64
+        assert s["left"] == s["right"] == s["weight"]*u**6
+        assert s["both"] == s["weight"]*u**7
+    assert [s["optimal_permutations"] for s in d["matching"]] == [36,36,40320]
+    for s in d["matching"]:
+        p = Fraction(s["wall_law"])
+        assert s["slots"] == 3
+        assert s["best_weight"] == s["total_weight"]*(1-2*p*(1-p))**3
+    assert d["spectrum"] == dict(pairs=6561, positive=625, saturating=1,
+                                max_squared="9/16", singular_values=["1","1/2","1/2","1/4"])
+    assert [s["slots"] for s in d["examples"]] == [8,16,32,64,128]
+    for s in d["examples"]:
+        t = s["slots"]
+        assert Fraction(s["fair_both"]) == Fraction(1,2**t)
+        assert Fraction(s["quarter_both"]) == Fraction(5,8)**t
+        assert Fraction(s["joint_switch"])*t == 2 - Fraction(2,2**(t//2))
+        assert Fraction(s["single_switch"])*t == 2 - Fraction(2,2**t)
+        assert Fraction(s["noisy_both"]) == Fraction(99,100)**(t+1)
+        assert Fraction(s["noisy_one"]) == Fraction(99,100)**t
+    print("Research note 27 | checked chronology bounds, independent matchings and controls.")
+
+
 def disjoint_records():
     """Verify disjoint record accounting independently of the ring simulator."""
     from math import comb
@@ -1586,6 +1656,7 @@ def main():
     expansion_repair()
     reversible_archive()
     disjoint_records()
+    common_history()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

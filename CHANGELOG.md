@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.27 · 2026-12-27
+
+[How much history can two parts of a universe share?](research/27-common-history.md) · [Release notes](releases/v0.2.0-alpha.27.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bounded reliable common accounts using correlations across the two regions and the size of a separating boundary. Included false alarms, approximate consensus and classical communication.
+- Compared the same reversible dynamics under ordinary equilibrium and a stationary spatial reflection. Perfect access extends to the future. The reflection consumes an extensive spatial correlation.
+- Solved the optimal recovery problem after a single hidden change and checked both definitions of the affected event. Added controls for noise, the shared axis and removal of propagation. Five sources added. No new physical observations.
+
 ## v0.2.0-alpha.26 · 2026-12-26
 
 [Can a reversible universe give separate bodies a common past?](research/26-disjoint-records.md) · [Release notes](releases/v0.2.0-alpha.26.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -50,6 +50,7 @@ python tools/order_figure.py
 python tools/repair_figure.py
 python tools/archive_figure.py
 python tools/disjoint_figure.py
+python tools/common_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

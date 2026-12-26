@@ -156,6 +156,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 26 · Can a reversible universe give separate bodies a common past?]"
                         "(../../research/26-disjoint-records.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 27 · How much history can two parts of a universe share?]"
+                        "(../../research/27-common-history.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    history = model("common_history")
+    assert history == json.loads((base / "common_history.json").read_text())
+    print("Research note 27 | wall histories, mirror interventions and spectral example reproduced")
     disjoint = model("disjoint_records")
     ref = json.loads((base / "disjoint_records.json").read_text())
     window = disjoint["limits"].pop("window")

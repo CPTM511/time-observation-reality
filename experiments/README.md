@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 27 · How much history can two parts of a universe share?](../research/27-common-history.md) | [Common histories in a reversible spin chain](common_history.py) · [Results](common_history.json) · [Figure](../tools/common_figure.py) |
 | [Research note 26 · Can a reversible universe give separate bodies a common past?](../research/26-disjoint-records.md) | [Two disjoint records](disjoint_records.py) · [Results](disjoint_records.json) · [Figure](../tools/disjoint_figure.py) |
 | [Research note 25 · Can matter remember an event without choosing a direction of time?](../research/25-reversible-archive.md) | [Reversible binding and order](reversible_archive.py) · [Results](reversible_archive.json) · [Figure](../tools/archive_figure.py) |
 | [Research note 24 · Can expansion keep memories alive and distant observers in touch?](../research/24-expansion-repair.md) | [Cosmological repair and optical links](expansion_repair.py) · [Results](expansion_repair.json) · [Figure](../tools/repair_figure.py) |

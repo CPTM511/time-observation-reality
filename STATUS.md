@@ -1,10 +1,20 @@
 # Research assessment
 
-**26 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**27 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 27](research/27-common-history.md) tests a universe in which an ordered phase supplies both a common history and its temporal direction. The result changes the assessment of distant agreement. In a reversible spin model, each side can recover every past entry in the test and an equally long future sequence from different parts of one snapshot. One stationary spatial constraint accounts for both. The example gives no information arrow.
+
+**What has to grow?** If conditioning on a finite boundary makes two regions independent, that boundary and the allowed messages limit the length of their common account. This holds even with arbitrarily sophisticated local readers. Equation (6) allows errors in the common word. A growth rate for the boundary would constrain admissible spatial dimensions, but the growth law and geometry remain assumptions.
+
+**How does the stronger alternative fare?** Exact spatial reflection removes the finite boundary restriction at a cost of one bit of correlation per paired fair wall. A hidden change at one actual flip reduces the optimum for both readers to recover a whole 16-slot history to 255/2,048. Most individual entries remain correct. The optimum is unchanged if the definition of the event includes the intervention, although the location of the error changes. A known position restores perfect recovery.
+
+**What remains unresolved?** The dynamics assumes a line and a clock. It moves walls without producing self-maintaining observers. A successful successor must generate the required correlations, identify fresh events and explain persistent asymmetry between access to the past and the future. The constraints on classical records do not select quantum outcomes or identify a subject.
+
+## Can a reversible universe give separate bodies a common past?
 
 [Research note 26](research/26-disjoint-records.md) replaces an overlapping archive with two distinct records on a single time slice. A reversible interaction on a line creates and destroys two-site patterns. A relation between the two incoming messages is carried away and can transfer into unrelated material. No site is assigned to be an observer or a sender. The rule specifies the possible patterns and the relation that gets written.
 
@@ -262,6 +272,7 @@ This narrows H08 and the conditional H17 model. A hidden preparation label defea
 
 | Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
+| Can a physical interface support a directed common history? | Measure the total accessible boundary, stored communication and success after a hidden intervention. Compare future reports at the same cost. | Sustained agreement under new variations and persistent asymmetry would strengthen the candidate. A spatial copy can predict both directions. |
 | Can the growth of accessible space sustain a common past? | Account for every new degree of freedom and compare its response to an internal change with a recurrent source and a disconnected replay. Compare both orientations at the same cost. | Revealing existing correlations is insufficient. Reliable innovation and common orientation predicted by a single growth law would strengthen the proposal. |
 | Can one bound group keep creating a common past? | Use internal events, preserve charges across choices and test two readers over growing local lifetimes against a matched recurrent record. | Repetition of prepared correlations would weaken the interpretation of memory growth. A reliable sequence of new records with accounted storage would support it. |
 | Can a sparse remnant make a shared past? | Count surviving groups before selecting any reader. Test for two new events retained at separate receivers over growing local lifetimes. Freeze later interactions and preserve prior records as a control. | If isolated groups retain the same apparent news, preexisting correlations can explain the agreement. A nonvanishing rate of new shared records would preserve a sparse version. |
