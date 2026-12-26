@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 18 · Can distant survivors keep sharing news?](../research/18-separating-groups.md) | [Two surviving pairs and new signals](separating_groups.py) · [Results](separating_groups.json) · [Figure](../tools/separation_figure.py) |
 | [Research note 17 · Can a universe fill itself with recorders?](../research/17-history-volume.md) | [History sampling, pair formation and repeated reception](history_volume.py) · [Results](history_volume.json) · [Figure](../tools/volume_figure.py) |
 | [Research note 16 · Can a signal create the matter that records it?](../research/16-capture-signals.md) | [Dense intervals, moving readers and capture](expansion_signals.py) · [Results](expansion_signals.json) · [Figure](../tools/capture_figure.py) |
 | [Research note 15 · Can expansion give observers a past?](../research/15-relational-expansion.md) | [Complete histories, particle trajectories and orbit tests](relational_expansion.py) · [Results](relational_expansion.json) · [Figure](../tools/expansion_figure.py) |

@@ -1656,6 +1656,20 @@ D. P. Hardin and E. B. Saff · 2003
 
 **Limits** · The mathematical problem concerns repulsive Riesz energies on specified compact sets. The attraction, free motion and flux counting are additional ingredients.
 
+## U199
+
+**[On the final evolution of the n-body problem](https://www.sciencedirect.com/science/article/pii/0022039676901017)**
+
+C. Marchal and D. G. Saari · 1976
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and Theorem 1 on the final expansion of a system.
+
+**Supports** · Derives separation into subsystems distinguished by asymptotic velocities with internal distances of order at most time to the power two thirds in the linear expansion regime.
+
+**Limits** · The classical separation estimate has prior art. The two modified cores, the finite survival test and the operational quantum comparison in note 18 require their own hypotheses.
+
 ## U20
 
 **[A Precise Distance to the Host Galaxy of the Binary Neutron Star Merger GW170817 Using Surface Brightness Fluctuations](https://arxiv.org/pdf/1801.06080)**
@@ -1669,6 +1683,90 @@ M. Cantiello et al. · 2018
 **Supports** · HST 's F110W provide distance modulus 33.05±0.08±0.10 for random and systematic scales.
 
 **Limits** · Two filters share the distance step. It is assumed that the endpoint ratio is based on standard stellar models without modification due to new physics.
+
+## U200
+
+**[Asymptotic completeness in classical N-body systems](https://www.numdam.org/articles/10.5802/jedp.421/)**
+
+J. Dereziński · 1992
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Section 3, especially Theorem 3.1.
+
+**Supports** · Discusses existence of asymptotic velocity under force decay and the partition by limiting motion.
+
+**Limits** · An asymptotic velocity does not give the internal state of a group, a direction of recording or a bound on quantum communication by itself.
+
+## U201
+
+**[Asymptotic Convergence and the Coulomb Interaction](https://doi.org/10.1063/1.1704171)**
+
+J. D. Dollard · 1964
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and modified comparison dynamics for Coulomb scattering.
+
+**Supports** · Explains the importance of long-range terms in the reference evolution of scattering states.
+
+**Limits** · A long-range phase in scattering need not distinguish a new source setting in a localized receiver.
+
+## U202
+
+**[Quantum Superposition of Massive Objects and the Quantization of Gravity](https://arxiv.org/abs/1807.07015)**
+
+A. Belenchia, R. M. Wald, F. Giacomini, E. Castro-Ruiz, Č. Brukner and M. Aspelmeyer · 2018
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Gravitational case, discussion of the center of mass, the apparatus and the leading quadrupole.
+
+**Supports** · Inclusion of a complete apparatus can cancel a putative mass dipole in a gravitational experiment.
+
+**Limits** · The gravitational thought experiment includes physical constraints beyond the instantaneous pair Hamiltonians here. It does not establish confinement of quantum states in moving groups.
+
+## U203
+
+**[Statistical distinguishability between unitary operations](https://arxiv.org/abs/quant-ph/0102064)**
+
+A. Acín · 2001
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discrimination of two unitaries by their output states.
+
+**Supports** · Connects distinguishability of quantum evolutions to possible separations of output states.
+
+**Limits** · Repeated unrestricted application of a gate is a different resource from access to a single decaying interaction.
+
+## U204
+
+**[Upper bounds on entangling rates of bipartite Hamiltonians](https://arxiv.org/abs/0704.0964)**
+
+S. Bravyi · 2007
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and bipartite Hamiltonian bounds.
+
+**Supports** · Bounds the speed of entanglement generation in terms of the interaction and gives explicit ancillary-system considerations.
+
+**Limits** · Entanglement production and the success probability of reading a fresh classical choice are different quantities.
+
+## U205
+
+**[Probable Inference, the Law of Succession, and Statistical Inference](https://doi.org/10.1080/01621459.1927.10502953)**
+
+E. B. Wilson · 1927
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Journal of the American Statistical Association 22, 209–212.
+
+**Supports** · Provides the binomial score interval used for the sampled fractions in note 18.
+
+**Limits** · Sampling uncertainty excludes missed detections, integration error and assumptions about the distribution of histories.
 
 ## U21
 

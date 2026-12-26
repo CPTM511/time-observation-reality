@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    groups = model("separating_groups")
+    assert groups == json.loads((base / "separating_groups.json").read_text())
+    print("Research note 18 | both arms of 768 histories, certificates and two phase protocols reproduced")
     history = model("history_volume")
     assert history == json.loads((base / "history_volume.json").read_text())
     print("Research note 17 | energy grids and 256 histories with two integration settings reproduced")

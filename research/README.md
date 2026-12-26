@@ -262,6 +262,18 @@ A separate test followed 256 eight-particle histories. Many pairs passed a short
 
 [Read the proof](17-history-volume.md) · [Repeat the forecasts](../experiments/history_volume.py) · [Inspect the results](../experiments/history_volume.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.17)
 
+### Can distant survivors keep sharing news?
+
+Even if most particles disperse, a few stable pairs could keep time. In a four-particle universe we found an open set of histories where both pairs stay bound forever. A separate test counted how often a sufficient condition for survival was met without selecting the pairs in advance.
+
+![Two pairs can survive in all three ranks. A separate quantum calculation shows how distinguishability falls when the sender waits longer to choose a bit.](../figures/separating-groups.svg)
+
+The two pairs can have excellent records of the same early events. Learning something new about each other is harder. An interaction that falls as inverse distance can produce a phase that grows without limit. Most of that phase is also present when the source and receiver evolve independently. Only the small remainder can carry news.
+
+We allowed a receiver to wait as long as necessary, keep every reading and start with entanglement. A sufficiently late choice still becomes indistinguishable from a guess in the limit under the specified localization assumptions. A controlled source and receiver can beat this restriction by growing almost as fast as the distance between them. The underlying mechanical groups cannot grow that fast. The study leaves communication within one group and the use of travelling messengers open.
+
+[Read the argument](18-separating-groups.md) · [Run both tests](../experiments/separating_groups.py) · [Inspect the results](../experiments/separating_groups.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.18)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

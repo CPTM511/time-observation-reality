@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.18 · 2026-12-26
+
+[Can distant survivors keep sharing news?](research/18-separating-groups.md) · [Release notes](releases/v0.2.0-alpha.18.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Used classical separation estimates and a virial argument to connect persistent compact matter with groups receding at different velocities. Derived a sufficient test for two permanent pairs on the two outward branches.
+- Drew 768 synthetic four-body histories across three ranks. Retained all outcomes, tested two solver settings and separated numerical classifications from the proof for exact states.
+- Bounded the ability to read a fresh choice in a quantum model constrained to moving groups. Retained the divergent local phases in the removal control. An externally enlarged apparatus restores two successive perfect readings.
+- Added sources U199–U205, the proof, numerical protocols, figure and independent phase checks. The origin of new records inside a single group remains open.
+
 ## v0.2.0-alpha.17 · 2026-12-26
 
 [Can a universe fill itself with recorders?](research/17-history-volume.md) · [Release notes](releases/v0.2.0-alpha.17.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

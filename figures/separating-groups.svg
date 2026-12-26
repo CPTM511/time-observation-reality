@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="848" viewBox="0 0 1280 848" role="img" aria-labelledby="title desc">
+<title id="title">Can distant survivors keep sharing news?</title>
+<desc id="desc">An illustration of two pairs separating, followed by two distinct tests. Permanent pairs pass a sufficient numerical test in ranks two, three and four. In the controlled quantum test, the best chance of learning a fresh bit falls toward random guessing.</desc>
+<rect width="1280" height="848" rx="16" fill="#0d2135"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="46" y="59" font-size="37" font-weight="700" fill="#f4f8fe" text-anchor="start">Can distant survivors keep sharing news?</text>
+<text x="46" y="107" font-size="23" font-weight="700" fill="#96ccff" text-anchor="start">One outward branch</text>
+<text x="46" y="144" font-size="20" font-weight="400" fill="#c0d2e3" text-anchor="start">Each pair can stay bound as the distance</text>
+<text x="46" y="174" font-size="20" font-weight="400" fill="#c0d2e3" text-anchor="start">between the two pairs keeps growing.</text>
+<text x="46" y="209" font-size="20" font-weight="400" fill="#f4f8fe" text-anchor="start">A shared memory can outlast a useful link.</text>
+<line x1="605" y1="172" x2="1182" y2="227" stroke="#ffca7e" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 8"/>
+<line x1="595" y1="164" x2="615" y2="180" stroke="#ffca7e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="595" cy="164" r="6.8" fill="#ffca7e"/>
+<circle cx="615" cy="180" r="6.8" fill="#ffca7e"/>
+<line x1="784" y1="198" x2="804" y2="182" stroke="#ffca7e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="784" cy="198" r="6.8" fill="#ffca7e"/>
+<circle cx="804" cy="182" r="6.8" fill="#ffca7e"/>
+<line x1="973" y1="200" x2="993" y2="216" stroke="#ffca7e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="973" cy="200" r="6.8" fill="#ffca7e"/>
+<circle cx="993" cy="216" r="6.8" fill="#ffca7e"/>
+<line x1="1162" y1="234" x2="1182" y2="218" stroke="#ffca7e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1162" cy="234" r="6.8" fill="#ffca7e"/>
+<circle cx="1182" cy="218" r="6.8" fill="#ffca7e"/>
+<line x1="605" y1="128" x2="1182" y2="73" stroke="#55e0c6" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 8"/>
+<line x1="595" y1="136" x2="615" y2="120" stroke="#55e0c6" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="595" cy="136" r="6.8" fill="#55e0c6"/>
+<circle cx="615" cy="120" r="6.8" fill="#55e0c6"/>
+<line x1="784" y1="102" x2="804" y2="118" stroke="#55e0c6" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="784" cy="102" r="6.8" fill="#55e0c6"/>
+<circle cx="804" cy="118" r="6.8" fill="#55e0c6"/>
+<line x1="973" y1="100" x2="993" y2="84" stroke="#55e0c6" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="973" cy="100" r="6.8" fill="#55e0c6"/>
+<circle cx="993" cy="84" r="6.8" fill="#55e0c6"/>
+<line x1="1162" y1="66" x2="1182" y2="82" stroke="#55e0c6" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1162" cy="66" r="6.8" fill="#55e0c6"/>
+<circle cx="1182" cy="82" r="6.8" fill="#55e0c6"/>
+<text x="877" y="157" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="middle">Time from minimum size   →</text>
+<line x1="46" y1="260" x2="1234" y2="260" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="625" y1="288" x2="625" y2="644" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="306" font-size="27" font-weight="700" fill="#55e0c6" text-anchor="start">Two permanent pairs</text>
+<text x="46" y="343" font-size="19" font-weight="400" fill="#c0d2e3" text-anchor="start">Histories passing the mechanical test by time 128</text>
+<text x="46" y="373" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">256 draws at each rank, counting either branch</text>
+<text x="48" y="436" font-size="21" font-weight="400" fill="#f4f8fe" text-anchor="start">Rank 2</text>
+<line x1="165" y1="429" x2="501.0" y2="429" stroke="#55e0c6" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="165" y1="429" x2="238.5" y2="429" stroke="#96ccff" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="525.0" y="437" font-size="22" font-weight="700" fill="#f4f8fe" text-anchor="start">32</text>
+<text x="48" y="501" font-size="21" font-weight="400" fill="#f4f8fe" text-anchor="start">Rank 3</text>
+<line x1="165" y1="494" x2="333.0" y2="494" stroke="#55e0c6" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="165" y1="494" x2="196.5" y2="494" stroke="#96ccff" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="357.0" y="502" font-size="22" font-weight="700" fill="#f4f8fe" text-anchor="start">16</text>
+<text x="48" y="566" font-size="21" font-weight="400" fill="#f4f8fe" text-anchor="start">Rank 4</text>
+<line x1="165" y1="559" x2="312.0" y2="559" stroke="#55e0c6" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="165" y1="559" x2="196.5" y2="559" stroke="#96ccff" stroke-width="19" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="336.0" y="567" font-size="22" font-weight="700" fill="#f4f8fe" text-anchor="start">14</text>
+<text x="46" y="615" font-size="18" font-weight="400" fill="#96ccff" text-anchor="start">Both branches passed in 7, 3 and 3 draws.</text>
+<text x="46" y="644" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">An inconclusive test can miss a surviving pair.</text>
+<text x="665" y="306" font-size="27" font-weight="700" fill="#ffca7e" text-anchor="start">A new bit sent later</text>
+<text x="665" y="343" font-size="19" font-weight="400" fill="#c0d2e3" text-anchor="start">Best advantage over a random guess</text>
+<text x="665" y="373" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">Fixed quantum receivers with unlimited waiting</text>
+<text x="667" y="426" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">10⁻⁵</text>
+<line x1="743" y1="420" x2="1206" y2="420" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="667" y="492" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">10⁻⁷</text>
+<line x1="743" y1="486" x2="1206" y2="486" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="667" y="558" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="start">10⁻⁹</text>
+<line x1="743" y1="552" x2="1206" y2="552" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="751" cy="418.075" r="6.5" fill="#ffca7e"/>
+<text x="751" y="608" font-size="18" font-weight="400" fill="#f4f8fe" text-anchor="middle">16</text>
+<line x1="751" y1="418.075" x2="860" y2="456.983" stroke="#ffca7e" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="860" cy="456.983" r="6.5" fill="#ffca7e"/>
+<text x="860" y="608" font-size="18" font-weight="400" fill="#f4f8fe" text-anchor="middle">32</text>
+<line x1="860" y1="456.983" x2="969" y2="496.291" stroke="#ffca7e" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="969" cy="496.291" r="6.5" fill="#ffca7e"/>
+<text x="969" y="608" font-size="18" font-weight="400" fill="#f4f8fe" text-anchor="middle">64</text>
+<line x1="969" y1="496.291" x2="1078" y2="535.809" stroke="#ffca7e" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1078" cy="535.809" r="6.5" fill="#ffca7e"/>
+<text x="1078" y="608" font-size="18" font-weight="400" fill="#f4f8fe" text-anchor="middle">128</text>
+<line x1="1078" y1="535.809" x2="1187" y2="575.434" stroke="#ffca7e" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1187" cy="575.434" r="6.5" fill="#ffca7e"/>
+<text x="1187" y="608" font-size="18" font-weight="400" fill="#f4f8fe" text-anchor="middle">256</text>
+<text x="963" y="644" font-size="18" font-weight="400" fill="#c0d2e3" text-anchor="middle">Time of the fresh choice</text>
+<line x1="46" y1="677" x2="1234" y2="677" stroke="#37556d" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="722" font-size="25" font-weight="700" fill="#96ccff" text-anchor="start">What would restore contact?</text>
+<text x="46" y="764" font-size="21" font-weight="400" fill="#f4f8fe" text-anchor="start">A source and receiver growing almost as fast as their separation can exchange two successive bits.</text>
+<text x="46" y="802" font-size="19" font-weight="400" fill="#c0d2e3" text-anchor="start">That design requires external control, a blank register and growth beyond what the unforced group permits.</text>
+</g>
+</svg>

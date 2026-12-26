@@ -20,6 +20,7 @@ import dimension_figure
 import expansion_figure
 import capture_figure
 import volume_figure
+import separation_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -75,6 +76,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert separation_figure.render() == separation_figure.OUT.read_text(), "Run python3 tools/separation_figure.py"
     assert volume_figure.render() == volume_figure.OUT.read_text(), "Run python3 tools/volume_figure.py"
     assert capture_figure.render() == capture_figure.OUT.read_text(), 'Run python3 tools/capture_figure.py'
     assert expansion_figure.render() == expansion_figure.OUT.read_text(), "Run python3 tools/expansion_figure.py"
@@ -1030,6 +1032,68 @@ def history_volume():
     print("Research note 17 | checked time and cost powers, line energies and finite trial counts.")
 
 
+def separating_groups():
+    """Check the stored roots, work bound and two phase regimes without the simulation."""
+    from math import exp, fsum, log, pi, sin
+    data = read(EXP / "separating_groups.json")
+    assert data["samples"] == 256 and data["times"] == [0, 4, 16, 64, 128]
+    assert data["tolerance"] == [1e-8, 1e-10]
+    assert data["radii"] == [1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256]
+    assert [r["rank"] for r in data["census"]] == [2, 3, 4]
+    assert [r["core"] for r in data["witness"]] == [2, 3]
+    for row in data["witness"]:
+        c = 2 if row["core"] == 2 else 11/4
+        threshold = sqrt(1/18 if c == 2 else 5/27)
+        a = sqrt(31.75-1.5**2)
+        bound = c*1.5*a/((a-1.5)**3*sqrt(4/3))
+        assert abs(threshold-row["escape_threshold"]) < 6e-11
+        assert abs(bound-row["excitation_bound"]) < 6e-11 and bound < threshold
+    for j, row in enumerate(data["census"]):
+        assert row["seed"] == 260020+j
+        assert row["proposed_accepted"] == [[8192, 318], [20480, 265], [57344, 270]][j]
+        assert row["drift_below"] == [1e-6, 1e-8]
+        assert row["first_loose"] == row["first_tight"] and row["changed_arms"] == 0
+        arms = [[int(c, 16) for c in s] for s in row["first_tight"]]
+        assert len(arms) == 2 and all(len(x) == 256 for x in arms)
+        cumulative = []
+        for t in range(5):
+            ns = [sum(0 < x <= 3*(t+1) for x in pair) for pair in zip(*arms)]
+            cumulative.append([256-ns.count(0), ns.count(2)])
+        assert cumulative == row["at_least_one_and_both"]
+        assert cumulative[:2] == [[0, 0], [0, 0]]
+        assert cumulative[2:] == [[[1, 0], [18, 4], [32, 7]],
+                                  [[0, 0], [7, 2], [16, 3]],
+                                  [[0, 0], [5, 1], [14, 3]]][j]
+    fixed = data["phases"]["fixed"]
+    assert [r["start"] for r in fixed] == [16, 32, 64, 128, 256]
+    for r in fixed:
+        t = r["start"]
+        # Sum the integrated geometric series for the fixed offsets.
+        theta = fsum((4**k-2*3**k+2**k-2)*(.5/t)**k*(2/k-1/t) for k in range(4, 42, 2))
+        assert abs(theta*t**4-r["phase_scaled"]) < 6e-10
+        assert abs(.5*sin(.5*theta)-r["advantage"]) < 6e-18
+    # Independently integrate the widening protocol in u = log(t).
+    # The attractive part has elementary integrals. Only the small correction
+    # from the inverse-square term needs Simpson quadrature.
+    terms = [(k, 2*(1-2*(.75)**(2*k)+(.5)**(2*k)-2*(.25)**(2*k))) for k in range(2, 37)]
+    def phase(a, b):
+        leading = fsum(c*(log(b/a) if k == 2 else (a**(1-k/2)-b**(1-k/2))/(k/2-1))
+                       for k, c in terms)
+        if a >= 64:
+            return leading
+        step = min(b-a, 40)/800
+        def correction(u):
+            return .5*exp(-u)*fsum((2*k+1)*c*u**(-k/2) for k, c in terms)
+        return leading-step/3*fsum((1 if i in (0, 800) else 4 if i % 2 else 2)*correction(a+i*step)
+                                   for i in range(801))
+    windows = data["phases"]["widening"]
+    assert [r["log_start"] for r in windows] == [16., 64., 256.]
+    for r in windows:
+        a, b, c = r["log_start"], r["log_first"], r["log_second"]
+        assert a < b < c and abs(phase(a, b)-pi) < 1e-9 and abs(phase(b, c)-pi) < 1e-9
+    print("Research note 18 | checked both arms, pair bounds and two successive phase readings.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1054,6 +1118,7 @@ def main():
     relational_expansion()
     expansion_signals()
     history_volume()
+    separating_groups()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

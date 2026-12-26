@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Could the need to remember explain why space has three dimensions?**
+**Can two distant worlds share a past long after they lose the ability to exchange news?**
 
-Imagine choosing any instant in the early life of a model universe. Look for pairs of particles close enough together and moving slowly enough relative to one another to hold a record. You can choose the partners after seeing everything that happens. How many suitable pairs can you find at once?
+Imagine two clocks built from pairs of particles. The particles in each clock stay together while the clocks drift apart. Each clock still feels the other. If the effect keeps accumulating, could one clock always find out about a new event at the other, simply by waiting long enough?
 
-[Our latest study](research/17-history-volume.md) counts complete histories under two reversible forces. An earlier [prepared encounter](research/16-capture-signals.md) left the same bit in two new bonds. When we let the whole system evolve without aiming the particles, finding even a fixed fraction of suitable pairs becomes increasingly unlikely as the population grows. A small group can bind so tightly that much of the remaining motion is too fast for pairs to stay together.
+[Our latest study](research/18-separating-groups.md) finds that two pairs can stay bound indefinitely in two, three and four dimensions. In the finite mechanical model, persistent matter also forces the universe to split into groups moving apart. The law leaves room for a community to survive within one group.
 
-In this model, choosing histories for abundant pairs alone favors two dimensions over three and four. The calculation covers the period when the overall density is still high. A few long-lived systems might keep exchanging news long after most matter has dispersed.
+The surprise comes from a separate quantum test. A large phase can keep accumulating even as the part that reveals a fresh choice becomes too small to read reliably. Keeping the same memories and local clock signals while removing the joint interaction makes less and less difference to a late reader. Making the devices grow almost as fast as the distance between them restores communication, at a cost the unforced model cannot meet.
 
-[See the comparison](research/README.md#can-a-universe-fill-itself-with-recorders). The next question is whether even one such group can receive successive messages, keep the earlier ones and agree on a past without starting with identical records.
+[See the comparison](research/README.md#can-distant-survivors-keep-sharing-news). The next question concerns life inside one surviving group. Can its members keep making and checking new memories without a supply of prepared messages, blank registers or an outside clock?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

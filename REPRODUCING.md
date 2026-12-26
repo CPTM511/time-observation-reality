@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–17 clone with `--branch v0.2.0-alpha.17`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–18 clone with `--branch v0.2.0-alpha.18`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 18](research/18-separating-groups.md) | Sample 256 four-body histories in each of three ranks. Check both arms at five times and two solver tolerances. Reproduce every classification, the analytical example and two quantum phase calculations. The verifier also integrates the phase by a separate series calculation. | The two-pair test is sufficient and can miss survivors. Numerical trajectories have no rigorous error enclosures. The quantum calculation grants localized states, perfect local control and a fixed number of particles. |
 | [Research note 17](research/17-history-volume.md) | Recompute compressed grid energies, kinetic and time powers, then draw 256 eight-body histories. Test both orientations and two start times with rotated velocities and no-force controls. Repeat with a hundredfold tighter integration tolerance. All stored summaries must match. | The large-population proof is analytical. The numerical test concerns sampled pair energies, a supplied intervention and a per-history calibration. It cannot estimate frequencies of observers. |
 | [Research note 16](research/16-capture-signals.md) | Integrate the velocity distribution for six grid sizes. Check displacement multiplicities against direct sums on the smaller grids. Run 30 capture histories, six comparisons with another integrator, displaced and uncoupled controls, and six fourteen-body systems. The replay allows 2e-6 absolute difference in stored trajectory and control floats. Other entries must match after rounding. | A common threshold distinguishes both new bonds at 21 sampled times. Both controls fail to bind. Some regions unbind while others capture on the same expanding branch. Grid results are conditional expected counts at one instant. |
 | [Research note 15](research/15-relational-expansion.md) | Check the limiting bond distribution by quadrature in two different coordinates. Compare importance weights at two finite cutoffs. Run the seven-particle trajectories with two integrators, reverse velocities and remove source coupling. The replay allows an absolute difference below 2e-8 for stored trajectory extrema and method differences. Other fields must match after recorded rounding. | Under zero angular momentum the largest compact fractions at one, two and four equilibrium lengths occur at ranks two, three and four. Prepared signals are readable on both branches. Two revised potentials give equal radial coefficients and opposite angular shifts. The S2 comparison uses published results only. |
