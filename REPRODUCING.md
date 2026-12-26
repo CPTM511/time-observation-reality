@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–21 clone with `--branch v0.2.0-alpha.21`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–22 clone with `--branch v0.2.0-alpha.22`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 22](research/22-shared-scattering.md) | Recompute polarization transfer, 20,480 paired preparations, 1,024 schedule comparisons, three isolated readouts and ten six-pulse field integrations. | The direct periodic field checks allow absolute differences below 2e-7 on stored real numbers. Other summaries are compared at saved precision. A calibrated classical field supplies no quantum measurement theory. |
 | [Research note 21](research/21-internal-standards.md) | Generate 768 constrained histories and a saturation example. Compare two descriptions of occupation dynamics, then compute relative-phase readouts and exact binomial tails. | Synthetic ensembles and ideal quantum measurement models only. A finite dimension test needs an independently controlled signal and receiver. |
 | [Research note 20](research/20-growing-space.md) | Build five finite reversible operators, test sector ages and arm reductions, enumerate balanced one-bit encodings through three events and compare selective returns, noisy copies, port histories and replay. | A four-pair cap allows exact tests of four removals. The infinite law is treated analytically. No cosmological data enter the program. |
 | [Research note 19](research/19-renewing-records.md) | Enumerate 35,088 classical states across six sizes, count complete reader transcripts, reverse the update, perturb both inputs and disconnect the reported source. Form full quantum branch matrices for one through three pairs, test the return with and without the halfway measurement, and enumerate four chain lengths. | The continuous result is analytical. The exact finite counts and rounded matrix summaries must match. The quantum comparison uses ideal operations and no external data. |

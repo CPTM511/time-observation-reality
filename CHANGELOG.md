@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.22 · 2026-12-26
+
+[Can the force that binds matter give it a common past?](research/22-shared-scattering.md) · [Release notes](releases/v0.2.0-alpha.22.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Tested a reversible field whose attraction binds localized waves and makes two disjoint groups respond to a retained signal. Derived a binding identity and a bound on the number of readable pairs.
+- Proved a preparation bound for redundant records. Compared a common internal reference with independent random orientations, reversed the collisions and checked two encounter orders on 1,024 triples.
+- Checked the scattering predictions against ten six-pulse field evolutions and three isolated controls. Reported the coarse-grid discrepancy, refinements, radiating inputs and a prospective displacement experiment.
+- Added source notes U229–U237, the full English derivation, figure, programs and offline checks. No new empirical data or release attachments.
+
 ## v0.2.0-alpha.21 · 2026-12-26
 
 [Can an expanding universe count its own degrees of freedom?](research/21-internal-standards.md) · [Release notes](releases/v0.2.0-alpha.21.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

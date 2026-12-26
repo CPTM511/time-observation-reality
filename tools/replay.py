@@ -44,6 +44,24 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    scattering = model("shared_scattering")
+    saved = json.loads((base / "shared_scattering.json").read_text())
+    def compare_fields(x, y):
+        if isinstance(y, dict):
+            assert x.keys() == y.keys()
+            for key in y:
+                compare_fields(x[key], y[key])
+        elif isinstance(y, list):
+            assert len(x) == len(y)
+            for xx, yy in zip(x, y):
+                compare_fields(xx, yy)
+        elif isinstance(y, float):
+            assert abs(x-y) < 2e-7, (x, y)
+        else:
+            assert x == y
+    compare_fields(scattering.pop("field"), saved.pop("field"))
+    assert scattering == saved
+    print("Research note 22 | pulse records, field evolution and reversed encounters reproduced")
     standards = model("internal_standards")
     assert standards == json.loads((base / "internal_standards.json").read_text())
     print("Research note 21 | relational histories, occupation coding and internal references reproduced")

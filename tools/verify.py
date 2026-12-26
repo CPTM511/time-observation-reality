@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import scattering_figure
 import standards_figure
 import growth_figure
 import renewal_figure
@@ -79,6 +80,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert scattering_figure.render() == scattering_figure.OUT.read_text(), "Run python3 tools/scattering_figure.py"
     assert standards_figure.render() == standards_figure.OUT.read_text(), "Run python3 tools/standards_figure.py"
     assert growth_figure.render() == growth_figure.OUT.read_text(), "Run python3 tools/growth_figure.py"
     assert renewal_figure.render() == renewal_figure.OUT.read_text(), "Run python3 tools/renewal_figure.py"
@@ -1232,6 +1234,56 @@ def internal_standards():
     print("Research note 21 | checked size minima, conversion, clock limits and trial errors.")
 
 
+def shared_scattering():
+    """Independent scalar recursion, marks, delays, controls and refinement checks."""
+    from math import log
+    d = read(EXP / "shared_scattering.json")
+    assert [r["z"] for r in d["predictions"]] == [0, .5]
+    for row in d["predictions"]:
+        # Column ratio of the source in an aligned frame, independent of its phase.
+        w = complex(row["z"]/(1-row["z"]))**.5
+        outputs = []
+        for v, remaining in zip((-1, -3, 2, 0), row["remaining"], strict=True):
+            delta = (4-v)/2
+            outputs.append(2j*w/(delta*(1+abs(w)**2)+2j))
+            w *= delta/(delta+2j)
+            assert abs(remaining-abs(w)**2/(1+abs(w)**2)) < 6e-9
+        for j in range(2):
+            p, q = outputs[2*j:2*j+2]
+            mark = abs(p-q)**2/((1+abs(p)**2)*(1+abs(q)**2))
+            assert abs(mark-row["contrast"][j]) < 6e-9
+            assert abs(.5*log(5*(5-4*mark))-row["advance"][j]) < 6e-9
+    assert [r["cap"] for r in d["preparation"]] == [0, .001, .01, .1, 1]
+    assert [r["both_respond"] for r in d["preparation"]] == [4096,4096,2825,99,2]
+    for r in d["preparation"]:
+        assert r["draws"] == 4096 and 0 <= r["both_respond"] <= min(r["both"])
+        for count, (a, b) in zip(r["both"], r["correct"], strict=True):
+            assert max(0, a+b-r["draws"]) <= count <= min(a,b)
+    assert all(abs(m-.5) < .02 for row in d["preparation"][-1]["means"] for m in row)
+    assert d["ordering"] == {"samples":1024, "projector_difference_below_1e_10":True}
+    assert [r["mark"] for r in d["isolated"]] == [0]+d["predictions"][1]["contrast"]
+    for r in d["isolated"]:
+        assert abs(r["advance"]-.5*log(5*(5-4*r["mark"]))) < 4e-5
+        assert r["reversed_error_below_1e_7"]
+    runs = d["field"]
+    assert [(r["dx"],r["dt"],r["scale"],r["z"]) for r in runs] == [
+        (dx,dt,scale,z) for dx,dt,scale in [(.25,.02,1),(.125,.01,1),(.125,.005,1),
+                                          (.125,.01,1.5),(.125,.005,1.5)] for z in (0,.5)]
+    for r in runs:
+        assert list(map(len, r["contrast"])) == [3, 2]
+        assert all((x>.02) == bool(r["z"]) for seq in r["contrast"] for x in seq)
+        assert r["mass_error"] < .01 and r["energy_error"] < .0003 and r["charge_error"] < 1e-6
+    for z in (0, 1):
+        expected = d["predictions"][z]
+        errors = [max(abs(a-b) for a,b in zip(r["advance"],expected["advance"],strict=True))
+                  for r in runs[z:6:2]]
+        assert errors[0] > errors[1] > errors[2] and errors[2] < .0011
+        assert runs[z+4]["ray_gap"] < .00018
+        for seq, target in zip(runs[z+4]["contrast"], expected["contrast"], strict=True):
+            assert max(abs(a-target) for a in seq) < 2.4e-5
+    print("Research note 22 | checked binding-channel predictions, records and calibration controls.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1260,6 +1312,7 @@ def main():
     renewing_records()
     growing_space()
     internal_standards()
+    shared_scattering()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

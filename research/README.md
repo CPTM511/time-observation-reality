@@ -318,6 +318,24 @@ There is a deeper limit. When every possible site has a name, an account in whic
 
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
+### Can the force that binds matter give it a common past?
+
+Imagine a messenger that passes two groups and keeps going. Something remains behind in each group that changes what happens the next time its members meet. Could all three roles, messenger, memory and reader, come from the same material?
+
+In a model of two interacting wave components, one attraction holds packets together and lets them exchange part of their internal orientation. A pair can keep the difference between its two orientations. The next time one member overtakes the other, this difference affects the distance each one moves.
+
+![The messenger passes two pairs. Their later encounters respond to the message. When receiver directions are randomized, only two of 4,096 preparations pass both settings.](../figures/shared-scattering.svg)
+
+*The upper panel shows how the same field carries a signal and responds to it. Each test in the lower panel holds four receivers fixed while changing the signal. A pass requires both pairs to give the right answer for both settings.*
+
+The first attempt succeeds with receivers prepared in a common direction. Rotating the entire arrangement preserves the result. Making the receivers independent and directionless leaves no information about this message in their relative polarizations. The two apparent successes in the last group are selected by comparing both settings. A reader gets only one setting at a time.
+
+**What would it take to remember a sequence?** Three packets can collide in two different orders and leave exactly the same final polarizations. And reversing a complete encounter can remove both groups’ records together. A mechanism for keeping a trace of one event still leaves the origin of a shared direction of time open.
+
+[Read the argument](22-shared-scattering.md) · [Run the test](../experiments/shared_scattering.py) · [Inspect the results](../experiments/shared_scattering.json) · [Release notes](../releases/v0.2.0-alpha.22.md) · [Join the discussion](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+[Back to the guide](#an-illustrated-guide-to-the-research)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

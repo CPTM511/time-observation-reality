@@ -6,13 +6,21 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 22](research/22-shared-scattering.md) finds a genuine common mechanism in a restricted field model. The attraction that supports localized, orbitally stable packets also changes their internal directions in collisions. One moving packet writes a chosen bit into two disjoint pairs. A later collision in each pair responds to what was retained. Both the signal and the receivers are states of the same field. A norm budget limits how many pairs can reach a given contrast.
+
+**A common reference can be entirely internal.** Rotate the whole preparation together and every single incoming direction can look random while both groups remain reliable. If the receivers instead have independent uniform orientations, the resulting relative polarization records carry zero information about the chosen signal direction. A bound on the preparation needed for redundant records quantifies this distinction. The calculation still grants a line, time parameter, special incoming packets and geometry.
+
+**Two records of one cause do not establish a chronology.** Reversing complete encounters undoes both records. In another test, exchanging the order of collisions leaves all final polarizations unchanged. A reference prepared in advance still explains the positive example. The pulses within a pair separate, and no persistent observer, thermodynamic arrow or experience follows. We next need to test whether bounded groups can generate and renew their own references, keep the order of multiple events and account for the shared orientation of their memories.
+
+## Can an expanding universe count its own degrees of freedom?
+
 [Research note 21](research/21-internal-standards.md) starts without an assigned spatial grid, external clock, source or observer. Requiring arbitrary changes of basis at every point removes a single matrix's spectral force. A pair can carry opposite charges and recover an effective repulsion. The two internal readings have the same rate. A size identity bounds their different origins, yet simultaneous minima are exceptional in the specified family. The parts can disagree about expansion even while the total grows.
 
 **The candidate fails to make its own observers.** Typical simple velocity spectra disperse. Moving the first encounter while keeping the second clock fixed creates no response in that channel. No local recorder, causal signal network or common memory direction has been derived. This separates a shared constraint from actual transmission.
 
 **Some forms of creation and revelation are exactly equivalent.** For a fixed set of possible sites and terms with specified support, representing absence by a single vacancy preserves the generator, energy spectrum, supports and every internal measurement including clock readings. The equivalence does not require the external controller in note 20. It does require the same available operations and possible site names.
 
-A separate quantum experiment can test a restricted dimension ceiling by removing relative phase at fixed energy populations. Two ordinary success scores of 37.5% become 25% and 37.5% in the specified alternatives. An unaccounted entangled memory can yield 50% even with the smaller carrier. The experiment has been calculated and has yet to be performed. We next need an interaction that both binds the measuring systems and transports independently checkable information.
+A separate quantum experiment can test a restricted dimension ceiling by removing relative phase at fixed energy populations. Two ordinary success scores of 37.5% become 25% and 37.5% in the specified alternatives. An unaccounted entangled memory can yield 50% even with the smaller carrier. The experiment has been calculated and has yet to be performed. Note 22 tests whether a binding interaction can transport independently checkable information when a spatial line and time parameter are supplied.
 
 ## Does expanding space create information?
 

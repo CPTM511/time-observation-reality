@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1050" viewBox="0 0 1240 1050" role="img" aria-labelledby="head desc">
+<title id="head">One signal, two physical records</title>
+<desc id="desc">The carrier passes four pulses in two groups. Each group later collides internally. The proportion of preparations correctly responding to both choices falls as the incoming polarization directions are randomized.</desc>
+<rect width="1240" height="1050" rx="14" fill="#f8fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="52" y="60" font-size="37" text-anchor="start" font-weight="700" fill="#102e42">One signal, two physical records</text>
+<text x="52" y="102" font-size="21" text-anchor="start" font-weight="400" fill="#465e71">A moving pulse changes four others. Each pair later collides and responds to its own stored state.</text>
+<text x="54" y="143" font-size="17" text-anchor="start" font-weight="400" fill="#465e71">Time</text>
+<path d="M105 160.0 L920 160.0" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="166.0" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">0</text>
+<path d="M105 259.4 L920 259.4" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="265.4" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">28</text>
+<path d="M105 344.6 L920 344.6" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="350.6" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">52</text>
+<path d="M105 415.6 L920 415.6" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="421.6" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">72</text>
+<path d="M105 486.59999999999997 L920 486.59999999999997" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="492.59999999999997" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">92</text>
+<path d="M105 543.4 L920 543.4" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="86" y="549.4" font-size="17" text-anchor="end" font-weight="400" fill="#465e71">108</text>
+<path d="M405.0 160.0 L901.8 543.4" stroke="#b24617" stroke-width="4" stroke-linecap="round"/>
+<path d="M432.6 160.0 L308.4 543.4" stroke="#006b5e" stroke-width="4" stroke-linecap="round"/>
+<path d="M497.0 160.0 L124.40000000000003 543.4" stroke="#006b5e" stroke-width="4" stroke-linecap="round"/>
+<path d="M524.6 160.0 L773.0 543.4" stroke="#285aab" stroke-width="4" stroke-linecap="round"/>
+<path d="M736.2 160.0 L736.2 543.4" stroke="#285aab" stroke-width="4" stroke-linecap="round"/>
+<circle cx="427.08" cy="177.04" r="7" stroke="#fff" stroke-width="2" fill="#b24617"/>
+<circle cx="457.57142857142856" cy="200.57142857142856" r="7" stroke="#fff" stroke-width="2" fill="#b24617"/>
+<circle cx="644.2" cy="344.6" r="7" stroke="#fff" stroke-width="2" fill="#b24617"/>
+<circle cx="736.2" cy="415.6" r="7" stroke="#fff" stroke-width="2" fill="#b24617"/>
+<circle cx="400.4" cy="259.4" r="10" stroke="#fff" stroke-width="2" fill="#006b5e"/>
+<text x="380.4" y="252.39999999999998" font-size="23" text-anchor="end" font-weight="700" fill="#006b5e">A</text>
+<circle cx="736.2" cy="486.59999999999997" r="10" stroke="#fff" stroke-width="2" fill="#285aab"/>
+<text x="716.2" y="479.59999999999997" font-size="23" text-anchor="end" font-weight="700" fill="#285aab">B</text>
+<text x="175.00000000000003" y="578" font-size="17" text-anchor="middle" font-weight="400" fill="#465e71">−200</text>
+<text x="405.0" y="578" font-size="17" text-anchor="middle" font-weight="400" fill="#465e71">0</text>
+<text x="635.0" y="578" font-size="17" text-anchor="middle" font-weight="400" fill="#465e71">200</text>
+<text x="865.0" y="578" font-size="17" text-anchor="middle" font-weight="400" fill="#465e71">400</text>
+<text x="514" y="609" font-size="19" text-anchor="middle" font-weight="400" fill="#465e71">Position in model units</text>
+<path d="M961 177 L1001 177" stroke="#b24617" stroke-width="4" stroke-linecap="round"/>
+<text x="1018" y="184" font-size="20" text-anchor="start" font-weight="600" fill="#b24617">Signal</text>
+<path d="M961 221 L1001 221" stroke="#006b5e" stroke-width="4" stroke-linecap="round"/>
+<text x="1018" y="228" font-size="20" text-anchor="start" font-weight="600" fill="#006b5e">Pair A</text>
+<path d="M961 265 L1001 265" stroke="#285aab" stroke-width="4" stroke-linecap="round"/>
+<text x="1018" y="272" font-size="20" text-anchor="start" font-weight="600" fill="#285aab">Pair B</text>
+<text x="960" y="345" font-size="20" text-anchor="start" font-weight="700" fill="#102e42">Final contrast</text>
+<text x="960" y="386" font-size="22" text-anchor="start" font-weight="600" fill="#006b5e">A    0.04111</text>
+<text x="960" y="422" font-size="22" text-anchor="start" font-weight="600" fill="#285aab">B    0.15054</text>
+<text x="960" y="477" font-size="19" text-anchor="start" font-weight="400" fill="#465e71">Both exceed</text>
+<text x="960" y="504" font-size="19" text-anchor="start" font-weight="400" fill="#465e71">the 0.02 cutoff.</text>
+<text x="52" y="653" font-size="18" text-anchor="start" font-weight="400" fill="#465e71">Lines show free trajectories. Collision shifts and the receding compensation pulse are omitted.</text>
+<path d="M52 679 L1188 679" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="52" y="733" font-size="30" text-anchor="start" font-weight="700" fill="#102e42">How much preparation do the records need?</text>
+<text x="52" y="773" font-size="20" text-anchor="start" font-weight="400" fill="#465e71">Both pairs must switch correctly when the same incoming signal changes. Each column tests 4,096 starts.</text>
+<text x="62" y="842" font-size="30" text-anchor="start" font-weight="700" fill="#006b5e">4,096</text>
+<path d="M62 871 L242 871" stroke="#d5dfe4" stroke-width="11" stroke-linecap="round"/>
+<rect x="62" y="865" width="180.0" height="12" fill="#006b5e"/>
+<text x="62" y="917" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Aligned</text>
+<text x="295" y="842" font-size="30" text-anchor="start" font-weight="700" fill="#006b5e">4,096</text>
+<path d="M295 871 L475 871" stroke="#d5dfe4" stroke-width="11" stroke-linecap="round"/>
+<rect x="295" y="865" width="180.0" height="12" fill="#006b5e"/>
+<text x="295" y="917" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">0.1%</text>
+<text x="528" y="842" font-size="30" text-anchor="start" font-weight="700" fill="#006b5e">2,825</text>
+<path d="M528 871 L708 871" stroke="#d5dfe4" stroke-width="11" stroke-linecap="round"/>
+<rect x="528" y="865" width="124.1455078125" height="12" fill="#006b5e"/>
+<text x="528" y="917" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">1%</text>
+<text x="761" y="842" font-size="30" text-anchor="start" font-weight="700" fill="#b24617">99</text>
+<path d="M761 871 L941 871" stroke="#d5dfe4" stroke-width="11" stroke-linecap="round"/>
+<rect x="761" y="865" width="4.3505859375" height="12" fill="#b24617"/>
+<text x="761" y="917" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">10%</text>
+<text x="994" y="842" font-size="30" text-anchor="start" font-weight="700" fill="#b24617">2</text>
+<path d="M994 871 L1174 871" stroke="#d5dfe4" stroke-width="11" stroke-linecap="round"/>
+<rect x="994" y="865" width="0.087890625" height="12" fill="#b24617"/>
+<text x="994" y="917" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Full sphere</text>
+<text x="52" y="976" font-size="19" text-anchor="start" font-weight="400" fill="#465e71">The percentage is the fraction of polarization directions allowed to each incoming receiver pulse.</text>
+<text x="52" y="1010" font-size="18" text-anchor="start" font-weight="400" fill="#465e71">These are classical field calculations and synthetic draws. No experimental data enter the chart.</text>
+</g>
+</svg>

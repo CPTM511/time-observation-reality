@@ -2118,6 +2118,20 @@ W. Hoeffding · 1963
 
 **Limits** · The planned trial counts assume independence. Persistent memory and systematic device errors need independent controls.
 
+## U229
+
+**[Inelastic Collision and Switching of Coupled Bright Solitons in Optical Fibers](https://arxiv.org/abs/solv-int/9703008)**
+
+R. Radhakrishnan, M. Lakshmanan and J. Hietarinta · 1997, v2
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and two-soliton solution.
+
+**Supports** · Two coupled bright pulses can exchange intensity between components in a collision.
+
+**Limits** · Switching in selected preparations does not demonstrate spontaneous formation of recorders.
+
 ## U23
 
 **[Limits on the number of spacetime dimensions from GW170817](https://arxiv.org/pdf/1801.08160)**
@@ -2131,6 +2145,118 @@ K. Pardo et al. · 2018
 **Supports** · Gravitational and electromagnetic distances for GW170817 favor about four spacetime dimensions under the specified model of leakage.
 
 **Limits** · The inference depends on propagation, screening and the distance calibration. It gives no selection rule for observers.
+
+## U230
+
+**[Polarization scattering by soliton-soliton collisions](https://arxiv.org/abs/solv-int/9712020)**
+
+V. S. Shchesnovich · 1997, v4 2003
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equations (3)–(7) for polarization and arrival shifts.
+
+**Supports** · Gives an input-to-output transformation for the two polarization rays and a shift depending on overlap.
+
+**Limits** · Velocity conventions and scalar phases require translation. Our delay test uses the spatial advance in normalized field units.
+
+## U231
+
+**[N-soliton collision in the Manakov model](https://arxiv.org/abs/nlin/0302059)**
+
+T. Tsuchida · 2003, v4 2004
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Theorems 3.1 and 5.4 on asymptotic scattering and factorization.
+
+**Supports** · The integrable multi-soliton collision decomposes into consistent pair maps.
+
+**Limits** · Intermediate finite-time fields need not be a sum of separated pulses. The factorization does not recover the order of events from outgoing polarizations.
+
+## U232
+
+**[Energy-Exchange Interactions between Colliding Vector Solitons](https://doi.org/10.1103/PhysRevLett.83.2332)**
+
+C. Anastassiou et al. · 1999
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Physical Review Letters 83, 2332, experimental abstract.
+
+**Supports** · Reports energy exchange during collisions of optical vector solitons in a related medium.
+
+**Limits** · This experiment does not test the particular six-pulse configuration or the origin of a cosmic time direction.
+
+## U233
+
+**[Information transfer via cascaded collisions of vector solitons](https://doi.org/10.1364/OL.26.001498)**
+
+C. Anastassiou, J. W. Fleischer, T. Carmon, M. Segev and K. Steiglitz · 2001
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Optics Letters 26, 1498–1500, experimental abstract.
+
+**Supports** · Reports transport of information through an intermediate optical soliton in a cascade of collisions.
+
+**Limits** · The propagation coordinate is spatial. This report supplies no measurement of our dimensionless advances or observer formation.
+
+## U234
+
+**[Explicit construction of single input - single output logic gates from three soliton solution of Manakov system](https://arxiv.org/abs/1510.02878)**
+
+M. Vijayajayanthi, T. Kanna, M. Lakshmanan and K. Murali · 2015
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and polarization-encoded gate constructions.
+
+**Supports** · Prior examples use collision-induced changes of pulse state for logic.
+
+**Limits** · A prepared logic element alone provides no evidence of a self-maintaining observer or consciousness.
+
+## U235
+
+**[Orbital stability property for coupled nonlinear Schrödinger equations](https://arxiv.org/abs/0809.3320)**
+
+L. Maia, E. Montefusco and B. Pellacci · 2008, v3 2009
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and variational analysis of standing waves.
+
+**Supports** · Studies orbital stability for classes of coupled Schrödinger systems.
+
+**Limits** · The normalized one-dimensional identity and stability argument in note 22 are supplied separately. Stability of an orbit does not fix a memory label.
+
+## U236
+
+**[B. Initial Value Problems of One-Dimensional Self-Modulation of Nonlinear Waves in Dispersive Media](https://doi.org/10.1143/PTPS.55.284)**
+
+J. Satsuma and N. Yajima · 1974
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Progress of Theoretical Physics Supplement 55, 284–306. Initial value problem for a hyperbolic-secant pulse.
+
+**Supports** · Foundational analysis of solitary components in a localized scalar input.
+
+**Limits** · A single polarized pulse reduces to the scalar problem. The six-pulse stress test is a different initial condition.
+
+## U237
+
+**[The WKB approximation of semiclassical eigenvalues of the Zakharov-Shabat problem](https://arxiv.org/abs/1310.4145)**
+
+Y. Kim, L. Lee and G. D. Lyng · 2013
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction, equations (1.1)–(1.5) and the Satsuma–Yajima case.
+
+**Supports** · Relates discrete eigenvalues to solitons and reviews the exactly solvable hyperbolic-secant potential.
+
+**Limits** · The explicit eigenfunction in note 22 is an isolated-pulse check. It makes no statement about typicality of the chosen field ensemble.
 
 ## U24
 
