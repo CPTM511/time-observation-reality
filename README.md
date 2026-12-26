@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can two distant worlds share a past long after they lose the ability to exchange news?**
+**Can an isolated world keep making memories?**
 
-Imagine two clocks built from pairs of particles. The particles in each clock stay together while the clocks drift apart. Each clock still feels the other. If the effect keeps accumulating, could one clock always find out about a new event at the other, simply by waiting long enough?
+Imagine two observers who keep replacing the oldest entry in their logs. Each new entry surprises them, and they usually agree about what happened. Could the logs themselves tell them which way time runs?
 
-[Our latest study](research/18-separating-groups.md) finds that two pairs can stay bound indefinitely in two, three and four dimensions. In the finite mechanical model, persistent matter also forces the universe to split into groups moving apart. The law leaves room for a community to survive within one group.
+[Our latest study](research/19-renewing-records.md) gives an example where the same entries recall what arrived at one end and predict what will leave at the other. When the direction of circulation is hidden, a snapshot works equally well for the two temporal sides. Agreement alone leaves the arrow of time unresolved.
 
-The surprise comes from a separate quantum test. A large phase can keep accumulating even as the part that reveals a fresh choice becomes too small to read reliably. Keeping the same memories and local clock signals while removing the joint interaction makes less and less difference to a late reader. Making the devices grow almost as fast as the distance between them restores communication, at a cost the unforced model cannot meet.
+The model can keep producing surprises at equilibrium by drawing on ever finer details in its initial state. A finite version can look exactly the same for a while. With two internal queues of four slots each, the complete logs through eight updates have the statistics of fresh independent events. At the ninth update the earlier logs already determine the answer.
 
-[See the comparison](research/README.md#can-distant-survivors-keep-sharing-news). The next question concerns life inside one surviving group. Can its members keep making and checking new memories without a supply of prepared messages, blank registers or an outside clock?
+[See the classical and quantum tests](research/README.md#can-an-isolated-world-keep-making-memories). We next ask whether the region an observer can reach could grow fast enough to supply genuinely new evidence, without assuming unlimited precision or a store of ready-made answers.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

@@ -96,11 +96,11 @@ L. Diósi · 1994
 
 [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H11](../claims/H11.md)
 
-**Location** · Page 3, restriction on the rank of the density matrix
+**Location** · Page 3 of version 3, immediately after equation (11), including the rank refinement.
 
-**Supports** · The total number of non-zero completely dephased histories in finite-dimensional systems is bounded above by the rank of the initial density matrix.
+**Supports** · In a closed D-dimensional system with initial state of rank r, at most D times r nonzero histories can be mutually orthogonal. The unrestricted upper bound is D squared.
 
-**Limits** · When additional terminal options are available, use F13. Approximate consistency does not directly obey a uniform upper bound of integers.
+**Limits** · The bound concerns exact decoherence. Approximate criteria require separate analysis. For an additional final boundary see F13. Note 19 corrects the earlier summary.
 
 ## F08
 

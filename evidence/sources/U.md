@@ -1768,6 +1768,62 @@ E. B. Wilson · 1927
 
 **Limits** · Sampling uncertainty excludes missed detections, integration error and assumptions about the distribution of histories.
 
+## U206
+
+**[Area laws in quantum systems: mutual information and correlations](https://arxiv.org/abs/0704.3906)**
+
+M. M. Wolf, F. Verstraete, M. B. Hastings and J. I. Cirac · 2007
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Page 2, thermal mutual information bound from free energy.
+
+**Supports** · Bounds mutual information across a partition by the boundary interaction at finite temperature.
+
+**Limits** · An area estimate needs a bound on the cross terms. An unconstrained long-range law may violate that premise.
+
+## U207
+
+**[Kolmogorov-Sinai entropy](https://doi.org/10.4249/scholarpedia.2034)**
+
+Y. Sinai · 2009
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H18](../claims/H18.md)
+
+**Location** · Definition by finite partitions and successive observations in a measure-preserving system.
+
+**Supports** · Relates the entropy rate of a symbol process to the supremum over partitions of the dynamics.
+
+**Limits** · Positive metric entropy of a continuum model does not demonstrate an unlimited supply of physically readable digits.
+
+## U208
+
+**[Modeling the Arrows of Time with Causal Multibaker Maps](https://doi.org/10.3390/e26090776)**
+
+A. Ebtekar and M. Hutter · 2024
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Introduction and discussion of multibaker dynamics, initialization and the Past Hypothesis.
+
+**Supports** · Develops reversible models connecting microscopic information, temporal asymmetry and initial conditions.
+
+**Limits** · The specific collision, equilibrium measure and two-reader tests in note 19 are additional constructions. The paper gives no observational validation of that choice.
+
+## U209
+
+**[Non-interactive correlation distillation, inhomogeneous Markov chains, and the reverse Bonami-Beckner inequality](https://arxiv.org/abs/math/0410560)**
+
+E. Mossel, R. O’Donnell, O. Regev, J. E. Steif and B. Sudakov · 2004
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Introduction on separate processing of noisy copies and the two-player problem.
+
+**Supports** · Describes agreement limits on balanced decisions from independent noisy coordinates.
+
+**Limits** · The restriction concerns separate decisions with no further communication. It does not prevent active error correction using other resources.
+
 ## U21
 
 **[Properties of the Binary Neutron Star Merger GW170817](https://arxiv.org/pdf/1805.11579)**
@@ -1781,6 +1837,20 @@ B. P. Abbott et al. · 2019
 **Supports** · The original GW distance prior density is directly compared to the luminosity distance square, with a fixed electromagnetic antenna, and a further limitation on the inclination is displayed when the host distance is introduced.
 
 **Limits** · The results of the host-weighted reweighting cannot be considered as two independent measurements based on the same host.
+
+## U210
+
+**[Decoherence and linear entropy increase in the quantum baker's map](https://arxiv.org/abs/quant-ph/0107071)**
+
+A. N. Soklakov and R. Schack · 2001
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H11](../claims/H11.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and symbolic analysis of coarse quantum histories.
+
+**Supports** · Studies when a quantum baker map permits decoherent symbolic histories and growth of their entropy.
+
+**Limits** · The returning Hadamard circuit is a different evolution. Its exact spectrum and intervention test require a separate argument.
 
 ## U22
 

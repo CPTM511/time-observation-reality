@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="882" viewBox="0 0 1280 882" role="img" aria-labelledby="title desc">
+<title id="title">One memory, two directions</title>
+<desc id="desc">Three cells store a previous input sequence and predict a future output sequence. For a separate two-cell example the classical and quantum tests first distinguish the alternatives at step five. Reading halfway changes the quantum return probability from one to a quarter.</desc>
+<rect width="1280" height="882" rx="16" fill="#0e2236"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="49" y="63" text-anchor="start" font-size="38" font-weight="700" fill="#f4faff">One memory, two directions</text>
+<text x="49" y="103" text-anchor="start" font-size="21" font-weight="400" fill="#c1d3e5">In one circulation sector, the very same three cells describe both an earlier input and a later output.</text>
+<text x="224" y="161" text-anchor="middle" font-size="23" font-weight="700" fill="#58e1c1">Earlier input</text>
+<rect x="107" y="183" width="70" height="59" rx="5" fill="#58e1c1"/>
+<text x="142" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">0</text>
+<rect x="189" y="183" width="70" height="59" rx="5" fill="#58e1c1"/>
+<text x="224" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<rect x="271" y="183" width="70" height="59" rx="5" fill="#58e1c1"/>
+<text x="306" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<text x="224" y="273" text-anchor="middle" font-size="18" font-weight="400" fill="#c1d3e5">Three most recent events</text>
+<text x="639" y="161" text-anchor="middle" font-size="23" font-weight="700" fill="#f4faff">Current memory</text>
+<rect x="522" y="183" width="70" height="59" rx="5" fill="#f4faff"/>
+<text x="557" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">0</text>
+<rect x="604" y="183" width="70" height="59" rx="5" fill="#f4faff"/>
+<text x="639" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<rect x="686" y="183" width="70" height="59" rx="5" fill="#f4faff"/>
+<text x="721" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<text x="639" y="273" text-anchor="middle" font-size="18" font-weight="400" fill="#c1d3e5">Oldest to newest</text>
+<text x="1054" y="161" text-anchor="middle" font-size="23" font-weight="700" fill="#ffcc81">Later output</text>
+<rect x="937" y="183" width="70" height="59" rx="5" fill="#ffcc81"/>
+<text x="972" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">0</text>
+<rect x="1019" y="183" width="70" height="59" rx="5" fill="#ffcc81"/>
+<text x="1054" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<rect x="1101" y="183" width="70" height="59" rx="5" fill="#ffcc81"/>
+<text x="1136" y="223" text-anchor="middle" font-size="30" font-weight="700" fill="#0d2135">1</text>
+<text x="1054" y="273" text-anchor="middle" font-size="18" font-weight="400" fill="#c1d3e5">Next three events</text>
+<line x1="395" y1="213" x2="467" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="455" y1="203" x2="467" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="455" y1="223" x2="467" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="810" y1="213" x2="882" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="870" y1="203" x2="882" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="870" y1="223" x2="882" y2="213" stroke="#a7d5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="49" y1="316" x2="1231" y2="316" stroke="#34516a" stroke-width="1" stroke-linecap="round"/>
+<text x="49" y="364" text-anchor="start" font-size="27" font-weight="700" fill="#f4faff">When do the tests first detect a difference?</text>
+<text x="49" y="401" text-anchor="start" font-size="20" font-weight="400" fill="#c1d3e5">Two cells per row and two places in each finite source queue. The distances answer different questions.</text>
+<text x="50" y="461" text-anchor="start" font-size="19" font-weight="400" fill="#c1d3e5">Updates</text>
+<text x="490" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">1</text>
+<text x="624" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">2</text>
+<text x="758" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">3</text>
+<text x="892" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">4</text>
+<text x="1026" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">5</text>
+<text x="1160" y="461" text-anchor="middle" font-size="20" font-weight="400" fill="#c1d3e5">6</text>
+<text x="50" y="515" text-anchor="start" font-size="22" font-weight="700" fill="#58e1c1">Classical transcript</text>
+<text x="50" y="544" text-anchor="start" font-size="18" font-weight="400" fill="#c1d3e5">Distance from a fresh stream</text>
+<rect x="433" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="490" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="567" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="624" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="701" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="758" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="835" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="892" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="969" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<rect x="973" y="543" width="53.0" height="6" rx="3" fill="#58e1c1"/>
+<text x="1026" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#58e1c1">0.5</text>
+<rect x="1103" y="489" width="114" height="65" rx="5" fill="#1b374e"/>
+<rect x="1107" y="543" width="79.5" height="6" rx="3" fill="#58e1c1"/>
+<text x="1160" y="526" text-anchor="middle" font-size="23" font-weight="700" fill="#58e1c1">0.75</text>
+<text x="50" y="607" text-anchor="start" font-size="22" font-weight="700" fill="#ffcc81">Quantum histories</text>
+<text x="50" y="636" text-anchor="start" font-size="18" font-weight="400" fill="#c1d3e5">Distance from diagonal weights</text>
+<rect x="433" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="490" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="567" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="624" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="701" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="758" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="835" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<text x="892" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#c1d3e5">0</text>
+<rect x="969" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<rect x="973" y="635" width="53.0" height="6" rx="3" fill="#ffcc81"/>
+<text x="1026" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#ffcc81">0.5</text>
+<rect x="1103" y="581" width="114" height="65" rx="5" fill="#1b374e"/>
+<rect x="1107" y="635" width="79.5" height="6" rx="3" fill="#ffcc81"/>
+<text x="1160" y="618" text-anchor="middle" font-size="23" font-weight="700" fill="#ffcc81">0.75</text>
+<line x1="49" y1="682" x2="1231" y2="682" stroke="#34516a" stroke-width="1" stroke-linecap="round"/>
+<text x="49" y="730" text-anchor="start" font-size="25" font-weight="700" fill="#a7d5ff">Read the row again after four steps</text>
+<text x="49" y="773" text-anchor="start" font-size="20" font-weight="400" fill="#f4faff">In the quantum model, the whole row returns with probability</text>
+<text x="49" y="814" text-anchor="start" font-size="19" font-weight="400" fill="#c1d3e5">A halfway reading disturbs the coherent return. Removing the basis change makes both probabilities one.</text>
+<text x="682" y="773" text-anchor="start" font-size="20" font-weight="700" fill="#58e1c1">100% if left alone</text>
+<text x="882" y="773" text-anchor="start" font-size="20" font-weight="400" fill="#c1d3e5">or</text>
+<text x="922" y="773" text-anchor="start" font-size="20" font-weight="700" fill="#ffcc81">25% if read halfway.</text>
+</g>
+</svg>

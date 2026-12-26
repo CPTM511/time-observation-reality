@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.19 · 2026-12-26
+
+[Can an isolated world keep making memories?](research/19-renewing-records.md) · [Release notes](releases/v0.2.0-alpha.19.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived bounds on simultaneous shared history and the sustained rate of reliable surprises. A reversible equilibrium process reuses correlated cells and spends arbitrarily fine source precision.
+- Found the exact time at which a finite return path becomes distinguishable from an independent stream. Enumerated 35,088 states and tested both temporal directions and a disconnected replay with matched inputs.
+- Computed the spectrum of a finite quantum history matrix and the effect of reading a row halfway through a coherent return. The formal sequence weights remain uniform after interference returns.
+- Corrected the source description of F07 to include the system dimension in the rank bound. The previous technical analysis already used that factor. Added U206–U210, the derivation, checks and illustrated comparison.
+
 ## v0.2.0-alpha.18 · 2026-12-26
 
 [Can distant survivors keep sharing news?](research/18-separating-groups.md) · [Release notes](releases/v0.2.0-alpha.18.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

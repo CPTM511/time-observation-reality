@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    renewal = model("renewing_records")
+    assert renewal == json.loads((base / "renewing_records.json").read_text())
+    print("Research note 19 | finite transcripts, intervention controls and quantum returns reproduced")
     groups = model("separating_groups")
     assert groups == json.loads((base / "separating_groups.json").read_text())
     print("Research note 18 | both arms of 768 histories, certificates and two phase protocols reproduced")

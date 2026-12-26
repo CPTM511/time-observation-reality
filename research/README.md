@@ -274,6 +274,18 @@ We allowed a receiver to wait as long as necessary, keep every reading and start
 
 [Read the argument](18-separating-groups.md) · [Run both tests](../experiments/separating_groups.py) · [Inspect the results](../experiments/separating_groups.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.18)
 
+### Can an isolated world keep making memories?
+
+Inside a surviving group, a memory can fill up and still keep working. In a reversible model two readers reuse the same cells. At every encounter an internal event replaces an old entry. Both readers can check the recent history. The first reader's entries also predict the next departures through another port.
+
+![One row recalls earlier inputs and predicts future outputs. A classical transcript test and a quantum interference test show matching numerical thresholds for two cells, with different physical meanings.](../figures/renewing-records.svg)
+
+Where does the novelty come from? The continuous source reveals finer and finer digits. A finite version gives exactly the same record statistics until the available information has been read out. An alternative with two previously synchronized copies reproduces every ordinary observation. Changing an input breaks the tie. The active source changes both readers, while its disconnected counterpart changes neither.
+
+The quantum example gives an independent check. A row of three logical cells returns intact after six steps if left alone. Reading it halfway through and discarding the result lowers the return probability to one eighth. Bypassing the change of basis removes the effect. This is a prediction of an ideal circuit.
+
+[Read the proof](19-renewing-records.md) · [Run the comparisons](../experiments/renewing_records.py) · [Inspect the results](../experiments/renewing_records.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.19)
+
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
 ## What makes a quantum record accessible?

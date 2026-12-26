@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–18 clone with `--branch v0.2.0-alpha.18`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–19 clone with `--branch v0.2.0-alpha.19`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 19](research/19-renewing-records.md) | Enumerate 35,088 classical states across six sizes, count complete reader transcripts, reverse the update, perturb both inputs and disconnect the reported source. Form full quantum branch matrices for one through three pairs, test the return with and without the halfway measurement, and enumerate four chain lengths. | The continuous result is analytical. The exact finite counts and rounded matrix summaries must match. The quantum comparison uses ideal operations and no external data. |
 | [Research note 18](research/18-separating-groups.md) | Sample 256 four-body histories in each of three ranks. Check both arms at five times and two solver tolerances. Reproduce every classification, the analytical example and two quantum phase calculations. The verifier also integrates the phase by a separate series calculation. | The two-pair test is sufficient and can miss survivors. Numerical trajectories have no rigorous error enclosures. The quantum calculation grants localized states, perfect local control and a fixed number of particles. |
 | [Research note 17](research/17-history-volume.md) | Recompute compressed grid energies, kinetic and time powers, then draw 256 eight-body histories. Test both orientations and two start times with rotated velocities and no-force controls. Repeat with a hundredfold tighter integration tolerance. All stored summaries must match. | The large-population proof is analytical. The numerical test concerns sampled pair energies, a supplied intervention and a per-history calibration. It cannot estimate frequencies of observers. |
 | [Research note 16](research/16-capture-signals.md) | Integrate the velocity distribution for six grid sizes. Check displacement multiplicities against direct sums on the smaller grids. Run 30 capture histories, six comparisons with another integrator, displaced and uncoupled controls, and six fourteen-body systems. The replay allows 2e-6 absolute difference in stored trajectory and control floats. Other entries must match after rounding. | A common threshold distinguishes both new bonds at 21 sampled times. Both controls fail to bind. Some regions unbind while others capture on the same expanding branch. Grid results are conditional expected counts at one instant. |

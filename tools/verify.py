@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import renewal_figure
 import relations_figure
 import past_figure
 import forecast_figure
@@ -76,6 +77,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert renewal_figure.render() == renewal_figure.OUT.read_text(), "Run python3 tools/renewal_figure.py"
     assert separation_figure.render() == separation_figure.OUT.read_text(), "Run python3 tools/separation_figure.py"
     assert volume_figure.render() == volume_figure.OUT.read_text(), "Run python3 tools/volume_figure.py"
     assert capture_figure.render() == capture_figure.OUT.read_text(), 'Run python3 tools/capture_figure.py'
@@ -1094,6 +1096,41 @@ def separating_groups():
     print("Research note 18 | checked both arms, pair bounds and two successive phase readings.")
 
 
+def renewing_records():
+    """Compare enumeration and branch matrices with the closed-form predictions."""
+    from math import log2
+    data = read(EXP / "renewing_records.json")
+    rows = data["classical"]
+    assert [(r["length"], r["cells"]) for r in rows] == [
+        (1, 1), (2, 2), (2, 3), (3, 2), (4, 3), (3, 4)]
+    assert sum(r["roots"] for r in rows) == 35088
+    for r in rows:
+        length, m = r["length"], r["cells"]
+        count = 2**(2*length+m)*4**m
+        assert r["roots"] == 4**(length+m) and r["weight"] == count
+        assert [Fraction(s) for s in r["transcript_tv"]] == [
+            1-Fraction(1, 2**max(0, n-2*length)) for n in range(2*length+4)]
+        pair, chance = ["1", "3/4"], ["1/2", "1/2"]
+        assert r["oriented_scores"] == [[pair, chance], [chance, pair]]
+        assert r["changes"] == [[[count]*2, [0, 0]]]*2
+    assert [r["cells"] for r in data["quantum"]] == [1, 2, 3]
+    for r in data["quantum"]:
+        m = r["cells"]
+        assert r["echo"] == [1, 2**(-m)] and r["bypass"] == [1, 1]
+        assert (r["first_row_error"], r["second_row_error"]) == (0, .25)
+        assert len(r["rows"]) == 2*m+2
+        for t, s in enumerate(r["rows"], 1):
+            rank = min(2**t, 4**m)
+            assert s["steps"] == t and s["rank"] == rank
+            assert s["trace_distance"] == 1-rank/2**t
+    assert [r["links"] for r in data["separation"]] == [1, 2, 4, 8]
+    for r in data["separation"]:
+        p = (1-Fraction(1, 2**r["links"]))/2
+        assert Fraction(r["mismatch"]) == p
+        assert abs(r["shared_bits"]-(1+p*log2(p)+(1-p)*log2(1-p))) < 5.1e-13
+    print("Research note 19 | checked information, two directions and finite history thresholds.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1119,6 +1156,7 @@ def main():
     expansion_signals()
     history_volume()
     separating_groups()
+    renewing_records()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 
