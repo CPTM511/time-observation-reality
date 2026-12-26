@@ -2398,6 +2398,48 @@ Y.-Y. Wang et al. · 2025
 
 **Limits** · Evidence for dependence on initial structure in a different quantum system. No test of the classical gas, direction of memory or experience.
 
+## U247
+
+**[Life, The Universe, and Nothing: Life and Death in an Ever-Expanding Universe](https://arxiv.org/abs/astro-ph/9902189)**
+
+L. M. Krauss and G. D. Starkman · 1999
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and analysis of accessible resources in expanding cosmologies.
+
+**Supports** · Examines future causal access and limits to processing in cosmologies with different asymptotic behavior.
+
+**Limits** · A constraint on an ultimate energy supply is distinct from a bound under random loss of pieces of a record.
+
+## U248
+
+**[The Ultimate Fate of Life in an Accelerating Universe](https://arxiv.org/abs/astro-ph/0205279)**
+
+K. Freese and W. H. Kinney · 2002
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of cooling and intermittent activity.
+
+**Supports** · Studies model-dependent conditions for indefinite activity with finite resources in accelerating universes.
+
+**Limits** · The activity criteria do not require two separated systems to keep receiving independent late events.
+
+## U249
+
+**[Revisiting the conformal invariance of Maxwell's equations in curved spacetime](https://arxiv.org/abs/1905.09968)**
+
+J. Côté, V. Faraoni and A. Giusti · 2019
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Conformal transformation of the Maxwell field and currents in four spacetime dimensions.
+
+**Supports** · Provides the field-theoretic basis for vacuum propagation in conformal coordinates.
+
+**Limits** · A finite-aperture paraxial channel and the behavior of bound matter require additional assumptions.
+
 ## U25
 
 **[Optical measurement of superluminal motion in the neutron-star merger GW170817](https://arxiv.org/pdf/2210.06568)**
@@ -2411,6 +2453,132 @@ K. P. Mooley, J. Anderson, W. Lu · 2022
 **Supports** · The report reported the difference in the location of 8 helioptic and subsequent radios, indicating the common and respective errors of multiple radio moments. Take the earliest position as the merged point, and under the sub-luminal point source approximation, the emission region direction can be restricted.
 
 **Limits** · First optical position approximation position. The regions dominated in different stages may vary, and the centroid should not be considered as a single material entity.
+
+## U250
+
+**[Constraining the redshift evolution of the Cosmic Microwave Background black-body temperature with PLANCK data](https://arxiv.org/abs/1502.06707)**
+
+I. de Martino et al. · 2015
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, parameter fit and discussion of possible template bias.
+
+**Supports** · Uses Planck data and 481 clusters to test a power-law temperature relation. The fitted deviation is consistent with zero.
+
+**Limits** · The measurements do not imply that the same bath dominates at arbitrarily late times or is accessible for repair.
+
+## U251
+
+**[Relative Entropy Convergence for Depolarizing Channels](https://arxiv.org/abs/1508.07021)**
+
+A. Müller-Hermes, D. Stilck França and M. M. Wolf · 2015
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Lemma 6.1, quantum Shearer inequality, and applications to depolarization.
+
+**Supports** · Bounds entropy of retained quantum subsets and studies loss of distinguishability under noise.
+
+**Limits** · Nonuniform loss in note 24 is bounded by charging nonnegative local entropy deficits, without assuming all quantum conditional entropies positive.
+
+## U252
+
+**[Limitations of Noisy Reversible Computation](https://arxiv.org/abs/quant-ph/9611028)**
+
+D. Aharonov, M. Ben-Or, R. Impagliazzo and N. Nisan · 1996
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and reversible circuits under noise.
+
+**Supports** · Provides an earlier obstruction to indefinite computation with noisy reversible gates and restricted resources.
+
+**Limits** · The stellar or cosmological energy for repair is not the resource bounded there.
+
+## U253
+
+**[Thermodynamic analysis of quantum error correcting engines](https://arxiv.org/abs/1911.06354)**
+
+G. T. Landi, A. L. F. de Oliveira and E. Buksman · 2019
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and four-stroke error-correction cycle.
+
+**Supports** · Quantifies energy, entropy and correlations across error correction and ancilla reset.
+
+**Limits** · Engine-specific resource accounting does not establish the cosmological bounds or the parity-mode protocol.
+
+## U254
+
+**[Information-theoretic approach to quantum error correction and reversible measurement](https://arxiv.org/abs/quant-ph/9706064)**
+
+M. A. Nielsen, C. M. Caves, B. Schumacher and H. Barnum · 1997
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section on reversal by a Maxwell demon and entropy of the measurement record.
+
+**Supports** · Discusses the information retained in an error record and what must be paid if it is erased.
+
+**Limits** · A correctable logical bit need not coincide with full restoration of all physical constituents.
+
+## U255
+
+**[Optimum-Transmission Free-Space Optical Communications](https://arxiv.org/abs/2604.23417)**
+
+P. Dhara, B. N. Saif, J. H. Shapiro and S. Guha · 2026
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Fresnel propagation through bounded apertures.
+
+**Supports** · Analyzes optimal spatial modes and maximum single-mode power transfer for hard circular pupils.
+
+**Limits** · The comparison in note 24 uses a general norm bound and an explicit square-aperture construction.
+
+## U256
+
+**[Capacities of linear quantum optical systems](https://arxiv.org/abs/1201.4747)**
+
+C. Lupo, V. Giovannetti, S. Pirandola, S. Mancini and S. Lloyd · 2012
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Transfer matrices and singular modes of a linear propagation system.
+
+**Supports** · Relates spatial filtering and diffraction to mode-dependent attenuation of quantized light.
+
+**Limits** · The observation task here asks for a fresh binary distinction at finite energy, rather than an asymptotic coding rate.
+
+## U257
+
+**[Classical capacity of the lossy bosonic channel: the exact solution](https://arxiv.org/abs/quant-ph/0308012)**
+
+V. Giovannetti et al. · 2003
+
+[H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and far-field free-space example.
+
+**Supports** · Establishes a bosonic channel capacity result including the effect of loss on optical communication.
+
+**Limits** · Capacity at fixed resources does not impose a universal number of bits per photon. Note 24 bounds a single late challenge.
+
+## U258
+
+**[Cooling to absolute zero: The unattainability principle](https://arxiv.org/abs/1911.06377)**
+
+N. Freitas, R. Gallego, L. Masanes and J. P. Paz · 2019
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of operational cooling assumptions.
+
+**Supports** · Reviews the resources needed to approach perfect cooling and dependence on the model of control.
+
+**Limits** · The finite-dimensional optimum in note 24 grants access to two parity bits only. Other cooling resources can change it.
 
 ## U26
 

@@ -44,6 +44,15 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    repair = model("expansion_repair")
+    archived = json.loads((base / "expansion_repair.json").read_text())
+    for trial, ref in zip(repair.pop("optics"), archived.pop("optics"), strict=True):
+        assert trial["f"] == ref["f"]
+        for row, saved in zip(trial["grids"], ref["grids"], strict=True):
+            assert row[0] == saved[0] and all(abs(a-b) < 1e-9 for a,b in zip(row[1:], saved[1:], strict=True))
+    assert abs(repair["damage"].pop("least_excess_nats")-archived["damage"].pop("least_excess_nats")) < 2e-7
+    assert repair == archived
+    print("Research note 24 | random losses, turnover, heat and diffraction budgets reproduced")
     order = model("ordered_memory")
     assert order == json.loads((base / "ordered_memory.json").read_text())
     print("Research note 23 | exhaustive collisions, field histories and paired routes reproduced")

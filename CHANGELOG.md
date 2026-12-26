@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.24 · 2026-12-26
+
+[Can expansion keep memories alive and distant observers in touch?](research/24-expansion-repair.md) · [Release notes](releases/v0.2.0-alpha.24.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a minimum cost of retaining a classical record after unannounced material loss, including quantum encodings and correlated incoming resources. In a cooling radiation bath the same integral controls causal reach and a bound on recurrent repair.
+- Tested reversible restoration, order comparison without shared middle-symbol names, disconnected replay, predictable loss and uncorrected turnover. Distinguished a restored state from a correct answer.
+- Bounded fresh direct optical decisions through finite pupils. Constructed a sparse alternative with a finite local radiation sum, explicitly assuming safe idle periods, increasing apertures and external control. No derivation of a common source or a universal time direction follows.
+
 ## v0.2.0-alpha.23 · 2026-12-26
 
 [Can matter learn the order of events without a prepared past?](research/23-ordered-memory.md) · [Release notes](releases/v0.2.0-alpha.23.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

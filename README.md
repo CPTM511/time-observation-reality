@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can matter learn the order of events without a prepared past?**
+**Can expansion keep memories alive and distant observers in touch?**
 
-A memory should do more than resemble a past event. Swap the order of two arrivals, let both carriers leave, then ask the same physical question. Does the answer change?
+Imagine two observatories that have replaced every part of their original detectors. Can they still recall which of two signals arrived first? Can they keep comparing that record with new signals from the same source?
 
-[Our latest study](research/23-ordered-memory.md) starts with an entirely random population of moving marks. No site is assigned to send or remember anything. A single reversible collision rule lets small structures assemble, retain an ordered sequence and sometimes repair damage. All 3,000 suitable interiors in a four-position test change their response when we reverse the arrivals. In a harder test with the same first and last arrivals, every interior releases the correct order, yet only 1.17% of the tested downstream arrangements change their activity at the chosen readout.
+[Our latest study](research/24-expansion-repair.md) connects two seemingly separate limits. In a flat expanding universe with radiation cooling by redshift, the same integral measures how far light travels in comoving coordinates and sets a lower bound on the cost of repairing a record subject to regular random damage. For a fixed finite memory in this model, if the reach of light grows without limit, the cumulative repair cost also grows without limit. If the integral converges, eventually no new event can reach both distant observatories.
 
-**Who actually wrote the history?** Among 4,196 apparent recorders in a simulation, 851 had received four marks during the preceding test interval without breaking up. Run the same test backward and 848 pass. A physical record can react to order without settling which way time runs.
+**There is a way around this result in a model.** Let damage become rare and the collectors grow. Two devices can then preserve an old order and compare it with new ones even if they use different names for the signals. The model supplies functioning devices, a common emitter and carefully specified incoming radiation. It leaves their origin open.
 
-[Explore the tests](research/README.md#can-matter-learn-the-order-of-events-without-a-prepared-past). Two distant systems can record the same sequence under specific conditions. Even a strong shared current fails to align the direction of their memories. The next challenge is to explain how a universe can both maintain its recorders and keep distributing new evidence of a common past.
+[See the comparison](research/README.md#can-expansion-keep-memories-alive-and-distant-observers-in-touch). The next test asks whether the same interaction can protect matter against damage and still let it respond to new events.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

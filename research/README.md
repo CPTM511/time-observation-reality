@@ -352,6 +352,20 @@ A deliberately shared current makes distant estimates of motion agree more than 
 
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
+### Can expansion keep memories alive and distant observers in touch?
+
+Imagine replacing a damaged memory cell with a random cell. The old one carried away part of a pattern. How can the remaining material restore the pattern while also learning something new?
+
+One possibility is for the device to exchange its errors with radiation. As the universe expands and its radiation cools, a mode at a fixed physical frequency becomes less likely to be occupied. The exchange gets more reliable. The same expansion also changes how far light from a new event can travel.
+
+![Three expansion laws show the relation between the thermal cost of repairing recurrent damage and the distance light can cover in comoving coordinates.](../figures/expansion-repair.svg)
+
+**Read the figure from left to right.** In the first two worlds light can keep reaching distant partners, but regular unannounced damage eventually exhausts any finite thermal budget for a fixed memory. In the third, the lower bound on the cost stays finite. Eventually even light leaving the midpoint cannot reach both partners. They might remember the same early past and have no way to learn about the same late events.
+
+**How much agreement is enough?** Two recorders can give different names to the same pulses yet agree on whether the middle two arrivals changed order. Feeding both a fixed replay on the second occasion also makes them agree every time. Only half their joint answers are then correct. The external challenge exposes the difference.
+
+[Read the derivation and the counterexample](24-expansion-repair.md) · [Compare the numbers](../experiments/expansion_repair.json) · [Test the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

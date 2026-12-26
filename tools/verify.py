@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import repair_figure
 import order_figure
 import scattering_figure
 import standards_figure
@@ -81,6 +82,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert repair_figure.render() == repair_figure.OUT.read_text(), "Run python3 tools/repair_figure.py"
     assert order_figure.render() == order_figure.OUT.read_text(), "Run python3 tools/order_figure.py"
     assert scattering_figure.render() == scattering_figure.OUT.read_text(), "Run python3 tools/scattering_figure.py"
     assert standards_figure.render() == standards_figure.OUT.read_text(), "Run python3 tools/standards_figure.py"
@@ -1369,6 +1371,77 @@ def ordered_memory():
     print("Research note 23 | checked ordered updates, two-sided origin rates and shared histories.")
 
 
+def expansion_repair():
+    """Independent formulas for reliability, integrated weights and pupil overlap."""
+    import math
+    d = read(EXP / "expansion_repair.json")
+    assert d["orders"] == dict(word_and_replacements=16, active=16, disconnected=8,
+                               no_repair=8, reversed=1024, always_clean=16,
+                               wrong_final_majority=384)
+    assert d["unknown"] == dict(total=864, old_restored=864, uncorrected=624,
+                                complete_turnover=192, probe=864, reversed=864)
+    assert [row["policy"] for row in d["labels"]] == ["fixed", "redrawn", "disconnected"]
+    for row, rate, agreement, joint in zip(d["labels"], [64, 32, 32], [64, 32, 64], [64, 16, 32]):
+        assert row["total"] == 64 and row["first_correct"] == 32
+        assert row["change_correct"] == [rate, rate]
+        assert row["agree"] == agreement and row["both_correct"] == joint
+    a = d["damage"]
+    assert a["boundary_counts"] == {"4":6, "6":32, "8":30, "12":2}
+    assert a["random_matrices"] == 128 and a["least_excess_nats"] >= 0
+    assert a["one_erasure_bits"] == [1, 2] and a["hazards"] == [.2, .45, .75]
+    assert [r["x"] for r in d["repair"]] == [0, .5, 1, 2, 4, 8, 16]
+    for r in d["repair"]:
+        p = 1/(math.exp(r["x"])+1)
+        w = (1-p)**2
+        assert abs(r["odd"]-p) < 6e-11 and abs(r["optimum"]-w) < 6e-11
+        assert [row[0] for row in r["checkpoints"]] == [1,3,9]
+        for t, clean, final, logical in r["checkpoints"]:
+            v = math.prod(w+(p**2 if i%3 == 2 else p*(1-p)) for i in range(1,t))
+            assert abs((1+v)/2-logical) < 6e-11
+            assert abs(w**t-clean) < 6e-11 and abs(w*(1+v)/2-final) < 6e-11
+    assert len(d["schedules"]) == 12
+    for i, row in enumerate(d["schedules"]):
+        n = 10**(i//3+1)
+        p = [2/3,1,4/3][i%3]
+        a, b = row["reach"], row["thermal_weight"]
+        assert n == row["n"] and abs(row["exponent"]-p) < 1.e-6
+        assert a+n**(-p)-1.e-7 <= b <= a+1+1.e-7
+        exact = math.log(n) if p==1 else math.expm1((1-p)*math.log(n))/(1-p)
+        assert isclose(a, exact, rel_tol=1e-9)
+    assert [r["f"] for r in d["optics"]] == [.125,.25,.5,1,2,4,8]
+    for row in d["optics"]:
+        f = row["f"]
+        x = math.pi*f/2
+        # Si(x)/x from a series independent of the field quadrature.
+        z = math.fsum((-1)**k*x**(2*k)/((2*k+1)*math.factorial(2*k+1)) for k in range(46))
+        assert [a[0] for a in row["grids"]] == [16,32,64]
+        for n, flat, best, hs in row["grids"]:
+            assert abs(hs-f*f) < 1.e-9 and abs(flat-f*f*z**4) < 1.e-9
+            if n >= 32:
+                assert flat <= best <= min(1,f*f)+1.e-9
+        assert abs(row["grids"][1][2]-row["grids"][2][2]) < 1.e-9
+    assert d["optics"][3]["grids"][-1][1] > .5
+    assert [r["sigma"] for r in d["limits"]] == [0,.5,.75,1]
+    for series in d["limits"]:
+        sigma = series["sigma"]
+        rows = series["selected"]
+        assert [r["j"] for r in rows] == [0,4,8,16,32,64,127]
+        acc = scaled = 0.
+        for j in range(128):
+            a = 2.**j
+            rho = (1+1/(3*sqrt(a)))**2
+            x = (a*a*rho)**(1-sigma)
+            e = x*(8*(j+8)+34/rho)/a
+            acc += e
+            scaled += x*(8*(j+8)+34)
+            for row in rows:
+                if row["j"] == j:
+                    for name, expected in dict(rho=rho,x=x,send=x/a,receive=x/(rho*a),stage=e,
+                                               local_sum=acc,conformal_sum=scaled).items():
+                        assert isclose(row[name], expected, rel_tol=7e-10)
+    print("Research note 24 | verified repair losses, light travel, mode overlaps and budget scales.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1399,6 +1472,7 @@ def main():
     internal_standards()
     shared_scattering()
     ordered_memory()
+    expansion_repair()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

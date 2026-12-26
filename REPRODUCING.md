@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–23 clone with `--branch v0.2.0-alpha.23`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–24 clone with `--branch v0.2.0-alpha.24`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 24](research/24-expansion-repair.md) | Recompute entropy changes, 1,024 reversible turnover paths, 864 unannounced-loss trials, three 64-case convention tests, thermal transfer probabilities, Fresnel quadrature and 128 epochs per aperture law. | Absolute replay tolerances of 1e-9 for the optical integrals and 2e-7 for the minimum entropy margin. Other summaries match at saved precision. Simulations use no new observational inputs. |
 | [Research note 23](research/23-ordered-memory.md) | Enumerate 1,679,616 local inputs per rule, check 27 intervening triples and 648,000 paired states per triple, scan all 3,145,728 candidate positions on 32,768 independent rings, and rerun the two-region controls, opposite currents and three conditional routes. | Compare deterministic summaries including rounded rates and uncertainties. The two-region trials condition on readiness for the history comparison. Current votes use unconditioned sites within each sector. The routes condition on the intervening states as well. All trials are synthetic. |
 | [Research note 22](research/22-shared-scattering.md) | Recompute polarization transfer, 20,480 paired preparations, 1,024 schedule comparisons, three isolated readouts and ten six-pulse field integrations. | The direct periodic field checks allow absolute differences below 2e-7 on stored real numbers. Other summaries are compared at saved precision. A calibrated classical field supplies no quantum measurement theory. |
 | [Research note 21](research/21-internal-standards.md) | Generate 768 constrained histories and a saturation example. Compare two descriptions of occupation dynamics, then compute relative-phase readouts and exact binomial tails. | Synthetic ensembles and ideal quantum measurement models only. A finite dimension test needs an independently controlled signal and receiver. |

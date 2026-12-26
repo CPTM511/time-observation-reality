@@ -6,13 +6,23 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 24](research/24-expansion-repair.md) tests whether expansion can sustain a common history by cooling radiation while leaving distant systems in contact. For a fixed finite memory, each round of random replacement raises the mean conditional entropy by at least the minimum site loss probability times the information still required for recall. Repair must either discharge heat, draw on incoming resources or use up internal capacity. The bound allows quantum encodings of a classical record.
+
+**A constraint on any expansion history in this model.** Suppose losses keep occurring with a fixed minimum risk and bounded intervals, the radiation temperature falls inversely with the scale factor and total thermal resources are finite. In a flat expanding universe the integral that prices repeated repair also determines comoving light travel. If it diverges, even one old bit cannot remain reliably accessible forever at that budget. If it converges, late events eventually fall outside the common reach of the two specified comoving partners. Previously shared memories can remain.
+
+**One shared convention can be removed.** With independent but stable local names for two signal types, both devices identify a change in order in 64 of 64 exact cases. Replaying a disconnected second signal gives perfect agreement but only 32 correct joint answers. A separate test restores both the record and its use after all three constituents have been replaced in 192 ideal histories. The devices still require stable internal responses.
+
+**Which alternative survives?** Predictable losses can be avoided by a reversible exchange. Sparse losses and growing collectors allow indefinite updates at finite local radiation cost in a second model. Its control equipment, common source, clean incoming modes and increasingly long safe intervals are supplied. No spontaneous origin of a common arrow, self-maintaining observer or experience follows. The next test must derive the rates of damage, emission and response from the same binding dynamics.
+
+## Can matter learn the order of events without a prepared past?
+
 [Research note 23](research/23-ordered-memory.md) starts from a uniform equilibrium distribution on a given lattice. Reversible encounters allow moving structures to form, continually replace recent records and occasionally restore a damaged edge. Two orders of the same arrivals produce different responses after both carriers leave. The simpler probe could use the last mark alone. Swapping only the middle of a sequence still changes the released order in every case, but only 1.17% of tested downstream arrangements convert it into different final activity. A conserved spatial order can stay fixed as the local answer changes. These structures have finite lifetimes and no general repair mechanism.
 
 **A working recorder can inherit a plausible past.** Of 4,196 eligible four-slot windows in the three-color trial, 851 passed the four-entry audit in the preceding 32 layers, 848 passed its reverse and 196 passed both. At fixed interior, the two conditional probabilities are exactly equal. A physical inscription supplies no unique temporal origin under this measure.
 
 **A common current and a common memory direction can come apart.** A separate mixture of opposite currents gives 96.53% agreement on motion across two sites. In a stratified history comparison, 265 of 530 pairs with a definite side at both sites agree on that side. The theoretical rate is one half. A route carrying a genuine shared order exists at arbitrary finite separation. Its specific preparation becomes rare. A general information bound charges the selection of readers and shared reference variables.
 
-The result assumes local geometry and an update order. No universal thermodynamic boundary, stable observer or origin of experience has been derived. The next candidate must replace damaged constituents while retaining old evidence, then account for the continuing supply of shared causes and the disposal of displaced information.
+The result assumes local geometry and an update order. No universal thermodynamic boundary, stable observer or origin of experience has been derived. Note 24 tests whether expansion can support turnover and continuing common causes in a different physical model.
 
 ## Can the force that binds matter give it a common past?
 

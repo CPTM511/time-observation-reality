@@ -147,6 +147,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H11", "H16", "H17", "H18"):
             page.append("[Research note 23 · Can matter learn the order of events without a prepared past?]"
                         "(../../research/23-ordered-memory.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 24 · Can expansion keep memories alive and distant observers in touch?]"
+                        "(../../research/24-expansion-repair.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])
