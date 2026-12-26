@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 25 · Can matter remember an event without choosing a direction of time?](../research/25-reversible-archive.md) | [Reversible binding and order](reversible_archive.py) · [Results](reversible_archive.json) · [Figure](../tools/archive_figure.py) |
 | [Research note 24 · Can expansion keep memories alive and distant observers in touch?](../research/24-expansion-repair.md) | [Cosmological repair and optical links](expansion_repair.py) · [Results](expansion_repair.json) · [Figure](../tools/repair_figure.py) |
 | [Research note 23 · Can matter learn the order of events without a prepared past?](../research/23-ordered-memory.md) | [Reversible gas and chronological tests](ordered_memory.py) · [Results](ordered_memory.json) · [Figure](../tools/order_figure.py) |
 | [Research note 22 · Can the force that binds matter give it a common past?](../research/22-shared-scattering.md) | [Solitons, relative records and control runs](shared_scattering.py) · [Results](shared_scattering.json) · [Figure](../tools/scattering_figure.py) |

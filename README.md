@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can expansion keep memories alive and distant observers in touch?**
+**Can matter remember an event without choosing a direction of time?**
 
-Imagine two observatories that have replaced every part of their original detectors. Can they still recall which of two signals arrived first? Can they keep comparing that record with new signals from the same source?
+Imagine a piece of matter that can tell you the exact order of the last three signals it received. Now discover that the very same piece of matter tells you, just as precisely, the order of the next three signals it will send.
 
-[Our latest study](research/24-expansion-repair.md) connects two seemingly separate limits. In a flat expanding universe with radiation cooling by redshift, the same integral measures how far light travels in comoving coordinates and sets a lower bound on the cost of repairing a record subject to regular random damage. For a fixed finite memory in this model, if the reach of light grows without limit, the cumulative repair cost also grows without limit. If the integral converges, eventually no new event can reach both distant observatories.
+[Our latest study](research/25-reversible-archive.md) finds this behavior in a reversible model with no designated observers or special starting date. A group of occupied sites between two vacancies stores the sequence of arrivals. The next departures are determined by that same information. **The group cannot predict a new choice made elsewhere.**
 
-**There is a way around this result in a model.** Let damage become rare and the collectors grow. Two devices can then preserve an old order and compare it with new ones even if they use different names for the signals. The model supplies functioning devices, a common emitter and carefully specified incoming radiation. It leaves their origin open.
+The model also separates the lifetime of matter from the lifetime of a readable record. In one comparison the average bond lasts almost a million time steps. The effective duration of a single site's evidence about arrival order stays below 16.5 steps. Yet stronger binding lengthens the history available to someone who can read the entire group. Two readers can recover the same history from overlapping material without possessing separate copies.
 
-[See the comparison](research/README.md#can-expansion-keep-memories-alive-and-distant-observers-in-touch). The next test asks whether the same interaction can protect matter against damage and still let it respond to new events.
+[See the example and the limits](research/README.md#can-matter-remember-an-event-without-choosing-a-direction-of-time). The next question is how separate groups could acquire a growing common past when the boundaries between them can also change.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

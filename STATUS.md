@@ -6,13 +6,23 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 25](research/25-reversible-archive.md) derives binding, release, transmission and local loss of order information from one reversible collision law in a stationary ensemble. A common mathematical relation links mean bond lifetime, the duration of local evidence, distance to capture and sensitivity to an intervention. Stronger binding can keep matter intact and make a single site nearly uninformative about a new event. The law assumes a line, an update order and persistent interaction sites.
+
+**An ordered history can point both ways.** On a cut following a passing wave, each group between vacancies determines both a sequence of earlier arrivals and a sequence of later departures. The result holds for arbitrary finite lengths by a triangular reconstruction, with 66,429 complete small cases checked. The two sequences contain the same amount of information even when their symbols differ. Two entrances can recover a common suffix from overlapping material. Increasing binding lengthens that archive while reducing the evidence available at one site. Future choices outside the group remain unknown.
+
+**A response can be impossible to read.** In a uniformly occupied block, changing the order changes every microscopic pair but leaves the entire distribution unchanged. The exact preparation cost for many individually readable copies grows with the number of readers. An additional probe interaction can instead recover an old relation between two protected anchors. It needs a retained input reference.
+
+**What fails at the global level?** The base law preserves the ordering of all occupied and vacant ranks, even while material moves. A bypass allows information to cross that division and breaks the exact two-sided prediction. Neither mechanism derives a shared direction of time. The next candidate must produce and remove the divisions between groups, preserve old relations and create separately usable accounts of fresh events without a planted relay or a special temporal boundary.
+
+## Can expansion keep memories alive and distant observers in touch?
+
 [Research note 24](research/24-expansion-repair.md) tests whether expansion can sustain a common history by cooling radiation while leaving distant systems in contact. For a fixed finite memory, each round of random replacement raises the mean conditional entropy by at least the minimum site loss probability times the information still required for recall. Repair must either discharge heat, draw on incoming resources or use up internal capacity. The bound allows quantum encodings of a classical record.
 
 **A constraint on any expansion history in this model.** Suppose losses keep occurring with a fixed minimum risk and bounded intervals, the radiation temperature falls inversely with the scale factor and total thermal resources are finite. In a flat expanding universe the integral that prices repeated repair also determines comoving light travel. If it diverges, even one old bit cannot remain reliably accessible forever at that budget. If it converges, late events eventually fall outside the common reach of the two specified comoving partners. Previously shared memories can remain.
 
 **One shared convention can be removed.** With independent but stable local names for two signal types, both devices identify a change in order in 64 of 64 exact cases. Replaying a disconnected second signal gives perfect agreement but only 32 correct joint answers. A separate test restores both the record and its use after all three constituents have been replaced in 192 ideal histories. The devices still require stable internal responses.
 
-**Which alternative survives?** Predictable losses can be avoided by a reversible exchange. Sparse losses and growing collectors allow indefinite updates at finite local radiation cost in a second model. Its control equipment, common source, clean incoming modes and increasingly long safe intervals are supplied. No spontaneous origin of a common arrow, self-maintaining observer or experience follows. The next test must derive the rates of damage, emission and response from the same binding dynamics.
+**Which alternative survives?** Predictable losses can be avoided by a reversible exchange. Sparse losses and growing collectors allow indefinite updates at finite local radiation cost in a second model. Its control equipment, common source, clean incoming modes and increasingly long safe intervals are supplied. No spontaneous origin of a common arrow, self-maintaining observer or experience follows. Note 25 derives those rates in a different, stationary model with reversible binding.
 
 ## Can matter learn the order of events without a prepared past?
 

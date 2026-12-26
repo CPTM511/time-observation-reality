@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    archive = model("reversible_archive")
+    assert archive == json.loads((base / "reversible_archive.json").read_text())
+    print("Research note 25 | two-way decoding, binding, blind responses and protected reading reproduced")
     repair = model("expansion_repair")
     archived = json.loads((base / "expansion_repair.json").read_text())
     for trial, ref in zip(repair.pop("optics"), archived.pop("optics"), strict=True):

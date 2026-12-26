@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.25 · 2026-12-26
+
+[Can matter remember an event without choosing a direction of time?](research/25-reversible-archive.md) · [Release notes](releases/v0.2.0-alpha.25.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived an exact relation between binding lifetime, local order contrast, paired responses and propagation to the first vacancy. Removing a reflection preserves motion while eliminating one-site order detection.
+- Reconstructed both earlier inputs and later outputs in all 66,429 short interiors and on 448 eligible blocks of synthetic trajectories. Identified the conserved rank partition and how a bypass breaks the reconstruction.
+- Derived the minimum preparation bias for independently readable copies. Tested a protected two-site readout and separated externally prescribed cooling from closed equilibrium dynamics. The emergence of a shared temporal direction remains open.
+
 ## v0.2.0-alpha.24 · 2026-12-26
 
 [Can expansion keep memories alive and distant observers in touch?](research/24-expansion-repair.md) · [Release notes](releases/v0.2.0-alpha.24.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

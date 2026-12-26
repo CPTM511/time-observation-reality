@@ -2580,6 +2580,20 @@ N. Freitas, R. Gallego, L. Masanes and J. P. Paz · 2019
 
 **Limits** · The finite-dimensional optimum in note 24 grants access to two parity bits only. Other cooling resources can change it.
 
+## U259
+
+**[A thermodynamically reversible generalization of Diffusion Limited Aggregation](https://arxiv.org/abs/cond-mat/9810258)**
+
+R. M. D'Souza and N. H. Margolus · 1998, v2
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and aggregation dynamics.
+
+**Supports** · A reversible lattice gas can model aggregation and evaporation with local energy exchange.
+
+**Limits** · The model of cluster growth differs from a bound slot exchanging a pair of internal states.
+
 ## U26
 
 **[Revisiting GW170817 at milliarcsecond scale: high-precision constraints on jet geometry and H0](https://arxiv.org/html/2605.11437v1)**
@@ -2593,6 +2607,76 @@ K. Gourdji et al. · 2026 · Preprint in archive
 **Supports** · Three-phase calibration, polarization marking, error analysis, and jet flow model details are provided. At fixed distances, the inferred viewpoint differs from that at variable distances.
 
 **Limits** · Combined inference used the same low-spin gravitational wave sample. It is not valid to treat the combined distance or angle posterior as independent observations.
+
+## U260
+
+**[Duality between box-ball systems of finite box and/or carrier capacity](https://arxiv.org/abs/1905.00189)**
+
+D. A. Croydon and M. Sasada · 2019
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H18](../claims/H18.md)
+
+**Location** · Equal capacities, Proposition 2.17 and its proof.
+
+**Supports** · The carrier update at equal capacities reduces the occupancy dynamics to a spatial shift.
+
+**Limits** · An occupancy shift does not determine what information is carried by a noncommuting internal transformation.
+
+## U261
+
+**[Detailed balance and invariant measures for discrete KdV- and Toda-type systems](https://arxiv.org/abs/2007.06203)**
+
+D. A. Croydon and M. Sasada · 2020, v3 2021
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and local detailed balance criteria.
+
+**Supports** · Studies stationary product measures and independence across cuts for locally defined deterministic dynamics.
+
+**Limits** · The probability factorization here is verified separately by the local gate. No identification with a KdV or Toda system is assumed.
+
+## U262
+
+**[Universal anomalous fluctuations in charged single-file systems](https://arxiv.org/abs/2208.01463)**
+
+Ž. Krajnik, J. Schmidt, V. Pasquier, T. Prosen and E. Ilievski · 2022, v5 2024
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and model class.
+
+**Supports** · Single-file restrictions can constrain transport of internal quantities.
+
+**Limits** · The archive model allows the internal colors to change. It does not inherit a charge fluctuation law from this work.
+
+## U263
+
+**[Butterfly Effect and Spatial Structure of Information Spreading in a Chaotic Cellular Automaton](https://arxiv.org/abs/2101.01313)**
+
+S. Liu et al. · 2021, v2
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and local decorrelator.
+
+**Supports** · Uses the Hamming distance of perturbed histories as a measure of sensitivity.
+
+**Limits** · A difference between paired runs need not give a decoder access to the perturbation in one history.
+
+## U264
+
+**[Superintegrable cellular automata and dual unitary gates from Yang-Baxter maps](https://arxiv.org/abs/2112.01854)**
+
+T. Gombor and B. Pozsgay · 2021, v2 2022
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract, conservation laws and spreading.
+
+**Supports** · Studies reversible one-dimensional rules where many conserved densities propagate without operator spreading.
+
+**Limits** · No Yang-Baxter property is assumed or established for the reaction tested here.
 
 ## U27
 

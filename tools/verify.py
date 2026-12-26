@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import archive_figure
 import repair_figure
 import order_figure
 import scattering_figure
@@ -82,6 +83,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert archive_figure.render() == archive_figure.OUT.read_text(), "Run python3 tools/archive_figure.py"
     assert repair_figure.render() == repair_figure.OUT.read_text(), "Run python3 tools/repair_figure.py"
     assert order_figure.render() == order_figure.OUT.read_text(), "Run python3 tools/order_figure.py"
     assert scattering_figure.render() == scattering_figure.OUT.read_text(), "Run python3 tools/scattering_figure.py"
@@ -1442,6 +1444,56 @@ def expansion_repair():
     print("Research note 24 | verified repair losses, light travel, mode overlaps and budget scales.")
 
 
+def reversible_archive():
+    """Cross-check the saved enumerations against analytic formulas."""
+    from math import log
+    d = read(EXP / "reversible_archive.json")
+    assert d["shortest"] == [0, 0, 12]
+    assert d["site"] == dict(permutation_sizes=[110]*4, paired=60, full_change=60,
+                             equality_switch=42, passive_change=0, targets=54,
+                             relay_changes=36, relay_equality=24)
+    for row, m in zip(d["thermal"], [1, 4, 100, 10000], strict=True):
+        u = 1/(1+9*m)
+        bond = 1+99*m
+        duration = bond/(1+6*m)
+        assert (row["m"], row["mean_pass"], row["mean_bond"]) == (m, 9*m, bond)
+        assert isclose(row["order_sum"], duration)
+        assert isclose(row["switch"], u*bond/duration)
+        assert [t for t, _ in row["contrast"]] == [0, 1, 8, 16, 32, 64]
+        for t, score in row["contrast"]:
+            assert isclose(score, u*(1-1/duration)**t)
+    for (n, total, changed), j in zip(d["intervals"], range(1, 6), strict=True):
+        assert n == j and total == 9**n and 0 <= changed < total
+    assert sum(t for _, t, _ in d["intervals"]) == 66429
+    assert [r["m"] for r in d["cuts"]] == [1, 4, 100]
+    assert sum(r["checked"] for r in d["cuts"]) == 448
+    assert sum(r["decoded_sites"] for r in d["cuts"]) == 7387
+    assert sum(r["shared_suffixes"] for r in d["cuts"]) == 416
+    assert sum(r["shared_symbols"] for r in d["cuts"]) == 3781
+    for r in d["cuts"]:
+        assert r["checked"] <= r["gaps"]-1 and 0 < r["longest"] <= 128
+        assert 4096-r["edge_sites"]-r["gaps"]-r["decoded_sites"] >= 129*r["too_long"]
+    for a in d["rings"]:
+        assert a["recovered"] and a["loaded_contacts"] > a["resident_changes"] > 0
+    assert d["broadcast"]["ready_cases"] == [2*10**n for n in range(1, 5)]
+    for n, changes, states in d["broadcast"]["neutral"]:
+        assert 3*changes == 2*n*states and states == 9**n
+    p = d["protected"]
+    assert p["cases"] == p["probe"] == 2*p["base"] == 6*2*10*9**2*3
+    assert (p["bypass_changes"], p["base_after_vacancy"]) == (36, 81)
+    assert d["stability"] == dict(color_behind_gap=[0,6], tagged=18, original_gone=18)
+    for bias, hi, mid, lo, cost in d["price"]:
+        assert abs(hi-lo-bias) < 1e-9 and abs(hi+mid+lo-1) < 1e-9
+        assert abs(hi*lo-mid*mid) < 1e-9
+        if bias < 1:
+            y = hi/mid
+            optimum = bias*log(y)-log((1+y+1/y)/3)
+        else:
+            optimum = log(3)
+        assert abs(cost-optimum) < 1e-9
+    print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1473,6 +1525,7 @@ def main():
     shared_scattering()
     ordered_memory()
     expansion_repair()
+    reversible_archive()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

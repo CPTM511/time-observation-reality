@@ -366,6 +366,20 @@ One possibility is for the device to exchange its errors with radiation. As the 
 
 [Read the derivation and the counterexample](24-expansion-repair.md) · [Compare the numbers](../experiments/expansion_repair.json) · [Test the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can matter remember an event without choosing a direction of time?
+
+Three occupied sites sit between two vacancies. Each stores a pair of colors. Read the pairs immediately after a wave passes each site. Which signals came in, and which will come out?
+
+![The pairs 01, 20 and 11 encode the earlier inputs 00, 20 and 11 and the later outputs 01, 20 and 12. Stronger binding increases bond lifetime much more than the duration of local order evidence.](../figures/reversible-archive.svg)
+
+**The same material answers both questions.** Start at the rightmost site to work back through the arrivals. Start at the leftmost site to work out what will leave. The first vacancy prevents new colors from overtaking the group. The waiting times and future messages from elsewhere remain unknown.
+
+**What can a local reader do?** Swap two internal arrivals while keeping the first and last signals, counts and adjacent pair counts fixed. Every fully occupied site changes. If the sites began with independent random colors, even the complete final block gives no clue which order occurred. A pair of protected positions can retain the difference once an incoming signal finds a vacancy. Reading that relation while both positions stay occupied requires a further interaction and an input reference.
+
+**Try breaking the boundary.** Allow a signal to pass through a vacancy. It reaches material previously out of contact. The group loses its guarantee of knowing what will come out next. This separates the effects of reversible dynamics and the particular barriers built into the model.
+
+[Read the derivation](25-reversible-archive.md) · [Inspect the checks](../experiments/reversible_archive.json) · [Challenge the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.
