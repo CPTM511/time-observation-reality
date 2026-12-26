@@ -1852,6 +1852,132 @@ A. N. Soklakov and R. Schack · 2001
 
 **Limits** · The returning Hadamard circuit is a different evolution. Its exact spectrum and intervention test require a separate argument.
 
+## U211
+
+**[Time arrow without past hypothesis: a toy model explanation](https://arxiv.org/abs/2306.07121)**
+
+P. Arrighi, G. Dowek and A. Durbec · 2023, v2 2024
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and reversible graph construction.
+
+**Supports** · Studies local reversible rules on graphs, expansion and an entropic arrow in a particle model.
+
+**Limits** · Its dynamics and typicality assumptions differ from a quantum path with a marked junction. It does not establish what separate readers can learn from their records.
+
+## U212
+
+**[Quantum Circuit Cosmology: The Expansion of the Universe Since the First Qubit](https://arxiv.org/abs/1702.06959)**
+
+N. Bao, C. Cao, S. M. Carroll and L. McAllister · 2017
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and circuit proposal for a comoving region.
+
+**Supports** · Models expansion by bringing initially unentangled qubits into the active state.
+
+**Limits** · The identification of qubits with cosmological scales is an assumption. Matching a finite circuit does not establish a particular expanding geometry.
+
+## U213
+
+**[The Universe as a Quantum Encoder](https://arxiv.org/abs/2201.11658)**
+
+J. Cotler and A. Strominger · 2022
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and discussion of isometric evolution.
+
+**Supports** · Develops a proposal for evolution into a larger Hilbert space using field theory and gravitational examples.
+
+**Limits** · An isometric map alone need not specify a unitary evolution onto the whole output space. The two sign sectors in note 20 are additional structure.
+
+## U214
+
+**[Julia operators and Halmos dilations](https://arxiv.org/abs/1803.09329)**
+
+P. L. Robinson · 2018
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Opening definitions and Theorem 0.
+
+**Supports** · Provides the standard block operator construction that embeds a contraction into a unitary.
+
+**Limits** · The choice of isometry, its interpretation as growth, and the observations made by readers need separate physical assumptions.
+
+## U215
+
+**[Local versus non-local information in quantum information theory: formalism and phenomena](https://arxiv.org/abs/quant-ph/0410090)**
+
+M. Horodecki et al. · 2004
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and framework for local information.
+
+**Supports** · Develops operational distinctions between information localized on subsystems and the information available jointly.
+
+**Limits** · The capacity identity used here is simple entropy algebra. It does not calculate the optimum of their distillation protocol.
+
+## U216
+
+**[Quantum Reversibility Is Relative, Or Do Quantum Measurements Reset Initial Conditions?](https://arxiv.org/abs/1808.08598)**
+
+W. H. Zurek · 2018
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H11](../claims/H11.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of classical and quantum reversal with a retained measurement outcome.
+
+**Supports** · Explains how leaving a record outside a reversal affects recovery of quantum coherence.
+
+**Limits** · The probability of projecting onto a smaller size sector in a particular model differs from deterministic restoration of an arbitrary input state.
+
+## U217
+
+**[Entropic framework for wave-particle duality in multipath interferometers](https://arxiv.org/abs/1512.09081)**
+
+P. J. Coles · 2015, v2 2016
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H11](../claims/H11.md) · [H17](../claims/H17.md)
+
+**Location** · Guessing probabilities and the complementary interferometer games.
+
+**Supports** · Relates the ability to identify paths to a complementary interference test.
+
+**Limits** · The number of successive returns in the spatial model depends on the order in which pairs are tested.
+
+## U218
+
+**[Multipath wave-particle duality with exact quantification of which-path knowledge](https://arxiv.org/abs/2601.13083)**
+
+L. F. Melo, O. Jiménez and L. Neves · 2026, v2
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and symmetric detector setting.
+
+**Supports** · Studies path information in an interferometer with equally likely paths and symmetric detector states.
+
+**Limits** · The examples with symmetric imperfect meters have related structure. The general projection bound in this study allows asymmetric records.
+
+## U219
+
+**[Expanding Confusion: common misconceptions of cosmological horizons and the superluminal expansion of the Universe](https://arxiv.org/abs/astro-ph/0310808)**
+
+T. M. Davis and C. H. Lineweaver · 2003
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equation (28) and distinction between particle and event horizons.
+
+**Supports** · Gives the comoving event horizon as the remaining integral of radial null propagation.
+
+**Limits** · The two-receiver inequality follows here by applying that relation to flat slices. The example power laws are conditional backgrounds, with no fit to data.
+
 ## U22
 
 **[Infrared Surface Brightness Fluctuation Distances for MASSIVE and Type Ia Supernova Host Galaxies](https://arxiv.org/pdf/2105.08299)**

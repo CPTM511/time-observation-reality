@@ -288,6 +288,22 @@ The quantum example gives an independent check. A row of three logical cells ret
 
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
+### Does expanding space create information?
+
+A reversible rule inserts two sites into the middle of a path. Each side can carry a record of the same event. In one case the two readers see matching, unpredictable bits. In another case they see independent bits. The geometry grows in precisely the same way.
+
+Suppose four pairs have appeared, in order A, B, C and D. Copy two labels into a separate memory. Now try to remove the pairs in reverse order, leaving the memory alone.
+
+![The chance of removing the newest two pairs is one when the oldest two labels are copied, and one quarter when the newest two are copied.](../figures/growing-space.svg)
+
+Both choices leave exactly two readable bits. What matters partway through the return is whether the surviving copy distinguishes any of the events being undone. A controlled reversal of the copying itself removes the difference. This selective reversal can be tested in an ordinary quantum circuit.
+
+A detector held near the junction keeps encountering new labels. A detector carried outward with one of the original sites never sees another one. The answer to the question about new information depends on where the observer can go and which measurements are available. The model still assumes its junction and its sequence of steps.
+
+[Read the proof](20-growing-space.md) · [Run the comparisons](../experiments/growing_space.py) · [Inspect the results](../experiments/growing_space.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.20)
+
+[Back to the guide](#an-illustrated-guide-to-the-research)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

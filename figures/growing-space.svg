@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="866" viewBox="0 0 1240 866" role="img" aria-labelledby="title desc">
+<title id="title">How much can the system undo while a copy remains?</title>
+<desc id="desc">Four paired records spread from the center. Keeping the oldest two lets the system undo the two newest pairs with certainty. Keeping the newest two reduces that probability to a quarter. Both have a one in four chance of a full return.</desc>
+<rect width="1240" height="866" rx="14" fill="#f6f8f6"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="52" y="62" text-anchor="start" font-size="37" font-weight="700" fill="#112f42">Can the system return while a copy survives?</text>
+<text x="52" y="105" text-anchor="start" font-size="22" font-weight="400" fill="#425b68">Each step inserts a pair at the center. The two arms carry matching labels in the chosen basis.</text>
+<path d="M143 212 L1097 212" stroke="#425b68" stroke-width="3" stroke-linecap="round"/>
+<circle cx="504" cy="212" r="32" fill="#ae3d19"/>
+<text x="504" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">D</text>
+<text x="504" y="160" text-anchor="middle" font-size="18" font-weight="600" fill="#ae3d19">Newest</text>
+<circle cx="400" cy="212" r="32" fill="#ae3d19"/>
+<text x="400" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">C</text>
+<circle cx="296" cy="212" r="32" fill="#00695f"/>
+<text x="296" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">B</text>
+<circle cx="192" cy="212" r="32" fill="#00695f"/>
+<text x="192" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">A</text>
+<text x="192" y="160" text-anchor="middle" font-size="18" font-weight="600" fill="#00695f">Oldest</text>
+<path d="M143 212 L156 202" stroke="#425b68" stroke-width="3" stroke-linecap="round"/>
+<path d="M143 212 L156 222" stroke="#425b68" stroke-width="3" stroke-linecap="round"/>
+<circle cx="736" cy="212" r="32" fill="#ae3d19"/>
+<text x="736" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">D</text>
+<text x="736" y="160" text-anchor="middle" font-size="18" font-weight="600" fill="#ae3d19">Newest</text>
+<circle cx="840" cy="212" r="32" fill="#ae3d19"/>
+<text x="840" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">C</text>
+<circle cx="944" cy="212" r="32" fill="#00695f"/>
+<text x="944" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">B</text>
+<circle cx="1048" cy="212" r="32" fill="#00695f"/>
+<text x="1048" y="221" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">A</text>
+<text x="1048" y="160" text-anchor="middle" font-size="18" font-weight="600" fill="#00695f">Oldest</text>
+<path d="M1097 212 L1084 202" stroke="#425b68" stroke-width="3" stroke-linecap="round"/>
+<path d="M1097 212 L1084 222" stroke="#425b68" stroke-width="3" stroke-linecap="round"/>
+<circle cx="620" cy="212" r="10" fill="#112f42"/>
+<text x="620" y="262" text-anchor="middle" font-size="18" font-weight="400" fill="#425b68">Junction</text>
+<path d="M52 292 L1188 292" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="52" y="343" text-anchor="start" font-size="28" font-weight="700" fill="#112f42">Probability of undoing at least this many steps</text>
+<text x="52" y="384" text-anchor="start" font-size="22" font-weight="400" fill="#425b68">The meter keeps two bits. Only the growing system runs in reverse.</text>
+<path d="M148 698 L774 698" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="123" y="705" text-anchor="end" font-size="20" font-weight="400" fill="#425b68">0%</text>
+<path d="M148 635 L774 635" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="123" y="642" text-anchor="end" font-size="20" font-weight="400" fill="#425b68">25%</text>
+<path d="M148 572 L774 572" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="123" y="579" text-anchor="end" font-size="20" font-weight="400" fill="#425b68">50%</text>
+<path d="M148 509 L774 509" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="123" y="516" text-anchor="end" font-size="20" font-weight="400" fill="#425b68">75%</text>
+<path d="M148 446 L774 446" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="123" y="453" text-anchor="end" font-size="20" font-weight="400" fill="#425b68">100%</text>
+<text x="158" y="736" text-anchor="middle" font-size="21" font-weight="500" fill="#112f42">0</text>
+<text x="309" y="736" text-anchor="middle" font-size="21" font-weight="500" fill="#112f42">1</text>
+<text x="460" y="736" text-anchor="middle" font-size="21" font-weight="500" fill="#112f42">2</text>
+<text x="611" y="736" text-anchor="middle" font-size="21" font-weight="500" fill="#112f42">3</text>
+<text x="762" y="736" text-anchor="middle" font-size="21" font-weight="500" fill="#112f42">4</text>
+<text x="460" y="775" text-anchor="middle" font-size="20" font-weight="500" fill="#425b68">Steps in reverse</text>
+<path d="M158 446 L309 446.0" stroke="#00695f" stroke-width="5" stroke-linecap="round"/>
+<path d="M309 446.0 L460 446.0" stroke="#00695f" stroke-width="5" stroke-linecap="round"/>
+<path d="M460 446.0 L611 572.0" stroke="#00695f" stroke-width="5" stroke-linecap="round"/>
+<path d="M611 572.0 L762 635.0" stroke="#00695f" stroke-width="5" stroke-linecap="round"/>
+<circle cx="158" cy="446" r="12" fill="#00695f"/>
+<circle cx="309" cy="446.0" r="12" fill="#00695f"/>
+<circle cx="460" cy="446.0" r="12" fill="#00695f"/>
+<circle cx="611" cy="572.0" r="12" fill="#00695f"/>
+<circle cx="762" cy="635.0" r="12" fill="#00695f"/>
+<path d="M832 459 L874 459" stroke="#00695f" stroke-width="5" stroke-linecap="round"/>
+<text x="892" y="468" text-anchor="start" font-size="24" font-weight="700" fill="#00695f">Keep A and B</text>
+<text x="832" y="512" text-anchor="start" font-size="22" font-weight="500" fill="#112f42">2.75 steps on average</text>
+<text x="832" y="545" text-anchor="start" font-size="20" font-weight="400" fill="#425b68">100% undo two steps</text>
+<path d="M158 446 L309 572.0" stroke="#ae3d19" stroke-width="5" stroke-linecap="round"/>
+<path d="M309 572.0 L460 635.0" stroke="#ae3d19" stroke-width="5" stroke-linecap="round"/>
+<path d="M460 635.0 L611 635.0" stroke="#ae3d19" stroke-width="5" stroke-linecap="round"/>
+<path d="M611 635.0 L762 635.0" stroke="#ae3d19" stroke-width="5" stroke-linecap="round"/>
+<circle cx="158" cy="446" r="7" fill="#ae3d19"/>
+<circle cx="309" cy="572.0" r="7" fill="#ae3d19"/>
+<circle cx="460" cy="635.0" r="7" fill="#ae3d19"/>
+<circle cx="611" cy="635.0" r="7" fill="#ae3d19"/>
+<circle cx="762" cy="635.0" r="7" fill="#ae3d19"/>
+<path d="M832 606 L874 606" stroke="#ae3d19" stroke-width="5" stroke-linecap="round"/>
+<text x="892" y="615" text-anchor="start" font-size="24" font-weight="700" fill="#ae3d19">Keep C and D</text>
+<text x="832" y="659" text-anchor="start" font-size="22" font-weight="500" fill="#112f42">1.25 steps on average</text>
+<text x="832" y="692" text-anchor="start" font-size="20" font-weight="400" fill="#425b68">25% undo two steps</text>
+<path d="M52 800 L1188 800" stroke="#d4dede" stroke-width="2" stroke-linecap="round"/>
+<text x="52" y="838" text-anchor="start" font-size="20" font-weight="500" fill="#112f42">Both reach the original size in 25% of trials. Undo the copying as well and the ideal return is certain.</text>
+</g>
+</svg>

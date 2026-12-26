@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can an isolated world keep making memories?**
+**Does expanding space create information?**
 
-Imagine two observers who keep replacing the oldest entry in their logs. Each new entry surprises them, and they usually agree about what happened. Could the logs themselves tell them which way time runs?
+Imagine a world that gains two sites at a time. An observer on each side reads a new bit. In one version the readers always agree, even though neither can predict the next bit. In another, both see equally unpredictable sequences and learn nothing about each other's readings. The two worlds grow at exactly the same rate.
 
-[Our latest study](research/19-renewing-records.md) gives an example where the same entries recall what arrived at one end and predict what will leave at the other. When the direction of circulation is hidden, a snapshot works equally well for the two temporal sides. Agreement alone leaves the arrow of time unresolved.
+[The new study](research/20-growing-space.md) shows how a reversible quantum rule can give the readers more space to store records while preserving the entropy of the whole state. Ordered readings reveal which way the records travel. A snapshot of either arm can contain no clue to how long growth has lasted.
 
-The model can keep producing surprises at equilibrium by drawing on ever finer details in its initial state. A finite version can look exactly the same for a while. With two internal queues of four slots each, the complete logs through eight updates have the statistics of fresh independent events. At the ninth update the earlier logs already determine the answer.
+There is a way to test what a record does. Let a separate memory keep two of four bits and run the growing system backward. Keeping the oldest two lets the system remove the two newest pairs with certainty. Keeping the newest two lowers the probability to **one quarter**. Reversing the copying as well restores certainty.
 
-[See the classical and quantum tests](research/README.md#can-an-isolated-world-keep-making-memories). We next ask whether the region an observer can reach could grow fast enough to supply genuinely new evidence, without assuming unlimited precision or a store of ready-made answers.
+[See the comparison](research/README.md#does-expanding-space-create-information). A fixed collection of qubits can reproduce the entire finite test. Our next question is whether an expanding world and a fixed one still agree when both must build their own clocks, transmit signals and pay the same physical cost for storage.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

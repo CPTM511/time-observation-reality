@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import growth_figure
 import renewal_figure
 import relations_figure
 import past_figure
@@ -77,6 +78,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert growth_figure.render() == growth_figure.OUT.read_text(), "Run python3 tools/growth_figure.py"
     assert renewal_figure.render() == renewal_figure.OUT.read_text(), "Run python3 tools/renewal_figure.py"
     assert separation_figure.render() == separation_figure.OUT.read_text(), "Run python3 tools/separation_figure.py"
     assert volume_figure.render() == volume_figure.OUT.read_text(), "Run python3 tools/volume_figure.py"
@@ -1131,6 +1133,51 @@ def renewing_records():
     print("Research note 19 | checked information, two directions and finite history thresholds.")
 
 
+def growing_space():
+    """Check note 20 against rank counts, analytic bounds and transfer constraints."""
+    from math import comb, log2
+    d = read(EXP / "growing_space.json")
+    n = d["top"]
+    assert n == 4 and d["dimension"] == 2*sum(4**i for i in range(n+1))
+    h = 2-.75*log2(3)
+    predictions = {"Bell": (1, 1, 1, 1, .5), "biased": (h, h, 1, sqrt(.75), .625),
+                   "product": (0, 0, .5, 1, .25), "rotated": (1, 0, .5, 0, .25),
+                   "fixed": (0, 0, 1, 0, 1)}
+    assert [p["pair"] for p in d["pairs"]] == list(predictions)
+    for p in d["pairs"]:
+        assert p["ranks"] == [3*4**i for i in reversed(range(n))]+[1]
+        keys = ["local_entropy", "shared_z", "equal_z", "xx", "return_after_z"]
+        assert all(abs(p[key]-x) < 6e-13 for key, x in zip(keys, predictions[p["pair"]]))
+    assert [r["bits"] for r in d["codes"]] == list(range(1, n+1))
+    for r in d["codes"]:
+        b = r["bits"]
+        assert r["t"] == n and [row["order"] for row in r["codes"]] == ["oldest", "newest"]
+        for j, row in enumerate(r["codes"]):
+            costs = [min(b, k) if j else max(0, k+b-n) for k in range(1, n+1)]
+            assert row["survival"] == [2**(-a) for a in costs]
+            assert row["depth"] == 1-2**(-b)+(n-b)*(2**(-b) if j else 1)
+    assert [r["t"] for r in d["partitions"]] == [1, 2, 3]
+    for r in d["partitions"]:
+        t = r["t"]
+        assert r["binary_maps"] == comb(2**t, 2**(t-1)) and r["at_maximum"] == 2
+        assert r["minimum"] == t/2 and r["maximum"] == t-.5 and r["parity"] == [.5]*t
+    assert [(r["bits"], r["error"]) for r in d["weak"]] == [
+        (b, e) for b in (1, 2, 4) for e in (0, .01, .25, .5)]
+    for r in d["weak"]:
+        f, e = 2**(-r["bits"]), r["error"]
+        assert r["t"] == n and abs(r["full_return"]-(sqrt(f*(1-e))+sqrt(e*(1-f)))**2) < 6e-13
+    assert [r["transitions"] for r in d["direction"]] == list(range(1, 13))
+    for r in d["direction"]:
+        assert r["ambiguous"] == [4, 4] and r["strings"] == 2**(r["transitions"]+2)
+    assert [r["period"] for r in d["replay"]] == [1, 2, 4, 6]
+    for r in d["replay"]:
+        w = r["period"]
+        assert r["changed_ports"] == [2*w*2**w, 0]
+        assert [Fraction(x) for x in r["transcript_tv"]] == [
+            1-Fraction(1, 2**max(0, j-w)) for j in range(1, 2*w+2)]
+    print("Research note 20 | checked size sectors, record bounds and both orders of transport.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1157,6 +1204,7 @@ def main():
     history_volume()
     separating_groups()
     renewing_records()
+    growing_space()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

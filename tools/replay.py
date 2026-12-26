@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    growing = model("growing_space")
+    assert growing == json.loads((base / "growing_space.json").read_text())
+    print("Research note 20 | reversible growth, separated ports and selective returns reproduced")
     renewal = model("renewing_records")
     assert renewal == json.loads((base / "renewing_records.json").read_text())
     print("Research note 19 | finite transcripts, intervention controls and quantum returns reproduced")

@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.20 · 2026-12-26
+
+[Does expanding space create information?](research/20-growing-space.md) · [Release notes](releases/v0.2.0-alpha.20.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Built a reversible model on paths of different sizes. Counted the states with a given growth history and separated local entropy, shared readings and the direction of transport.
+- Derived sharp limits on successive returns with a clean balanced record and a bound for imperfect records. Checked five finite operators, the extremes of record placement and every balanced one-bit function through three events.
+- Compared a preloaded circular archive and an exact fixed-register encoding. Derived a separate causal condition for two comoving observers to receive a signal from the same new event.
+- Added source notes U211–U219, the full English derivation, numerical results, an illustrated guide and replay checks. No new observations or release assets.
+
 ## v0.2.0-alpha.19 · 2026-12-26
 
 [Can an isolated world keep making memories?](research/19-renewing-records.md) · [Release notes](releases/v0.2.0-alpha.19.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
