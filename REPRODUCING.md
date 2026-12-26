@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–25 clone with `--branch v0.2.0-alpha.25`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–26 clone with `--branch v0.2.0-alpha.26`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 26](research/26-disjoint-records.md) | Test four reversible collision laws, scan 8,388,608 possible origins and run controlled alternatives from 32,768 matched births. Check complete conditional distributions and bounds on provenance. | Synthetic fields only. Counts compared exactly with the saved run. Transfer probability bounds allow absolute error below 1e-14. No estimate of cosmological incidence. |
 | [Research note 25](research/25-reversible-archive.md) | Enumerate four collision tables and 66,429 interval states. Evolve three 4,096-site slices, reverse three physical rings, test joint responses, a bypass and a protected readout. | Standard library for this calculation. Exact integer comparisons and deterministic summaries at ten significant digits. All trials are synthetic. |
 | [Research note 24](research/24-expansion-repair.md) | Recompute entropy changes, 1,024 reversible turnover paths, 864 unannounced-loss trials, three 64-case convention tests, thermal transfer probabilities, Fresnel quadrature and 128 epochs per aperture law. | Absolute replay tolerances of 1e-9 for the optical integrals and 2e-7 for the minimum entropy margin. Other summaries match at saved precision. Simulations use no new observational inputs. |
 | [Research note 23](research/23-ordered-memory.md) | Enumerate 1,679,616 local inputs per rule, check 27 intervening triples and 648,000 paired states per triple, scan all 3,145,728 candidate positions on 32,768 independent rings, and rerun the two-region controls, opposite currents and three conditional routes. | Compare deterministic summaries including rounded rates and uncertainties. The two-region trials condition on readiness for the history comparison. Current votes use unconditioned sites within each sector. The routes condition on the intervening states as well. All trials are synthetic. |

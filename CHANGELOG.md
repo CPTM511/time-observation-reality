@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.26 · 2026-12-26
+
+[Can a reversible universe give separate bodies a common past?](research/26-disjoint-records.md) · [Release notes](releases/v0.2.0-alpha.26.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Constructed an equilibrium collision law that creates, transfers and absorbs two distinct records of one relational event. Counted 75 qualifying double transfers among 8,265 spontaneous births.
+- Tested changes to the source, damage to one copy and a rival encoding a different relation. Found two residual phase bits and checked a modified transfer by enumeration of 262,144 environments.
+- Derived a bound on joint recall and source precision with overlapping independent inputs. Compared births and absorptions, the unoriented path description and the limits of sustained growth on a finite ring.
+
 ## v0.2.0-alpha.25 · 2026-12-26
 
 [Can matter remember an event without choosing a direction of time?](research/25-reversible-archive.md) · [Release notes](releases/v0.2.0-alpha.25.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

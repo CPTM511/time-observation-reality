@@ -6,13 +6,23 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 26](research/26-disjoint-records.md) replaces an overlapping archive with two distinct records on a single time slice. A reversible interaction on a line creates and destroys two-site patterns. A relation between the two incoming messages is carried away and can transfer into unrelated material. No site is assigned to be an observer or a sender. The rule specifies the possible patterns and the relation that gets written.
+
+**How well did the test work?** Of 8,265 spontaneous births, 75 retained both records after the specified transfers and delay. All 75 pairs were correct. Of 32,768 matched initial conditions, 217 retained both records in both versions of an intervention. In all 217 both answers switched. In 220 cases only one version retained both records. The controlled survival result has a narrow scope.
+
+**What is independent?** The two base records occupy different material but their routing phases share two bits even after fixing the event in a synchronized handoff. A revised interaction uses an extra random bit per field position. Complete local states then factor conditional on the event and this route. The proof does not apply automatically to every delayed pair.
+
+**What remains unexplained?** High agreement can coexist with false attribution. A new bound relates local confidence in origin to joint recall, background correlations and the number of readers. The reversible rule admits equally weighted creation and absorption histories. Neither a permanent common orientation nor a mechanism of conscious experience has emerged. The next candidate must generate the correlations needed for trustworthy reports and test their temporal direction against the reversed ensemble.
+
+## Can matter remember an event without choosing a direction of time?
+
 [Research note 25](research/25-reversible-archive.md) derives binding, release, transmission and local loss of order information from one reversible collision law in a stationary ensemble. A common mathematical relation links mean bond lifetime, the duration of local evidence, distance to capture and sensitivity to an intervention. Stronger binding can keep matter intact and make a single site nearly uninformative about a new event. The law assumes a line, an update order and persistent interaction sites.
 
 **An ordered history can point both ways.** On a cut following a passing wave, each group between vacancies determines both a sequence of earlier arrivals and a sequence of later departures. The result holds for arbitrary finite lengths by a triangular reconstruction, with 66,429 complete small cases checked. The two sequences contain the same amount of information even when their symbols differ. Two entrances can recover a common suffix from overlapping material. Increasing binding lengthens that archive while reducing the evidence available at one site. Future choices outside the group remain unknown.
 
 **A response can be impossible to read.** In a uniformly occupied block, changing the order changes every microscopic pair but leaves the entire distribution unchanged. The exact preparation cost for many individually readable copies grows with the number of readers. An additional probe interaction can instead recover an old relation between two protected anchors. It needs a retained input reference.
 
-**What fails at the global level?** The base law preserves the ordering of all occupied and vacant ranks, even while material moves. A bypass allows information to cross that division and breaks the exact two-sided prediction. Neither mechanism derives a shared direction of time. The next candidate must produce and remove the divisions between groups, preserve old relations and create separately usable accounts of fresh events without a planted relay or a special temporal boundary.
+**What fails at the global level?** The base law preserves the ordering of all occupied and vacant ranks, even while material moves. A bypass allows information to cross that division and breaks the exact two-sided prediction. Neither mechanism derives a shared direction of time. Note 26 tests the creation and removal of separate carriers, physical transfer and the origin of trustworthy reports.
 
 ## Can expansion keep memories alive and distant observers in touch?
 

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1000" viewBox="0 0 1260 1000" role="img" aria-labelledby="title desc">
+<title id="title">Can two records survive after their original carriers leave?</title>
+<desc id="desc">A pair of waves creates two dimers. They hand off their common bit to other material. The original slots move away. Of 8,265 spontaneous births, 75 qualified on both sides at tick 32.</desc>
+<rect width="1260" height="1000" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="62" font-size="38" text-anchor="start" fill="#132f44" font-weight="700">Two records after the original carriers leave</text>
+<text x="46" y="104" font-size="22" text-anchor="start" fill="#465e74" font-weight="400">One allowed history in a reversible field model. Each new pair can answer using only its own two bits.</text>
+<line x1="46" y1="136" x2="1212" y2="136" stroke="#cfdae3" stroke-width="1.5" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="48" y="183" font-size="27" text-anchor="start" fill="#132f44" font-weight="700">One collision, two transfers</text>
+<text x="48" y="220" font-size="20" text-anchor="start" fill="#465e74" font-weight="400">Positions spread horizontally. Time runs down the page.</text>
+<line x1="747" y1="166" x2="747" y2="724" stroke="#cfdae3" stroke-width="1.5" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="86" y1="290" x2="710" y2="290" stroke="#cfdae3" stroke-width="1.4" stroke-dasharray="5 7" stroke-linecap="round"/>
+<text x="66" y="297" font-size="18" text-anchor="end" fill="#465e74" font-weight="500">0</text>
+<line x1="86" y1="532" x2="710" y2="532" stroke="#cfdae3" stroke-width="1.4" stroke-dasharray="5 7" stroke-linecap="round"/>
+<text x="66" y="539" font-size="18" text-anchor="end" fill="#465e74" font-weight="500">22</text>
+<line x1="86" y1="642" x2="710" y2="642" stroke="#cfdae3" stroke-width="1.4" stroke-dasharray="5 7" stroke-linecap="round"/>
+<text x="66" y="649" font-size="18" text-anchor="end" fill="#465e74" font-weight="500">32</text>
+<text x="34" y="261" font-size="16" text-anchor="start" fill="#465e74" font-weight="400">Tick</text>
+<line x1="427" y1="257" x2="400" y2="290" stroke="#132f44" stroke-width="4" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="400" y1="290" x2="202" y2="532" stroke="#006f69" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="112" y1="422" x2="202" y2="532" stroke="#4e57a2" stroke-width="4" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="202" y1="532" x2="112" y2="642" stroke="#465e74" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+<line x1="202" y1="532" x2="292" y2="642" stroke="#4e57a2" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="202" cy="532" r="11" fill="#4e57a2" stroke="white" stroke-width="3"/>
+<circle cx="112" cy="642" r="7" fill="#465e74" stroke="white" stroke-width="3"/>
+<text x="139" y="407" font-size="18" text-anchor="middle" fill="#4e57a2" font-weight="600">New material</text>
+<text x="337" y="422" font-size="19" text-anchor="middle" fill="#006f69" font-weight="700">Bit 1</text>
+<text x="130" y="676" font-size="17" text-anchor="middle" fill="#465e74" font-weight="500">Old slots</text>
+<rect x="249" y="621" width="86" height="42" rx="8" fill="#4e57a2"/>
+<text x="292" y="650" font-size="24" text-anchor="middle" fill="#fff" font-weight="700">0  1</text>
+<text x="292" y="695" font-size="20" text-anchor="middle" fill="#4e57a2" font-weight="700">Reads 1</text>
+<line x1="373" y1="257" x2="400" y2="290" stroke="#132f44" stroke-width="4" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="400" y1="290" x2="598" y2="532" stroke="#006f69" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="688" y1="422" x2="598" y2="532" stroke="#4e57a2" stroke-width="4" stroke-dasharray="none" stroke-linecap="round"/>
+<line x1="598" y1="532" x2="688" y2="642" stroke="#465e74" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+<line x1="598" y1="532" x2="508" y2="642" stroke="#4e57a2" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="598" cy="532" r="11" fill="#4e57a2" stroke="white" stroke-width="3"/>
+<circle cx="688" cy="642" r="7" fill="#465e74" stroke="white" stroke-width="3"/>
+<text x="661" y="407" font-size="18" text-anchor="middle" fill="#4e57a2" font-weight="600">New material</text>
+<text x="463" y="422" font-size="19" text-anchor="middle" fill="#006f69" font-weight="700">Bit 1</text>
+<text x="670" y="676" font-size="17" text-anchor="middle" fill="#465e74" font-weight="500">Old slots</text>
+<rect x="465" y="621" width="86" height="42" rx="8" fill="#4e57a2"/>
+<text x="508" y="650" font-size="24" text-anchor="middle" fill="#fff" font-weight="700">1  0</text>
+<text x="508" y="695" font-size="20" text-anchor="middle" fill="#4e57a2" font-weight="700">Reads 1</text>
+<circle cx="400" cy="290" r="11" fill="#006f69" stroke="white" stroke-width="3"/>
+<text x="400" y="246" font-size="19" text-anchor="middle" fill="#132f44" font-weight="600">Unequal incoming bits</text>
+<text x="400" y="535" font-size="20" text-anchor="middle" fill="#132f44" font-weight="600">Transfer</text>
+<text x="788" y="183" font-size="26" text-anchor="start" fill="#132f44" font-weight="700">How often did both survive?</text>
+<text x="788" y="227" font-size="23" text-anchor="start" fill="#132f44" font-weight="600">8,265 spontaneous births</text>
+<text x="788" y="263" font-size="20" text-anchor="start" fill="#465e74" font-weight="400">Both transfers had to occur during</text>
+<text x="788" y="292" font-size="20" text-anchor="start" fill="#465e74" font-weight="400">ticks 20–31, with no later reaction</text>
+<text x="788" y="321" font-size="20" text-anchor="start" fill="#465e74" font-weight="400">before the reading at tick 32.</text>
+<text x="788" y="382" font-size="21" text-anchor="start" fill="#132f44" font-weight="400">Neither qualified</text>
+<text x="1200" y="382" font-size="23" text-anchor="end" fill="#465e74" font-weight="700">6,830</text>
+<rect x="788" y="397" width="412" height="13" fill="#e2e9f0"/>
+<rect x="788" y="397" width="340.467" height="13" fill="#465e74"/>
+<text x="788" y="470" font-size="21" text-anchor="start" fill="#132f44" font-weight="400">One qualified</text>
+<text x="1200" y="470" font-size="23" text-anchor="end" fill="#006f69" font-weight="700">1,360</text>
+<rect x="788" y="485" width="412" height="13" fill="#e2e9f0"/>
+<rect x="788" y="485" width="67.794" height="13" fill="#006f69"/>
+<text x="788" y="558" font-size="21" text-anchor="start" fill="#132f44" font-weight="400">Both qualified</text>
+<text x="1200" y="558" font-size="23" text-anchor="end" fill="#ad451d" font-weight="700">75</text>
+<rect x="788" y="573" width="412" height="13" fill="#e2e9f0"/>
+<rect x="788" y="573" width="3.739" height="13" fill="#ad451d"/>
+<text x="788" y="648" font-size="21" text-anchor="start" fill="#ad451d" font-weight="700">All 75 pairs gave the right answer.</text>
+<text x="788" y="686" font-size="19" text-anchor="start" fill="#465e74" font-weight="400">The test counted every birth, including</text>
+<text x="788" y="713" font-size="19" text-anchor="start" fill="#465e74" font-weight="400">those outside the transfer window.</text>
+<line x1="46" y1="753" x2="1212" y2="753" stroke="#cfdae3" stroke-width="1.5" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="47" y="805" font-size="28" text-anchor="start" fill="#132f44" font-weight="700">Can the readers identify the cause?</text>
+<text x="47" y="849" font-size="21" text-anchor="start" fill="#465e74" font-weight="400">Change the rule to record a different incoming bit relation. The two sides still agree in every qualifying case.</text>
+<text x="47" y="888" font-size="21" text-anchor="start" fill="#465e74" font-weight="400">In a separate test, only 172 of 337 such agreements correctly describe the original event.</text>
+<text x="47" y="955" font-size="17" text-anchor="start" fill="#465e74" font-weight="400">Synthetic histories. The route is an example. The counts include 16 random rings and a separate controlled comparison.</text>
+</g>
+</svg>

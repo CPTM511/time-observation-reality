@@ -153,6 +153,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 25 · Can matter remember an event without choosing a direction of time?]"
                         "(../../research/25-reversible-archive.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 26 · Can a reversible universe give separate bodies a common past?]"
+                        "(../../research/26-disjoint-records.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

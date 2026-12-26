@@ -2678,6 +2678,76 @@ T. Gombor and B. Pozsgay · 2021, v2 2022
 
 **Limits** · No Yang-Baxter property is assumed or established for the reaction tested here.
 
+## U265
+
+**[Objectivity Through State Broadcasting: The Origins Of Quantum Darwinism](https://arxiv.org/abs/1305.3247)**
+
+J. K. Korbicz, P. Horodecki and R. Horodecki · 2013, v2
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and spectrum broadcasting proposal.
+
+**Supports** · Relates locally accessible, redundant information to a specific joint state structure.
+
+**Limits** · The present classical two-pair factorization does not imply selection of a quantum measurement outcome.
+
+## U266
+
+**[Revealing the emergence of classicality in nitrogen-vacancy centers](https://arxiv.org/abs/1809.10456)**
+
+T. Unden, D. Louzon, M. Zwolak, W. H. Zurek and F. Jelezko · 2018, v3 2019
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and Fig. 1, central electronic spin and nuclear environment.
+
+**Supports** · An experiment probes the recording of information about an electronic spin in surrounding nuclear spins.
+
+**Limits** · The system and environment are identified in advance. These measurements do not test the origin or timing of spontaneous records in the lattice law.
+
+## U267
+
+**[Quantum Darwinism in an Everyday Environment: Huge Redundancy in Scattered Photons](https://arxiv.org/abs/1001.3419)**
+
+C. J. Riedel and W. H. Zurek · 2010, v3
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and comparison of illumination conditions.
+
+**Supports** · Studies redundancy in an environment of photons scattered by an object under different illumination conditions.
+
+**Limits** · The object, incident radiation and preferred degree of freedom are specified in that account.
+
+## U268
+
+**[Redundant Information from Thermal Illumination: Quantum Darwinism in Scattered Photons](https://arxiv.org/abs/1102.3179)**
+
+C. J. Riedel and W. H. Zurek · 2011, v3
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and blackbody geometry.
+
+**Supports** · Studies information available in fragments of radiation for a range of source geometries.
+
+**Limits** · A thermal spectrum does not alone specify angular preparation or an unbiased ensemble of whole histories.
+
+## U269
+
+**[A Generalization of Hölder’s Inequality and Some Probability Inequalities](https://doi.org/10.1214/aop/1176989534)**
+
+H. Finner · 1992
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Annals of Probability 20, 1893–1901. Bibliographic identification and the inequality discussed in U270, Eq. (4).
+
+**Supports** · Source of the generalized product inequality for functions of overlapping independent inputs.
+
+**Limits** · The classical finite case needed here is derived in note 26. The event precision statement requires additional definitions.
+
 ## U27
 
 **[A Hubble constant measurement from superluminal motion of the jet in GW170817](https://arxiv.org/pdf/1806.10596)**
@@ -2691,6 +2761,34 @@ K. Hotokezaka et al. · 2018
 **Supports** · Under the given jet and light curve model, the constraints obtained by using the viewing angle and distance are narrower than those obtained solely from gravitational waves.
 
 **Limits** · The angular interval is conditioned by the model and the distance used, and is not an independent direct angle measure.
+
+## U270
+
+**[Limits on correlations in networks for quantum and no-signaling resources](https://arxiv.org/abs/1901.08287)**
+
+M.-O. Renou, Y. Wang, S. Boreiri, S. Beigi, N. Gisin and N. Brunner · 2019
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 2, Eq. (4), discussion of Finner inequalities and bipartite sources.
+
+**Supports** · Connects independent-source topology with upper bounds on probabilities of joint outcomes.
+
+**Limits** · The proof for general overlapping sources in note 26 is classical. The multipartite quantum extension is not assumed.
+
+## U271
+
+**[Theory-independent limits on correlations from generalised Bayesian networks](https://arxiv.org/abs/1405.2572)**
+
+J. Henson, R. Lal and M. F. Pusey · 2014, v2
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and causal structure framework.
+
+**Supports** · Gives a wider setting for distinguishing network structure and observable correlations.
+
+**Limits** · The microscopic update and the location of interventions must be specified separately.
 
 ## U28
 

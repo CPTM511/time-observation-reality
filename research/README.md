@@ -380,6 +380,18 @@ Three occupied sites sit between two vacancies. Each stores a pair of colors. Re
 
 [Read the derivation](25-reversible-archive.md) · [Inspect the checks](../experiments/reversible_archive.json) · [Challenge the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can a reversible universe give separate bodies a common past?
+
+Two incoming waves, taken separately, leave a question unanswered. Are their first bits equal? A collision in this model writes that relation into two moving pairs. Each can pass its record into different material and leave the scene.
+
+![Two new pairs hold the same answer after the original carriers move away. The delayed test finds both records at 75 of 8,265 candidate births.](../figures/disjoint-records.svg)
+
+**Why insist on fresh material?** Two readings of one shared archive can agree for free. Here each of the two new structures can act on its own answer. Changing just one pair leaves the other readable. Inspecting all the variables reveals a further issue. The two records in a synchronized transfer share two hidden routing bits. An extra reversible interaction removes that dependence.
+
+**How much do we know about the past?** An analyst following every encounter can identify exactly where those records came from. A reader with only one pair can easily mistake an unrelated pattern for the one of interest. The paper gives a quantitative limit on confidence in a source when readers must deal with events that never happened.
+
+[Read the model and the proof](26-disjoint-records.md) · [Inspect the counts](../experiments/disjoint_records.json) · [Test the explanation](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

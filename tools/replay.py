@@ -44,6 +44,12 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    disjoint = model("disjoint_records")
+    ref = json.loads((base / "disjoint_records.json").read_text())
+    window = disjoint["limits"].pop("window")
+    target = ref["limits"].pop("window")
+    assert all(abs(x-y) < 1e-14 for x,y in zip(window,target,strict=True)) and disjoint == ref
+    print("Research note 26 | separate transfers, controls, conditional independence and provenance reproduced")
     archive = model("reversible_archive")
     assert archive == json.loads((base / "reversible_archive.json").read_text())
     print("Research note 25 | two-way decoding, binding, blind responses and protected reading reproduced")

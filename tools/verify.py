@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import disjoint_figure
 import archive_figure
 import repair_figure
 import order_figure
@@ -83,6 +84,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert disjoint_figure.render() == disjoint_figure.OUT.read_text(), "Run python3 tools/disjoint_figure.py"
     assert archive_figure.render() == archive_figure.OUT.read_text(), "Run python3 tools/archive_figure.py"
     assert repair_figure.render() == repair_figure.OUT.read_text(), "Run python3 tools/repair_figure.py"
     assert order_figure.render() == order_figure.OUT.read_text(), "Run python3 tools/order_figure.py"
@@ -1494,6 +1496,63 @@ def reversible_archive():
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
 
+def disjoint_records():
+    """Verify disjoint record accounting independently of the ring simulator."""
+    from math import comb
+    d = read(EXP / "disjoint_records.json")
+    assert len(d["reversal"]) == 4 and all(min(row)>0 for row in d["reversal"])
+    s, ex = d["spontaneous"], d["experiments"]
+    assert s["possible"] == 16*4096*128 and len(s["by_ring"]) == 16
+    assert list(map(sum, zip(*s["by_ring"]))) == [s["births"],s["two"]]
+    assert (s["births"],s["neither"],s["one"],s["two"]) == (8265,6830,1360,75)
+    c = ex["cases"]
+    assert list(c) == ["base","flip","other","retain"]
+    for row in (s,*c.values(),d["extended"]):
+        n = row["births"]
+        assert n == row["neither"]+row["one"]+row["two"]
+        for side in ("right_","left_"):
+            assert n == sum(row[side+name] for name in ("clear","absorb","transfer"))
+        assert row["last_step"] <= row["two"] <= row["turn_window"] <= n
+        assert row["both_correct"] <= row["agree"] <= row["two"]
+    for row in (s,c["base"],c["flip"],d["extended"]):
+        assert row["two"] == row["both_correct"]
+    assert ex["paired"] == [329,325,217,217,217,32331]
+    assert ex["damage"] == [0,329]
+    assert c["other"]["two"] == c["other"]["agree"] == 337 and c["other"]["both_correct"] == 172
+    assert (c["retain"]["two"],c["retain"]["agree"],c["retain"]["both_correct"]) == (315,166,69)
+    assert d["extended"]["last_step"] == 2 and d["extended"]["same_turn"] == 31
+    for bit,counts in enumerate(ex["observed_full_pairs"]):
+        for i,row in enumerate(counts):
+            for j,n in enumerate(row):
+                if n:
+                    assert (i//4 ^ i%2) == (j//4 ^ j%2) == bit
+        assert sum(map(sum,counts)) == (153 if bit else 176)
+    a = d["independence"]
+    assert a["configurations"] == 16*4**7 and a["probe"] == [16,8]
+    for j,(r,l,both,total) in enumerate(a["marginals_joint_count"]):
+        assert r == l == 64 and total == a["configurations"]//2
+        assert r*l == both*(4 if j<2 else 1)
+    h = d["direction"]
+    assert h["local_inputs"] == 32 and h["birth_only"] == h["absorption_only"] == 2*254
+    assert h["neither"] == 254**2 and h["both"] == 4
+    v = d["limits"]
+    a = Fraction(125,128)
+    lower = (a**30/64)**2
+    upper = (Fraction(2,3)*(a**19-a**31))**2
+    assert all(isclose(float(x),y) for x,y in zip([lower,upper],v["window"],strict=True))
+    assert sum(v["bijection_weights"]) == comb(16,8)
+    assert v["bijection_weights"] == [comb(8,k)**2 for k in range(9)]
+    # Integrate the upper tail of correct votes, including fractional ties.
+    for m,k,scores,denom in v["envelope"]:
+        expected = sum(min(2**m,k*sum(comb(m,i) for i in range(m+1) if max(i,m-i)>=j))
+                       for j in range(1,m+1))
+        assert scores == expected and denom == m*2**m
+    for labels,readers,k,total,true,correct in d["provenance"]:
+        assert readers%k == 0 and total == labels**(readers//k)
+        assert true == labels and correct == readers*true
+    print("Research note 26 | checked disjoint readout, transfer windows and source attribution.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1526,6 +1585,7 @@ def main():
     ordered_memory()
     expansion_repair()
     reversible_archive()
+    disjoint_records()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can matter remember an event without choosing a direction of time?**
+**Can a reversible universe give separate bodies a common past?**
 
-Imagine a piece of matter that can tell you the exact order of the last three signals it received. Now discover that the very same piece of matter tells you, just as precisely, the order of the next three signals it will send.
+Two waves meet. Neither one alone can tell us whether their incoming bits agree. The encounter creates two small structures that each carry the answer. Can other matter take over both records after all four original carriers have left?
 
-[Our latest study](research/25-reversible-archive.md) finds this behavior in a reversible model with no designated observers or special starting date. A group of occupied sites between two vacancies stores the sequence of arrivals. The next departures are determined by that same information. **The group cannot predict a new choice made elsewhere.**
+[Our latest study](research/26-disjoint-records.md) finds **75 such cases among 8,265 spontaneous births** under a fixed timing and separation test in a reversible model. Each new pair gives the right answer on its own. The model has a line, two streams and a specified interaction. It has no designated sender, detector or special starting date.
 
-The model also separates the lifetime of matter from the lifetime of a readable record. In one comparison the average bond lasts almost a million time steps. The effective duration of a single site's evidence about arrival order stays below 16.5 steps. Yet stronger binding lengthens the history available to someone who can read the entire group. Two readers can recover the same history from overlapping material without possessing separate copies.
+**Knowing the answer and knowing its source are different achievements.** Change the law to record a different relation. The two sides still agree in all 337 qualifying trials, yet only 172 describe the original event correctly. We derive a bound on how reliably separate readers can identify a common source when they must also handle false alarms.
 
-[See the example and the limits](research/README.md#can-matter-remember-an-event-without-choosing-a-direction-of-time). The next question is how separate groups could acquire a growing common past when the boundaries between them can also change.
+[Follow the two records](research/README.md#can-a-reversible-universe-give-separate-bodies-a-common-past). Reversing the history turns a separation into a meeting with equal statistical weight. The next test asks where reliable evidence of origin and a lasting common direction could come from.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
