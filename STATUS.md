@@ -6,11 +6,21 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 23](research/23-ordered-memory.md) starts from a uniform equilibrium distribution on a given lattice. Reversible encounters allow moving structures to form, continually replace recent records and occasionally restore a damaged edge. Two orders of the same arrivals produce different responses after both carriers leave. The simpler probe could use the last mark alone. Swapping only the middle of a sequence still changes the released order in every case, but only 1.17% of tested downstream arrangements convert it into different final activity. A conserved spatial order can stay fixed as the local answer changes. These structures have finite lifetimes and no general repair mechanism.
+
+**A working recorder can inherit a plausible past.** Of 4,196 eligible four-slot windows in the three-color trial, 851 passed the four-entry audit in the preceding 32 layers, 848 passed its reverse and 196 passed both. At fixed interior, the two conditional probabilities are exactly equal. A physical inscription supplies no unique temporal origin under this measure.
+
+**A common current and a common memory direction can come apart.** A separate mixture of opposite currents gives 96.53% agreement on motion across two sites. In a stratified history comparison, 265 of 530 pairs with a definite side at both sites agree on that side. The theoretical rate is one half. A route carrying a genuine shared order exists at arbitrary finite separation. Its specific preparation becomes rare. A general information bound charges the selection of readers and shared reference variables.
+
+The result assumes local geometry and an update order. No universal thermodynamic boundary, stable observer or origin of experience has been derived. The next candidate must replace damaged constituents while retaining old evidence, then account for the continuing supply of shared causes and the disposal of displaced information.
+
+## Can the force that binds matter give it a common past?
+
 [Research note 22](research/22-shared-scattering.md) finds a genuine common mechanism in a restricted field model. The attraction that supports localized, orbitally stable packets also changes their internal directions in collisions. One moving packet writes a chosen bit into two disjoint pairs. A later collision in each pair responds to what was retained. Both the signal and the receivers are states of the same field. A norm budget limits how many pairs can reach a given contrast.
 
 **A common reference can be entirely internal.** Rotate the whole preparation together and every single incoming direction can look random while both groups remain reliable. If the receivers instead have independent uniform orientations, the resulting relative polarization records carry zero information about the chosen signal direction. A bound on the preparation needed for redundant records quantifies this distinction. The calculation still grants a line, time parameter, special incoming packets and geometry.
 
-**Two records of one cause do not establish a chronology.** Reversing complete encounters undoes both records. In another test, exchanging the order of collisions leaves all final polarizations unchanged. A reference prepared in advance still explains the positive example. The pulses within a pair separate, and no persistent observer, thermodynamic arrow or experience follows. We next need to test whether bounded groups can generate and renew their own references, keep the order of multiple events and account for the shared orientation of their memories.
+**Two records of one cause do not establish a chronology.** Reversing complete encounters undoes both records. In another test, exchanging the order of collisions leaves all final polarizations unchanged. A reference prepared in advance still explains the positive example. The pulses within a pair separate, and no persistent observer, thermodynamic arrow or experience follows. Note 23 takes up assembly, chronological memory and temporal alignment in a different, reversible collision law.
 
 ## Can an expanding universe count its own degrees of freedom?
 

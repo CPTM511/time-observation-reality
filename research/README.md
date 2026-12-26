@@ -336,6 +336,22 @@ The first attempt succeeds with receivers prepared in a common direction. Rotati
 
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
+### Can matter learn the order of events without a prepared past?
+
+Two marks arrive. Both leave. A later encounter can reveal which arrived first. How often does a structure that looks capable of doing this actually carry the history of events it lived through?
+
+![Two orders lead to different probe responses. Of 4,196 candidates in random worlds, only 655 pass the past test alone.](../figures/ordered-memory.svg)
+
+*The upper experiment deliberately changes the order. It can also be passed by remembering the final arrival alone. A second experiment in the study fixes both ends and swaps only the middle. The lower test begins with uniformly random states, finds every eligible window and traces where its marks came from. A window that passes neither test may have inherited some marks when it formed.*
+
+In this world all sites obey the same reversible collision rule. A local pattern can form without an empty notebook and repair one kind of damage. It eventually breaks. The probability that all four recent marks were written during its present lifetime is about one in five for three colors. The opposite time direction gives exactly the same probability.
+
+A deliberately shared current makes distant estimates of motion agree more than 96% of the time. It leaves the chance of agreement about the memory direction at one half among pairs where both signs are defined. To get a genuine common history, we follow five collisions at one location through to a pair of distant records and calculate what the intervening material must do.
+
+[Read the argument](23-ordered-memory.md) · [Run the experiment](../experiments/ordered_memory.py) · [Inspect the counts](../experiments/ordered_memory.json) · [Release notes](../releases/v0.2.0-alpha.23.md) · [Discuss the test](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+[Back to the guide](#an-illustrated-guide-to-the-research)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

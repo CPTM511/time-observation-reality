@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 23 · Can matter learn the order of events without a prepared past?](../research/23-ordered-memory.md) | [Reversible gas and chronological tests](ordered_memory.py) · [Results](ordered_memory.json) · [Figure](../tools/order_figure.py) |
 | [Research note 22 · Can the force that binds matter give it a common past?](../research/22-shared-scattering.md) | [Solitons, relative records and control runs](shared_scattering.py) · [Results](shared_scattering.json) · [Figure](../tools/scattering_figure.py) |
 | [Research note 21 · Can an expanding universe count its own degrees of freedom?](../research/21-internal-standards.md) | [Constrained motion, occupation and finite references](internal_standards.py) · [Results](internal_standards.json) · [Figure](../tools/standards_figure.py) |
 | [Research note 20 · Does expanding space create information?](../research/20-growing-space.md) | [Growth, transport and retained copies](growing_space.py) · [Results](growing_space.json) · [Figure](../tools/growth_figure.py) |

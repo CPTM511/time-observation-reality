@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Can the force that binds matter give it a common past?**
+**Can matter learn the order of events without a prepared past?**
 
-Imagine two distant places with a record of the same event. How could we tell whether a signal reached both of them? Change the signal, wait until it has gone and see whether each place behaves differently because of what it kept.
+A memory should do more than resemble a past event. Swap the order of two arrivals, let both carriers leave, then ask the same physical question. Does the answer change?
 
-[Our latest study](research/22-shared-scattering.md) tries this in one reversible field. The same interaction holds small packets of waves together and allows them to change one another. A passing packet leaves a trace in two groups. Later, when the members of each group meet, the trace changes how far they move. No extra memory device is switched on.
+[Our latest study](research/23-ordered-memory.md) starts with an entirely random population of moving marks. No site is assigned to send or remember anything. A single reversible collision rule lets small structures assemble, retain an ordered sequence and sometimes repair damage. All 3,000 suitable interiors in a four-position test change their response when we reverse the arrivals. In a harder test with the same first and last arrivals, every interior releases the correct order, yet only 1.17% of the tested downstream arrangements change their activity at the chosen readout.
 
-**The experiment works only under specific conditions.** Rotate the entire setup in its internal space and both groups still answer correctly. Give the receivers independent random orientations and even a perfect reader of their relative polarizations can do no better than chance for this message. Different orders of encounters can also leave identical final polarizations.
+**Who actually wrote the history?** Among 4,196 apparent recorders in a simulation, 851 had received four marks during the preceding test interval without breaking up. Run the same test backward and 848 pass. A physical record can react to order without settling which way time runs.
 
-[Explore the tests](research/README.md#can-the-force-that-binds-matter-give-it-a-common-past). This is a mathematical model checked by simulation. The next challenge is to explain how matter could organize its own references, remember a sequence of events and build observers whose memories point in the same direction.
+[Explore the tests](research/README.md#can-matter-learn-the-order-of-events-without-a-prepared-past). Two distant systems can record the same sequence under specific conditions. Even a strong shared current fails to align the direction of their memories. The next challenge is to explain how a universe can both maintain its recorders and keep distributing new evidence of a common past.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

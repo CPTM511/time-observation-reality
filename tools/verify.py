@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import order_figure
 import scattering_figure
 import standards_figure
 import growth_figure
@@ -80,6 +81,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert order_figure.render() == order_figure.OUT.read_text(), "Run python3 tools/order_figure.py"
     assert scattering_figure.render() == scattering_figure.OUT.read_text(), "Run python3 tools/scattering_figure.py"
     assert standards_figure.render() == standards_figure.OUT.read_text(), "Run python3 tools/standards_figure.py"
     assert growth_figure.render() == growth_figure.OUT.read_text(), "Run python3 tools/growth_figure.py"
@@ -1284,6 +1286,89 @@ def shared_scattering():
     print("Research note 22 | checked binding-channel predictions, records and calibration controls.")
 
 
+def ordered_memory():
+    """Check rates using an independent killed-chain recurrence and exact arithmetic."""
+    from math import comb
+    d = read(EXP / "ordered_memory.json")
+    s = d["exhaustive"]
+    assert s["gas"]["total"] == 6**8
+    for rule, row in s.items():
+        born, lost, stay = row["enter_exit_stay"]
+        assert born == lost and lost+stay == row["ready"] == 18000
+        assert row["possible_intakes"] == 6000
+    assert s["gas"]["enter_exit_stay"] == [3000, 3000, 15000]
+    assert s["gas"]["repaired"] == 3000 and s["gas"]["correct_and_ready"] == 6000
+    assert [s[x]["correct_and_ready"] for x in ("straight", "mixed", "bypass")] == [0, 2016, 0]
+    assert d["sectors"]["changed"] == {"gas":0, "straight":72, "mixed":672, "bypass":72}
+    assert d["growth"] == [0,1,1,2,2,3,3,4,4,5,5,6]
+    cases = d["reversal_tests"]["cases"]
+    assert d["reversal_tests"]["interiors"] == 3000
+    assert cases["gas"] == {"bc":[3000,3000,0],"cb":[3000,3000,3000],"ca":[3000,3000,0]}
+    assert all(test[1] == 0 for name in ("straight", "mixed", "bypass") for test in cases[name].values())
+    assert [(row["q"], row["k"]) for row in d["whole"]] == [(q,k) for q in (3,4,8,16) for k in (4,6)]
+    for row in d["whole"]:
+        q, k, t = row["q"], row["k"], row["steps"]
+        assert (row["rings"],row["width"],t) == (4096,96,32)
+        r = Fraction(q-1, q)
+        hold = (1+r)/2
+        pk = Fraction(1,2)*(r*hold/2)**(k-1)
+        cumulative = [Fraction(1)]+[Fraction(0)]*k
+        for _ in range(t-k+1):
+            cumulative = [Fraction(1)]+[(cumulative[i]+r*cumulative[i-1])/2 for i in range(1,k+1)]
+        past = joint = infinite = 0
+        for h, (wh, bh, ah) in enumerate(row["predictions"]["history_by_h"]):
+            w = comb(k-1, h)*r**h/(1+r)**(k-1)
+            b = hold**(k-1)*cumulative[k-h]
+            a = hold**(k-1)*r**(k-h)
+            assert max(abs(float(x)-y) for x, y in ((w,wh),(b,bh),(a,ah))) < 6e-11
+            past += w*b
+            joint += w*b*b
+            infinite += w*a
+        assert infinite == r**k
+        for name, val in dict(ready=pk, entry=pk/(2*q), full=r**k,
+                              first_two_distinct=Fraction(2*(q-2),q*q)).items():
+            assert abs(float(val)-row["predictions"][name]) < 6e-11
+        counts = row["counts"]
+        cols = ("ready", "past", "future", "both")
+        assert [sum(col) for col in zip(*row["by_h"])] == [counts[n][0] for n in cols]
+        for key, x in dict(ready=pk, survive=hold**t, back=hold**t, past=past, future=past, both=joint).items():
+            n, obs, expected, se = counts[key]
+            den = row["rings"]*row["width"] if key == "ready" else counts["ready"][0]
+            assert abs(n/den-obs) < 6e-10 and abs(expected-float(x)) < 6e-10 and se >= 0
+    assert [d["whole"][0]["counts"][x][0] for x in cols] == [4196,851,848,196]
+    from collections import Counter
+    mid = d["middle"]
+    assert mid["total"] == mid["representatives"]*mid["outer"] == 648000
+    groups = mid["guards"]
+    assert set(groups) == {a+b+c for a in "abc" for b in "abc" for c in "abc"}
+    assert groups["aaa"]["switches"] == 0 and groups["aab"]["switches"] == 16992
+    for entry in groups.values():
+        assert sum(entry["modes"]) == mid["total"]
+        assert sum(entry["modes"][1:3]) == entry["switches"]
+    assert Counter(e["switches"] for e in groups.values()) == {0:17,16992:8,33984:2}
+    pos = d["currents"]
+    assert [(row["right"],row["seed"],row["rings"],row["width"],row["steps"]) for row in pos] == [
+        (.25,230425,4096,64,16),(.75,230475,4096,64,16)]
+    good = sum(comb(15,j)*3**j for j in range(8,16))/4**15
+    assert abs(good**2+(1-good)**2-.9659988921) < 1e-10
+    assert [sum(row[x] for row in pos) for x in ("same_current","same_side","both_one_sided")] == [7908,265,530]
+    pair = d["remote"]
+    assert sum(map(sum, pair["turn_pairs"])) == sum(map(sum, pair["sign_pairs"])) == pair["rings"] == 8192
+    assert sum(row[i] for i,row in enumerate(pair["turn_pairs"])) == pair["equal_turns"] == 2122
+    matrix = pair["sign_pairs"]
+    assert matrix[0][0]+matrix[2][2] == pair["same_side"] == 349
+    assert sum(matrix[i][j] for i in (0,2) for j in (0,2)) == pair["both_one_sided"] == 729
+    assert [row["distance_parameter"] for row in d["routes"]] == [10,16,32]
+    for row in d["routes"]:
+        distance = row["distance_parameter"]
+        assert row["trials"] == {"10102":256, "12010":256, "silent":256}
+        # q=3. Each side has 2,000 compatible interiors out of 6**7.
+        hit = Fraction(12,6**10)*Fraction(1,4)**(distance-5)*Fraction(2000,6**7)**2
+        for name, p in (("route", hit), ("guarded", hit*Fraction(2,9)**(distance-5))):
+            assert f"{float(p):.9g}" == row[name]
+    print("Research note 23 | checked ordered updates, two-sided origin rates and shared histories.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1313,6 +1398,7 @@ def main():
     growing_space()
     internal_standards()
     shared_scattering()
+    ordered_memory()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–22 clone with `--branch v0.2.0-alpha.22`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–23 clone with `--branch v0.2.0-alpha.23`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 23](research/23-ordered-memory.md) | Enumerate 1,679,616 local inputs per rule, check 27 intervening triples and 648,000 paired states per triple, scan all 3,145,728 candidate positions on 32,768 independent rings, and rerun the two-region controls, opposite currents and three conditional routes. | Compare deterministic summaries including rounded rates and uncertainties. The two-region trials condition on readiness for the history comparison. Current votes use unconditioned sites within each sector. The routes condition on the intervening states as well. All trials are synthetic. |
 | [Research note 22](research/22-shared-scattering.md) | Recompute polarization transfer, 20,480 paired preparations, 1,024 schedule comparisons, three isolated readouts and ten six-pulse field integrations. | The direct periodic field checks allow absolute differences below 2e-7 on stored real numbers. Other summaries are compared at saved precision. A calibrated classical field supplies no quantum measurement theory. |
 | [Research note 21](research/21-internal-standards.md) | Generate 768 constrained histories and a saturation example. Compare two descriptions of occupation dynamics, then compute relative-phase readouts and exact binomial tails. | Synthetic ensembles and ideal quantum measurement models only. A finite dimension test needs an independently controlled signal and receiver. |
 | [Research note 20](research/20-growing-space.md) | Build five finite reversible operators, test sector ages and arm reductions, enumerate balanced one-bit encodings through three events and compare selective returns, noisy copies, port histories and replay. | A four-pair cap allows exact tests of four removals. The infinite law is treated analytically. No cosmological data enter the program. |

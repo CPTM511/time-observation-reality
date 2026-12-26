@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.23 · 2026-12-26
+
+[Can matter learn the order of events without a prepared past?](research/23-ordered-memory.md) · [Release notes](releases/v0.2.0-alpha.23.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived spontaneous formation, finite renewal and one-step repair probabilities for a reversible gas. Verified a response to arrival order after carrier departure on all 3,000 eligible four-slot interiors. A harder middle-order test separates accurate retrieval from downstream use.
+- Separated inherited marks from actual writing in both time directions. Tested 3,145,728 candidate locations in 32,768 simulated rings and compared three alternative rules.
+- Constructed a distant common record, counted its preparation and bounded the common information available to selected observers. A separate current experiment distinguishes agreement about motion from agreement about memory.
+- Added source notes U238–U246, the full English derivation, diagram, controls and reproducibility checks. No new empirical data or release attachments.
+
 ## v0.2.0-alpha.22 · 2026-12-26
 
 [Can the force that binds matter give it a common past?](research/22-shared-scattering.md) · [Release notes](releases/v0.2.0-alpha.22.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -2258,6 +2258,34 @@ Y. Kim, L. Lee and G. D. Lyng · 2013
 
 **Limits** · The explicit eigenfunction in note 22 is an isolated-pulse check. It makes no statement about typicality of the chosen field ensemble.
 
+## U238
+
+**[Statistical Mechanics of Surjective Cellular Automata](https://arxiv.org/abs/1311.2319)**
+
+J. Kari and S. Taati · 2013
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H11](../claims/H11.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and invariant measures.
+
+**Supports** · Relates conservation laws to equilibrium measures and notes invariance of the uniform product law for surjective cellular automata.
+
+**Limits** · Invariance alone does not select a unique ensemble or establish independence across arbitrary histories.
+
+## U239
+
+**[Two-species hardcore reversible cellular automaton: matrix ansatz for dynamics and nonequilibrium stationary state](https://arxiv.org/abs/1903.10590)**
+
+M. Medenjak, V. Popkov, T. Prosen, E. Ragoucy and M. Vanicat · 2019
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Microscopic rule and motion of vacancies.
+
+**Supports** · Gives exact dynamics for staggered hard-core particles, including ballistic vacancy modes.
+
+**Limits** · Its update and preparations differ from the simultaneous dormant and active pair conversions in note 23.
+
 ## U24
 
 **[The TRGB-SBF Project. III. Refining the HST Surface Brightness Fluctuation Distance Scale Calibration with JWST](https://arxiv.org/pdf/2502.15935)**
@@ -2271,6 +2299,104 @@ J. B. Jensen et al. · 2025
 **Supports** · Use the JWST red giant branch to recalibrate the entire SBF zero point, and note that the previous distance scale has an uncertainty of approximately 0.09 magnitudes.
 
 **Limits** · The zero-point fluctuations are not automatically constituting a new measurement of NGC 4993. This study is used to evaluate the calibration sensitivity.
+
+## U240
+
+**[On two reversible cellular automata with two particle species](https://arxiv.org/abs/2109.01644)**
+
+K. Klobas and T. Prosen · 2021
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and construction of the dynamics.
+
+**Supports** · Shows that particle exchange and space and time reversal allow different microscopic reversible collision rules.
+
+**Limits** · Symmetries alone do not imply the specific temporal readout proposed in note 23.
+
+## U241
+
+**[Rule 54: Exactly solvable model of nonequilibrium statistical mechanics](https://arxiv.org/abs/2103.16543)**
+
+B. Buča, K. Klobas and T. Prosen · 2021
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Review of microscopic motion and stationary states.
+
+**Supports** · Provides context on reversible cellular automata with interacting propagating excitations and exactly tractable stationary states.
+
+**Limits** · Different scattering rule. A boundary drive would introduce an extra preparation.
+
+## U242
+
+**[On two non-ergodic reversible cellular automata, one classical, the other quantum](https://arxiv.org/abs/2304.01130)**
+
+T. Prosen · 2023
+
+[H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and classical particle model.
+
+**Supports** · Studies local reversible dynamics with mobile matter and unstable field excitations, and nontrivial conserved quantities.
+
+**Limits** · This does not supply the specific conserved word, event order or autonomous observer in note 23.
+
+## U243
+
+**[The Irreducible String and an Infinity of Additional Constants of Motion in a Deposition-Evaporation Model on a Line](https://arxiv.org/abs/cond-mat/9505036)**
+
+M. K. Hari Menon and D. Dhar · 1995
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Section 3, irreducible string by deletion.
+
+**Supports** · Establishes an ordering constraint in a model where pairs of matching species are removed and deposited.
+
+**Limits** · The model is stochastic. Its conservation laws need their own proof under a different deterministic collision rule.
+
+## U244
+
+**[The pair-flip model: a very entangled translationally invariant spin chain](https://arxiv.org/abs/1805.07168)**
+
+L. Caha and D. Nagaj · 2018
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Definition 1 and Figure 4 on reduction, and the associated invariant subspaces.
+
+**Supports** · A stack removes adjacent equal letters to identify sectors preserved by local pair flips.
+
+**Limits** · The quantum Hamiltonian, its spectral gap and entanglement claims are separate from a classical periodic gas.
+
+## U245
+
+**[Single-file dynamics with general charge measures](https://arxiv.org/abs/2401.14378)**
+
+Ž. Krajnik · 2024
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and setup of charge transport in single file.
+
+**Supports** · Distinguishes motion of particles from transport of their ordered charges and calculates charge statistics.
+
+**Limits** · Inert charge transport does not by itself demonstrate a system that writes or repairs a memory.
+
+## U246
+
+**[Exploring Hilbert-Space Fragmentation on a Superconducting Processor](https://doi.org/10.1103/PRXQuantum.6.010325)**
+
+Y.-Y. Wang et al. · 2025
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · PRX Quantum 6, 010325. Abstract and comparison of initial domain-wall numbers. Author text at https://arxiv.org/abs/2403.09095.
+
+**Supports** · Reports different dynamics for initial states with matched quantum numbers and energy but differing domain-wall counts on a superconducting processor.
+
+**Limits** · Evidence for dependence on initial structure in a different quantum system. No test of the classical gas, direction of memory or experience.
 
 ## U25
 

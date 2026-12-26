@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    order = model("ordered_memory")
+    assert order == json.loads((base / "ordered_memory.json").read_text())
+    print("Research note 23 | exhaustive collisions, field histories and paired routes reproduced")
     scattering = model("shared_scattering")
     saved = json.loads((base / "shared_scattering.json").read_text())
     def compare_fields(x, y):

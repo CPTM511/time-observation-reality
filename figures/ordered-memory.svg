@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1050" viewBox="0 0 1240 1050" role="img" aria-labelledby="head desc">
+<title id="head">Does a record reveal its own past?</title>
+<desc id="desc">The same two inputs in a different order change the response to a probe. Among 4,196 eligible windows, 655 pass only the past test and 652 only the reverse test.</desc>
+<rect width="1240" height="1050" rx="14" fill="#f8fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="52" y="65" font-size="39" text-anchor="start" font-weight="700" fill="#102e42">Does a record reveal its own past?</text>
+<text x="52" y="112" font-size="23" text-anchor="start" font-weight="400" fill="#465e71">Change the order of two arrivals. Let both carriers leave. Then send the same probe.</text>
+<text x="54" y="176" font-size="22" text-anchor="start" font-weight="700" fill="#102e42">Arrivals</text>
+<text x="54" y="205" font-size="18" text-anchor="start" font-weight="400" fill="#465e71">first to last</text>
+<text x="366" y="176" font-size="22" text-anchor="start" font-weight="700" fill="#102e42">Retained marks</text>
+<text x="366" y="205" font-size="18" text-anchor="start" font-weight="400" fill="#465e71">newest to oldest</text>
+<text x="807" y="176" font-size="22" text-anchor="start" font-weight="700" fill="#102e42">Probe</text>
+<text x="973" y="176" font-size="22" text-anchor="start" font-weight="700" fill="#102e42">Front after probe</text>
+<rect x="57" y="244" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="79" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<path d="M171 236 l29 30 -29 30 -29 -30Z" fill="#b24617"/>
+<text x="171" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">C</text>
+<path d="M391 236 l29 30 -29 30 -29 -30Z" fill="#b24617"/>
+<text x="391" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">C</text>
+<rect x="451" y="244" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="473" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<circle cx="555" cy="266" r="24" stroke="#fff" stroke-width="2" fill="#285aab"/>
+<text x="555" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">A</text>
+<rect x="615" y="244" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="637" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<path d="M230 266 L308 266" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M298 260 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<path d="M702 266 L760 266" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M750 260 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<path d="M885 266 L937 266" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M927 260 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<rect x="816" y="244" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="838" y="273" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<text x="973" y="273" font-size="22" text-anchor="start" font-weight="700" fill="#006b5e">Still active</text>
+<path d="M79 331 l29 30 -29 30 -29 -30Z" fill="#b24617"/>
+<text x="79" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">C</text>
+<rect x="149" y="339" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="171" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<rect x="369" y="339" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="391" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<path d="M473 331 l29 30 -29 30 -29 -30Z" fill="#b24617"/>
+<text x="473" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">C</text>
+<circle cx="555" cy="361" r="24" stroke="#fff" stroke-width="2" fill="#285aab"/>
+<text x="555" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">A</text>
+<rect x="615" y="339" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="637" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<path d="M230 361 L308 361" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M298 355 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<path d="M702 361 L760 361" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M750 355 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<path d="M885 361 L937 361" stroke="#465e71" stroke-width="2" stroke-linecap="round"/>
+<path d="M927 355 l10 6 -10 6" fill="none" stroke="#465e71" stroke-width="2"/>
+<rect x="816" y="339" width="44" height="44" rx="4" fill="#006b5e"/>
+<text x="838" y="368" font-size="20" text-anchor="middle" font-weight="700" fill="#fff">B</text>
+<text x="973" y="368" font-size="22" text-anchor="start" font-weight="700" fill="#b24617">Dormant</text>
+<text x="52" y="443" font-size="20" text-anchor="start" font-weight="400" fill="#465e71">A and B name the two most recent starting marks. C names the remaining color.</text>
+<text x="52" y="478" font-size="20" text-anchor="start" font-weight="400" fill="#465e71">All 3,000 eligible interiors change their response. Removing exchange destroys the update.</text>
+<path d="M52 521 L1188 521" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="52" y="583" font-size="31" text-anchor="start" font-weight="700" fill="#102e42">How many apparent histories were written here?</text>
+<text x="52" y="630" font-size="22" text-anchor="start" font-weight="400" fill="#465e71">Of 4,196 eligible windows, only 851 received four marks during the preceding 32 layers</text>
+<text x="52" y="664" font-size="22" text-anchor="start" font-weight="400" fill="#465e71">without breaking up. Reverse the test and 848 pass. Some pass in both directions.</text>
+<rect x="54" y="710" width="174.39418493803623" height="58" rx="3" fill="#006b5e"/>
+<rect x="230.39418493803623" y="710" width="50.78360343183985" height="58" rx="3" fill="#7b538e"/>
+<rect x="283.1777883698761" y="710" width="173.5862726406101" height="58" rx="3" fill="#285aab"/>
+<rect x="458.7640610104862" y="710" width="723.2359389895138" height="58" rx="3" fill="#c7d4de"/>
+<circle cx="65" cy="825" r="11" stroke="#fff" stroke-width="2" fill="#006b5e"/>
+<text x="90" y="832" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Past only</text>
+<text x="90" y="885" font-size="37" text-anchor="start" font-weight="700" fill="#102e42">655</text>
+<circle cx="347" cy="825" r="11" stroke="#fff" stroke-width="2" fill="#7b538e"/>
+<text x="372" y="832" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Both ways</text>
+<text x="372" y="885" font-size="37" text-anchor="start" font-weight="700" fill="#102e42">196</text>
+<circle cx="629" cy="825" r="11" stroke="#fff" stroke-width="2" fill="#285aab"/>
+<text x="654" y="832" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Reverse only</text>
+<text x="654" y="885" font-size="37" text-anchor="start" font-weight="700" fill="#102e42">652</text>
+<circle cx="911" cy="825" r="11" stroke="#fff" stroke-width="2" fill="#c7d4de"/>
+<text x="936" y="832" font-size="21" text-anchor="start" font-weight="600" fill="#102e42">Neither</text>
+<text x="936" y="885" font-size="37" text-anchor="start" font-weight="700" fill="#102e42">2,693</text>
+<path d="M52 928 L1188 928" stroke="#d5dfe4" stroke-width="2" stroke-linecap="round"/>
+<text x="52" y="975" font-size="20" text-anchor="start" font-weight="400" fill="#465e71">The lower panel uses 4,096 independent simulated rings with three colors and four slots.</text>
+<text x="52" y="1010" font-size="20" text-anchor="start" font-weight="400" fill="#465e71">It counts local writing, including its reverse. It does not measure a thermodynamic arrow.</text>
+</g>
+</svg>

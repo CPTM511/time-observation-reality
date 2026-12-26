@@ -144,6 +144,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 22 · Can the force that binds matter give it a common past?]"
                         "(../../research/22-shared-scattering.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H11", "H16", "H17", "H18"):
+            page.append("[Research note 23 · Can matter learn the order of events without a prepared past?]"
+                        "(../../research/23-ordered-memory.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])
