@@ -54,15 +54,15 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 ## Current investigation
 
-**Does expanding space create information?**
+**Can an expanding universe count its own degrees of freedom?**
 
-Imagine a world that gains two sites at a time. An observer on each side reads a new bit. In one version the readers always agree, even though neither can predict the next bit. In another, both see equally unpredictable sequences and learn nothing about each other's readings. The two worlds grow at exactly the same rate.
+Suppose a laboratory starts recognizing more messages from a distant source. Something about the signal may have changed. The laboratory may also have acquired a better clock. How could an observer inside the universe tell the difference?
 
-[The new study](research/20-growing-space.md) shows how a reversible quantum rule can give the readers more space to store records while preserving the entropy of the whole state. Ordered readings reveal which way the records travel. A snapshot of either arm can contain no clue to how long growth has lasted.
+[Our latest study](research/21-internal-standards.md) starts without an external clock or a spatial grid. Two changing mathematical objects can supply time readings that run at the same rate. They can disagree on when expansion began. The model produces an effective repulsion, yet it fails to build stable observers who could exchange and check new information.
 
-There is a way to test what a record does. Let a separate memory keep two of four bits and run the growing system backward. Keeping the oldest two lets the system remove the two newest pairs with certainty. Keeping the newest two lowers the probability to **one quarter**. Reversing the copying as well restores certainty.
+A separate quantum test gives eight possible messages to a receiver. A smaller signal with a better phase reference and a larger signal with a poorer reference both give **37.5%** correct answers. Disrupting the alignment without changing the energy distribution lowers the first score to **25%**. The second stays at **37.5%**. An extra quantum memory at the receiver can defeat this test.
 
-[See the comparison](research/README.md#does-expanding-space-create-information). A fixed collection of qubits can reproduce the entire finite test. Our next question is whether an expanding world and a fixed one still agree when both must build their own clocks, transmit signals and pay the same physical cost for storage.
+[Explore the examples](research/README.md#can-an-expanding-universe-count-its-own-degrees-of-freedom). These experiments can constrain what a laboratory can access. They cannot distinguish two descriptions with identical dynamics. We next ask what kind of interaction could build the very clocks, carriers and memories that the proposed experiment requires.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

@@ -304,6 +304,20 @@ A detector held near the junction keeps encountering new labels. A detector carr
 
 [Back to the guide](#an-illustrated-guide-to-the-research)
 
+### Can an expanding universe count its own degrees of freedom?
+
+Can two parts of the same world tell time for each other without an external clock? In a model built from two matrices, both time readings advance at the same rate. Their zeros mark the moments when their respective parts reach minimum size. The shaded interval below shows a growing whole with one part still contracting.
+
+![The two minima occur at different times. A separate experiment compares a smaller signal with a better phase reference against a larger signal.](../figures/internal-standards.svg)
+
+The lower panel asks what a physical measuring system could tell us. A reference with a stable relative phase lets a smaller signal carry as much readable information in this test as the larger one. Randomizing the phase while preserving the energy probabilities separates them. A hidden quantum memory can erase the distinction, so checking how the receiver was prepared matters.
+
+There is a deeper limit. When every possible site has a name, an account in which systems appear at those sites can have exactly the same dynamics as one in which vacancies become occupied. Treating the clock and its energy as part of the experiment still leaves the two accounts equivalent under the stated conditions.
+
+[Read the proof](21-internal-standards.md) · [Run the comparisons](../experiments/internal_standards.py) · [Inspect the results](../experiments/internal_standards.json) · [Interim release](https://github.com/CPTM511/time-observation-reality/releases/tag/v0.2.0-alpha.21)
+
+[Back to the guide](#an-illustrated-guide-to-the-research)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

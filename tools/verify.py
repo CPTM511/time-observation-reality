@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import standards_figure
 import growth_figure
 import renewal_figure
 import relations_figure
@@ -78,6 +79,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert standards_figure.render() == standards_figure.OUT.read_text(), "Run python3 tools/standards_figure.py"
     assert growth_figure.render() == growth_figure.OUT.read_text(), "Run python3 tools/growth_figure.py"
     assert renewal_figure.render() == renewal_figure.OUT.read_text(), "Run python3 tools/renewal_figure.py"
     assert separation_figure.render() == separation_figure.OUT.read_text(), "Run python3 tools/separation_figure.py"
@@ -1178,6 +1180,58 @@ def growing_space():
     print("Research note 20 | checked size sectors, record bounds and both orders of transport.")
 
 
+def internal_standards():
+    """Independent identities for note 21, without using the simulation package."""
+    from math import comb, cos, exp, pi
+    d = read(EXP / "internal_standards.json")
+    assert d["seed"] == 210026
+    example = d["example"]
+    assert example["minima"] == [-1, round(4/3, 10)]
+    assert example["charge_cost"] == round(26/9, 10) and example["residual"] == 0
+    assert example["lag_fraction"] == round(84/97, 10)
+    times = [-1.5, -1, -.5, 0, .5, 1, 4/3, 2]
+    assert [r["t"] for r in example["frames"]] == [round(t, 10) for t in times]
+    for r, t in zip(example["frames"], times):
+        assert r["size_squared"] == [round(8*(t+1)**2+2, 10), round(6*(t-4/3)**2+8/9, 10)]
+        assert r["dilation"] == [round(8*(t+1), 10), round(6*t-8, 10)]
+    assert [r["n"] for r in d["histories"]] == [2, 3, 4]
+    for r in d["histories"]:
+        n = r["n"]
+        assert r["samples"] == 256 and r["charged"] == (0 if n == 2 else 256)
+        assert 0 <= r["mean_lag_fraction"] <= 1
+        assert r["opposite"] == {2: [228, 224], 3: [132, 143], 4: [84, 92]}[n]
+    assert [r["sites"] for r in d["equivalent"]] == [2, 3, 4]
+    for r in d["equivalent"]:
+        assert r["dimension"] == 3**r["sites"] and r["occupied"] == [1, 1.5, 2, 1.5, 1]
+    assert len(d["readouts"]) == 22
+    for r in d["readouts"]:
+        n = r["levels"]
+        a = [sqrt(k*w) for k, w in zip(r["dims"], r["weights"])]
+        assert r["m"] == 8 and sum(r["dims"]) <= 8
+        if len(a) == 2:
+            coh = 0 if r["mixed"] else cos(pi/(n+1))
+            expected = (a[0]**2+a[1]**2+2*a[0]*a[1]*coh)/8
+            assert abs(r["optimum"]-expected) < 6e-11
+        else:
+            from math import sin
+            c = [sqrt(2/(n+1))*sin(pi*j/(n+1)) for j in range(1, n+1)]
+            expected = sum(sum(x*c[k-j] for j, x in enumerate(a) if 0 <= k-j < n)**2
+                           for k in range(n+len(a)-1))/8
+        assert abs(r["score"]-expected) < 6e-11 and r["score"] <= r["optimum"] <= 1
+    assert d["matched"] == [.375, .25, .5625, .375] and d["assisted"] == .5
+    assert abs(d["error_ceiling"]-exp(-2048*(1/16-.01)**2)) < 6e-11
+    for p, ran, tail in zip((.25, .375), (range(320, 1025), range(320)), d["binomial"]):
+        lo, hi = min(ran), max(ran)
+        a, b = Fraction(p).as_integer_ratio()
+        term = Fraction(comb(1024, lo)*a**lo*(b-a)**(1024-lo), b**1024)
+        value = term
+        for j in range(lo, hi):
+            term *= Fraction((1024-j)*a, (j+1)*(b-a))
+            value += term
+        assert isclose(float(tail), float(value), rel_tol=1e-7)
+    print("Research note 21 | checked size minima, conversion, clock limits and trial errors.")
+
+
 def main():
     index.main()
     edition.check()
@@ -1205,6 +1259,7 @@ def main():
     separating_groups()
     renewing_records()
     growing_space()
+    internal_standards()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

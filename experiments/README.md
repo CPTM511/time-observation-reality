@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 21 · Can an expanding universe count its own degrees of freedom?](../research/21-internal-standards.md) | [Constrained motion, occupation and finite references](internal_standards.py) · [Results](internal_standards.json) · [Figure](../tools/standards_figure.py) |
 | [Research note 20 · Does expanding space create information?](../research/20-growing-space.md) | [Growth, transport and retained copies](growing_space.py) · [Results](growing_space.json) · [Figure](../tools/growth_figure.py) |
 | [Research note 19 · Can an isolated world keep making memories?](../research/19-renewing-records.md) | [Reversible updates, matched replay and quantum returns](renewing_records.py) · [Results](renewing_records.json) · [Figure](../tools/renewal_figure.py) |
 | [Research note 18 · Can distant survivors keep sharing news?](../research/18-separating-groups.md) | [Two surviving pairs and new signals](separating_groups.py) · [Results](separating_groups.json) · [Figure](../tools/separation_figure.py) |

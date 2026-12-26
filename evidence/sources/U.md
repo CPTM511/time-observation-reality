@@ -1992,6 +1992,132 @@ J. B. Jensen et al. · 2021
 
 **Limits** · Another calibration for the same original host data. The system component must be considered separately.
 
+## U220
+
+**[Generalized statistics in one dimension](https://arxiv.org/abs/hep-th/9902157)**
+
+A. P. Polychronakos · 1999
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section 4.1, equations (60) and following, including the zero-charge case.
+
+**Supports** · A free Hermitian matrix produces inverse-square terms in the dynamics of its eigenvalues when angular momentum is retained.
+
+**Limits** · A constant change of basis and a time-dependent gauge redundancy impose different constraints. No emergence of spatial rank follows.
+
+## U221
+
+**[Relational Particle Models. I. Reconciliation with standard classical and quantum theory](https://arxiv.org/abs/gr-qc/0511068)**
+
+E. Anderson · 2005, v3 2007
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Jacobi action, momenta and the reparametrization constraint.
+
+**Supports** · Provides background on eliminating external time and removing redundant motions in mechanics.
+
+**Limits** · The physical assumptions of relational particle mechanics do not supply the matrix pair, a material observer or a thermal direction.
+
+## U222
+
+**[Quantum Causal Graph Dynamics](https://arxiv.org/abs/1607.06700)**
+
+P. Arrighi and S. Martiel · 2016, v2 2017
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and definition of causality on quantum graphs.
+
+**Supports** · Studies bounded propagation and local implementation for dynamics on graph superpositions.
+
+**Limits** · Support on a set of register names in note 21 is weaker than propagation with a bounded speed in a dynamic metric.
+
+## U223
+
+**[Size-varying reversible causal graph dynamics](https://arxiv.org/abs/1805.10330)**
+
+P. Arrighi, A. Durbec and A. Emmanuel · 2018, v4 2026
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and reversible creation and destruction of nodes under relaxed definitions.
+
+**Supports** · Shows why assumptions on identity and the space of possible vertices matter for reversible size change.
+
+**Limits** · The fixed list of possible addresses in our comparison is an assumption. It leaves other notions of locality and identity open.
+
+## U224
+
+**[Reference frames, superselection rules, and quantum information](https://arxiv.org/abs/quant-ph/0610030)**
+
+S. D. Bartlett, T. Rudolph and R. W. Spekkens · 2006, v3 2007
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Review of reference frames, relational encoding and restrictions on operations.
+
+**Supports** · Motivates averaging over an unavailable common phase while retaining relative observables.
+
+**Limits** · A finite phase standard and its relative alignment must be prepared. The restriction alone supplies no physical observer.
+
+## U225
+
+**[How energy conservation limits our measurements](https://arxiv.org/abs/1211.2101)**
+
+M. Navascués and S. Popescu · 2012, v3 2014
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Equation (32) and Appendix E, especially equations (96) and (97).
+
+**Supports** · The finite ladder limits adjacent-level coherence by a cosine, attained by a sine profile.
+
+**Limits** · This is prior art for the reference factor in the two-band case. An inference about signal dimension also requires constraints on preparation and side information.
+
+## U226
+
+**[Information capacity of quantum communication under natural physical assumptions](https://arxiv.org/abs/2405.07231)**
+
+J. Pauwels, S. Pironio and A. Tavakoli · 2024, v3 2025
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Preparation assumptions and bounds on state discrimination, including almost-dimension and assisted models.
+
+**Supports** · Connects operational guessing probabilities to several assumptions on the prepared systems.
+
+**Limits** · The shared relative phase, equal band weights and resource bounds used here define a specified, narrower experiment.
+
+## U227
+
+**[Semi-device-independent framework based on natural physical assumptions](https://arxiv.org/abs/1612.06828)**
+
+T. Van Himbeeck et al. · 2016, v3 2017
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and physical assumptions for preparation and measurement.
+
+**Supports** · Motivates testing operational claims against explicit physical constraints on quantum preparations.
+
+**Limits** · An energy bound alone need not bound the number of low-lying states. Our balanced band weights need independent justification.
+
+## U228
+
+**[Probability Inequalities for Sums of Bounded Random Variables](https://www.tandfonline.com/doi/abs/10.1080/01621459.1963.10500830)**
+
+W. Hoeffding · 1963
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 2 on independent bounded summands.
+
+**Supports** · Gives exponential bounds on deviations of independent bounded scores.
+
+**Limits** · The planned trial counts assume independence. Persistent memory and systematic device errors need independent controls.
+
 ## U23
 
 **[Limits on the number of spacetime dimensions from GW170817](https://arxiv.org/pdf/1801.08160)**

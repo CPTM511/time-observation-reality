@@ -2,6 +2,15 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.21 · 2026-12-26
+
+[Can an expanding universe count its own degrees of freedom?](research/21-internal-standards.md) · [Release notes](releases/v0.2.0-alpha.21.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Tested a mechanical law with no chosen spatial basis or external clock. Derived a constraint on spectral forces, minimum size and the disagreement between internal turnaround times. Checked 768 synthetic histories.
+- Showed that changing subsets of named sites and fixed registers with vacancies can preserve the same autonomous dynamics, energies and intervention statistics.
+- Derived a finite-reference communication bound. Matched two ordinary readout tables, separated them by dephasing and constructed a hidden-memory counterexample. Added a prospective experiment with explicit error rates.
+- Added source notes U220–U228, the English study, illustration, programs and offline checks. No new empirical data or release attachments.
+
 ## v0.2.0-alpha.20 · 2026-12-26
 
 [Does expanding space create information?](research/20-growing-space.md) · [Release notes](releases/v0.2.0-alpha.20.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

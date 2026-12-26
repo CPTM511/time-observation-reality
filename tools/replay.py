@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    standards = model("internal_standards")
+    assert standards == json.loads((base / "internal_standards.json").read_text())
+    print("Research note 21 | relational histories, occupation coding and internal references reproduced")
     growing = model("growing_space")
     assert growing == json.loads((base / "growing_space.json").read_text())
     print("Research note 20 | reversible growth, separated ports and selective returns reproduced")

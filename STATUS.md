@@ -6,13 +6,23 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 21](research/21-internal-standards.md) starts without an assigned spatial grid, external clock, source or observer. Requiring arbitrary changes of basis at every point removes a single matrix's spectral force. A pair can carry opposite charges and recover an effective repulsion. The two internal readings have the same rate. A size identity bounds their different origins, yet simultaneous minima are exceptional in the specified family. The parts can disagree about expansion even while the total grows.
+
+**The candidate fails to make its own observers.** Typical simple velocity spectra disperse. Moving the first encounter while keeping the second clock fixed creates no response in that channel. No local recorder, causal signal network or common memory direction has been derived. This separates a shared constraint from actual transmission.
+
+**Some forms of creation and revelation are exactly equivalent.** For a fixed set of possible sites and terms with specified support, representing absence by a single vacancy preserves the generator, energy spectrum, supports and every internal measurement including clock readings. The equivalence does not require the external controller in note 20. It does require the same available operations and possible site names.
+
+A separate quantum experiment can test a restricted dimension ceiling by removing relative phase at fixed energy populations. Two ordinary success scores of 37.5% become 25% and 37.5% in the specified alternatives. An unaccounted entangled memory can yield 50% even with the smaller carrier. The experiment has been calculated and has yet to be performed. We next need an interaction that both binds the measuring systems and transports independently checkable information.
+
+## Does expanding space create information?
+
 [Research note 20](research/20-growing-space.md) replaces the infinite precision in note 19 with an unbounded set of possible sizes. One reversible update grows two arms away from a minimum and transports paired records. The law preserves global entropy. Each new pair adds two bits of capacity, which the choice of pair divides between local purity and correlations. The growing branch is a very small part of the larger state space. No stationary probability over all sizes, cosmological initial condition or homogeneous expansion law has been obtained.
 
 **Growing capacity does not force shared novelty or a time direction.** At the same growth rate, fair readings on the two arms can be identical or independent. In the Bell example either arm alone is blind to the age of a fixed-size slice in the specified ensemble. Two adjacent ports observed over eight ordered transitions let each reader identify the direction of transport with error $1/512$. The model already supplies the ports and order. It does not explain why physical observers remember the same temporal side.
 
 **A retained copy limits a partial reversal.** For $t$ shared fair bits and a clean, balanced $b$-bit copy, the probability of undoing all $t$ insertions while leaving the copy alone is $2^{-b}$. At intermediate depths the oldest and newest subsets give opposite sharp bounds. Inverting the whole system including the copying restores certainty. A fixed larger register reproduces every bounded protocol with enough initialized space and control. A finite circular replay matches the passive readings up to one period.
 
-An independent causal check shows that accelerated expansion can close the region from which both observers could receive a newly emitted signal. A theory of a shared past must distinguish access to older records from the ability to verify new events. The next test needs material observers, comparable resource limits and signals within the same dynamics.
+An independent causal check shows that accelerated expansion can close the region from which both observers could receive a newly emitted signal. A theory of a shared past must distinguish access to older records from the ability to verify new events. Note 21 examines what happens when the reference systems must themselves be physical.
 
 ## Can an isolated world keep making memories?
 

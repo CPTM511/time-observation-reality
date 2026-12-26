@@ -138,6 +138,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H11", "H16", "H17", "H18"):
             page.append("[Research note 20 · Does expanding space create information?]"
                         "(../../research/20-growing-space.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 21 · Can an expanding universe count its own degrees of freedom?]"
+                        "(../../research/21-internal-standards.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])
