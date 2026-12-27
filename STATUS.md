@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 30](research/30-geometry-and-news.md) tests a proposal that overlapping paths generate both space and a shared history. The geometry can store many independent comparisons. It can still have very few separate locations where physical readers could work. With a million paired edges, at least 40,780 pairs of equal flat readings can occupy at most 60 vertices with probability above 0.999999999999 in the uniform model. More generally, changing only the distribution of genus cannot produce a positive density of vertex-disjoint readers of the flat field under the stated conditional law.
+
+**What actually carries the event?** The same local energy-conserving operation can lose almost all useful order information in 100 steps or deliver the initial readings unchanged. A particular six-contact sequence refutes the extension of a rate bound for fresh interfering encounters to every schedule. A model of face excitations without global loop memory reproduces every defect observation. A global loop measurement distinguishes the two descriptions.
+
+**Classical and quantum access.** On five consecutive faces, six operations suffice to transfer a classical bit exactly. Under the specified quantum encoding and uniform working state the shortest schedules retain 37.5% visibility. Thirteen operations suffice for unit visibility and no shorter allowed word does. These are internal finite checks.
+
+**What is missing?** An autonomous origin of the control sequence and common slot order. The reverse experiment has the same equilibrium weight. The model assumes two-dimensional cells, an ensemble and a rule for contacts. It leaves the physical origin of observers and conscious experience open.
+
+## Can one encounter create two bodies and a memory in each?
+
 [Research note 29](research/29-loop-records.md) asks whether changing connections can create both material bodies and their common history. A single reversible change can split a closed path into two disjoint carriers. When the parent has even parity, both record the same contact and their interior signs are independent given the event and geometry. Across all splits the second body alone has no evidence for the tested bit. A global parity constraint helps only births that cannot stay isolated through another contact.
 
 **What limits a shared history?** Suppose the answers of a fixed set of readers are independent before selecting successful occasions. Then two readers can have a perfectly matching, uniformly distributed 10-bit history on at most one trial in 1,024. Equations (1) and (2) count alternative histories, readers and errors. A common physical cause can correlate the unselected answers and escape this limit. Its origin and the ability to change a fresh event are the key questions.

@@ -3070,6 +3070,104 @@ K. P. Mooley et al. · 2018
 
 **Limits** · Detected is the change in the position of the luminous source at the small scale; it cannot determine the material rate, direction, and physical distance alone.
 
+## U290
+
+**[A simple model of trees for unicellular maps](https://arxiv.org/abs/1202.3252)**
+
+G. Chapuy, V. Féray and É. Fusy · 2013, v5
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Propositions 7 and 8, PDF pages 10 and 11. See also the conventions on loops and multiple edges.
+
+**Supports** · Gives the Harer–Zagier generating series and recurrence. Evaluating the series at two gives the moment used in note 30.
+
+**Limits** · The counts apply to rooted one-face maps. The additional triangulation, physical energy and choice of disjoint supports require separate arguments.
+
+## U291
+
+**[Short cycles in high genus unicellular maps](https://arxiv.org/abs/2103.02549)**
+
+S. Janson and B. Louf · 2021, preprint
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Theorem 1.1 and equation (1.1), with the convention that cycles have fixed bounded lengths.
+
+**Supports** · Gives joint Poisson convergence of bounded-length cycle counts in uniform one-face maps at an interior linear genus ratio.
+
+**Limits** · This result concerns the original map. It does not apply directly to the graph after adding diagonals, nor to arbitrary incidence weights.
+
+## U292
+
+**[Mednykh's Formula via Lattice Topological Quantum Field Theories](https://arxiv.org/abs/math/0703073)**
+
+N. Snyder · 2008, v3
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md)
+
+**Location** · Equation (1) for a closed orientable surface.
+
+**Supports** · Counts homomorphisms of the surface fundamental group into a finite group using the dimensions of its irreducible representations.
+
+**Limits** · The link multiplicity factor must be specified separately. The identity concerns flat fields and gives no distribution of measurement outcomes.
+
+## U293
+
+**[Compact Gauge Fields on Causal Dynamical Triangulations: a 2D case study](https://arxiv.org/abs/2010.15714)**
+
+A. Candido, G. Clemente, M. D’Elia and F. Rottoli · 2020, preprint
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and Sections II–III on the geometry and the gauge field.
+
+**Supports** · Supplies a concrete comparison in which gauge fields and a fluctuating triangulation are studied together.
+
+**Limits** · The causal triangulations and gauge variables differ from the random gluings here. No measured physical time or fitted parameter is imported.
+
+## U294
+
+**[Finite generating sets for reversible gate sets under general conservation laws](https://arxiv.org/abs/1611.01523)**
+
+T. Boykett, J. Kari and V. Salo · 2016, preprint
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract, conservative gates and parity within weight classes.
+
+**Supports** · Provides the context for testing permutations of many binary variables that preserve the number of ones, including restrictions without auxiliary bits.
+
+**Limits** · Universal generation questions differ from the finite action on a fixed path of five faces. The short schedules are checked directly.
+
+## U295
+
+**[Universal gates with wires in a row](https://arxiv.org/abs/1809.08050)**
+
+V. Salo · 2018, v2
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and introductory formulation of local permutations on a line.
+
+**Supports** · Studies generation by restricted local permutations and shifts. A comparison for the effect of line geometry on available operations.
+
+**Limits** · The allowed operations here preserve total defect count and have no independent shift. No universality result is transferred.
+
+## U296
+
+**[The local limit of unicellular maps in high genus](https://arxiv.org/abs/1309.6254)**
+
+O. Angel, G. Chapuy, N. Curien and G. Ray · 2013, preprint
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and Theorem 1 on the limit near the root.
+
+**Supports** · Describes the tree structure seen locally in a related linear-genus regime and helps distinguish a typical root from packing many independent regions.
+
+**Limits** · A local limit for one root does not decide the maximum number of disjoint readers after triangulation. The packing argument uses separate cycle and chord bounds.
+
 ## U30
 
 **[Compact radio emission indicates a structured jet was produced by a binary neutron star merger](https://arxiv.org/pdf/1808.00469)**

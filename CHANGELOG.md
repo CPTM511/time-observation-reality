@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.30 · 2026-12-27
+
+[Can the geometry that protects a record also carry fresh news?](research/30-geometry-and-news.md) · [Release notes](releases/v0.2.0-alpha.30.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Distinguished independent link supports from independent locations. Derived a bound on disjoint readers that holds under arbitrary genus weights with uniform pairing at each genus and an independent uniform triangulation.
+- Derived a tradeoff between order accuracy and event frequency for fresh interfering contacts. Constructed a counterexample using the same interaction in a different schedule. Tested the forward and reversed routes on a periodic grid.
+- Enumerated all 12,960 transformations of a five-face path. Separated classical and coherent transfer with explicit schedules. Added seven primary source notes. Results are mathematical or synthetic.
+
 ## v0.2.0-alpha.29 · 2026-12-27
 
 [Can one encounter create two bodies and a memory in each?](research/29-loop-records.md) · [Release notes](releases/v0.2.0-alpha.29.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

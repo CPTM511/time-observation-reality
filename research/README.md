@@ -428,6 +428,18 @@ One traveller returns from a circuit with a reversed compass. Another does the s
 
 [Read the full study](29-loop-records.md) · [Inspect the calculation](../experiments/loop_records.json) · [Challenge the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can the geometry that protects a record also carry fresh news?
+
+Imagine comparing two routes round a triangle. A change on one link can be detected by taking the detour. An entire surface can contain many such checks. It is possible for thousands of readings to use different links while their physical endpoints keep coinciding.
+
+![Separate link readings can depend on a few sites. Changing the order of contacts improves event transmission and can also preserve quantum phase.](../figures/geometry-and-news.svg)
+
+**A test of fresh news.** Challenge the readers with two different incoming values. Let one encounter pass the information onward each time. If every transfer introduces fresh neighbours, the answer soon approaches a guess. Reusing five neighbouring faces in a six-contact sequence carries the reading two steps without introducing another error. It preserves mistakes just as faithfully.
+
+**What still has to be supplied?** Someone has arranged for the right encounters to occur. Even the two output positions are labelled by time. The next task is to account for the physical process that supplies that order. This study also asks whether a program that transfers the right classical bit preserves coherence in a quantum version.
+
+[Read the argument](30-geometry-and-news.md) · [Inspect the finite checks](../experiments/geometry_news.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

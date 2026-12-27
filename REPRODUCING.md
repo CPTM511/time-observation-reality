@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–29 clone with `--branch v0.2.0-alpha.29`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–30 clone with `--branch v0.2.0-alpha.30`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 30](research/30-geometry-and-news.md) | Enumerate rooted pairings through seven edge pairs, triangulated instances through four, and all 12,960 transformations on the five-face path. Check both classical and coherent transfer, finite parity effects and order accuracy. | Synthetic model. Integer and rational calculations with probability floors at 12 places. The verifier uses a map recurrence, backward composition and a second channel formula. No physical observations. |
 | [Research note 29](research/29-loop-records.md) | Enumerate every signed permutation, one marked pair by symmetry and both contact values through six sites. Invert every spin and bath contact through nine routes. Compare signed propagation to the full population chain. | No observations. Exact counts and rational transition rates. The program checks 12-place floors using directed rounding. The separate probability check uses floating point for large sizes. |
 | [Research note 28](research/28-shared-ancestry.md) | Count every oriented labelled tree through six vertices, compare the open and cyclic laws, and invert every target pattern in a reversible writing test. Recompute the exact probabilities through one million vertices. | The large examples use rational sums, not sampled trees. Floors to 12 decimal places are checked independently for distance and memory results. Supplied registers, no physical observations. |
 | [Research note 27](research/27-common-history.md) | Invert the staggered spin dynamics. Enumerate the equilibrium, spatial reference, noise and single-switch comparisons. Verify a spectral bound example over 6,561 pairs of rules. | Exact integers and fractions. Formula checks include an independent matching algorithm through eight slots. Physical inputs and observers are idealizations. |

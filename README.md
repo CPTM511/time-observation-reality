@@ -56,6 +56,8 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 A reversible model can carry one fact into two different pieces of matter. In [one study](research/26-disjoint-records.md), 75 of 8,265 spontaneous encounters met a strict test for transfer and survival on both sides. Every one of those pairs held the right answer. A rival interaction produced perfect agreement about a different fact. Establishing where a record came from takes more evidence than reading it.
 
+[A study of splitting loops](research/29-loop-records.md) found that parallel routes can preserve two copies against individual errors. A disturbance that reverses every route together can defeat the comparison.
+
 ### A common past and the direction of time
 
 An [exactly reflected spin chain](research/27-common-history.md) lets distant regions each recover a sequence of past events. At the same instant both can predict an equally long future sequence. A shared history alone gives those readers no advantage in identifying the past. An unannounced local change exposes the cost of that symmetry.
@@ -64,15 +66,13 @@ In a [branching history](research/28-shared-ancestry.md), two readers can share 
 
 ## Current investigation
 
-**Can one encounter create two bodies and a memory in each?**
+**Can the geometry that protects a record also carry fresh news?**
 
-Imagine a loop of connections that splits into two. Can each new loop tell us what happened at the split? [Our model](research/29-loop-records.md) gives a precise answer. Changing the contact changes both records, yet only half the splits give two correct readings. A property of the original loop decides which half.
+Suppose two distant observatories both receive a signal and a correction. Can they tell which came first? In [a model of overlapping physical checks](research/30-geometry-and-news.md), the answer depends on which neighbours interact and in what order.
 
-**Records need time to be read.** In a model with one million sites, one in four proposed exchanges produces two correct records. Only about **173 per billion** also leave the two loops untouched long enough for a reader on each to make a full circuit. That estimate assumes one link read per interval and counts opportunities before reading errors.
+With a 1% chance of a local defect, one reader identifies the order correctly **52.4%** of the time after 100 steps through fresh neighbours. Repeating a particular sequence of six contacts raises that to **99.01%**. Both scores assume labelled slots and two distinct eligible events. Only about 196 in a million nominated pairs qualify. [See the comparison](research/README.md#can-the-geometry-that-protects-a-record-also-carry-fresh-news).
 
-Parallel routes can protect the record against individual errors. They fail if a disturbance changes every route together. The same protected records can also describe a future merger in the reversed history. [Explore the comparison](research/README.md#can-one-encounter-create-two-bodies-and-a-memory-in-each).
-
-**Next question.** Could overlapping paths provide local checks on one another, preserve a succession of new events and let observers agree on which way the sequence runs?
+**Where does the order come from?** The second result uses a supplied schedule. Remove the slot labels and the reader is back at chance. The next test asks whether the material can form its own persistent controller and keep two histories aligned, with the same resources available to the reversed process.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

@@ -53,6 +53,7 @@ python tools/disjoint_figure.py
 python tools/common_figure.py
 python tools/ancestry_figure.py
 python tools/loop_figure.py
+python tools/news_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

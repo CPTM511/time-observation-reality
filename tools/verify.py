@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import news_figure
 import loop_figure
 import ancestry_figure
 import common_figure
@@ -87,6 +88,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert news_figure.render() == news_figure.OUT.read_text(), "Run python3 tools/news_figure.py"
     assert loop_figure.render() == loop_figure.OUT.read_text(), "Run python3 tools/loop_figure.py"
     assert ancestry_figure.render() == ancestry_figure.OUT.read_text(), "Run python3 tools/ancestry_figure.py"
     assert common_figure.render() == common_figure.OUT.read_text(), "Run python3 tools/common_figure.py"
@@ -1503,6 +1505,95 @@ def reversible_archive():
 
 
 
+def geometry_news():
+    """Use the map recurrence, a backward search, and a closed channel formula."""
+    from math import comb, prod
+    d = read(EXP / "geometry_news.json")
+    poly = [{1:1},{2:1}]
+    for row in d["surfaces"]:
+        n = len(poly)
+        assert n == row["n"]
+        v = {}
+        for k in range(n+1,0,-2):
+            top = (2*n-1)*(2*poly[-1].get(k-1,0)+(n-1)*(2*n-3)*poly[-2].get(k,0))
+            assert top % (n+1) == 0
+            v[k] = top//(n+1)
+        assert {int(k):a for k,a in row["vertices"].items()} == v
+        poly.append(v)
+    assert len(poly) == 8
+    for row in d["geometry"]:
+        n = row["n"]
+        catalan = comb(4*n-4,2*n-2)//(2*n-1)
+        assert row["cases"] == catalan * sum(poly[n].values()) == sum(row["greedy"].values())
+        assert row["s3"] == {str((n+1-v)//2):6**(n-1)*(2+Fraction(2)**(v+1-n)) for v in poly[n]}
+    tail = d["tail"]
+    assert (tail["n"],tail["cap"],tail["pairs"]) == (10**6,60,40780)
+    assert Fraction(tail["failure_bound"]) == Fraction(1000001,2**60)
+
+    def swap(i,j):
+        return [(x^(3<<j) if x>>j&3 in (1,2) else
+                 x if (x>>i&1)==(x>>j&1) else x^(3<<i)^(3<<j))
+                if x>>i&3 in (0,3) else x for x in range(32)]
+
+    gates = [swap(0,2),swap(1,3),swap(2,0),swap(3,1)]
+    identity = tuple(range(32))
+    visited = {identity}
+    front = [identity]
+    sizes, hist, earliest = [], {}, {}
+    while front:
+        depth = len(sizes)
+        sizes.append(len(front))
+        children = []
+        for y in front:
+            if all((y[x]>>3)&1 == (x>>1)&1 for x in identity):
+                v = str(sum((y[x^2]^y[x])==8 for x in identity)//2)
+                hist[v] = hist.get(v,0)+1
+                earliest.setdefault(v,depth)
+            for g in gates:
+                child = tuple(y[i] for i in g)
+                if child not in visited:
+                    visited.add(child)
+                    children.append(child)
+        front = children
+    s = d["schedule"]
+    assert len(visited) == s["reachable"] == 12960
+    assert sizes == s["layers"] and hist == s["visibility_counts"] and earliest == s["shortest"]
+    for key,expected in (("wire",6),("coherent",16)):
+        y = identity
+        for i in s[key]:
+            y = tuple(gates[i][x] for x in y)
+        assert all((y[x]>>3)&1 == (x>>1)&1 for x in identity)
+        assert sum((y[x^2]^y[x])==8 for x in identity) == 2*expected
+    assert len(s["six_pass"]) == 3 and len(s["ring"]) == 10
+    for b,length in zip(d["torus"],(2,10,100),strict=True):
+        assert b["hops"] == length and b["width"] == 2*length+4
+        assert b["links"] == b["width"]*b["height"]*3 and b["contacts"] == 12*length+2
+        assert b["terminal_vertices"] == 12 and b["both"]*4 == b["cases"] == 32
+    assert [x["inputs"] for x in d["route"]] == [2**j for j in range(5,14,2)]*2
+
+    scale = 10**12
+    for row in d["readings"]:
+        p = Fraction(row["p"])
+        a = p*(1-p)
+        z = (1-3*a)**row["hops"]
+        assert Fraction(row["order_trials"]) == 2*a*a
+        assert row["order"] == int((1+(1-2*a)*z)*scale/2)
+        joint = []
+        for h,m in enumerate((1-p,p)):
+            hit = m+(1-m)*z
+            miss = m*(1-z)
+            assert row["given_"+str(h)] == int(((1-a)*hit+a*miss)*scale)
+            joint.append((1-2*a)*hit*hit+2*a*hit*miss)
+        assert row["both_words"] == int(prod(joint)*scale)
+    for row in d["finite"]:
+        p,f = Fraction(row["p"]),row["faces"]
+        even = lambda n: sum(comb(n,i)*p**i*(1-p)**(n-i) for i in range(0,n+1,2))
+        expected = 2*p*p*(1-p)**2*even(f-4)/even(f)
+        assert Fraction(row["eligible"]) == expected
+        assert Fraction(row["both_given_eligible"]) == (p*p+(1-p)**2)**2*even(f-8)/even(f-4)
+    print("Research note 30 | checked map counts, event selection, transport and coherence by backward composition.")
+
+
 def loop_records():
     """Recompute tours in the full count of ones. Check geometry via power differences."""
     from decimal import Decimal as D, localcontext
@@ -1843,6 +1934,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    geometry_news()
     shared_ancestry()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 

@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    news = model("geometry_news")
+    assert news == json.loads((base / "geometry_news.json").read_text())
+    print("Research note 30 | random geometry, disjoint readers, event rates and reversible routing reproduced")
     loops = model("loop_records")
     assert loops == json.loads((base / "loop_records.json").read_text())
     print("Research note 29 | signed cuts, selection, thermal repair and correlated damage reproduced")
