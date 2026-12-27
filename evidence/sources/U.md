@@ -2860,6 +2860,48 @@ A. Ebtekar · 2022, v2
 
 **Limits** · The example in note 27 compares stationary laws. Neither model establishes a subjective arrow.
 
+## U277
+
+**[Counting Labelled Trees](https://www.math.ucla.edu/~pak/hidden/papers/Moon-counting_labelled_trees.pdf)**
+
+J. W. Moon · 1970
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Chapter 6, especially Section 6.2 on trees containing a given forest.
+
+**Supports** · Classical counting identities for extending a specified path or branching pattern to a labelled tree.
+
+**Limits** · The choice of the random geometry and the causal meaning of an edge require separate assumptions.
+
+## U278
+
+**[The Foata-Fuchs proof of Cayley's formula, and its probabilistic uses](https://arxiv.org/abs/2107.09726)**
+
+L. Addario-Berry, S. Donderwinkel, M. Maazoun and J. Martin · 2022, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Section 3, especially Proposition 3.2 on distance to a uniform vertex.
+
+**Supports** · Links distances in uniform trees to the first repeated draw in a sampling process.
+
+**Limits** · A distance distribution does not specify which events are accessible to two observers.
+
+## U279
+
+**[The Continuum Random Tree III](https://www.stat.berkeley.edu/~aldous/Papers/CRT3.pdf)**
+
+D. Aldous · 1993
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Annals of Probability 21, 248–289. Reduced subtrees and continuum limits.
+
+**Supports** · Provides the established large-tree setting for joint distances between sampled vertices.
+
+**Limits** · The finite archive probabilities and cyclic comparison in note 28 are calculated directly.
+
 ## U28
 
 **[Key reproduction data for the paper ‘Revisiting GW170817 at milliarcsecond scale: high-precision constraints on jet geometry and H0’ by Gourdji et al. 2026](https://doi.org/10.5281/zenodo.20078339)**
@@ -2873,6 +2915,48 @@ K. Gourdji · 2026 · Data record
 **Supports** · Provide the second calibration Global array and the original HSA data, as well as the joint fitting of 28. The visibility from the radio continuum.
 
 **Limits** · Calibrated and frequency-time averaged, not single-station voltage records. Public License CC BY 4.0.
+
+## U280
+
+**[Eternal Family Trees and Dynamics on Unimodular Random Graphs](https://arxiv.org/abs/1608.05940)**
+
+F. Baccelli, M.-O. Haji-Mirsadeghi and A. Khezeli · 2017, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Vertex shifts, ancestors and descendants, especially the discussion beginning on PDF page 15.
+
+**Supports** · Gives a setting for ancestor maps and infinite family trees with no specified first generation.
+
+**Limits** · The finite sampling procedures in note 28 are different. A local limit need not preserve relative distances of two uniform vertices.
+
+## U281
+
+**[Local limits of large Galton-Watson trees rerooted at a random vertex](https://arxiv.org/abs/1611.01048)**
+
+B. Stufler · 2018, v3
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and critical case of the local limit.
+
+**Supports** · Shows why the vicinity of a randomly chosen vertex can have an ancestral line in a limiting random tree.
+
+**Limits** · The comparison of finite readouts with a loop in note 28 does not assume this asymptotic result.
+
+## U282
+
+**[On the Deepest Cycle of a Random Mapping](https://arxiv.org/abs/2301.13829)**
+
+L. Mutafchiev and S. Finch · 2024, v3
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and opening description of functional graphs.
+
+**Supports** · Provides a comparison with cycle components of finite random mappings.
+
+**Limits** · Closing a uniformly rooted tree at one extra vertex is a different distribution. No uniform mapping statistic is used as its probability.
 
 ## U29
 

@@ -404,6 +404,18 @@ Imagine asking two distant witnesses for a list of all the times a light changed
 
 [Read the proofs](27-common-history.md) · [Inspect the counts](../experiments/common_history.json) · [Challenge the result](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Where could a common past come from if no beginning is specified?
+
+Imagine two witnesses who can each remember only two earlier encounters. Both remember B. Can they tell whether B came after a first event, or whether the sequence of events leads back to itself?
+
+![An open history and a cyclic history can display the same two lists. The chart shows how shared memories depend on their length and the accuracy of storage.](../figures/shared-ancestry.svg)
+
+**A shared fact and a beginning leave different evidence.** In this model, a witness who runs out of earlier events before filling a list has evidence for an open history. Two full lists can share an event without revealing where the sequence begins. A broken recorder could imitate a short list. The calculation assumes one knows when a list is complete.
+
+**What keeps the records readable?** Changing an input can change both distant displays even when neither one tells us what the input was. To read it, the receiving material has to be in a suitable state. The study counts the initial preparation and tests what happens as errors accumulate.
+
+[Read the full study](28-shared-ancestry.md) · [Inspect the counts](../experiments/shared_ancestry.json) · [Challenge the test](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

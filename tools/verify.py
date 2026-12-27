@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import ancestry_figure
 import common_figure
 import disjoint_figure
 import archive_figure
@@ -85,6 +86,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert ancestry_figure.render() == ancestry_figure.OUT.read_text(), "Run python3 tools/ancestry_figure.py"
     assert common_figure.render() == common_figure.OUT.read_text(), "Run python3 tools/common_figure.py"
     assert disjoint_figure.render() == disjoint_figure.OUT.read_text(), "Run python3 tools/disjoint_figure.py"
     assert archive_figure.render() == archive_figure.OUT.read_text(), "Run python3 tools/archive_figure.py"
@@ -1499,6 +1501,112 @@ def reversible_archive():
 
 
 
+def shared_ancestry():
+    """Independent finite checks by path counts and the extra entry at each lag."""
+    from decimal import Decimal, localcontext
+    from math import comb
+    d = read(EXP / "shared_ancestry.json")
+    assert [s["n"] for s in d["trees"]] == list(range(2,7))
+    for row in d["trees"]:
+        n = row["n"]
+        trees = n**(n-2)
+        assert row["orientations"] == (1 << (n-1))*trees == sum(row["sources"])
+        assert row["rooted_cases"] == row["sources"][1] == n*trees
+        assert row["lengths"] == n-1
+        paths, attachment = [], 1
+        for k in range(1,n):
+            if k>1:
+                attachment *= n-k
+            paths.append(attachment*(k+1)*n**(n-k-1)//n)
+        assert sum(paths) == trees
+        assert comb(n,2)*sum(i*a for i,a in enumerate(paths)) == sum(row["sources"][2:3])
+        assert sum(row["common_ancestor"]) == sum((k+1)*x*2**(n-1-k)
+                                                for k,x in enumerate(paths,1))
+    assert [s["n"] for s in d["weighting"]] == [16,64,256,1024]
+    for row in d["weighting"]:
+        n = row["n"]
+        # One defect, by the distance tail sum on the complete graph.
+        remaining = Fraction(1)
+        total = 0
+        for k in range(2,n):
+            remaining *= Fraction(n-k,n)
+            total += remaining
+        ratio = (n-1)*total/2
+        assert row["ratio_floor"] == int(ratio)
+        if row["two_to_one"] is not None:
+            assert Fraction(row["two_to_one"]) == ratio
+        for bits,p in row["tests"]:
+            assert 0 <= p <= int(10**12/(1+ratio/2**bits))
+            if bits == 0:
+                assert p == n*10**12//(2**(n-1))
+    assert [dict(s["tests"])[j] for j,s in zip((6,9,12,15),d["weighting"])] == [
+        722243688886,632909227091,589861646369,569014619885]
+
+    with localcontext() as context:
+        context.prec = 65
+        for row in d["geometry"]:
+            n, length = row["n"], row["length"]
+            t = [Decimal(1),Decimal(1)]
+            for m in range(2,2*length+1):
+                t.append(t[-1]*max(n-m,0)/n)
+            def check(k,x):
+                assert abs(x*(10**12)-row[k]) < 1
+            # Diagonal sum for a common block, with endpoints added separately.
+            def shared(h):
+                b = length+1-h
+                if b<1:
+                    return Decimal(0)
+                return (sum(min(m-1,2*b-m+1)*t[m+h-1] for m in range(2,2*b+1))
+                        + 2*sum(t[h+1:length+1]))/n
+            p = shared(1)
+            check("any",p)
+            check("short",p+(2-sum(t[length+1:]))/n)
+            check("block16",shared(16))
+            check("expected_slots",sum(t[1:length+1])*(n-1)/n)
+            # Growing both lists by one slot adds at most one shared ancestor.
+            total = 0
+            for u in range(1,length+1):
+                # At least the longer arm must reach lag u. The shorter
+                # archive may already terminate at the root.
+                inc = (2*(u-1)*t[u]+sum((2*(u-j)+1)*t[u+j] for j in range(1,u+1)))/n
+                total += inc
+            check("mean",total)
+            check("prior",total/n)
+            # Both lists full is a separate, stricter event.
+            both = sum((2*j-1+2*(j<length))*t[length+j] for j in range(1,length+1))/n
+            assert both <= inc
+            check("shared_full",both)
+    assert len(d["geometry"])==8
+    assert [s["cutoff"] for s in d["noisy"]] == [0,3,34,346,1000]
+    for s in d["noisy"]:
+        p = Fraction(1,s["denominator"])
+        signal = 1-2*p
+        cutoff = s["cutoff"]
+        assert signal**cutoff >= Fraction(1,2)
+        assert cutoff == s["length"] or signal**(cutoff+1) < Fraction(1,2)
+        assert s["last_accuracy"] == int((1+signal**s["length"])*5*10**11)
+        # Independent summation over diagonals using the distance product.
+        n = s["n"]
+        a,b,value = 1,1,0
+        for k in range(2,2*cutoff+1):
+            a = a*(n-k)
+            b = b*n
+            value = value*n+a*(k+1 if k<=cutoff else 2*cutoff+1-k)
+        assert s["available"] == (value*10**12//(b*n) if cutoff else 0)
+    for r in d["dephasing"]:
+        n = r["n"]
+        assert r["lost"] == int((1-Fraction(n-1,n)**(n-1))*10**12)
+    assert [(s["short"],s["positive_excess"],s["weight"]) for s in d["cycle"]] == [
+        (k,k,4096) for k in (2048,3712,4096)]
+    x = d["transfer"]
+    assert x["prepared"] == x["prepared_switches"] == 128
+    assert x["unprepared"] == x["unprepared_switches"] == x["common_images"] == 2**14
+    assert x["unprepared_correct"] == 4096 and x["mixed_trace"]==0
+    assert [(a["accepted"],a["correct"],a["false_endpoint"]) for a in d["alignment"]] == [
+        (0,0,64),(6,6,58),(44,44,20)]
+    print("Research note 28 | checked directed trees, distance tails, archive growth and cyclic alternatives.")
+
+
 def common_history():
     """Verify the upper and lower tests without importing the spin dynamics."""
     from math import comb
@@ -1657,6 +1765,7 @@ def main():
     reversible_archive()
     disjoint_records()
     common_history()
+    shared_ancestry()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 
 

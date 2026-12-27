@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 28](research/28-shared-ancestry.md) removes the named source and external clock from the question of ancestry. On an assumed tree, demanding that a single record slot remain compatible with every independent change forces a common origin. This gives exactly the same rooted graphs as choosing the beginning at random in advance. A weaker test of feasibility favours a shared origin, but counting all physical record states cancels that preference.
+
+**What can two internal readers learn?** In the single-origin model, appreciable overlap needs memory depth of order the square root of the event count. At one million events and 1,000 earlier entries each, 60.44% of reader pairs share some event, while 0.02025% both carry one event chosen uniformly in advance. Matching words can reveal relative order given accurate storage and a comparison channel. Closing the history into a cycle can leave both full lists unchanged. Equation (12) quantifies the best discrimination using the lists alone.
+
+**Which physical assumption matters most?** With 1% independent error in each initial target bit, only 0.1221% of pairs have a common event readable by each at 75% accuracy or better in the same example. A controlled change can propagate through completely random targets even when they give no evidence for the label. Two preparations can destroy coherence at the same rate while only one supplies readable copies.
+
+**What is still missing?** An explanation must account for multiple causes, continued repair and the origin of the ordered slots, without assuming either an initial supply of blanks or a comparison apparatus. Arrows of dependency, physical time and experience remain separate questions.
+
+## How much history can two parts of a universe share?
+
 [Research note 27](research/27-common-history.md) tests a universe in which an ordered phase supplies both a common history and its temporal direction. The result changes the assessment of distant agreement. In a reversible spin model, each side can recover every past entry in the test and an equally long future sequence from different parts of one snapshot. One stationary spatial constraint accounts for both. The example gives no information arrow.
 
 **What has to grow?** If conditioning on a finite boundary makes two regions independent, that boundary and the allowed messages limit the length of their common account. This holds even with arbitrarily sophisticated local readers. Equation (6) allows errors in the common word. A growth rate for the boundary would constrain admissible spatial dimensions, but the growth law and geometry remain assumptions.
@@ -272,6 +282,7 @@ This narrows H08 and the conditional H17 model. A hidden preparation label defea
 
 | Question | Next observation or calculation | Reason to revise the hypothesis |
 |---|---|---|
+| Can a common past survive continual errors and several independent causes? | Compare an autonomous network with multiple routes against a spatial replay, a closed loop and the reverse process. Account for the ordering and preparation of every register. | Continued agreement about independently varied events at fixed positive error would improve on the single-parent mechanism. |
 | Can a physical interface support a directed common history? | Measure the total accessible boundary, stored communication and success after a hidden intervention. Compare future reports at the same cost. | Sustained agreement under new variations and persistent asymmetry would strengthen the candidate. A spatial copy can predict both directions. |
 | Can the growth of accessible space sustain a common past? | Account for every new degree of freedom and compare its response to an internal change with a recurrent source and a disconnected replay. Compare both orientations at the same cost. | Revealing existing correlations is insufficient. Reliable innovation and common orientation predicted by a single growth law would strengthen the proposal. |
 | Can one bound group keep creating a common past? | Use internal events, preserve charges across choices and test two readers over growing local lifetimes against a matched recurrent record. | Repetition of prepared correlations would weaken the interpretation of memory growth. A reliable sequence of new records with accounted storage would support it. |

@@ -56,15 +56,19 @@ People can judge both how long an interval lasted and how quickly it seemed to p
 
 A reversible model can carry one fact into two different pieces of matter. In [one study](research/26-disjoint-records.md), 75 of 8,265 spontaneous encounters met a strict test for transfer and survival on both sides. Every one of those pairs held the right answer. A rival interaction produced perfect agreement about a different fact. Establishing where a record came from takes more evidence than reading it.
 
+### A common past and the direction of time
+
+An [exactly reflected spin chain](research/27-common-history.md) lets distant regions each recover a sequence of past events. At the same instant both can predict an equally long future sequence. A shared history alone gives those readers no advantage in identifying the past. An unannounced local change exposes the cost of that symmetry.
+
 ## Current investigation
 
-**How much history can two parts of a universe share?**
+**Where could a common past come from if no beginning is specified?**
 
-Can two faraway regions each reconstruct a sequence of events, including the moments when nothing happened? In [a reversible spin model](research/27-common-history.md), adding an exact reflection across space lets each side read the entire sequence. At the same instant, each region also has the information to predict an equally long future sequence. The model gives them no way to identify the past by better access alone.
+Two witnesses remember the same event. Does that mean they can trace their histories back to a first event? In [a model of branching histories](research/28-shared-ancestry.md), adding one connection can turn an open sequence into a loop while leaving both witnesses’ records unchanged.
 
-**Change one encounter without announcing its location.** Even the best readers working separately now have only a **12.45%** chance of both recovering a complete 16-entry history. Each can still get at least 14 entries right with a simple rule. The calculation distinguishes exact reconstruction from a useful partial record.
+**Which question we ask matters.** In an idealized tree of one million events, two randomly chosen readers with 1,000 earlier entries each have a **60.44%** chance of sharing some event. Pick a particular event uniformly in advance and the chance they both remember it is **0.02025%**. These are model probabilities conditional on a common origin and faithful copying. With 1% independent error in each initial memory bit, only **0.1221%** of pairs have a shared event each can read with at least 75% accuracy, even given its address.
 
-[See how one change affects both accounts](research/README.md#how-much-history-can-two-parts-of-a-universe-share). Our next test asks how the physical connections between regions could grow to carry fresh information and why access to the past would be more reliable than access to the future.
+[See the two histories side by side](research/README.md#where-could-a-common-past-come-from-if-no-beginning-is-specified). We next want to know whether matter can maintain this kind of agreement when records are continually disturbed and events have several independent causes.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

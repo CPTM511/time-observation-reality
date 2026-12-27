@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1070" viewBox="0 0 1260 1070" role="img" aria-labelledby="title desc">
+<title id="title">The same two lists can appear with or without a beginning</title>
+<desc id="desc">An open tree and a loop give two readers the same two earlier entries. In a separate one-million-vertex model, 60.44 percent of pairs with a thousand slots share an event. One percent independent error lowers the share with reliable access to 0.12 percent.</desc>
+<rect width="1260" height="1070" fill="#f6f9fb" rx="16"/>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#425f73"/></marker>
+<marker id="loop" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#a7401c"/></marker>
+</defs><g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="57" font-size="39" font-weight="700" text-anchor="start" fill="#112f46">Can two witnesses tell whether history began?</text>
+<text x="44" y="101" font-size="23" font-weight="400" text-anchor="start" fill="#425f73">Each reader holds only the previous two entries. The letters show which events left those entries.</text>
+<rect x="44" y="130" width="571.000" height="345" rx="14" fill="#ffffff"/>
+<text x="66" y="169" font-size="25" font-weight="700" text-anchor="start" fill="#112f46">One first event</text>
+<path d="M 135 298 L 220 298" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 269 286 L 357 240" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 408 228 L 509 228" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 269 310 L 357 356" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 408 368 L 509 368" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<circle cx="107" cy="298" r="24" fill="#425f73"/>
+<text x="107" y="306" font-size="22" font-weight="700" text-anchor="middle" fill="white">A</text>
+<circle cx="246" cy="298" r="24" fill="#006c64"/>
+<text x="246" y="306" font-size="22" font-weight="700" text-anchor="middle" fill="white">B</text>
+<circle cx="383" cy="228" r="24" fill="#425f73"/>
+<text x="383" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="white">C</text>
+<circle cx="383" cy="368" r="24" fill="#425f73"/>
+<text x="383" y="376" font-size="22" font-weight="700" text-anchor="middle" fill="white">D</text>
+<circle cx="537" cy="228" r="24" fill="#245396"/>
+<text x="537" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="white">U</text>
+<circle cx="537" cy="368" r="24" fill="#245396"/>
+<text x="537" y="376" font-size="22" font-weight="700" text-anchor="middle" fill="white">V</text>
+<text x="439" y="289" font-size="21" font-weight="700" text-anchor="middle" fill="#245396">U reads C, B</text>
+<text x="439" y="318" font-size="21" font-weight="700" text-anchor="middle" fill="#245396">V reads D, B</text>
+<text x="68" y="445" font-size="20" font-weight="600" text-anchor="start" fill="#006c64">Both records reach B. Neither reaches A.</text>
+<rect x="643" y="130" width="571.000" height="345" rx="14" fill="#ffffff"/>
+<text x="665" y="169" font-size="25" font-weight="700" text-anchor="start" fill="#112f46">One added connection</text>
+<path d="M 734 298 L 819 298" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 868 286 L 956 240" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 1007 228 L 1108 228" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 868 310 L 956 356" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 1007 368 L 1108 368" stroke="#425f73" stroke-width="2.7" marker-end="url(#arrow)"/>
+<path d="M 960 210 Q 780 155 714 270" stroke="#a7401c" fill="none" stroke-width="3.4" stroke-dasharray="7 5" marker-end="url(#loop)"/>
+<circle cx="706" cy="298" r="24" fill="#425f73"/>
+<text x="706" y="306" font-size="22" font-weight="700" text-anchor="middle" fill="white">A</text>
+<circle cx="845" cy="298" r="24" fill="#006c64"/>
+<text x="845" y="306" font-size="22" font-weight="700" text-anchor="middle" fill="white">B</text>
+<circle cx="982" cy="228" r="24" fill="#425f73"/>
+<text x="982" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="white">C</text>
+<circle cx="982" cy="368" r="24" fill="#425f73"/>
+<text x="982" y="376" font-size="22" font-weight="700" text-anchor="middle" fill="white">D</text>
+<circle cx="1136" cy="228" r="24" fill="#245396"/>
+<text x="1136" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="white">U</text>
+<circle cx="1136" cy="368" r="24" fill="#245396"/>
+<text x="1136" y="376" font-size="22" font-weight="700" text-anchor="middle" fill="white">V</text>
+<text x="1038" y="289" font-size="21" font-weight="700" text-anchor="middle" fill="#245396">U reads C, B</text>
+<text x="1038" y="318" font-size="21" font-weight="700" text-anchor="middle" fill="#245396">V reads D, B</text>
+<text x="667" y="445" font-size="20" font-weight="600" text-anchor="start" fill="#a7401c">C now leads back to A. Both lists stay the same.</text>
+<text x="44" y="533" font-size="31" font-weight="700" text-anchor="start" fill="#112f46">How much of an open tree is shared?</text>
+<text x="44" y="572" font-size="21" font-weight="400" text-anchor="start" fill="#425f73">One million events, one common origin and two randomly chosen readers. Each row uses a different memory depth.</text>
+<text x="48" y="627" font-size="20" font-weight="600" text-anchor="start" fill="#425f73">Earlier entries</text>
+<text x="267" y="627" font-size="20" font-weight="600" text-anchor="start" fill="#006c64">Pairs sharing at least one earlier event</text>
+<text x="1210" y="627" font-size="20" font-weight="600" text-anchor="end" fill="#425f73">Pairs sharing a preselected event</text>
+<text x="48" y="678" font-size="23" font-weight="600" text-anchor="start" fill="#112f46">100</text>
+<rect x="267" y="658" width="505.000" height="21" rx="4" fill="#dce6eb"/>
+<rect x="267" y="658" width="5.120" height="21" rx="2" fill="#006c64"/>
+<text x="877" y="678" font-size="22" font-weight="700" text-anchor="end" fill="#006c64">1.01%</text>
+<text x="1210" y="678" font-size="22" font-weight="600" text-anchor="end" fill="#112f46">0.000035%</text>
+<text x="48" y="731" font-size="23" font-weight="600" text-anchor="start" fill="#112f46">500</text>
+<rect x="267" y="711" width="505.000" height="21" rx="4" fill="#dce6eb"/>
+<rect x="267" y="711" width="110.106" height="21" rx="2" fill="#006c64"/>
+<text x="877" y="731" font-size="22" font-weight="700" text-anchor="end" fill="#006c64">21.80%</text>
+<text x="1210" y="731" font-size="22" font-weight="600" text-anchor="end" fill="#112f46">0.003675%</text>
+<text x="48" y="784" font-size="23" font-weight="600" text-anchor="start" fill="#112f46">1,000</text>
+<rect x="267" y="764" width="505.000" height="21" rx="4" fill="#dce6eb"/>
+<rect x="267" y="764" width="305.241" height="21" rx="2" fill="#006c64"/>
+<text x="877" y="784" font-size="22" font-weight="700" text-anchor="end" fill="#006c64">60.44%</text>
+<text x="1210" y="784" font-size="22" font-weight="600" text-anchor="end" fill="#112f46">0.020252%</text>
+<rect x="44" y="821" width="1170.000" height="2" rx="4" fill="#dce6eb"/>
+<text x="44" y="873" font-size="29" font-weight="700" text-anchor="start" fill="#112f46">What happens with imperfect storage?</text>
+<text x="44" y="917" font-size="22" font-weight="400" text-anchor="start" fill="#425f73">With 1% independent error in each initial target bit, a reader with 1,000 slots can use only the first</text>
+<text x="44" y="954" font-size="22" font-weight="700" text-anchor="start" fill="#a7401c">34 steps at 75% accuracy or better. Only 0.122% of pairs have a shared event that clears that test.</text>
+<text x="44" y="1024" font-size="18" font-weight="400" text-anchor="start" fill="#425f73">Exact model probabilities. The reliability test grants both readers the correct event address. Real communication is assumed separately.</text>
+</g></svg>

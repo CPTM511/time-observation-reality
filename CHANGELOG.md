@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.28 · 2026-12-27
+
+[Where could a common past come from if no beginning is specified?](research/28-shared-ancestry.md) · [Release notes](releases/v0.2.0-alpha.28.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Tested the selection of common ancestry on minimally connected networks. Counting feasible events and counting all record states produce different results. Proved a scale for one source and a fixed-strength limit for a random pair.
+- Derived the shared memory distribution and an exact relation to discrimination between a beginning and a loop. Distinguished finding some common event from remembering one specified in advance.
+- Tested reversible copying, noise, disconnected replay and quantum coherence. Added six source notes. All new results are mathematical or synthetic.
+
 ## v0.2.0-alpha.27 · 2026-12-27
 
 [How much history can two parts of a universe share?](research/27-common-history.md) · [Release notes](releases/v0.2.0-alpha.27.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
