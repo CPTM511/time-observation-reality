@@ -416,6 +416,18 @@ Imagine two witnesses who can each remember only two earlier encounters. Both re
 
 [Read the full study](28-shared-ancestry.md) · [Inspect the counts](../experiments/shared_ancestry.json) · [Challenge the test](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can one encounter create two bodies and a memory in each?
+
+One traveller returns from a circuit with a reversed compass. Another does the same on a completely separate loop. Can the two changes be traces of the same meeting?
+
+![A loop divides into two. Parallel routes protect a comparison against individual errors and fail when an entire bundle reverses.](../figures/loop-records.svg)
+
+**What determines whether the readings agree?** Each link can preserve or reverse a binary reference. If a trip round the original loop preserves it, the two new loops give the same answer about the contact where they separated. Otherwise one carries the opposite answer. Even a reader with perfect memory has to know which case applies.
+
+**Can the material correct its own errors?** A single faulty route can be outvoted. A disturbance that changes all routes together leaves the votes unanimous and the result wrong. Overlapping circuits could reveal what happened if they remain independent enough to catch different errors. How such circuits could form and why their records should point the same way in time remain open.
+
+[Read the full study](29-loop-records.md) · [Inspect the calculation](../experiments/loop_records.json) · [Challenge the assumptions](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

@@ -60,15 +60,19 @@ A reversible model can carry one fact into two different pieces of matter. In [o
 
 An [exactly reflected spin chain](research/27-common-history.md) lets distant regions each recover a sequence of past events. At the same instant both can predict an equally long future sequence. A shared history alone gives those readers no advantage in identifying the past. An unannounced local change exposes the cost of that symmetry.
 
+In a [branching history](research/28-shared-ancestry.md), two readers can share many memories and still be unable to tell whether their world had a first event. The odds of remembering a particular event chosen in advance can be much lower than the odds of finding some shared event after searching.
+
 ## Current investigation
 
-**Where could a common past come from if no beginning is specified?**
+**Can one encounter create two bodies and a memory in each?**
 
-Two witnesses remember the same event. Does that mean they can trace their histories back to a first event? In [a model of branching histories](research/28-shared-ancestry.md), adding one connection can turn an open sequence into a loop while leaving both witnesses’ records unchanged.
+Imagine a loop of connections that splits into two. Can each new loop tell us what happened at the split? [Our model](research/29-loop-records.md) gives a precise answer. Changing the contact changes both records, yet only half the splits give two correct readings. A property of the original loop decides which half.
 
-**Which question we ask matters.** In an idealized tree of one million events, two randomly chosen readers with 1,000 earlier entries each have a **60.44%** chance of sharing some event. Pick a particular event uniformly in advance and the chance they both remember it is **0.02025%**. These are model probabilities conditional on a common origin and faithful copying. With 1% independent error in each initial memory bit, only **0.1221%** of pairs have a shared event each can read with at least 75% accuracy, even given its address.
+**Records need time to be read.** In a model with one million sites, one in four proposed exchanges produces two correct records. Only about **173 per billion** also leave the two loops untouched long enough for a reader on each to make a full circuit. That estimate assumes one link read per interval and counts opportunities before reading errors.
 
-[See the two histories side by side](research/README.md#where-could-a-common-past-come-from-if-no-beginning-is-specified). We next want to know whether matter can maintain this kind of agreement when records are continually disturbed and events have several independent causes.
+Parallel routes can protect the record against individual errors. They fail if a disturbance changes every route together. The same protected records can also describe a future merger in the reversed history. [Explore the comparison](research/README.md#can-one-encounter-create-two-bodies-and-a-memory-in-each).
+
+**Next question.** Could overlapping paths provide local checks on one another, preserve a succession of new events and let observers agree on which way the sequence runs?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

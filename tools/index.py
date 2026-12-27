@@ -162,6 +162,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 28 · Where could a common past come from if no beginning is specified?]"
                         "(../../research/28-shared-ancestry.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 29 · Can one encounter create two bodies and a memory in each?]"
+                        "(../../research/29-loop-records.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

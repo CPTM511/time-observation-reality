@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import loop_figure
 import ancestry_figure
 import common_figure
 import disjoint_figure
@@ -86,6 +87,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert loop_figure.render() == loop_figure.OUT.read_text(), "Run python3 tools/loop_figure.py"
     assert ancestry_figure.render() == ancestry_figure.OUT.read_text(), "Run python3 tools/ancestry_figure.py"
     assert common_figure.render() == common_figure.OUT.read_text(), "Run python3 tools/common_figure.py"
     assert disjoint_figure.render() == disjoint_figure.OUT.read_text(), "Run python3 tools/disjoint_figure.py"
@@ -1501,6 +1503,81 @@ def reversible_archive():
 
 
 
+def loop_records():
+    """Recompute tours in the full count of ones. Check geometry via power differences."""
+    from decimal import Decimal as D, localcontext
+    from math import factorial, comb, exp, expm1, fsum, isqrt, log
+    data = read(EXP / "loop_records.json")
+    scale = 10**12
+    assert [row["n"] for row in data["contacts"]] == list(range(2,7))
+    for row in data["contacts"]:
+        n = row["n"]
+        total = factorial(n)*2**(n+1)
+        assert total == row["proposals"] == row["splits"]*2 == row["neutral"]*4
+        assert row["shapes"] == comb(n,2)
+        assert row["pairs"] == row["control"] == [total//8]*4
+    for row in data["balanced"]:
+        assert row["total"] == row["words"]**row["readers"] and row["common"] == row["words"]
+    assert [v["pairs"] for v in data["micro"]] == [2*r*2**r for r in (1,3,5,7,9)]
+    assert data["bare"]["1"] == 950000000000 and data["bare"]["1000"] == scale//2
+
+    def probability(n, limit):
+        if n <= 100:
+            return int(sum(Fraction((n-i-j)*(n-i-j-1),n*(n-1))**max(i,j)
+                           for i in range(1,limit+1) for j in range(1,min(limit,n-i)+1))
+                       *scale/(2*n*(n-1)))
+        terms = []
+        for s in range(2,min(n-2,2*limit,12*isqrt(n)+12)+1):
+            loss = s*(2*n-1-s)/(n*(n-1))
+            logq = log(1-loss)
+            low = (s+1)//2
+            count = min(s-1,limit)-low+1
+            terms.append(exp(low*logq)*(-2*expm1(count*logq)/loss - int(s%2 == 0)))
+        return int(fsum(terms)*scale/(2*n*(n-1)))
+
+    assert [v["n"] for v in data["intact"]] == [10**i for i in range(1,7)]
+    for row in data["intact"]:
+        n = row["n"]
+        assert row["full"] == probability(n,n)
+        assert row["limited"] == probability(n,isqrt(n))
+    assert [t["width"] for t in data["tours"]] == [1,3,9,15,21,27,33,39,45,45,45,45]
+    for t in data["tours"]:
+        r = t["width"]
+        p, u = Fraction(t["p"]), Fraction(t["common"])
+        h = r//2
+        weights = [comb(r,i)*(p/(1-p))**min(i,r-i) for i in range(r+1)]
+        flux = weights[h]*(r-h)/(sum(weights)*r)
+        assert flux == Fraction(t["crossing"])
+        assert t["horizon"] == 1000
+        assert t["both_available"] == probability(10**6,t["qualifying"])
+        with localcontext() as ctx:
+            ctx.prec = 30
+            dec = lambda v: D(v.numerator)/v.denominator
+            # Start with positive majority at birth. Evolve a probability, no signed states.
+            v = [dec(2*w/sum(weights)) if i<=h else D(0) for i,w in enumerate(weights)]
+            ratios = [p if i<h else (1 if i==h else 1-p) for i in range(r+1)]
+            up = [dec(Fraction(r-i,2*r)*ratios[i]) for i in range(r+1)]
+            down = list(reversed(up))
+            stay = [1-a-b for a,b in zip(up,down)]
+            contrast, good = D(1), 0
+            for length in range(1,1001):
+                for _ in range(r):
+                    nxt = [a*b for a,b in zip(v,stay)]
+                    for i in range(r):
+                        nxt[i+1] += up[i]*v[i]
+                        nxt[i] += down[i+1]*v[i+1]
+                    v = nxt
+                contrast *= (1-2*sum(v[h+1:]))*dec(1-2*u)**length
+                if contrast >= D("0.98"):
+                    good = length
+                if abs(contrast) < D("1e-20"):
+                    break
+            assert t["qualifying"] == good
+            assert abs((1+contrast)*scale/2 - t["accuracy"]) < D("1.000001")
+            assert t["guaranteed"] == sum((r*flux+u)*i*(i+1)*50<=1 for i in range(1,1001))
+    print("Research note 29 | verified selection, tour availability and full population dynamics.")
+
+
 def shared_ancestry():
     """Independent finite checks by path counts and the extra entry at each lag."""
     from decimal import Decimal, localcontext
@@ -1765,6 +1842,7 @@ def main():
     reversible_archive()
     disjoint_records()
     common_history()
+    loop_records()
     shared_ancestry()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
 

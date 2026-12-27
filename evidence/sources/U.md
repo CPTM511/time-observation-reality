@@ -2958,6 +2958,104 @@ L. Mutafchiev and S. Finch · 2024, v3
 
 **Limits** · Closing a uniformly rooted tree at one extra vertex is a different distribution. No uniform mapping statistic is used as its probability.
 
+## U283
+
+**[Compositions of random transpositions](https://arxiv.org/abs/math/0404356)**
+
+O. Schramm · 2007, v3
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Permutation cycles and the coupling of split and merge processes in Section 3.
+
+**Supports** · Provides background on the change in cycle lengths under random transpositions.
+
+**Limits** · The stationary finite pair count and the constraint that both tours survive in note 29 are derived directly. Mixing from the identity is a different question.
+
+## U284
+
+**[Signed Graphs and Signed Cycles of Hyperoctahedral Groups](https://arxiv.org/abs/2211.05475)**
+
+R. Uchiumi · 2023, v3
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Definitions of signed cycles and transpositions in Section 1. See also Corollary 1.10.
+
+**Supports** · Places the binary signed permutation and its cycle parities in the established theory of signed graphs.
+
+**Limits** · Counts of factorizations do not establish a physical mechanism or the ability of two separate readers to infer the same event.
+
+## U285
+
+**[Duality in generalized Ising models](https://arxiv.org/abs/1411.5815)**
+
+F. J. Wegner · 2014
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md)
+
+**Location** · Local gauge invariance on PDF page 5 and closed paths in the gauge models.
+
+**Supports** · Shows how a change of local sign leaves a closed product invariant.
+
+**Limits** · The reconnections and time dependent errors studied here are additional dynamics. Gauge invariance alone provides no protection from physical changes of loop sign.
+
+## U286
+
+**[Measure concentration and the weak Pinsker property](https://arxiv.org/abs/1705.00302)**
+
+T. Austin · 2018, v4
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Section 3.1, total correlation and its attribution to Watanabe.
+
+**Supports** · Reviews the entropy difference that measures departure from a product distribution.
+
+**Limits** · The application to selection probabilities in note 29 uses a direct relative entropy argument. It makes no assumption about an ergodic decomposition.
+
+## U287
+
+**[Reversible Ising dynamics](https://www.osti.gov/servlets/purl/5348947)**
+
+M. Creutz · 1985
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Brookhaven report BNL 36727, opening account of energy exchange and the rule for allowed spin changes.
+
+**Supports** · Shows a precedent for making a spin update reversible by keeping a local energy variable.
+
+**Limits** · The number of available energy levels, connections, clock and readout protocol in note 29 are separate assumptions.
+
+## U288
+
+**[Topological quantum memory](https://arxiv.org/abs/quant-ph/0110143)**
+
+E. Dennis, A. Kitaev, A. Landahl and J. Preskill · 2001, preprint
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of recovery in surface codes.
+
+**Supports** · Provides a distinct approach using homology, syndrome measurements and recovery to protect a quantum memory against specified error processes.
+
+**Limits** · The bundles in note 29 carry a classical majority bit. Its failure against a coherent change of the whole group is no bound on surface codes.
+
+## U289
+
+**[Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability](https://arxiv.org/abs/0712.0790)**
+
+D. A. Levin, M. J. Luczak and Y. Peres · 2007, v2
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and the treatment of dynamics restricted to a single phase.
+
+**Supports** · Gives a standard comparison for collective order, dependence on temperature and transitions between magnetization sectors.
+
+**Limits** · The linear minority penalty here differs from the quadratic Curie–Weiss energy. Its time scales are calculated from its own finite transition rule.
+
 ## U29
 
 **[Superluminal motion of a relativistic jet in the neutron star merger GW170817](https://arxiv.org/pdf/1806.09693)**

@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 29](research/29-loop-records.md) asks whether changing connections can create both material bodies and their common history. A single reversible change can split a closed path into two disjoint carriers. When the parent has even parity, both record the same contact and their interior signs are independent given the event and geometry. Across all splits the second body alone has no evidence for the tested bit. A global parity constraint helps only births that cannot stay isolated through another contact.
+
+**What limits a shared history?** Suppose the answers of a fixed set of readers are independent before selecting successful occasions. Then two readers can have a perfectly matching, uniformly distributed 10-bit history on at most one trial in 1,024. Equations (1) and (2) count alternative histories, readers and errors. A common physical cause can correlate the unselected answers and escape this limit. Its origin and the ability to change a fresh event are the key questions.
+
+**What does repair buy?** With the added alignment energy and thermal exchanges in the study, a logarithmic increase in parallel routes per link suffices to extend reliable reading to the scale where rewiring interrupts it. At a fixed rate of reversals affecting all routes on a link together, this advantage disappears. Even excellent agreement cannot pick between past fission and a matched future merger.
+
+**What could change the verdict?** Derive a network of overlapping local checks from the same law. Require it to diagnose a suitable parent, survive correlated changes and preserve the order of multiple fresh events without a global gate. Compare both temporal orientations with the same resources. The present theory grants ordered contacts, energy storage and accurate readers. It has no derivation of enduring observers, shared temporal orientation or subjective experience.
+
+## Where could a common past come from if no beginning is specified?
+
 [Research note 28](research/28-shared-ancestry.md) removes the named source and external clock from the question of ancestry. On an assumed tree, demanding that a single record slot remain compatible with every independent change forces a common origin. This gives exactly the same rooted graphs as choosing the beginning at random in advance. A weaker test of feasibility favours a shared origin, but counting all physical record states cancels that preference.
 
 **What can two internal readers learn?** In the single-origin model, appreciable overlap needs memory depth of order the square root of the event count. At one million events and 1,000 earlier entries each, 60.44% of reader pairs share some event, while 0.02025% both carry one event chosen uniformly in advance. Matching words can reveal relative order given accurate storage and a comparison channel. Closing the history into a cycle can leave both full lists unchanged. Equation (12) quantifies the best discrimination using the lists alone.

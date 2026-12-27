@@ -1,0 +1,331 @@
+{
+  "units": "probabilities stored as integers are floored at 10^-12. Accuracy cutoff 0.99 per reader.",
+  "contacts": [
+    {
+      "n": 2,
+      "proposals": 16,
+      "splits": 8,
+      "neutral": 4,
+      "shapes": 1,
+      "pairs": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "control": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 3,
+      "proposals": 96,
+      "splits": 48,
+      "neutral": 24,
+      "shapes": 3,
+      "pairs": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "control": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "n": 4,
+      "proposals": 768,
+      "splits": 384,
+      "neutral": 192,
+      "shapes": 6,
+      "pairs": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "control": [
+        96,
+        96,
+        96,
+        96
+      ]
+    },
+    {
+      "n": 5,
+      "proposals": 7680,
+      "splits": 3840,
+      "neutral": 1920,
+      "shapes": 10,
+      "pairs": [
+        960,
+        960,
+        960,
+        960
+      ],
+      "control": [
+        960,
+        960,
+        960,
+        960
+      ]
+    },
+    {
+      "n": 6,
+      "proposals": 92160,
+      "splits": 46080,
+      "neutral": 23040,
+      "shapes": 15,
+      "pairs": [
+        11520,
+        11520,
+        11520,
+        11520
+      ],
+      "control": [
+        11520,
+        11520,
+        11520,
+        11520
+      ]
+    }
+  ],
+  "balanced": [
+    {
+      "words": 2,
+      "readers": 2,
+      "total": 4,
+      "common": 2
+    },
+    {
+      "words": 2,
+      "readers": 8,
+      "total": 256,
+      "common": 2
+    },
+    {
+      "words": 4,
+      "readers": 4,
+      "total": 256,
+      "common": 4
+    },
+    {
+      "words": 16,
+      "readers": 3,
+      "total": 4096,
+      "common": 16
+    },
+    {
+      "words": 64,
+      "readers": 2,
+      "total": 4096,
+      "common": 64
+    }
+  ],
+  "bare": {
+    "1": 950000000000,
+    "4": 674339220050,
+    "10": 501521626361,
+    "1000": 500000000000
+  },
+  "micro": [
+    {
+      "width": 1,
+      "pairs": 4,
+      "crossing": "1/2"
+    },
+    {
+      "width": 3,
+      "pairs": 48,
+      "crossing": "1/12"
+    },
+    {
+      "width": 5,
+      "pairs": 320,
+      "crossing": "3/136"
+    },
+    {
+      "width": 7,
+      "pairs": 1792,
+      "crossing": "1/152"
+    },
+    {
+      "width": 9,
+      "pairs": 9216,
+      "crossing": "7/3384"
+    }
+  ],
+  "intact": [
+    {
+      "n": 10,
+      "full": 7071763674,
+      "limited": 7040451150
+    },
+    {
+      "n": 100,
+      "full": 1354143533,
+      "limited": 1302468181
+    },
+    {
+      "n": 1000,
+      "full": 160638144,
+      "limited": 150591519
+    },
+    {
+      "n": 10000,
+      "full": 16921452,
+      "limited": 15867838
+    },
+    {
+      "n": 100000,
+      "full": 1719916,
+      "limited": 1609084
+    },
+    {
+      "n": 1000000,
+      "full": 172876,
+      "limited": 161671
+    }
+  ],
+  "tours": [
+    {
+      "width": 1,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "1/2",
+      "guaranteed": 0,
+      "qualifying": 0,
+      "accuracy": 500000000000,
+      "both_available": 0
+    },
+    {
+      "width": 3,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "1/12",
+      "guaranteed": 0,
+      "qualifying": 0,
+      "accuracy": 500000000000,
+      "both_available": 0
+    },
+    {
+      "width": 9,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "7/3384",
+      "guaranteed": 0,
+      "qualifying": 1,
+      "accuracy": 500000000000,
+      "both_available": 0
+    },
+    {
+      "width": 15,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "143/1935816",
+      "guaranteed": 3,
+      "qualifying": 7,
+      "accuracy": 500000000000,
+      "both_available": 24
+    },
+    {
+      "width": 21,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "46189/15933156168",
+      "guaranteed": 17,
+      "qualifying": 35,
+      "accuracy": 500000078728,
+      "both_available": 611
+    },
+    {
+      "width": 27,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "52003/437124192840",
+      "guaranteed": 78,
+      "qualifying": 153,
+      "accuracy": 714115054800,
+      "both_available": 11299
+    },
+    {
+      "width": 33,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "6678671/1332492657882552",
+      "guaranteed": 347,
+      "qualifying": 674,
+      "accuracy": 978305843335,
+      "both_available": 124795
+    },
+    {
+      "width": 39,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "58908773/274175444637317976",
+      "guaranteed": 1000,
+      "qualifying": 1000,
+      "accuracy": 998865858171,
+      "both_available": 161671
+    },
+    {
+      "width": 45,
+      "p": "1/10",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "17534158031/1880490018274547562072",
+      "guaranteed": 1000,
+      "qualifying": 1000,
+      "accuracy": 999942718829,
+      "both_available": 161671
+    },
+    {
+      "width": 45,
+      "p": "1/4",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "87670790155/1095633150165522",
+      "guaranteed": 1,
+      "qualifying": 4,
+      "accuracy": 500000000000,
+      "both_available": 7
+    },
+    {
+      "width": 45,
+      "p": "1/2",
+      "common": "0",
+      "horizon": 1000,
+      "crossing": "263012370465/4398046511104",
+      "guaranteed": 0,
+      "qualifying": 0,
+      "accuracy": 500000000000,
+      "both_available": 0
+    },
+    {
+      "width": 45,
+      "p": "1/10",
+      "common": "1/1000",
+      "horizon": 1000,
+      "crossing": "17534158031/1880490018274547562072",
+      "guaranteed": 3,
+      "qualifying": 4,
+      "accuracy": 500000000000,
+      "both_available": 7
+    }
+  ]
+}

@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.29 · 2026-12-27
+
+[Can one encounter create two bodies and a memory in each?](research/29-loop-records.md) · [Release notes](releases/v0.2.0-alpha.29.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a selection bound for balanced records among readers with independent unselected answers. Gave a construction attaining the bound and a correlated alternative that evades its premise.
+- Counted when changing connections create two separate records and leave enough time to read both. Tested a conserved global parity, removal of the proposed source and the reversed history.
+- Derived the effect of reversible thermal repair and a failure under correlated damage. Checked small cases exhaustively and reading probabilities by two methods. Added seven source records. No new observations or external replication.
+
 ## v0.2.0-alpha.28 · 2026-12-27
 
 [Where could a common past come from if no beginning is specified?](research/28-shared-ancestry.md) · [Release notes](releases/v0.2.0-alpha.28.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

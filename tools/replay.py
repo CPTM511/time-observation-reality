@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    loops = model("loop_records")
+    assert loops == json.loads((base / "loop_records.json").read_text())
+    print("Research note 29 | signed cuts, selection, thermal repair and correlated damage reproduced")
     ancestry = model("shared_ancestry")
     assert ancestry == json.loads((base / "shared_ancestry.json").read_text())
     print("Research note 28 | common ancestry, anonymous records, reversible transfer and loop rival reproduced")
