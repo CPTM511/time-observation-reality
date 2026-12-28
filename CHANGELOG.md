@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.31 · 2026-12-28
+
+[Can clocks agree on a direction without sharing a history?](research/31-internal-clocks.md) · [Release notes](releases/v0.2.0-alpha.31.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bounded signed progress on active turns under ordinary detailed balance. Constructed an invertible model with velocity reversal in which two halves keep moving in the same direction through changes of every sign.
+- Derived a relation between speed and the frequency of changes of a shared label. Measured equal accuracy for the previous and next visits. Bounded joint retrieval of arbitrary additional fair bits and growing histories.
+- Tested removal of coupling, a collective inversion and a disordered preparation. Proved a restriction on forming bounded groups by symmetry alone. Added six source notes and reproducible finite tests. No new physical observations.
+
 ## v0.2.0-alpha.30 · 2026-12-27
 
 [Can the geometry that protects a record also carry fresh news?](research/30-geometry-and-news.md) · [Release notes](releases/v0.2.0-alpha.30.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

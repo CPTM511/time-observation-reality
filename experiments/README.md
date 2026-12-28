@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 31 · Can clocks agree on a direction without sharing a history?](../research/31-internal-clocks.md) | [Signed motion, last and next events and joint answers](internal_clocks.py) · [Results](internal_clocks.json) · [Figure](../tools/hands_figure.py) |
 | [Research note 30 · Can the geometry that protects a record also carry fresh news?](../research/30-geometry-and-news.md) | [Surface geometry, fresh events and reversible routing](geometry_news.py) · [Results](geometry_news.json) · [Figure](../tools/news_figure.py) |
 | [Research note 29 · Can one encounter create two bodies and a memory in each?](../research/29-loop-records.md) | [Reconnections, selection and thermal repair](loop_records.py) · [Results](loop_records.json) · [Figure](../tools/loop_figure.py) |
 | [Research note 28 · Where could a common past come from if no beginning is specified?](../research/28-shared-ancestry.md) | [Trees, finite memories and closing a loop](shared_ancestry.py) · [Results](shared_ancestry.json) · [Figure](../tools/ancestry_figure.py) |

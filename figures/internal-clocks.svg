@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1030" viewBox="0 0 1280 1030" role="img" aria-labelledby="tit des">
+<title id="tit">Why a common direction can look like memory</title>
+<desc id="des">Two groups identify the previous and next extreme with equal accuracy. Two whole halves still have less than a 66.89 percent chance of both reading a new fair bit beyond the shared sign. Increasing the number of hands from 40 to 800 makes a switch enormously rarer.</desc>
+<rect width="1280" height="1030" fill="#f4f8fa" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="43" y="62" text-anchor="start" font-size="42" font-weight="700" fill="#112e47">Why a common direction can look like memory</text>
+<text x="45" y="104" text-anchor="start" font-size="24" font-weight="400" fill="#425d71">400 hands in thermal equilibrium. Both directions have equal weight. Alignment strength 1.5.</text>
+<rect x="40" y="135" width="1200.00" height="427" rx="15" fill="white"/>
+<text x="70" y="186" text-anchor="start" font-size="31" font-weight="700" fill="#112e47">How often can both readers answer correctly?</text>
+<text x="70" y="239" text-anchor="start" font-size="24" font-weight="700" fill="#112e47">Last extreme visited</text>
+<text x="70" y="266" text-anchor="start" font-size="20" font-weight="400" fill="#425d71">15 hands per reader</text>
+<rect x="466" y="226" width="550.00" height="25" rx="6" fill="#edf2f5"/>
+<rect x="466" y="226" width="549.99" height="25" rx="6" fill="#006c60"/>
+<text x="1204" y="248" text-anchor="end" font-size="26" font-weight="700" fill="#006c60">99.9990%</text>
+<text x="70" y="315" text-anchor="start" font-size="24" font-weight="700" fill="#112e47">Next extreme reached</text>
+<text x="70" y="342" text-anchor="start" font-size="20" font-weight="400" fill="#425d71">15 hands per reader</text>
+<rect x="466" y="302" width="550.00" height="25" rx="6" fill="#edf2f5"/>
+<rect x="466" y="302" width="549.99" height="25" rx="6" fill="#006c60"/>
+<text x="1204" y="324" text-anchor="end" font-size="26" font-weight="700" fill="#006c60">99.9990%</text>
+<text x="70" y="391" text-anchor="start" font-size="24" font-weight="700" fill="#112e47">A fair bit beyond the sign</text>
+<text x="70" y="418" text-anchor="start" font-size="20" font-weight="400" fill="#425d71">200 hands each + common sign</text>
+<rect x="466" y="378" width="550.00" height="25" rx="6" fill="#edf2f5"/>
+<rect x="466" y="378" width="367.88" height="25" rx="6" fill="#a13d17"/>
+<line x1="833.884660492635" y1="372.00" x2="833.884660492635" y2="409.00" stroke="#a13d17" stroke-width="4"/>
+<text x="1204" y="400" text-anchor="end" font-size="26" font-weight="700" fill="#a13d17">≤ 66.89%</text>
+<text x="70" y="467" text-anchor="start" font-size="24" font-weight="700" fill="#112e47">Which half turned last?</text>
+<text x="70" y="494" text-anchor="start" font-size="20" font-weight="400" fill="#425d71">Even with all 400 hands</text>
+<rect x="466" y="454" width="550.00" height="25" rx="6" fill="#edf2f5"/>
+<rect x="466" y="454" width="275.00" height="25" rx="6" fill="#27569e"/>
+<text x="1204" y="476" text-anchor="end" font-size="26" font-weight="700" fill="#27569e">50%</text>
+<line x1="70" y1="511.00" x2="1205" y2="511.00" stroke="#dce6eb" stroke-width="1"/>
+<text x="70" y="542" text-anchor="start" font-size="21" font-weight="400" fill="#425d71">The first two questions use a majority vote. The third shows an upper bound for any pair of rules.</text>
+<rect x="40" y="587" width="1200.00" height="362" rx="15" fill="white"/>
+<text x="70" y="638" text-anchor="start" font-size="30" font-weight="700" fill="#112e47">More hands make the shared label change more slowly</text>
+<text x="70" y="676" text-anchor="start" font-size="22" font-weight="400" fill="#425d71">Mean interval between switches in sweeps, shown on a logarithmic scale.</text>
+<line x1="173" y1="885.00" x2="1194" y2="885.00" stroke="#dce6eb" stroke-width="2"/>
+<text x="154" y="891" text-anchor="end" font-size="18" font-weight="400" fill="#425d71">1</text>
+<line x1="173" y1="845.00" x2="1194" y2="845.00" stroke="#dce6eb" stroke-width="2"/>
+<text x="154" y="851" text-anchor="end" font-size="18" font-weight="400" fill="#425d71">10¹⁰</text>
+<line x1="173" y1="805.00" x2="1194" y2="805.00" stroke="#dce6eb" stroke-width="2"/>
+<text x="154" y="811" text-anchor="end" font-size="18" font-weight="400" fill="#425d71">10²⁰</text>
+<line x1="173" y1="765.00" x2="1194" y2="765.00" stroke="#dce6eb" stroke-width="2"/>
+<text x="154" y="771" text-anchor="end" font-size="18" font-weight="400" fill="#425d71">10³⁰</text>
+<line x1="173" y1="725.00" x2="1194" y2="725.00" stroke="#dce6eb" stroke-width="2"/>
+<text x="154" y="731" text-anchor="end" font-size="18" font-weight="400" fill="#425d71">10⁴⁰</text>
+<circle cx="223.80" cy="872.57" r="7" fill="#006c60"/>
+<text x="224" y="918" text-anchor="middle" font-size="19" font-weight="700" fill="#112e47">40</text>
+<line x1="223.8" y1="872.57" x2="297.0" y2="860.69" stroke="#006c60" stroke-width="4"/>
+<circle cx="297.00" cy="860.69" r="7" fill="#006c60"/>
+<text x="297" y="918" text-anchor="middle" font-size="19" font-weight="700" fill="#112e47">100</text>
+<line x1="297.0" y1="860.69" x2="419.0" y2="840.72" stroke="#006c60" stroke-width="4"/>
+<circle cx="419.00" cy="840.72" r="7" fill="#006c60"/>
+<text x="419" y="918" text-anchor="middle" font-size="19" font-weight="700" fill="#112e47">200</text>
+<line x1="419.0" y1="840.72" x2="663.0" y2="800.71" stroke="#006c60" stroke-width="4"/>
+<circle cx="663.00" cy="800.71" r="7" fill="#006c60"/>
+<text x="663" y="918" text-anchor="middle" font-size="19" font-weight="700" fill="#112e47">400</text>
+<line x1="663.0" y1="800.71" x2="1151.0" y2="720.67" stroke="#006c60" stroke-width="4"/>
+<circle cx="1151.00" cy="720.67" r="7" fill="#006c60"/>
+<text x="1151" y="918" text-anchor="middle" font-size="19" font-weight="700" fill="#112e47">800</text>
+<text x="898" y="918" text-anchor="start" font-size="19" font-weight="400" fill="#425d71">Number of hands</text>
+<text x="1195" y="707" text-anchor="end" font-size="22" font-weight="700" fill="#006c60">≈ 1.21 × 10⁴¹</text>
+<text x="46" y="996" text-anchor="start" font-size="21" font-weight="400" fill="#425d71">One sweep is one refresh per hand on average. These are calculations for a model, with no physical time scale.</text>
+</g>
+</svg>

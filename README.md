@@ -64,15 +64,19 @@ An [exactly reflected spin chain](research/27-common-history.md) lets distant re
 
 In a [branching history](research/28-shared-ancestry.md), two readers can share many memories and still be unable to tell whether their world had a first event. The odds of remembering a particular event chosen in advance can be much lower than the odds of finding some shared event after searching.
 
+A [study of local interactions](research/30-geometry-and-news.md) found that a carefully arranged sequence of contacts can raise accuracy on the order of two events from 52.4% to 99.01% over 100 steps. The comparison assumes two eligible events and labelled outputs. It leaves open how the material could organize those contacts on its own.
+
 ## Current investigation
 
-**Can the geometry that protects a record also carry fresh news?**
+**Can clocks agree on a direction without sharing a history?**
 
-Suppose two distant observatories both receive a signal and a correction. Can they tell which came first? In [a model of overlapping physical checks](research/30-geometry-and-news.md), the answer depends on which neighbours interact and in what order.
+Imagine a clock with 400 hands. Each can turn or change its direction in response to the others. The clock has no schedule telling it which hand to move next. The law treats both directions equally. Yet [two halves can keep moving the same way](research/31-internal-clocks.md) over 400,000 turns, even as every hand changes direction at least once.
 
-With a 1% chance of a local defect, one reader identifies the order correctly **52.4%** of the time after 100 steps through fresh neighbours. Repeating a particular sequence of six contacts raises that to **99.01%**. Both scores assume labelled slots and two distinct eligible events. Only about 196 in a million nominated pairs qualify. [See the comparison](research/README.md#can-the-geometry-that-protects-a-record-also-carry-fresh-news).
+Give two groups of 15 hands the same question. Which of two extreme states did the clock visit last? The groups **both get it right 99.9990% of the time**. Ask about the next visit and they do just as well. Ask which half made the last turn and even someone who can see all the hands can do no better than a coin toss.
 
-**Where does the order come from?** The second result uses a supplied schedule. Remove the slot labels and the reader is back at chance. The next test asks whether the material can form its own persistent controller and keep two histories aligned, with the same resources available to the reversed process.
+**How much common history remains after accounting for the shared direction?** Give each group half the clock. For any yes-or-no question that is still evenly balanced once the majority direction is known, the chance both answer correctly stays below **66.89%** in this model. [See the comparison](research/README.md#can-clocks-agree-on-a-direction-without-sharing-a-history).
+
+The groups were chosen for the calculation. We still need to explain how matter could form separate objects that make their own comparisons, survive changes of their parts and keep a record of the same sequence of events. The next test will let the connections between moving parts change.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

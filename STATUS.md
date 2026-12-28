@@ -1,10 +1,20 @@
 # Research assessment
 
-**27 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**28 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 31](research/31-internal-clocks.md) asks whether a common time direction and a common history could both arise from collective motion. A bound on signed progress applies even when the clock supplies its own active steps, provided all states are even under reversal and marked transitions satisfy ordinary detailed balance. Velocity-like signs change the answer. In a stationary 400-hand model, two halves keep moving the same way over 400,000 turns with rates at least one quarter and every sign changing at least once with probability above 0.999999347.
+
+**Can both readers tell what happened?** Two groups of 15 identify the most recently visited extreme together 99.9990% of the time. They identify the next extreme equally well. The same interaction makes changes of this label exponentially rare as the number of hands grows. The whole visible machine cannot tell which half made the most recent turn.
+
+**A limit on every other fresh record.** Give each reader half the entire machine and disclose the majority sign. If the answer remains a fair bit given that sign, both readers can be right together less than 66.89% of the time. The halves share about 0.048 bits beyond the sign. Replacing 1% of refreshes with an inversion of all signs greatly speeds up changes. The information limit remains and the probability of sustained motion at the tested rate drops to at most 0.404%.
+
+**What survives?** Collective motion can supply a common direction over a long window. The proposal that this suffices for a common past fails in this family. The model grants signs, interchangeable hands, a Gibbs ensemble, a convention for comparing directions and interactions of unlimited range. The next test must let separate carriers form and change their bonds, then ask whether each can read the order of independently varied encounters from its own remaining material. A matched future test is essential. No autonomous observer, unified physics or explanation of experience has been established.
+
+## Can the geometry that protects a record also carry fresh news?
 
 [Research note 30](research/30-geometry-and-news.md) tests a proposal that overlapping paths generate both space and a shared history. The geometry can store many independent comparisons. It can still have very few separate locations where physical readers could work. With a million paired edges, at least 40,780 pairs of equal flat readings can occupy at most 60 vertices with probability above 0.999999999999 in the uniform model. More generally, changing only the distribution of genus cannot produce a positive density of vertex-disjoint readers of the flat field under the stated conditional law.
 

@@ -440,6 +440,18 @@ Imagine comparing two routes round a triangle. A change on one link can be detec
 
 [Read the argument](30-geometry-and-news.md) · [Inspect the finite checks](../experiments/geometry_news.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can clocks agree on a direction without sharing a history?
+
+Watch a large number of clock hands take turns moving. Each hand can change direction and each influences the others. Most hands can keep moving the same way even though no individual sign lasts through the whole test. What could two parts of this clock tell us about its history?
+
+![Two groups agree on a slowly changing label. They have much less information about new events beyond the shared direction.](../figures/internal-clocks.svg)
+
+**Change the question.** The most recent extreme is easy for two small groups to identify. The next one is equally easy to predict. The law also generates an endless succession of events that either half could in principle record. Which half turned most recently? Even with every hand in view there is no information about this order at a stationary cut.
+
+**Change the dynamics.** Let all the signs occasionally flip together. The shared label changes enormously faster. Each snapshot still contains exactly the same limited information about other shared facts, and the long runs of aligned motion largely disappear.
+
+[Read the argument](31-internal-clocks.md) · [Inspect the finite checks](../experiments/internal_clocks.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

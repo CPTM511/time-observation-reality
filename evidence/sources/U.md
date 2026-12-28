@@ -3168,6 +3168,48 @@ O. Angel, G. Chapuy, N. Curien and G. Ray · 2013, preprint
 
 **Limits** · A local limit for one root does not decide the maximum number of disjoint readers after triangulation. The packing argument uses separate cycle and chord bounds.
 
+## U297
+
+**[Non-equilibrium thermodynamics of stochastic systems with odd and even variables](https://arxiv.org/abs/1201.0904)**
+
+R. E. Spinney and I. J. Ford · 2012, v2
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract, reversal of odd variables and the example with velocities.
+
+**Supports** · Establishes the physical importance of representing variables that change sign under time reversal when comparing trajectory probabilities.
+
+**Limits** · The clock positions and the conditional thermal rule for their signs are a separate mathematical model. No thermodynamic cost for a real material is inferred.
+
+## U298
+
+**[Classical pendulum clocks break the thermodynamic uncertainty relation](https://arxiv.org/abs/2110.02213)**
+
+P. Pietzonka · 2022, v2
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and the construction with an underdamped oscillator and a counter.
+
+**Supports** · Shows why extending clock restrictions from a model without inertia to all reversible motion needs testing.
+
+**Limits** · The thermodynamic uncertainty relation and the event-count moment bound address different observables. The pendulum result does not establish the latter.
+
+## U299
+
+**[Kinetic uncertainty relation on first passage time for accumulated current](https://arxiv.org/abs/2102.06398)**
+
+K. Hiura and S. Sasa · 2021, preprint
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md)
+
+**Location** · Abstract and stopping-time formulation for accumulated currents.
+
+**Supports** · Relates the precision of a first passage time to the mean number of jumps in a continuous-time Markov chain.
+
+**Limits** · Fixing an activity count and asking for signed progress is a different stopping rule. No finite signed tail is taken from this source.
+
 ## U30
 
 **[Compact radio emission indicates a structured jet was produced by a binary neutron star merger](https://arxiv.org/pdf/1808.00469)**
@@ -3181,6 +3223,48 @@ G. Ghirlanda et al. · 2019
 **Supports** · The observation constraints of another array were imposed after 207.4 days.
 
 **Limits** · Do not treat the re-fitting of another calibration or the same data set as an additional observation.
+
+## U300
+
+**[The mixing time evolution of Glauber dynamics for the mean-field Ising model](https://arxiv.org/abs/0806.1906)**
+
+J. Ding, E. Lubetzky and Y. Peres · 2008, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Introduction and Theorems 1 to 3 on mixing regimes.
+
+**Supports** · Gives the high-temperature, critical and low-temperature context for heat-bath dynamics on a complete graph.
+
+**Limits** · Mixing time, first entry and the interval between alternating visits are distinct quantities. The transition frequency in this study comes from the finite chain.
+
+## U301
+
+**[When does the chaos in the Curie-Weiss model stop to propagate?](https://arxiv.org/abs/2307.05335)**
+
+J. Jalowy, Z. Kabluchko, M. Löwe and A. Marynych · 2023, preprint
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and introduction on small and extensive marginals, Theorem 1.1.
+
+**Supports** · Shows why a product approximation valid for small samples requires care when readers occupy a fixed fraction of all the spins.
+
+**Limits** · The two-half dependence conditional on a sign and the capped success probability concern a distinct comparison. Both are evaluated here.
+
+## U302
+
+**[Extending Transition Path Theory: Periodically-Driven and Finite-Time Dynamics](https://arxiv.org/abs/2002.07474)**
+
+L. Helfmann, E. Ribera Borrell, C. Schütte and P. Koltai · 2020, v2
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md)
+
+**Location** · Stationary discrete-time theory, forward and backward committors and transition rates.
+
+**Supports** · Gives the interpretation of hitting probabilities for the next and previous set and the flux of reactive trajectories between sets.
+
+**Limits** · The biological or physical meaning of a record requires a separate access model. This study uses an elementary birth and death chain and tests both temporal directions.
 
 ## U31
 

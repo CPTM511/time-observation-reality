@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import hands_figure
 import news_figure
 import loop_figure
 import ancestry_figure
@@ -88,6 +89,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert hands_figure.render() == hands_figure.OUT.read_text(), "Run python3 tools/hands_figure.py"
     assert news_figure.render() == news_figure.OUT.read_text(), "Run python3 tools/news_figure.py"
     assert loop_figure.render() == loop_figure.OUT.read_text(), "Run python3 tools/loop_figure.py"
     assert ancestry_figure.render() == ancestry_figure.OUT.read_text(), "Run python3 tools/ancestry_figure.py"
@@ -1505,6 +1507,147 @@ def reversible_archive():
 
 
 
+def internal_clocks():
+    """Verify motion, thermal weights, paired actions and two-reader limits."""
+    from itertools import product
+    from math import comb, exp, fsum, log2
+    d = read(EXP / "internal_clocks.json")
+    assert d["even"] == {"assignments": 3**6-1, "length": 6, "all_forward_equalities": 0}
+
+    # Exhaust all labelled branches on three two-direction, three-position hands.
+    # A branch label contains the old and new sign on a refresh.
+    def reverse(x):
+        q, s = x
+        return q, tuple(-v for v in s)
+
+    def actions(x):
+        q, s = x
+        parts = {}
+        start = 0
+        for i in range(3):
+            dest = list(q)
+            dest[i] = (dest[i]+s[i]) % 3
+            parts[(i, 0, 0)] = ((tuple(dest), s), start, 1/6)
+            start += 1/6
+            for value in (-1, 1):
+                width = 1/(6*(1+exp(-value*(sum(s)-s[i]))))
+                parts[(i, s[i], value)] = ((q, s[:i]+(value,)+s[i+1:]), start, width)
+                start += width
+        assert abs(start-1) < 1e-14
+        return parts
+
+    def weight(x):
+        return exp(sum(x[1])**2/4)
+
+    atlas = {(q, s): actions((q, s)) for q in product(range(3), repeat=3)
+             for s in product((-1, 1), repeat=3)}
+
+    def move(x, u, v):
+        for (i, a, b), (y, base, p) in atlas[x].items():
+            if base <= u < base+p:
+                z, offset, r = atlas[reverse(y)][i, -b, -a]
+                assert z == reverse(x) and isclose(weight(x)*p, weight(y)*r, rel_tol=1e-13)
+                return y, (u-base)/p, offset+r*v
+        raise AssertionError("Bad partition")
+
+    for x, branches in atlas.items():
+        for _, start, width in branches.values():
+            u, v = start + width*.41, .687
+            y, a, b = move(x, u, v)
+            z, c, e = move(reverse(y), b, a)
+            assert z == reverse(x) and abs(e-u)+abs(c-v) < 1e-12
+
+    rows = d["equilibria"]
+    assert [(int(r["N"]), r["beta"]) for r in rows] == [
+        (n, beta) for beta in ("0", "1", "1.5") for n in (40, 100, 200, 400, 800)]
+    for row in rows:
+        n, beta, a = row["N"], float(row["beta"]), row["a"]
+        mid = n//2
+        # Obtain the law by transition ratios, then solve for the hit
+        # probability by shooting with unit first difference.
+        up = [(1-i/n)/(1+exp(2*beta*(1-(2*i+1)/n))) for i in range(n+1)]
+        down = up[::-1]
+        w = [1.]
+        for i in range(n):
+            w.append(w[-1]*up[i]/down[i+1])
+        mass = fsum(w)
+        pi = [x/mass for x in w]
+        assert fsum(pi[:a]) < .25 <= fsum(pi[:a+1])
+        delta = 1.
+        shoot = [0.]*(a+1)+[1.]
+        for i in range(a+1, mid):
+            delta *= down[i]/up[i]
+            shoot.append(shoot[-1]+delta)
+        h = [t/(2*shoot[-1]) for t in shoot]
+        err = 2*fsum(pi[i]*h[i] for i in range(mid)) + pi[mid]*.5
+        # Expected first arrival by summing equilibrium mass over each
+        # edge conductance, weighted by the binomial chance of crossing it.
+        first = fsum((1-2*sum(comb(n, j) for j in range(i))/2**n)
+                     * (fsum(pi[i:mid])+pi[mid]/2)/(pi[i]*down[i]*n)
+                     for i in range(a+1, mid+1))
+        # Compatible ordered pairs of blocks by convolution on their union.
+        ways = [sum(comb(15, t)*comb(15, r-t) for t in range(8, 16) if r-t >= 8)
+                for r in range(31)]
+        pair = 0
+        for i in range(n+1):
+            chance = h[i] if i <= mid else 1-h[n-i]
+            num = sum(ways[r]*comb(n-30, i-r) for r in range(16, min(i, 30)+1))
+            pair += 2*pi[i]*chance*(num/comb(n, i))
+        for key, actual in (("switch_rate_per_refresh", 2*pi[a]*up[a]*h[a+1]),
+                            ("optimal_error", err), ("uniform_first_sweeps", first),
+                            ("both_majorities", pair)):
+            assert isclose(actual, float(row[key]), rel_tol=2e-11), (n, beta, key)
+    row = rows[-2]
+    assert row["N"] == 400 and row["a"] == 28
+
+    # Integer enclosures. Horner evaluation of the first 1,451 Taylor
+    # terms for exp(x), x <= 300. The omitted tail is smaller than
+    # the final term. Round outwards after each multiply and divide.
+    unit = 10**48
+    def bracket(num, den):
+        assert 0 <= num <= 300*den
+        lo, hi = unit, 2*unit
+        for i in range(1450, 0, -1):
+            lo = unit + num*lo//(i*den)
+            hi = unit + (num*hi+i*den-1)//(i*den)
+        assert (hi-lo)*10**40 < lo
+        return lo, hi
+
+    half = [bracket(3*i*i, 400) for i in range(201)]
+    low, high = zip(*(half[abs(k-200)] for k in range(401)))
+    cs = [comb(200, i) for i in range(201)]
+    z = sum(comb(400, k)*low[k] for k in range(401))
+    # Bound the union of all bad samples and missed sign reversals.
+    bad = sum(cs[i]*cs[j]*high[i+j] for i in range(141) for j in range(200-i, 201))
+    loss = Fraction(4*400000*bad + 399999*comb(400, 200)*high[200], z)
+    # exp(3*399/400) < 21 gives flip probability > 1/22.
+    # (1 + 1/8800)^8800 > 2.7 by the first six terms.
+    assert bracket(3*399, 400)[1] < 21*unit
+    assert sum(Fraction(comb(8800, i), 8800**i) for i in range(6)) > Fraction(27, 10)
+    loss += 400*Fraction(10, 27)**(399999//8800) + Fraction(4, 2**1500)
+    assert loss < Fraction(653, 10**9)
+    assert 2*4**400000*10**5486 < 5**250000 * 3**150000
+    # Using lower weights shifts normalized TV by < 1e-40. Each marginal
+    # shifts by at most that much, hence the dependence score by < 3e-40.
+    joint = [[cs[i]*cs[j]*low[i+j]*((i+j >= 200)+(i+j > 200))
+              for j in range(201)] for i in range(201)]
+    marg = list(map(sum, joint))
+    assert sum(marg) == z
+    tv = Fraction(sum(abs(v*z-marg[i]*marg[j]) for i, line in enumerate(joint)
+                      for j, v in enumerate(line)), 2*z*z)
+    assert tv+Fraction(3, 10**40) < Fraction(83095, 10**6)
+    assert 1414213**2 < 2*10**12
+    assert isclose(float(tv), float(row["conditional_tv"]), rel_tol=1e-12)
+    mi = fsum((v/z)*log2((v*z)/(marg[i]*marg[j])) for i, line in enumerate(joint)
+              for j, v in enumerate(line) if v)
+    assert isclose(mi, float(row["conditional_bits"]), rel_tol=1e-11)
+    change = row["collective_flip"]
+    assert float(change["motion_upper"]) == 101/(400000*.25**2)
+    assert isclose(float(change["rate_floor"]), float(row["one_band_mass"])/50)
+    assert float(change["sweeps_upper"]) < .492
+    print("Research note 31 | checked reversal, hit rates, motion bounds and two-reader limits.")
+
+
 def geometry_news():
     """Use the map recurrence, a backward search, and a closed channel formula."""
     from math import comb, prod
@@ -1934,6 +2077,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    internal_clocks()
     geometry_news()
     shared_ancestry()
     print("Offline checks passed. Model assumptions and external citations need separate review.")
