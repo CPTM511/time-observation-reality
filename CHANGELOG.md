@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.33 · 2026-12-28
+
+[Can the shape of space reveal a shared past?](research/33-contact-history.md) · [Release notes](releases/v0.2.0-alpha.33.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived the sharp limiting tradeoff between a growing population of separate trees and the fraction of groups reachable by a common event after formation. Included finite sampling bounds and contacts that have already disappeared.
+- Solved the transition for two sites with surviving links and bounded its finite error. Proved limits on identifying a shared history from an undated map and on selecting a link in its route.
+- Compared a travelling renewal front, a rare physical type, independent colour labels, a reversible relay and its removal. Added proofs, seven source notes and finite checks. No observations or new attachments.
+
 ## v0.2.0-alpha.32 · 2026-12-28
 
 [Can two bodies remember the order in which they formed?](research/32-assembly-order.md) · [Release notes](releases/v0.2.0-alpha.32.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

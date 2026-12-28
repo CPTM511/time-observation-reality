@@ -174,6 +174,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 32 · Can two bodies remember the order in which they formed?]"
                         "(../../research/32-assembly-order.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 33 · Can the shape of space reveal a shared past?]"
+                        "(../../research/33-contact-history.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–32 clone with `--branch v0.2.0-alpha.32`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–33 clone with `--branch v0.2.0-alpha.33`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 33](research/33-contact-history.md) | Count isolated trees, bound joint opportunities for two to four recipients, solve the finite meeting process, enumerate contact orders and invert the relay. | Arb at 192 and 256 bits. The verifier uses sequential tree counts, forward propagation, a second chain and quadrature. Synthetic contacts only. |
 | [Research note 32](research/32-assembly-order.md) | Recompute assembly rates, first and last orders, the effect of reversing growth, material turnover and the origin of matching free pairs. | Exact small state checks and finite sums at 55 and 85 digits. The verifier eliminates states of the full error stack through five levels and separately checks the generator and matching counts. No observations. |
 | [Research note 31](research/31-internal-clocks.md) | Test all 728 nonempty markings on a weighted four-state chain. Recompute the motion bound, stationary visit probabilities, first entry and two-reader dependence for the clock model. | Finite sums at 55 and 85 decimal digits. The verifier uses transition ratios, signed actions, a second hitting calculation and integer bounds for the principal motion and fresh-bit limits. No observations. |
 | [Research note 30](research/30-geometry-and-news.md) | Enumerate rooted pairings through seven edge pairs, triangulated instances through four, and all 12,960 transformations on the five-face path. Check both classical and coherent transfer, finite parity effects and order accuracy. | Synthetic model. Integer and rational calculations with probability floors at 12 places. The verifier uses a map recurrence, backward composition and a second channel formula. No physical observations. |

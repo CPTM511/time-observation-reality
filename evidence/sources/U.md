@@ -3392,6 +3392,104 @@ D. Alberici, P. Contucci and E. Mingione · 2013, preprint
 
 **Limits** · The present model uses no attraction across occupied pairs. Each component has additional microscopic states and its own formation history.
 
+## U311
+
+**[Sharp Thresholds in Random Simple Temporal Graphs](https://arxiv.org/abs/2011.03738v4)**
+
+A. Casteigts, M. Raskin, M. Renken and V. Zamaraev · 2023, preprint v4
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md)
+
+**Location** · Abstract and reachability thresholds for a fixed pair.
+
+**Supports** · Random ordering of a static graph changes when a path can actually transmit a signal.
+
+**Limits** · The fixed ordered pair test asks for a path from one given endpoint to the other. The shared activation in note 33 may lie anywhere.
+
+## U312
+
+**[Giant Components in Random Temporal Graphs](https://arxiv.org/abs/2205.14888v4)**
+
+R. Becker, A. Casteigts, P. Crescenzi, B. Kodric, M. Renken, M. Raskin and V. Zamaraev · 2023, preprint v4
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract on the threshold for open and closed temporal components.
+
+**Supports** · Provides a comparison with large sets whose vertices can reach each other in chronological order.
+
+**Limits** · A large temporal component need not be a set of separate material records of one event.
+
+## U313
+
+**[Sharp Thresholds for Temporal Motifs and Doubling Time in Random Temporal Graphs](https://arxiv.org/abs/2602.01847v3)**
+
+H. Austin, G. B. Mertzios and P. G. Spirakis · 2026, preprint v3
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and continuous model with multiple time labels per edge.
+
+**Supports** · Gives context for partially ordered activations and growth of the number of reachable vertices.
+
+**Limits** · Fixed temporal motifs have different quantifiers from identifying an unknown activation given an entire undated graph.
+
+## U314
+
+**[Diameter of the stochastic mean-field model of distance](https://arxiv.org/abs/1306.0208)**
+
+S. Bhamidi and R. van der Hofstad · 2013, preprint
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H18](../claims/H18.md)
+
+**Location** · Section 3, equation (3.2) reviewing typical distances and the three Gumbel variables.
+
+**Supports** · The centered distance between two vertices in a related exponential model has the same combination of limiting variables.
+
+**Limits** · The edge lengths, event being measured and centering differ. A shared distribution alone cannot identify physical space.
+
+## U315
+
+**[Lectures on the Poisson Process](https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf)**
+
+G. Last and M. Penrose · 2017, manuscript
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 4.4 on sums over distinct points, chapter 5 on marking and restriction, and Theorem 18.7 on the Poisson Poincaré inequality.
+
+**Supports** · Supports the insertion of a path into a Poisson process and the bound on variance by adding one point.
+
+**Limits** · The overlap estimates, sampling law, temporal symmetry and impossibility claims require the model assumptions in note 33.
+
+## U316
+
+**[A Delayed Yule Process](https://arxiv.org/abs/1607.02092v1)**
+
+R. Dascaliuc, N. Michalowski, E. Thomann and E. C. Waymire · 2016, preprint v1
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and introduction on Kendall’s exponential limit for the ordinary Yule process.
+
+**Supports** · Identifies the classical normalization of the pure birth process used as a comparison for growth of two sets.
+
+**Limits** · Unrestricted branching neglects finite population effects. Note 33 bounds these effects separately.
+
+## U317
+
+**[A short proof of Cayley's tree formula](https://arxiv.org/abs/0908.2324v3)**
+
+A. B. Shukla · 2016, preprint v3
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Counting labelled trees by a recurrence.
+
+**Supports** · Supplies the tree count for choosing isolated components and for bounding connectivity in a finite graph.
+
+**Limits** · The probability of persistence and the event order come from the additional kinetic model.
+
 ## U32
 
 **[Scaling relations for gamma-ray burst afterglow light curves and centroid motion independent of jet structure and dynamics](https://arxiv.org/pdf/2310.08952)**

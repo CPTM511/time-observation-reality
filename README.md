@@ -68,15 +68,17 @@ A [study of local interactions](research/30-geometry-and-news.md) found that a c
 
 In a [model with 400 moving clock hands](research/31-internal-clocks.md), two groups of 15 both identify the last extreme state 99.9990% of the time. They predict the next one equally well. Even a complete reading of the hands fails to reveal which half moved last. A shared direction can tell us remarkably little about the events behind it.
 
+In a [reversible assembly model](research/32-assembly-order.md), two separate bodies agree on 32 entries yet have only a **0.00117%** chance of preserving every first event. A common interaction can write the same mistake into both.
+
 ## Current investigation
 
-**Can two bodies remember the order in which they formed?**
+**Can the shape of space reveal a shared past?**
 
-Imagine two paths growing side by side. Each time the tips meet, two kinds of bond are added to both paths in the same order. Now let a layer come apart and grow again in a different order. When the paths separate, they carry **the same mistake**.
+Imagine three links in a row. If the middle link forms first, an event there can spread to both ends. If it forms last, both chances to pass the news on have already gone. The final map looks exactly the same.
 
-In [a reversible assembly model](research/32-assembly-order.md), the two paths can agree at all 32 positions and have only a **0.00117%** chance of getting the original sequence entirely right. Giving the contact a persistent direction raises this to 100% for paths built together from scratch. In that case only one release in about 2.15 billion is a complete construction from scratch. [See the comparison](research/README.md#can-two-bodies-remember-the-order-in-which-they-formed).
+[Our latest study](research/33-contact-history.md) lets one reversible law create all the connections and the separate objects that might receive a message. More encounters help a signal spread. They also make it harder for objects to stay separate. In one example with about 3.45 million isolated pairs of sites, choose two of those pairs at random. The chance that **any one event since both formed** could have reached them both is below **2.8%**, even allowing perfect storage and contacts that have disappeared. For three pairs the bound falls below **0.07%**. [See the comparison](research/README.md#can-the-shape-of-space-reveal-a-shared-past).
 
-**How could one body recognize another that shared its history?** When the paths can join new partners, the answer depends on how rarely any two of them formed together. In one population, matching 16 entries raises that probability by a factor of 65,536 and still leaves it below half a percent. The next test asks whether the pattern of connections left by encounters can help bodies identify their actual partners and tell the order of events without an external list or a common clock.
+The model gives the reflected future exactly the same chances. It leaves open how real matter preserves a record through change. **Can a body replace every part and still remember the same encounter as another distant body?** That would test whether the history of a continuing object can reach further back than its oldest surviving bond.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

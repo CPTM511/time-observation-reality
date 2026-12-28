@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    histories = model("contact_history")
+    assert histories == json.loads((base / "contact_history.json").read_text())
+    print("Research note 33 | isolated trees, shared events, transition and local evidence reproduced")
     assembly = model("assembly_order")
     assert assembly == json.loads((base / "assembly_order.json").read_text())
     print("Research note 32 | paired assembly, event order, kinetic reversals and origin reproduced")

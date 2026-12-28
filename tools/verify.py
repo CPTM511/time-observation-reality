@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import contact_figure
 import assembly_figure
 import hands_figure
 import news_figure
@@ -90,6 +91,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert contact_figure.render() == contact_figure.OUT.read_text(), "Run python3 tools/contact_figure.py"
     assert assembly_figure.render() == assembly_figure.OUT.read_text(), "Run python3 tools/assembly_figure.py"
     assert hands_figure.render() == hands_figure.OUT.read_text(), "Run python3 tools/hands_figure.py"
     assert news_figure.render() == news_figure.OUT.read_text(), "Run python3 tools/news_figure.py"
@@ -1509,6 +1511,157 @@ def reversible_archive():
 
 
 
+def contact_history():
+    """Independent forward sets, physical arrival counts and a quadrature check."""
+    from math import comb, exp, factorial, fsum, log, sqrt
+    from itertools import permutations, product
+    d = read(EXP / "contact_history.json")
+
+    def forward(n, oldest_first):
+        # Pass every earlier identifier to both ends. Earlier identifiers
+        # never disappear in this deliberately generous test.
+        words = [0]*n
+        for k, (a, b) in enumerate(oldest_first):
+            words[a] = words[b] = words[a] | words[b] | (1 << k)
+        return int(bool(words[0] & words[1]))
+
+    for row in d["contacts"]:
+        n = row["n"]
+        edges = list(combinations(range(n), 2))
+        for k, count in enumerate(row["ordered_hits"]):
+            assert count == sum(forward(n, seq) for seq in product(edges, repeat=k))
+    for row in d["paths"]:
+        n = row["n"]
+        assert row["total"] == factorial(n-1) and row["valid"] == 2**(n-2)
+        if n < 9:
+            seq = (0, *range(2, n), 1)
+            pairs = list(zip(seq, seq[1:]))
+            assert row["valid"] == sum(forward(n, q) for q in permutations(pairs))
+
+    def physical(n, c):
+        # Condition on the actual number of contacts. Unlike the main
+        # calculation this includes all contacts outside either growing set.
+        m = comb(n, 2)
+        t = c*m/n
+        weight = exp(-t)
+        dist = {(1, 1): 1.}
+        hit = ans = 0.
+        for k in range(1, int(t+22*sqrt(t)+70)):
+            updated = {}
+            for (a, b), p in dist.items():
+                free = n-a-b
+                other = comb(free, 2)+comb(a, 2)+comb(b, 2)
+                hit += p*(a*b/m)
+                updated[a, b] = updated.get((a, b), 0.) + p*(other/m)
+                if free:
+                    updated[a+1, b] = updated.get((a+1, b), 0.) + p*(a*free/m)
+                    updated[a, b+1] = updated.get((a, b+1), 0.) + p*(b*free/m)
+            weight *= t/k
+            dist = updated
+            ans += hit*weight
+        assert abs(hit+fsum(dist.values())-1) < 2e-11
+        return ans
+
+    for row in d["small"]:
+        for c, value in zip(row["contacts"], row["shared"]):
+            assert abs(physical(row["n"], float(c))-float(value)) < 3e-11
+
+    def mix(k):
+        # Integrate the exponential mixture directly using 8-point
+        # Gauss-Legendre panels. The tail after 42 is at most exp(-42).
+        rule = ((.1834346424956498, .3626837833783620),
+                (.5255324099163290, .3137066458778873),
+                (.7966664774136267, .2223810344533745),
+                (.9602898564975363, .1012285362903763))
+        def panel(i):
+            for node, w in rule:
+                for sign in (-1, 1):
+                    x = (i+.5+sign*.5*node)/64
+                    yield w*exp(-x)*k*x/(1+k*x)/128
+        return fsum(term for i in range(42*64) for term in panel(i))
+
+    x = float(d["median_offset"])
+    assert abs(mix(exp(2*x)/2)-.5) < 1e-11
+    for row in d["limit"]:
+        assert abs(mix(exp(2*float(row["offset"]))/2)-float(row["probability"])) < 2e-11
+    for row in d["large"]:
+        n = row["n"]
+        c = log(n)/2+x
+        def ends(u):
+            center = mix((exp(2*u)-1)/(2*n))
+            gap = 4*exp(3*u)/(3*n*n)
+            return center-2*gap, center+gap
+        lower, upper = ends(c)
+        assert abs(lower-float(row["lower"])) < 1e-11
+        assert abs(upper-float(row["upper"])) < 1e-11
+        reduced = ends(c-.5)[1]+(1+6*log(c))/c**3
+        score = lower + exp(-1+1.5/n)*(1-2*reduced)
+        assert abs(score-float(row["pooled_or_floor"])) < 1e-11
+
+    f = d["flags"]
+    yes, no = ([float(v) for v in f[key]] for key in ("true_cells", "false_cells"))
+    assert abs(sum(yes)-.5) < 3e-12 and abs(sum(no)-.5) < 3e-12
+    assert abs(sum(yes[:2])+sum(no[2:])-float(f["single"])) < 4e-12
+    assert abs(sum(yes[:3])+no[3]-float(f["pooled_or"])) < 4e-12
+    assert abs(yes[0]+no[3]-float(f["both"])) < 3e-12
+    for a, b in product(range(4), repeat=2):
+        val = 0.
+        for i, j in product((0, 1), repeat=2):
+            left, right = (a >> (1-i)) & 1, (b >> (1-j)) & 1
+            if left == right:
+                val += (yes if left else no)[i*2+j]
+        assert abs(val-float(f["joint_scores"][4*a+b])) < 4e-12
+    assert max(map(float, f["joint_scores"])) == .5
+
+    # The intervention propagates precisely when the bridge is first.
+    assert len(d["interventions"]) == 12
+    for row in d["interventions"]:
+        assert row["both_changed"] == 16*int(row["relay"] and row["order"][0] == "M")
+    n, c = d["sparse"]["n"], d["sparse"]["c"]
+    a, b = exp(-.99*c), exp(-c/2)
+    miss = 2*(a/(1-c*exp(1)*a)+b*(c*exp(1)*b)**99/(1-c*exp(1)*b))
+    assert abs(miss+float(d["sparse"]["connected_floor"])-1) < 2e-12
+    assert abs((exp(2*c)-1)/(2*n)-float(d["sparse"]["fork_cap"])) < 2e-12
+    # Compute component moments by exposing one fresh tree at a time.
+    from decimal import Decimal as D, localcontext
+    for row in d["components"]:
+        k, j = row["k"], row["j"]
+        ways = 1
+        for t in range(j):
+            ways *= comb(6-t*k, k)*(3 if k == 3 else 1)
+        assert sum(row["counts"]) == ways*2**comb(6-j*k, 2)
+    with localcontext() as context:
+        context.prec = 64
+        n = d["objects"]["n"]
+        assert n == 10**12 and d["objects"]["degree_scale"] == "ln(n)/4"
+        c = D(n).ln()/4
+        for row in d["objects"]["cases"]:
+            k, r = row["k"], row["r"]
+            moments = [D(1)]
+            for t in range(2*r):
+                m = n-t*k
+                empty = (-(comb(m, 2)-comb(m-k, 2))*c/n).exp()
+                ways = comb(m, k)*(3 if k == 3 else 1)
+                moments.append(moments[-1]*ways*empty*(c/n)**(k-1))
+            # Two ordered selections sharing exactly i objects.
+            variance = sum(comb(r, i)*factorial(r)//factorial(r-i)*moments[2*r-i]
+                           for i in range(r+1))/moments[r]**2-1
+            assert abs(D(row["mean"])-moments[1]) <= D("5e-13")
+            coef = D((n-1)*k**r*(r+1))/(2*r*comb(n, r))
+            power = D(k-1)/c
+            # Integrate the capped power over a uniform probability variable.
+            v = (coef**power-power*coef)/(1-power)
+            cap = (v+variance/2+(variance*v+variance**2/4).sqrt())*(1+variance)
+            for name, val in [("enough_floor", 1/(1+variance)), ("relative_sd_cap", variance.sqrt()),
+                              ("conditional_cap", cap), ("planted_cap", v)]:
+                delta = D(row[name])-val
+                assert 0 <= (delta if name.endswith("_cap") else -delta) < D("1e-12")
+            for name, factor in [("frontier", k), ("limit", 4)]:
+                assert abs(D(row[name])-D(-factor*(r-1)*(k-1)).exp()) < D("5e-13")
+
+    print("Research note 33 | checked isolated trees, shared activations, classifiers and interventions.")
+
+
 def assembly_order():
     """Enumerate components, check local balance and solve by the next cut."""
     from collections import defaultdict
@@ -2267,6 +2420,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    contact_history()
     assembly_order()
     internal_clocks()
     geometry_news()

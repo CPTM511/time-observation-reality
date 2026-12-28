@@ -462,6 +462,18 @@ A shared encounter adds bonds in the same order to two growing paths. Change the
 
 [Read the argument](32-assembly-order.md) · [Inspect the finite checks](../experiments/assembly_order.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can the shape of space reveal a shared past?
+
+A link that forms too late to transmit an event looks like one that formed in time. Even someone who sees the entire present graph can lose almost all evidence about which pairs have a common source. This happens in a reversible model in which no site starts out as a source or a receiver.
+
+![Two orders of contact on the same path, the cost of more recipients and a test of two clues](../figures/contact-history.svg)
+
+**Let the objects form on their own.** Take all isolated two-site components. Ask whether one event after they formed could have reached several of them, even using contacts that have vanished. As the population grows, the best limiting fraction is about 13.53% for two recipients and 1.83% for three. These are ceilings within one family of contact laws. A structure that maintains its identity through replacement could escape them.
+
+**Give each endpoint a clue.** In a separate test, unusually short-lived links help each reader tell whether a route exists. Both readers guessing correctly together is harder. Removing the connection between visible type and lifetime erases the advantage while preserving the appearance of every snapshot in distribution.
+
+[Read the derivation](33-contact-history.md) · [Inspect the finite checks](../experiments/contact_history.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

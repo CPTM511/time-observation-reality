@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1120" viewBox="0 0 1280 1120" role="img" aria-labelledby="tit desc">
+<title id="tit">What can one event reach?</title>
+<desc id="desc">The same three links can permit or exclude a common source. For random groups of separate two-site trees the limiting ceiling falls with each recipient. In a second test two local guesses can both be right less often than a constant answer.</desc>
+<rect width="1280" height="1120" fill="#f3f7fa" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="62" font-size="44" font-weight="700" fill="#102e48" text-anchor="start">What can one event reach?</text>
+<text x="48" y="103" font-size="24" font-weight="400" fill="#405d71" text-anchor="start">The same connections can have different histories. Numbers show the order of contact, earliest first.</text>
+<rect x="36" y="132" width="596" height="213" rx="12" fill="white"/>
+<text x="334" y="179" font-size="29" font-weight="700" fill="#006856" text-anchor="middle">One event reaches both ends</text>
+<line x1="109" y1="240" x2="259" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="184" cy="240" r="24" fill="#405d71"/>
+<text x="184" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">2</text>
+<line x1="259" y1="240" x2="409" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="334" cy="240" r="24" fill="#006856"/>
+<text x="334" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<line x1="409" y1="240" x2="559" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="484" cy="240" r="24" fill="#405d71"/>
+<text x="484" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">3</text>
+<circle cx="109" cy="240" r="13" fill="#102e48"/>
+<circle cx="259" cy="240" r="13" fill="#102e48"/>
+<circle cx="409" cy="240" r="13" fill="#102e48"/>
+<circle cx="559" cy="240" r="13" fill="#102e48"/>
+<text x="334" y="309" font-size="24" font-weight="400" fill="#405d71" text-anchor="middle">The middle link opens first.</text>
+<rect x="648" y="132" width="596" height="213" rx="12" fill="white"/>
+<text x="946" y="179" font-size="29" font-weight="700" fill="#a2411d" text-anchor="middle">No event reaches both ends</text>
+<line x1="721" y1="240" x2="871" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="796" cy="240" r="24" fill="#405d71"/>
+<text x="796" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<line x1="871" y1="240" x2="1021" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="946" cy="240" r="24" fill="#a2411d"/>
+<text x="946" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">3</text>
+<line x1="1021" y1="240" x2="1171" y2="240" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1096" cy="240" r="24" fill="#405d71"/>
+<text x="1096" y="249" font-size="26" font-weight="700" fill="white" text-anchor="middle">2</text>
+<circle cx="721" cy="240" r="13" fill="#102e48"/>
+<circle cx="871" cy="240" r="13" fill="#102e48"/>
+<circle cx="1021" cy="240" r="13" fill="#102e48"/>
+<circle cx="1171" cy="240" r="13" fill="#102e48"/>
+<text x="946" y="309" font-size="24" font-weight="400" fill="#405d71" text-anchor="middle">The middle link opens too late.</text>
+<rect x="36" y="363" width="1208" height="326" rx="12" fill="white"/>
+<text x="70" y="414" font-size="32" font-weight="700" fill="#102e48" text-anchor="start">Separate bodies have a limited time to share an event</text>
+<text x="70" y="455" font-size="23" font-weight="400" fill="#405d71" text-anchor="start">Choose isolated two-site bodies at random. Allow a signal to use even contacts that have vanished.</text>
+<line x1="191.0" y1="509" x2="223.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="191.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="223.0" cy="509" r="10" fill="#102e48"/>
+<line x1="263.0" y1="509" x2="295.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="263.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="295.0" cy="509" r="10" fill="#102e48"/>
+<text x="243" y="558" font-size="24" font-weight="700" fill="#405d71" text-anchor="middle">2 recipients</text>
+<text x="243" y="613" font-size="44" font-weight="700" fill="#2758a0" text-anchor="middle">13.534%</text>
+<line x1="552.0" y1="509" x2="584.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="552.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="584.0" cy="509" r="10" fill="#102e48"/>
+<line x1="624.0" y1="509" x2="656.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="624.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="656.0" cy="509" r="10" fill="#102e48"/>
+<line x1="696.0" y1="509" x2="728.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="696.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="728.0" cy="509" r="10" fill="#102e48"/>
+<text x="640" y="558" font-size="24" font-weight="700" fill="#405d71" text-anchor="middle">3 recipients</text>
+<text x="640" y="613" font-size="44" font-weight="700" fill="#2758a0" text-anchor="middle">1.832%</text>
+<line x1="913.0" y1="509" x2="945.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="913.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="945.0" cy="509" r="10" fill="#102e48"/>
+<line x1="985.0" y1="509" x2="1017.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="985.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="1017.0" cy="509" r="10" fill="#102e48"/>
+<line x1="1057.0" y1="509" x2="1089.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1057.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="1089.0" cy="509" r="10" fill="#102e48"/>
+<line x1="1129.0" y1="509" x2="1161.0" y2="509" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1129.0" cy="509" r="10" fill="#102e48"/>
+<circle cx="1161.0" cy="509" r="10" fill="#102e48"/>
+<text x="1037" y="558" font-size="24" font-weight="700" fill="#405d71" text-anchor="middle">4 recipients</text>
+<text x="1037" y="613" font-size="44" font-weight="700" fill="#2758a0" text-anchor="middle">0.248%</text>
+<text x="640" y="660" font-size="22" font-weight="400" fill="#405d71" text-anchor="middle">Highest limiting fraction with a common opportunity while the number of bodies grows without bound.</text>
+<rect x="36" y="707" width="1208" height="375" rx="12" fill="white"/>
+<text x="70" y="757" font-size="32" font-weight="700" fill="#102e48" text-anchor="start">Can two sites recognize a shared route?</text>
+<text x="70" y="798" font-size="23" font-weight="400" fill="#405d71" text-anchor="start">In a separate test, each site sees whether it has a short-lived link. Each answer is equally likely.</text>
+<text x="70" y="857" font-size="24" font-weight="700" fill="#102e48" text-anchor="start">One site guesses</text>
+<rect x="375" y="834" width="700" height="30" rx="4" fill="#e2ebf4"/>
+<rect x="375" y="834" width="432.761" height="30" rx="4" fill="#2758a0"/>
+<text x="1198" y="857" font-size="25" font-weight="700" fill="#2758a0" text-anchor="end">61.82%</text>
+<text x="70" y="918" font-size="24" font-weight="700" fill="#102e48" text-anchor="start">Pool both clues</text>
+<rect x="375" y="895" width="700" height="30" rx="4" fill="#e2ebf4"/>
+<rect x="375" y="895" width="448.03" height="30" rx="4" fill="#006856"/>
+<text x="1198" y="918" font-size="25" font-weight="700" fill="#006856" text-anchor="end">64.00%</text>
+<text x="70" y="979" font-size="24" font-weight="700" fill="#102e48" text-anchor="start">Both guess correctly</text>
+<rect x="375" y="956" width="700" height="30" rx="4" fill="#e2ebf4"/>
+<rect x="375" y="956" width="265.705" height="30" rx="4" fill="#a2411d"/>
+<text x="1198" y="979" font-size="25" font-weight="700" fill="#a2411d" text-anchor="end">37.96%</text>
+<line x1="725" y1="823" x2="725" y2="1000" stroke="#102e48" stroke-width="3" stroke-linecap="round"/>
+<text x="725" y="1039" font-size="22" font-weight="400" fill="#405d71" text-anchor="middle">50% if both always give the same constant answer</text>
+</g></svg>
