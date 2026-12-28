@@ -3266,6 +3266,104 @@ L. Helfmann, E. Ribera Borrell, C. Schütte and P. Koltai · 2020, v2
 
 **Limits** · The biological or physical meaning of a record requires a separate access model. This study uses an elementary birth and death chain and tests both temporal directions.
 
+## U303
+
+**[Fundamental costs in the production and destruction of persistent polymer copies](https://arxiv.org/pdf/1609.05554)**
+
+T. E. Ouldridge and P. R. ten Wolde · 2017, v2
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · PDF opening summary and discussion of separation and mixing.
+
+**Supports** · Explains the loss of sequence specificity at equilibrium after separation and the effect of mixing on accessible correlations.
+
+**Limits** · The study here uses no template. The formation intensity and the probability of an actual shared origin are distinct from work costs.
+
+## U304
+
+**[Non-equilibrium correlations in minimal dynamical models of polymer copying](https://arxiv.org/abs/1805.08502)**
+
+J. M. Poulton, P. R. ten Wolde and T. E. Ouldridge · 2018, v2
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and model of persistent correlations after separation.
+
+**Supports** · Distinguishes a persistent copy from a bound structure and examines accuracy and correlations in a kinetic model.
+
+**Limits** · A comparison for interpreting a rare successful passage. No efficient steady source of copies is inferred for the equilibrium process.
+
+## U305
+
+**[Edge-effects dominate copying thermodynamics for finite-length molecular oligomers](https://arxiv.org/abs/2005.11255)**
+
+J. M. Poulton and T. E. Ouldridge · 2021, v2
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and introductory model of finite copy production.
+
+**Supports** · Shows why the start and end of a finite construction require separate thermodynamic accounting.
+
+**Limits** · The finite equilibrium rate in this project counts configurations and transitions. It gives no free-energy cost for a physical apparatus.
+
+## U306
+
+**[Lifting -- A nonreversible Markov chain Monte Carlo Algorithm](https://arxiv.org/abs/1412.8762)**
+
+M. Vucelja · 2016, v4
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H18](../claims/H18.md)
+
+**Location** · Overview of lifting and directed exploration of stationary distributions.
+
+**Supports** · Explains how a lifted chain can change passage times at a fixed marginal distribution.
+
+**Limits** · A sampling technique does not establish a physical time-reversal parity. The two modes in the contact law are assumed and tested explicitly.
+
+## U307
+
+**[Large deviations for the Skew-Detailed-Balance Lifted-Markov processes to sample the equilibrium distribution of the Curie-Weiss model](https://arxiv.org/abs/2106.09429)**
+
+C. Monthus · 2021, v3
+
+[H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and description of directed flows on two copies of the configuration space.
+
+**Supports** · Compares reversible and lifted sampling of the same equilibrium law in a setting with a reduced collective coordinate.
+
+**Limits** · The growth and erasure of words, modes absent at separation and observed contact rates require their own generator check.
+
+## U308
+
+**[On the number of cutpoints of the transient nearest neighbor random walk on the line](https://arxiv.org/abs/0810.3123)**
+
+E. Csáki, A. Földes and P. Révész · 2008, v2
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md)
+
+**Location** · Definitions of cutpoints and probability estimates for nearest-neighbour walks.
+
+**Supports** · Supplies a precedent for counting the levels that a walk permanently leaves behind.
+
+**Limits** · Infinite transient walks have different conditioning from a finite successful excursion. The subset expansion here counts edges traversed once before absorption.
+
+## U309
+
+**[Martingale Approach to Gambler's Ruin Problem for Correlated Random Walks](https://arxiv.org/abs/2501.10302)**
+
+V. Pozdnyakov · 2025, v2
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and two-barrier problem for correlated increments.
+
+**Supports** · Provides context for the hitting probabilities of a walk retaining a direction of motion.
+
+**Limits** · The first-completion accuracy depends on every level revisited during a successful excursion. A hitting probability alone does not determine it without the path law.
+
 ## U31
 
 **[AIPS FITS File Format](https://www.aips.nrao.edu/TEXT/PUBL/AIPSMEM117.PDF)**
@@ -3279,6 +3377,20 @@ E. W. Greisen · 2025
 **Supports** · The dimensions of the random group, the polarization encoding, the baseline in seconds, and the proportionality factor are given.
 
 **Limits** · Specific frequency and calibration file header. This study only analyzes three known formats.
+
+## U310
+
+**[A mean-field monomer-dimer model with attractive interaction. The exact solution](https://arxiv.org/abs/1311.6551)**
+
+D. Alberici, P. Contucci and E. Mingione · 2013, preprint
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Introduction on hard-core matching and the complete graph.
+
+**Supports** · Places the count of partial matchings in the context of mean-field monomer-dimer systems.
+
+**Limits** · The present model uses no attraction across occupied pairs. Each component has additional microscopic states and its own formation history.
 
 ## U32
 

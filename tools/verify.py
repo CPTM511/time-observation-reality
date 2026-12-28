@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import assembly_figure
 import hands_figure
 import news_figure
 import loop_figure
@@ -89,6 +90,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert assembly_figure.render() == assembly_figure.OUT.read_text(), "Run python3 tools/assembly_figure.py"
     assert hands_figure.render() == hands_figure.OUT.read_text(), "Run python3 tools/hands_figure.py"
     assert news_figure.render() == news_figure.OUT.read_text(), "Run python3 tools/news_figure.py"
     assert loop_figure.render() == loop_figure.OUT.read_text(), "Run python3 tools/loop_figure.py"
@@ -1507,6 +1509,194 @@ def reversible_archive():
 
 
 
+def assembly_order():
+    """Enumerate components, check local balance and solve by the next cut."""
+    from collections import defaultdict
+    from itertools import product
+    from math import comb, factorial, fsum, prod
+    from decimal import Decimal as D, localcontext
+    saved = read(EXP / "assembly_order.json")
+
+    # All states, including every unequal prefix, in three chains.
+    # State = (first word, second word, pending pair, direction).
+    for n in range(1, 5):
+        for mode in ("plain", "directed", "independent"):
+            weight, rate = {}, defaultdict(Fraction)
+            odd = mode != "plain"
+            def sign(s):
+                return s if odd else 0
+
+            def reverse(state):
+                a, b, p, v = state
+                return (a, b, p, -v)
+
+            for k in range(n+1):
+                for x, y in product(product((0, 1), repeat=k), repeat=2):
+                    c = Fraction(1, 2**k)
+                    plus = (x, y, (), sign(1) if k < n else 0)
+                    minus = reverse(plus)
+                    if k == n:
+                        weight[plus] = c
+                        continue
+                    weight[plus] = weight[minus] = c/(1+odd)
+                    if odd:
+                        down = 0 if not k else (1 if mode == "independent" else 2*(x[-1] == y[-1]))
+                        rate[minus, plus] += 2-down
+                        if down == 2:  # Optional symmetric scattering at a traversable node.
+                            rate[minus, plus] += Fraction(1, 3)
+                            rate[plus, minus] += Fraction(1, 3)
+                    for a, b in product((0, 1), repeat=2):
+                        if a != b and mode != "independent":
+                            continue
+                        factor = Fraction(1, 2) if mode == "independent" else Fraction(1)
+                        mid = (x, y, (a, b), sign(1))
+                        weight[mid] = weight[reverse(mid)] = c*factor/(1+odd)
+                        top = (x+(a,), y+(b,), (), sign(1) if k+1 < n else 0)
+                        rate[plus, mid] += factor
+                        rate[mid, top] += 1
+                        rate[reverse(mid), minus] += 1
+                        rate[reverse(top), reverse(mid)] += factor*(1 if k+1 == n and odd else 2)
+            assert sum(weight.values()) == 2**(n+2)-3
+            balance = defaultdict(Fraction)
+            release = Fraction(0)
+            for (x, y), v in rate.items():
+                flux = weight[x]*v
+                assert flux == weight[reverse(y)]*rate.get((reverse(y), reverse(x)), 0)
+                balance[x] -= flux
+                balance[y] += flux
+                if len(y[0]) == n:
+                    release += flux if odd else flux/2  # half of incoming partial visits came from below
+            assert not any(balance.values()) and release == 2**(n-1)
+
+    def alternate(n, hit, one):
+        # First later cut j after a cut i. Remove every possible earlier
+        # first cut. Pay 1/2 independently for each overwritten level.
+        good = [0]*(n+1)
+        good[n] = one
+        for i in range(n-1, 0, -1):
+            first = {}
+            for j in range(i+1, n+1):
+                first[j] = hit(i, j)-sum(w*hit(k, j) for k, w in first.items())
+                good[i] += first[j]*good[j]/2**(j-i-1)
+        return good[1]/hit(1, n)
+
+    def direct(n, r):
+        # Record the full stack of disagreements with the first completion
+        # at each depth. On first reaching a level append 0, on a revisit
+        # append 0 or 1 with equal probability. Solve the absorption problem
+        # on this augmented chain without using cuts or first-return sums.
+        initial = ((0,), 1, 1)
+        order = [initial]
+        equations = {}
+        for state in order:
+            stack, high, sign = state
+            law = defaultdict(Fraction)
+            for direction in (1, -1):
+                prob = 1-r if direction == sign else r
+                if not prob:
+                    continue
+                if direction < 0:
+                    targets = (stack[:-1],)
+                elif len(stack) == high:
+                    targets = (stack+(0,),)
+                else:
+                    targets = (stack+(0,), stack+(1,))
+                for new in targets:
+                    if not new:
+                        continue
+                    if len(new) == n:
+                        if not any(new):
+                            law[None] += prob/len(targets)
+                    else:
+                        target = (new, max(high, len(new)), direction)
+                        law[target] += prob/len(targets)
+                        if target not in order:
+                            order.append(target)
+            equations[state] = law
+        # Eliminate the other states, retaining the initial equation.
+        for key in order[:0:-1]:
+            row = equations.pop(key)
+            scale = 1-row.pop(key, 0)
+            for other in equations.values():
+                if key in other:
+                    factor = other.pop(key)/scale
+                    for dest, p in row.items():
+                        other[dest] += p*factor
+        row = equations[initial]
+        return row[None]/(1-row[initial])
+
+
+    for n, prob, passage, correct in saved["exact"]:
+        r = Fraction(prob)
+        # Split at the first velocity reversal, instead of a resistance sum.
+        # A run of length d hits its target without reversal with probability
+        # (1-r)^d. A downward start at i can be obtained by reflection.
+        nums = [0, Fraction(1)]
+        for size in range(2, n+1):
+            # To extend the interval by one, cross the shorter segment.
+            # A failed attempt to depart from the last level can return to it.
+            nums.append(nums[-1]*(1-r)/(1-r*(1-nums[-1])))
+        assert nums[n] == Fraction(passage)
+        if n <= 5:
+            assert direct(n, r) == Fraction(passage)*Fraction(correct)
+        assert alternate(n, lambda i, j: nums[j-i+1], Fraction(1)) == Fraction(correct)
+
+    # Independent high-precision computation at all displayed sizes.
+    with localcontext() as ctx:
+        ctx.prec = 65
+        for row in saved["sizes"]:
+            n, z = row["n"], row["partition"]
+            assert z == sum(3*2**k for k in range(n))+2**n
+            for rec in row["laws"]:
+                if rec["model"] == "barrier":
+                    base = 10*(n-2)
+                    rr = [0]+[base**min(i-1, n-i) for i in range(1, n+1)]
+                    prefix = [sum(rr[:j+1]) for j in range(n+1)]
+                    def hit(i, j):
+                        return D(rr[i])/(prefix[j]-prefix[i-1])
+                else:
+                    r = D(".5") if rec["model"] == "even" else D(rec["model"].split()[-1])
+                    nums = [D(0), D(1)]
+                    for size in range(2, n+1):
+                        nums.append(nums[-1]*(1-r)/(1-r*(1-nums[-1])))
+                    def hit(i, j):
+                        return nums[j-i+1]
+                lags = [[0]+[hit(i, j) if i <= j else 0 for j in range(1, n+1)]
+                        for i in range(1, n+1)]
+                f = alternate(n, lambda i, j: lags[i-1][j], D(1))
+                assert isclose(float(rec["first"]), float(f), rel_tol=2e-12)
+                assert isclose(float(rec["full_rate"]), float(hit(1, n)/z), rel_tol=2e-12)
+                assert isclose(float(rec["correct_fraction"]), float(f*hit(1, n)/2**(n-1)), rel_tol=2e-12)
+            # Given renewal, the number of independent successful modules is binomial.
+            for row2 in row["replacement"]:
+                e = D(row2["random_fraction"])
+                u = D(1)/(200*n)
+                # P(no random renewal | at least one renewal).
+                retain = (u**e-u)/(1-u)
+                check = ((1+retain)/2)**(2*n)
+                assert isclose(float(check), float(row2["correct_given_renewal"]), rel_tol=2e-12)
+
+    for row in saved["populations"]:
+        m, n = row["ends"], row["n"]
+        w = 2**n
+        # Integer unnormalized partial matching weights with common denominator.
+        weights = []
+        for j in range(m//2+1):
+            choices = comb(m, 2*j)*factorial(2*j)//(2**j*factorial(j))
+            weights.append(choices*(3*w-3)**j*(w*(m-1))**(m//2-j))
+        total = sum(weights)
+        free = sum((m-2*j)*x for j, x in enumerate(weights))/total
+        assert isclose(free, float(row["mean_free"]), rel_tol=2e-12)
+        f = m-2*weights.index(max(weights[:-1]))
+        assert f == row["modal_free"]
+        prob = fsum((x/total)*(1-prod(1-i/w for i in range(m-2*j))) for j, x in enumerate(weights))
+        assert abs(prob-float(row["any_agreement"])) < 2e-12
+        # Integrate the reciprocal of the number of other compatible partners.
+        upper = fsum((comb(f-2, b)/2**(f-2))/(1+b) for b in range(f-1))
+        assert abs(upper-float(row["equal_pair_origin_upper"])) < 2e-12
+    print("Research note 32 | checked assembly fluxes, first orders, turnover and partner ambiguity.")
+
+
 def internal_clocks():
     """Verify motion, thermal weights, paired actions and two-reader limits."""
     from itertools import product
@@ -2077,6 +2267,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    assembly_order()
     internal_clocks()
     geometry_news()
     shared_ancestry()

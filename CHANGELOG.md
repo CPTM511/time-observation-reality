@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.32 · 2026-12-28
+
+[Can two bodies remember the order in which they formed?](research/32-assembly-order.md) · [Release notes](releases/v0.2.0-alpha.32.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived the probability that separated records preserve every first completion during reversible assembly, including the effects of repeated erasure and lucky guesses.
+- Bounded the formation rate at fixed accuracy for arbitrary changes of rates with depth. Tested a barrier and a persistent interface at the same visible equilibrium. Calculated the reversal tolerance for long histories.
+- Removed the assigned partner, bounded the evidence of a shared origin, and compared material turnover, independent growth, replay and time reflection. Added eight source notes and reproducible finite checks. No new observations.
+
 ## v0.2.0-alpha.31 · 2026-12-28
 
 [Can clocks agree on a direction without sharing a history?](research/31-internal-clocks.md) · [Release notes](releases/v0.2.0-alpha.31.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

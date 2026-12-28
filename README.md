@@ -66,17 +66,17 @@ In a [branching history](research/28-shared-ancestry.md), two readers can share 
 
 A [study of local interactions](research/30-geometry-and-news.md) found that a carefully arranged sequence of contacts can raise accuracy on the order of two events from 52.4% to 99.01% over 100 steps. The comparison assumes two eligible events and labelled outputs. It leaves open how the material could organize those contacts on its own.
 
+In a [model with 400 moving clock hands](research/31-internal-clocks.md), two groups of 15 both identify the last extreme state 99.9990% of the time. They predict the next one equally well. Even a complete reading of the hands fails to reveal which half moved last. A shared direction can tell us remarkably little about the events behind it.
+
 ## Current investigation
 
-**Can clocks agree on a direction without sharing a history?**
+**Can two bodies remember the order in which they formed?**
 
-Imagine a clock with 400 hands. Each can turn or change its direction in response to the others. The clock has no schedule telling it which hand to move next. The law treats both directions equally. Yet [two halves can keep moving the same way](research/31-internal-clocks.md) over 400,000 turns, even as every hand changes direction at least once.
+Imagine two paths growing side by side. Each time the tips meet, two kinds of bond are added to both paths in the same order. Now let a layer come apart and grow again in a different order. When the paths separate, they carry **the same mistake**.
 
-Give two groups of 15 hands the same question. Which of two extreme states did the clock visit last? The groups **both get it right 99.9990% of the time**. Ask about the next visit and they do just as well. Ask which half made the last turn and even someone who can see all the hands can do no better than a coin toss.
+In [a reversible assembly model](research/32-assembly-order.md), the two paths can agree at all 32 positions and have only a **0.00117%** chance of getting the original sequence entirely right. Giving the contact a persistent direction raises this to 100% for paths built together from scratch. In that case only one release in about 2.15 billion is a complete construction from scratch. [See the comparison](research/README.md#can-two-bodies-remember-the-order-in-which-they-formed).
 
-**How much common history remains after accounting for the shared direction?** Give each group half the clock. For any yes-or-no question that is still evenly balanced once the majority direction is known, the chance both answer correctly stays below **66.89%** in this model. [See the comparison](research/README.md#can-clocks-agree-on-a-direction-without-sharing-a-history).
-
-The groups were chosen for the calculation. We still need to explain how matter could form separate objects that make their own comparisons, survive changes of their parts and keep a record of the same sequence of events. The next test will let the connections between moving parts change.
+**How could one body recognize another that shared its history?** When the paths can join new partners, the answer depends on how rarely any two of them formed together. In one population, matching 16 entries raises that probability by a factor of 65,536 and still leaves it below half a percent. The next test asks whether the pattern of connections left by encounters can help bodies identify their actual partners and tell the order of events without an external list or a common clock.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

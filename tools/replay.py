@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    assembly = model("assembly_order")
+    assert assembly == json.loads((base / "assembly_order.json").read_text())
+    print("Research note 32 | paired assembly, event order, kinetic reversals and origin reproduced")
     hands = model("internal_clocks")
     assert hands == json.loads((base / "internal_clocks.json").read_text())
     print("Research note 31 | active currents, collective motion, history and prediction reproduced")

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1120" viewBox="0 0 1280 1120" role="img" aria-labelledby="tit desc">
+<title id="tit">Two objects can carry the same mistake</title>
+<desc id="desc">Both paths lose the same original second pair. Persistent motion improves exact recovery of all 32 first events, but a full passage remains rare. Searching a population and checking one pair give very different probabilities.</desc>
+<rect width="1280" height="1120" fill="#f3f7fa" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="64" font-size="43" font-weight="700" fill="#102e48" text-anchor="start">Two objects can carry the same mistake</text>
+<text x="47" y="106" font-size="25" font-weight="400" fill="#405d71" text-anchor="start">Every completed layer uses two bond types. Its order can be AB or BA.</text>
+<rect x="40" y="136" width="1200" height="318" rx="12" fill="white"/>
+<text x="74" y="189" font-size="28" font-weight="700" fill="#102e48" text-anchor="start">Grow together</text>
+<text x="470" y="189" font-size="28" font-weight="700" fill="#102e48" text-anchor="start">Peel one layer</text>
+<text x="825" y="189" font-size="28" font-weight="700" fill="#102e48" text-anchor="start">Rebuild and separate</text>
+<line x1="81" y1="264" x2="249" y2="264" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="76" y="250" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="94" y="243" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="126" y="272" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<rect x="178" y="243" width="65" height="42" rx="7" fill="#ffe5d5"/>
+<text x="210" y="272" font-size="23" font-weight="700" fill="#a2411d" text-anchor="middle">BA</text>
+<line x1="81" y1="324" x2="249" y2="324" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="76" y="310" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="94" y="303" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="126" y="332" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<rect x="178" y="303" width="65" height="42" rx="7" fill="#ffe5d5"/>
+<text x="210" y="332" font-size="23" font-weight="700" fill="#a2411d" text-anchor="middle">BA</text>
+<line x1="249" y1="264" x2="249" y2="324" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<line x1="483" y1="264" x2="567" y2="264" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="478" y="250" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="496" y="243" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="528" y="272" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<line x1="483" y1="324" x2="567" y2="324" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="478" y="310" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="496" y="303" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="528" y="332" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<line x1="567" y1="264" x2="567" y2="324" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<line x1="839" y1="264" x2="1091" y2="264" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="834" y="250" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="852" y="243" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="884" y="272" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<rect x="936" y="243" width="65" height="42" rx="7" fill="#ffe5d5"/>
+<text x="968" y="272" font-size="23" font-weight="700" fill="#a2411d" text-anchor="middle">AB</text>
+<rect x="1020" y="243" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="1052" y="272" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">BA</text>
+<line x1="839" y1="324" x2="1091" y2="324" stroke="#102e48" stroke-width="5" stroke-linecap="round"/>
+<rect x="834" y="310" width="11" height="28" rx="4" fill="#102e48"/>
+<rect x="852" y="303" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="884" y="332" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">AB</text>
+<rect x="936" y="303" width="65" height="42" rx="7" fill="#ffe5d5"/>
+<text x="968" y="332" font-size="23" font-weight="700" fill="#a2411d" text-anchor="middle">AB</text>
+<rect x="1020" y="303" width="65" height="42" rx="7" fill="#d7f0e8"/>
+<text x="1052" y="332" font-size="23" font-weight="700" fill="#006856" text-anchor="middle">BA</text>
+<line x1="336" y1="294" x2="401" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<line x1="389" y1="284" x2="401" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<line x1="389" y1="304" x2="401" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<line x1="695" y1="294" x2="760" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<line x1="748" y1="284" x2="760" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<line x1="748" y1="304" x2="760" y2="294" stroke="#2758a0" stroke-width="4" stroke-linecap="round"/>
+<text x="74" y="394" font-size="26" font-weight="700" fill="#a2411d" text-anchor="start">The second layer began as BA. It is now AB in both paths.</text>
+<text x="74" y="429" font-size="22" font-weight="400" fill="#405d71" text-anchor="start">Agreement is exact. The initial event order is lost.</text>
+<rect x="40" y="478" width="1200" height="323" rx="12" fill="white"/>
+<text x="72" y="529" font-size="29" font-weight="700" fill="#102e48" text-anchor="start">How often do both paths remember all 32 first completions?</text>
+<text x="75" y="580" font-size="21" font-weight="700" fill="#405d71" text-anchor="start">Growth rule</text>
+<text x="795" y="580" font-size="21" font-weight="700" fill="#405d71" text-anchor="end">Correct if built from zero</text>
+<text x="1199" y="580" font-size="21" font-weight="700" fill="#405d71" text-anchor="end">Full passages per time unit</text>
+<line x1="74" y1="597" x2="1202" y2="597" stroke="#e2ebf4" stroke-width="2" stroke-linecap="round"/>
+<text x="75" y="634" font-size="24" font-weight="700" fill="#a2411d" text-anchor="start">Ordinary reversible walk</text>
+<text x="795" y="634" font-size="25" font-weight="700" fill="#a2411d" text-anchor="end">0.00117%</text>
+<text x="1199" y="634" font-size="25" font-weight="700" fill="#a2411d" text-anchor="end">1.82 × 10⁻¹²</text>
+<text x="75" y="679" font-size="24" font-weight="700" fill="#102e48" text-anchor="start">Slower central steps</text>
+<text x="795" y="679" font-size="25" font-weight="700" fill="#102e48" text-anchor="end">95.29%</text>
+<text x="1199" y="679" font-size="25" font-weight="700" fill="#102e48" text-anchor="end">2.02 × 10⁻⁴⁸</text>
+<text x="75" y="724" font-size="24" font-weight="700" fill="#006856" text-anchor="start">Persistent direction</text>
+<text x="795" y="724" font-size="25" font-weight="700" fill="#006856" text-anchor="end">100.00%</text>
+<text x="1199" y="724" font-size="25" font-weight="700" fill="#006856" text-anchor="end">5.82 × 10⁻¹¹</text>
+<text x="75" y="769" font-size="24" font-weight="700" fill="#2758a0" text-anchor="start">1% chance of reversal</text>
+<text x="795" y="769" font-size="25" font-weight="700" fill="#2758a0" text-anchor="end">96.44%</text>
+<text x="1199" y="769" font-size="25" font-weight="700" fill="#2758a0" text-anchor="end">4.43 × 10⁻¹¹</text>
+<rect x="40" y="825" width="1200" height="252" rx="12" fill="white"/>
+<text x="72" y="875" font-size="29" font-weight="700" fill="#102e48" text-anchor="start">Does a match reveal a common origin?</text>
+<text x="72" y="914" font-size="22" font-weight="400" fill="#405d71" text-anchor="start">16 layers, 1,024 interchangeable ends, any two free paths can meet.</text>
+<text x="72" y="979" font-size="36" font-weight="700" fill="#2758a0" text-anchor="start">77.76%</text>
+<text x="72" y="1017" font-size="21" font-weight="400" fill="#405d71" text-anchor="start">Chance of some equal pair among all free</text>
+<text x="72" y="1046" font-size="21" font-weight="400" fill="#405d71" text-anchor="start">paths at a random time.</text>
+<line x1="616" y1="945" x2="616" y2="1048" stroke="#e2ebf4" stroke-width="3" stroke-linecap="round"/>
+<text x="658" y="979" font-size="36" font-weight="700" fill="#a2411d" text-anchor="start">≤ 0.452%</text>
+<text x="658" y="1017" font-size="21" font-weight="400" fill="#405d71" text-anchor="start">Chance of joint origin given a match for two</text>
+<text x="658" y="1046" font-size="21" font-weight="400" fill="#405d71" text-anchor="start">paths drawn first from 444 free paths.</text>
+<text x="43" y="1105" font-size="19" font-weight="400" fill="#405d71" text-anchor="start">Model calculations. Each time unit is defined by one elementary transition rate.</text>
+</g>
+</svg>

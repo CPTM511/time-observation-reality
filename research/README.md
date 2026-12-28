@@ -452,6 +452,16 @@ Watch a large number of clock hands take turns moving. Each hand can change dire
 
 [Read the argument](31-internal-clocks.md) · [Inspect the finite checks](../experiments/internal_clocks.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can two bodies remember the order in which they formed?
+
+A shared encounter adds bonds in the same order to two growing paths. Change the order once, then ask each path about it after they separate. If the layer was peeled off in between, both paths might give the same wrong answer.
+
+![A shared error during growth, four rates of successful formation and two ways of sampling a population of matching records](../figures/assembly-order.svg)
+
+**Test the strongest repair.** Let the contact carry its own direction of motion. An uninterrupted sequence can preserve every first encounter. A small fixed chance of reversing direction eventually spoils long sequences. When the bodies can find new partners, matching words can become common in the population even though most matches have different origins.
+
+[Read the argument](32-assembly-order.md) · [Inspect the finite checks](../experiments/assembly_order.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

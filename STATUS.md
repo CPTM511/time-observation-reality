@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 32](research/32-assembly-order.md) tests whether the same reversible interaction that assembles two bodies can give them a common history. Two paths built together from zero layers agree at every position when they separate. In a fair walk with 32 levels they retain the entire first order only **0.00117%** of the time. Both can lose the same event. Interchanging the order at one first completion changes both answers in about 24.60% of cases, averaged over positions.
+
+**What can a different interaction change?** If rates depend only on depth and retreat erases a first entry, keeping a fixed accuracy above one half costs a formation rate that decays faster than exponentially with length at bounded endpoint flux. A moving interface with a direction that reverses under time reflection escapes this limit. In the ideal case every full construction is accurate, yet only one release in about 2.15 billion starts at zero at 32 levels. A fixed positive probability of reversing direction eventually destroys the advantage for long exact histories.
+
+**Whose history is it?** In a population of 1,024 interchangeable ends, at least one pair of equal 16-bit words occurs in about 77.76% of equilibrium snapshots. At the most likely free count of 444, two randomly sampled free paths that agree have at most a 0.452% chance of coming from the same latest full construction. Those are different sampling questions. When the bonds retain their order perfectly, finding a match multiplies the prior probability of a shared origin by 65,536. The prior is so small that the posterior still stays below half a percent. The next disassembly in the reflected history is as well supported as the previous formation.
+
+**What is still missing?** The model supplies path ends, contact rules, comparable bond types and a stochastic law with no distance penalty. It establishes conditional joint writing and a limit on evidence of origin. It leaves the origin of matter, calibrated geometry, a shared arrow of time and conscious experience open. A decisive test would require an internally generated network that preserves enough information to identify actual partners and the order of later encounters.
+
+## Can clocks agree on a direction without sharing a history?
+
 [Research note 31](research/31-internal-clocks.md) asks whether a common time direction and a common history could both arise from collective motion. A bound on signed progress applies even when the clock supplies its own active steps, provided all states are even under reversal and marked transitions satisfy ordinary detailed balance. Velocity-like signs change the answer. In a stationary 400-hand model, two halves keep moving the same way over 400,000 turns with rates at least one quarter and every sign changing at least once with probability above 0.999999347.
 
 **Can both readers tell what happened?** Two groups of 15 identify the most recently visited extreme together 99.9990% of the time. They identify the next extreme equally well. The same interaction makes changes of this label exponentially rare as the number of hands grows. The whole visible machine cannot tell which half made the most recent turn.
