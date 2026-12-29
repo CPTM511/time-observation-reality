@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 36](research/36-shared-distance.md) counts how often an independent event can have two sufficiently accurate, separate reports. At a finite signal speed, the two readers' possible sources occupy opposite sides of many spatial divisions for many earlier layers. If the shared information per unit dividing surface is bounded in the ensemble used, the resulting rate per volume is at most proportional to the inverse square of separation. This applies in any fixed lattice dimension under the stated assumptions. A moving record model attains that scaling in one dimension.
+
+**Can a genuine event survive two changes of carrier?** Yes, in a reversible gas with a conserved pattern of transmission defects. At a separation of at least 8,191 steps, one choice of energies lets both replacement rays carry the correct event value in 99.996% of eligible cases. At the fixed inspection time only 1.83% of all collisions pass both the route and accuracy tests. Greater dilution improves the chance of reaching a given distance and reduces how often collisions happen. Lowering the energy of transmission errors can bring individual accuracy back to chance even though a controlled change still flips both marks.
+
+**Can two readers agree on time?** On a stationary sample of inward-moving pairs, with ties excluded, one side can order the two handoffs with about 75% accuracy in the dilute limit. Even with complete separate outward views, joint success tends to 50%. Trigger the inspection on the later handoff and both can be right every time. Removing the transfer preserves the entire snapshot law and the ordering clues. The reflected protocol has identical scores.
+
+**What remains?** This is a model of moving records. It presupposes a line, a sequence of layers, an equilibrium measure and ranks that persist through encounters. Passing material and reflecting identity can look the same. No physical arrow, quantum outcome law or account of subjective experience follows. The next test should let the protecting links break and reform and require readers to recognize their own common cause without a route supplied by the audit.
+
+## What kind of space can carry reversible copies?
+
 [Research note 35](research/35-copying-geometry.md) asks whether local replacement can supply both a geometry and a common history. With positive noise, copying one neighbour permits a reversible binary field on paths with adjusted endpoints, cycles and complete graphs. For three or more states only complete components remain. A four-step cycle qualifies a published one-dimensional claim. Even an arbitrary equilibrium fit on large periodic cubic grids must change some forward to backward flip odds by a limiting worst-case factor of about 3.209 or larger at 99% copying.
 
 **How much becomes public?** In a stationary binary line with neighbour correlation 0.99999, two sites 1,000 steps apart have a common origin with probability 99.005%. A fresh event chosen before seeing any descendants has probability at most 1/1001 of ever producing two copies simultaneously that far apart, anywhere. Counting the lifetime and abundance of pairs explains the difference.

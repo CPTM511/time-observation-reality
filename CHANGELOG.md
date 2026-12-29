@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.36 · 2026-12-29
+
+[How often can a new event leave two distant records?](research/36-shared-distance.md) · [Release notes](releases/v0.2.0-alpha.36.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derived a rate bound by summing the common information required on earlier spatial cuts. Identified the assumptions behind inverse-square scaling and gave a reversible example attaining the exponent.
+- Derived the probability of two transfers, the reliability threshold between two energies, and the difference between accuracy among eligible pairs and success per collision.
+- Solved a separate ordering test and compared ordinary and triggered observations, a disabled transfer and full reflection. Added five source records, a figure and reproducible checks. No new observations or attachments.
+
 ## v0.2.0-alpha.35 · 2026-12-29
 
 [What kind of space can carry reversible copies?](research/35-copying-geometry.md) · [Release notes](releases/v0.2.0-alpha.35.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

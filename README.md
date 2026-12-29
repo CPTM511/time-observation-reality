@@ -74,17 +74,19 @@ In a [network of changing contacts](research/33-contact-history.md), the connect
 
 In a [study of complete material replacement](research/34-renewed-bodies.md), three bodies can display the same eight answers with the same high probability under radically different lifetimes. Some of those answers may be older than the bodies carrying them.
 
+In a [study of which events spread](research/35-copying-geometry.md), two distant marks have a 99% chance of sharing a cause in one example. Pick a cause first and its chance of leaving marks that far apart is below 0.1%. Long-lived families of copies appear in many more observations.
+
 ## Current investigation
 
-**If distant readers share a past, how many events ever become part of it?**
+**How often can a new event leave two distant records?**
 
-Imagine two samples of matter, 1,000 steps apart. Trace their readings back through every local exchange. In one [reversible model](research/35-copying-geometry.md) there is a **99%** chance of reaching the same event. Now choose an event as it happens. Even given unlimited time and a free choice of locations, its chance of leaving two simultaneous records that far apart is **below 0.1%**.
+Imagine a collision. Two particles fly apart. Each hands its record to another particle. By the time we look, both original carriers have gone. Can the replacements tell us what happened?
 
-The difference comes from how we sample the world. An event that leaves many copies for a long time turns up in many more observations. A common past seen today can be built from a small fraction of everything that happened.
+[The latest study](research/36-shared-distance.md) finds a limit that applies even if many particles work together. When signals have a speed limit and the shared information across each unit of a dividing surface is bounded, doubling the required distance cuts the leading upper bound on the rate of new, independently readable pairs of records by a factor of four. This counts distinct facts with sufficiently small errors.
 
-**Can both readers tell the same story in order?** Give each reader a separate region of 100 sites and eight independent signals. They share all eight causes about 92% of the time. Even then their chance of both placing all eight in order is at most **0.431%**. Reversing the full process gives the same evidence for the other temporal direction. [See the comparison](research/README.md#which-events-reach-distant-readers).
+**A working example reveals the cost.** In a reversible gas, both replacement carriers read correctly on **99.996%** of qualifying trials at a separation of at least 8,191 steps. Count every collision, including failures to reach that distance on time, and only **1.83%** succeed. [See how the two numbers fit together](research/README.md#how-often-can-a-new-event-leave-two-distant-records).
 
-The calculation grants an ordered line of positions and very little noise. The copying rule fails the reversibility test on a three-dimensional grid. We next need to test whether collective interactions can form the recipients themselves, carry a typical new event between them and leave a readable order through replacement.
+The example needs a dilute gas, stable transmission conditions and a supplied clock. Reversing the complete history gives an equally good account of the marks. Can the same interaction create the carriers, maintain the paths and let both readers identify the event and its place in time without being told where to look?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

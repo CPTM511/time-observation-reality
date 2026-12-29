@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    distance = model("shared_distance")
+    assert distance == json.loads((base / "shared_distance.json").read_text())
+    print("Research note 36 | collision law, separated records, damage and handoff order reproduced")
     geometry = model("copying_geometry")
     assert geometry == json.loads((base / "copying_geometry.json").read_text())
     print("Research note 35 | graph classification, currents, cubic sweeps and chronology reproduced")

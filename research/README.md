@@ -498,6 +498,18 @@ A record samples history selectively. Events that leave many long-lived copies h
 
 [Read the derivation](35-copying-geometry.md) · [Inspect the finite checks](../experiments/copying_geometry.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### How often can a new event leave two distant records?
+
+Two carriers can pass a record to two replacements. The farther apart the reports are, the longer their local sources must already have held information in common. Count all the places where a boundary could have separated those sources, then count how long each boundary had to do that work.
+
+![Two particles transfer their record. Earlier dividing surfaces form a triangle. Three energy ratios yield very different readout accuracy.](../figures/shared-distance.svg)
+
+**Where do most events go?** In the most reliable example, many pairs meet again before both replacement carriers can be read at the required distance. Lowering the density lets them travel farther. It also reduces the number of collisions that can give rise to new records.
+
+**What parts of the history can the readers infer?** Motion supplies information about the order of the transfers even when the interaction that writes the common mark is switched off. The same observation taken at a specially selected time can turn uncertain order into perfect agreement.
+
+[Read the derivation](36-shared-distance.md) · [Inspect the finite checks](../experiments/shared_distance.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

@@ -3686,6 +3686,76 @@ A. Caproni, Z. Abraham · 2003
 
 **Limits** · The conversion uses distance duality and conventional optical paths, and does not guarantee tracking of a single fluorescent entity.
 
+## U330
+
+**[The Objective Past of a Quantum Universe: Redundant Records of Consistent Histories](https://arxiv.org/abs/1312.0331)**
+
+C. J. Riedel, W. H. Zurek and M. Zwolak · 2016
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and distinction between consistency and redundant records. Phys. Rev. A 93, 032126.
+
+**Supports** · Relates objective history to records that different systems can access separately.
+
+**Limits** · The classical event list in note 36 is supplied when applying the entropy inequality. The inequality cannot select a quantum history family.
+
+## U331
+
+**[A Spacetime Area Law Bound on Quantum Correlations](https://arxiv.org/abs/1807.09187)**
+
+I. Kull, P. Allard Guérin and Č. Brukner · 2019
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Results 1 and 2, preprint pp. 8–9. See also the discussion of the measurement ancillas.
+
+**Supports** · Bounds correlations accessible in spacetime regions using local interactions and quantum instruments.
+
+**Limits** · The occupation of earlier spatial cuts by separate reports at a later date is a different accounting question. A strict circuit cone is an extra assumption.
+
+## U332
+
+**[Information-Friction and its implications on minimum energy required for communication](https://arxiv.org/abs/1401.1059)**
+
+P. Grover · 2014
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section II, definitions of bit-meters for links, circuits and subcircuits.
+
+**Supports** · Supplies a comparison for distance-weighted measures of information movement.
+
+**Limits** · Note 36 sums the correlation required at different times. It has no assumption of a dissipation rate per transmitted bit-meter.
+
+## U333
+
+**[Diffusion in deterministic interacting lattice systems](https://arxiv.org/abs/1705.04636)**
+
+M. Medenjak, K. Klobas and T. Prosen · 2017
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Model definition on pp. 1–2 and the staggered motion of vacancies and charges.
+
+**Supports** · Provides a reversible hard-core lattice precedent for the occupation kinematics.
+
+**Limits** · The interacting port bits, stationary mismatches and eligibility test in note 36 require separate analysis.
+
+## U334
+
+**[Dynamical correlations of conserved quantities in the one-dimensional equal mass hard particle gas](https://arxiv.org/abs/1909.01698)**
+
+A. Kundu, A. Dhar and S. Sabhapandit · 2019, preprint
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section on the non-interacting representation, p. 3 and Fig. 1.
+
+**Supports** · Explains how freely crossing trajectories and exchanged labels represent hard-particle dynamics.
+
+**Limits** · The identity of record carriers across a collision depends on a choice of tracer. The cited gas does not supply the new port rule.
+
 ## U34
 
 **[Hypotheses testing by convex optimization](https://arxiv.org/pdf/1311.6765)**

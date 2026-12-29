@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 36 · How often can a new event leave two distant records?](../research/36-shared-distance.md) | [Scattering, separation and local chronology](shared_distance.py) · [Results](shared_distance.json) · [Figure](../tools/distance_figure.py) |
 | [Research note 35 · What kind of space can carry reversible copies?](../research/35-copying-geometry.md) | [Contact geometry, spreading and order](copying_geometry.py) · [Results](copying_geometry.json) · [Figure](../tools/copying_figure.py) |
 | [Research note 34 · Can a body remember an event after replacing every part?](../research/34-renewed-bodies.md) | [Lifetime, descent and local retention](renewed_bodies.py) · [Results](renewed_bodies.json) · [Figure](../tools/renewal_body_figure.py) |
 | [Research note 33 · Can the shape of space reveal a shared past?](../research/33-contact-history.md) | [Separate components, common events and time order](contact_history.py) · [Results](contact_history.json) · [Figure](../tools/contact_figure.py) |

@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import distance_figure
 import copying_figure
 import renewal_body_figure
 import contact_figure
@@ -93,6 +94,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert distance_figure.render() == distance_figure.OUT.read_text(), "Run python3 tools/distance_figure.py"
     assert copying_figure.render() == copying_figure.OUT.read_text(), "Run python3 tools/copying_figure.py"
     assert renewal_body_figure.render() == renewal_body_figure.OUT.read_text(), "Run python3 tools/renewal_body_figure.py"
     assert contact_figure.render() == contact_figure.OUT.read_text(), "Run python3 tools/contact_figure.py"
@@ -1515,6 +1517,127 @@ def reversible_archive():
 
 
 
+def shared_distance():
+    """Independent finite records, direct sums and a two-reader game."""
+    from collections import Counter
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    data = read(EXP / "shared_distance.json")
+    q = Fraction
+    assert data["gates"] == [
+        dict(live=flag, gates=10**2, collisions=8**2, both_changed=64*flag, reversed=20000)
+        for flag in (True, False)]
+    # Give a three-cell open chain integer weights 5 for a vacancy and 9
+    # for a matching bond. Sum microstates before any independence assumption.
+    micro = [(x, x, None) for x in (0, 1)] + list(product([0, 1], repeat=3))
+    counts = Counter()
+    for line in product(micro, repeat=3):
+        occ = tuple(c[2] is not None for c in line)
+        bad = tuple(l[1]^r[0] for l, r in zip(line, line[1:]))
+        counts[occ, bad] += 5**(3-sum(occ))*9**(2-sum(bad))
+    assert sum(counts.values()) == 2*9**3*10**2
+    for (occ, bad), v in counts.items():
+        assert v == 2*4**sum(occ)*5**(3-sum(occ))*9**(2-sum(bad))
+    # At fixed carrier separation: sum both exterior ports and all empty signs.
+    # Verify the predicted binary symmetric channel between the occupied cells.
+    for g in range(1, 7):
+        pair = Counter()
+        for bits in product([0, 1], repeat=g+1):
+            agree = sum(l == r for l, r in zip(bits, bits[1:]))
+            pair[bits[0], bits[-1]] += 9**agree
+        for u, v in product([0, 1], repeat=2):
+            assert 2*pair[u, v] == 10**g + (-1)**(u^v)*8**g
+
+    f = data["flights"]
+    assert f["paired_movies"] == 2*4*8**2 and f["paired_cuts"] == 4608
+    for rec in f["examples"]:
+        a, b = sorted((rec["a"], rec["b"]))
+        grow = list(range(1, 2*a, 2))
+        path = grow+[2*a]*(b-a)+grow[::-1]
+        assert path == rec["distances"] and sum(path) == 2*a*b
+        # Enumerate all possible starts of an interval of width g at each layer.
+        assert rec["sums"] == [sum(i+g <= w for w in path for i in range(w)) for g in range(1, 7)]
+    for i in range(1, 65):
+        for g in range(1, i+1):
+            # A backward cone from either point has radius t.
+            assert sum(max(0, i-g+1-2*t) for t in range(i+1)) == (i-g+2)**2//4
+    for sample in data["gapped"]:
+        p = q(sample["p"])
+        # A typical slab spans an empty interior with probability (1-p)^(g-1).
+        for g, area in enumerate(sample["expected_areas"], 1):
+            assert q(area)*p*p/2 == (1-p)**(g-1)
+
+    # All deterministic local strategies against a best response on either side.
+    # The threshold argument also works with a finite alphabet and atomic tails.
+    for weights in ([1, 2, 3, 7, 5, 1], [12, 1, 2, 3], [1]*7, [64, 32, 16, 8, 4, 2, 1, 1]):
+        n = len(weights)
+        best = 0
+        for left in product([0, 1], repeat=n):
+            value = 0
+            for v, mass in enumerate(weights):
+                win_left = sum(weights[u] for u in range(v+1, n) if left[u])
+                win_right = sum(weights[u] for u in range(v) if not left[u])
+                value += mass*max(win_left, win_right)
+            best = max(best, value)
+        assert best == max(2*sum(weights[:j])*sum(weights[j:]) for j in range(n+1))
+
+    def check(value, expected):
+        x = D(value)
+        assert abs(x-expected) <= D(10)**x.as_tuple().exponent/2, (x, expected)
+
+    with localcontext() as ctx:
+        ctx.prec = 68
+        for rec in data["rows"]:
+            m = rec["m"]
+            assert rec["distance"] == 2*m-1
+            p = 1/D(m)
+            r = 1-p
+            far = r**(2*m-2)
+            check(rec["reach"], far)
+            check(rec["density"], far/(2*m*m))
+            check(rec["inbound"], far*p/(2*(1-r*r)))
+            tie = p*p/(1-r*r)
+            check(rec["tie"], tie)
+            # Compare every threshold through the median and two beyond.
+            tail, options = D(1), []
+            while not options or tail >= r*r/2:
+                options.append(2*tail*(1-tail)/(1-tie))
+                tail *= r
+            assert options.index(max(options)) == rec["threshold"]
+            check(rec["joint"], max(options))
+            check(rec["individual"], (1+max(options))/2)
+            # Directly sum over the actual independent first-arrival times.
+            # For each a use the running suffix b >= 3*m-1-a. No power-sum formula.
+            for row in rec["reads"]:
+                param = q(row["ratio"])
+                odds = D(4*(m-1))**(D(param.numerator)/param.denominator)
+                bad = 1/(1+odds)
+                check(row["defect"], bad)
+                decay = 1-2*bad
+                total = l = right = both = suffix = marked = D(0)
+                pa, pb = p*r**(m-1), p*r**(2*m-2)
+                x, y = D(1), decay**(2*m-1)
+                for _ in range(m):
+                    suffix += pb
+                    marked += pb*(1+y)/2
+                    total += pa*suffix
+                    l += pa*suffix*(1+x)/2
+                    right += pa*marked
+                    both += pa*marked*(1+x)/2
+                    pa, pb = pa*r, pb/r
+                    x, y = x*decay**2, y/decay**2
+                check(rec["fixed"], total)
+                for key, value in (("left", l), ("right", right), ("both", both)):
+                    check(row[key], value/total)
+                check(row["all_births"], both)
+        out = data["limits"]
+        check(out["reach"], D(-2).exp())
+        check(out["fixed"], D(-4).exp())
+        check(out["density_times_m2"], D(-2).exp()/2)
+        check(out["critical"], (4*D(1).exp()+4*D(-1).exp()+D(-2).exp()-3)/16)
+    print("Research note 36 | checked equilibrium, moving cuts, direct sums and handoff order.")
+
+
 def copying_geometry():
     """Check the ring, geometry, hit times and readout bounds independently."""
     from collections import Counter
@@ -2803,6 +2926,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    shared_distance()
     copying_geometry()
     renewed_bodies()
     contact_history()
