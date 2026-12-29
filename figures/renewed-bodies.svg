@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1180" viewBox="0 0 1280 1180" role="img" aria-labelledby="tit desc">
+<title id="tit">Did the memory stay inside the body?</title>
+<desc id="desc">Both members of a pair change. The same word can be imported again or carried through each exchange. Without new imports, the first rule fails. An additional handoff rule preserves records at a cost. The order remains unknown.</desc>
+<rect width="1280" height="1180" rx="15" fill="#f3f7fa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="65" text-anchor="start" font-size="43" font-weight="700" fill="#102e48">Did the memory stay inside the body?</text>
+<text x="48" y="108" text-anchor="start" font-size="24" font-weight="400" fill="#415d71">Each exchange replaces one member. After two exchanges every original member can be gone.</text>
+<rect x="36" y="139" width="1208" height="277" rx="12" fill="white"/>
+<line x1="178" y1="228" x2="304" y2="228" stroke="#102e48" stroke-width="6" stroke-linecap="round"/>
+<circle cx="174" cy="228" r="32" fill="#102e48"/>
+<text x="174" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">A</text>
+<circle cx="308" cy="228" r="32" fill="#102e48"/>
+<text x="308" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">B</text>
+<line x1="362" y1="228" x2="516" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<line x1="501" y1="219" x2="516" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<line x1="501" y1="237" x2="516" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<text x="439" y="202" text-anchor="middle" font-size="20" font-weight="400" fill="#415d71">keep B</text>
+<text x="241" y="311" text-anchor="middle" font-size="32" font-weight="700" fill="#285a9e">01011001</text>
+<line x1="576" y1="228" x2="702" y2="228" stroke="#102e48" stroke-width="6" stroke-linecap="round"/>
+<circle cx="572" cy="228" r="32" fill="#102e48"/>
+<text x="572" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">B</text>
+<circle cx="706" cy="228" r="32" fill="#026751"/>
+<text x="706" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">C</text>
+<line x1="760" y1="228" x2="914" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<line x1="899" y1="219" x2="914" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<line x1="899" y1="237" x2="914" y2="228" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<text x="837" y="202" text-anchor="middle" font-size="20" font-weight="400" fill="#415d71">keep C</text>
+<text x="639" y="311" text-anchor="middle" font-size="32" font-weight="700" fill="#285a9e">01011001</text>
+<line x1="974" y1="228" x2="1100" y2="228" stroke="#102e48" stroke-width="6" stroke-linecap="round"/>
+<circle cx="970" cy="228" r="32" fill="#026751"/>
+<text x="970" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">C</text>
+<circle cx="1104" cy="228" r="32" fill="#026751"/>
+<text x="1104" y="238" text-anchor="middle" font-size="29" font-weight="700" fill="white">D</text>
+<text x="1037" y="311" text-anchor="middle" font-size="32" font-weight="700" fill="#285a9e">01011001</text>
+<text x="640" y="372" text-anchor="middle" font-size="23" font-weight="400" fill="#415d71">The same word could be copied from elsewhere each time or passed through the member who stays.</text>
+<rect x="36" y="437" width="1208" height="324" rx="12" fill="white"/>
+<text x="70" y="486" text-anchor="start" font-size="30" font-weight="700" fill="#102e48">Three bodies, eight answers and two very different lifetimes</text>
+<text x="70" y="529" text-anchor="start" font-size="23" font-weight="400" fill="#415d71">In both cases the three readings agree about 98.84% of the time.</text>
+<text x="70" y="568" text-anchor="start" font-size="23" font-weight="400" fill="#415d71">How often did the eight common events occur during all three lives, with turnover afterwards?</text>
+<rect x="72" y="597" width="542" height="99" rx="12" fill="#fff1e9"/>
+<text x="93" y="630" text-anchor="start" font-size="22" font-weight="700" fill="#a2411d">Ordinary lifetime</text>
+<text x="93" y="673" text-anchor="start" font-size="32" font-weight="700" fill="#a2411d">Less than 1 in 39 billion</text>
+<rect x="663" y="597" width="542" height="99" rx="12" fill="#e1f3ed"/>
+<text x="684" y="630" text-anchor="start" font-size="22" font-weight="700" fill="#026751">Very long lifetime</text>
+<text x="684" y="673" text-anchor="start" font-size="32" font-weight="700" fill="#026751">Above 96.79%</text>
+<text x="70" y="735" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Finite bounds with 1,000,000,001 units. The long-lived bodies average over a quadrillion exchanges.</text>
+<rect x="36" y="781" width="1208" height="364" rx="12" fill="white"/>
+<text x="70" y="831" text-anchor="start" font-size="31" font-weight="700" fill="#102e48">Forbid any new imports during the final turnover</text>
+<text x="70" y="874" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Keep the long lifetime scaling. Optimize the probability of a handoff and the length of the final interval.</text>
+<text x="70" y="934" text-anchor="start" font-size="23" font-weight="700" fill="#102e48">Only imports</text>
+<rect x="382" y="911" width="565" height="30" rx="5" fill="#e3ebf3"/>
+<line x1="382" y1="912" x2="382" y2="940" stroke="#a2411d" stroke-width="4" stroke-linecap="round"/>
+<text x="1199" y="934" text-anchor="end" font-size="26" font-weight="700" fill="#a2411d">0%</text>
+<text x="70" y="992" text-anchor="start" font-size="23" font-weight="700" fill="#102e48">Local handoff allowed</text>
+<rect x="382" y="969" width="565" height="30" rx="5" fill="#e3ebf3"/>
+<rect x="382" y="969" width="390.2" height="30" rx="5" fill="#026751"/>
+<text x="1199" y="992" text-anchor="end" font-size="26" font-weight="700" fill="#026751">69.06–69.16%</text>
+<text x="70" y="1046" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">The range encloses the best limiting probability in this model. The handoff itself is assumed perfect.</text>
+<line x1="70" y1="1072" x2="1208" y2="1072" stroke="#e3ebf3" stroke-width="2" stroke-linecap="round"/>
+<text x="70" y="1116" text-anchor="start" font-size="24" font-weight="700" fill="#102e48">Even a perfect copy leaves all 40,320 possible orders of the eight events equally likely.</text>
+</g></svg>

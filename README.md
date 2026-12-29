@@ -70,15 +70,19 @@ In a [model with 400 moving clock hands](research/31-internal-clocks.md), two gr
 
 In a [reversible assembly model](research/32-assembly-order.md), two separate bodies agree on 32 entries yet have only a **0.00117%** chance of preserving every first event. A common interaction can write the same mistake into both.
 
+In a [network of changing contacts](research/33-contact-history.md), the connections that carry news also threaten the isolation of the objects that might receive it. That limit depends on treating the loss of a bond as the end of the object.
+
 ## Current investigation
 
-**Can the shape of space reveal a shared past?**
+**Can a body remember an event after replacing every part?**
 
-Imagine three links in a row. If the middle link forms first, an event there can spread to both ends. If it forms last, both chances to pass the news on have already gone. The final map looks exactly the same.
+Imagine two members carrying a message together. One leaves and a newcomer takes its place. Then the second original member leaves. The message still reads exactly as it did before. Did someone pass it on at each exchange, or did the pair simply get another copy from outside?
 
-[Our latest study](research/33-contact-history.md) lets one reversible law create all the connections and the separate objects that might receive a message. More encounters help a signal spread. They also make it harder for objects to stay separate. In one example with about 3.45 million isolated pairs of sites, choose two of those pairs at random. The chance that **any one event since both formed** could have reached them both is below **2.8%**, even allowing perfect storage and contacts that have disappeared. For three pairs the bound falls below **0.07%**. [See the comparison](research/README.md#can-the-shape-of-space-reveal-a-shared-past).
+[The new study](research/34-renewed-bodies.md) lets three separate bodies form and exchange members under one reversible rule. In two versions their eight answers agree **98.84%** of the time. The histories differ sharply. In one version the common events almost always predate at least one body. In the other, the bodies last long enough to acquire the answers together and replace all their material. That version grants each body more than a quadrillion exchanges on average.
 
-The model gives the reflected future exactly the same chances. It leaves open how real matter preserves a record through change. **Can a body replace every part and still remember the same encounter as another distant body?** That would test whether the history of a continuing object can reach further back than its oldest surviving bond.
+**Cut off the incoming answers.** The original rule loses the record at the next exchange. If the member who stays can pass the word to the newcomer, the best limiting success probability for the stricter test is about **69.1%** at the same lifetime scaling. Even then, the readings leave all 40,320 possible orders of the eight events equally likely. [See the comparison](research/README.md#can-a-body-remember-an-event-after-replacing-every-part).
+
+Can the same local interaction explain why a body lasts, how it keeps a history in order and why that history points one way in time? These remain open questions.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

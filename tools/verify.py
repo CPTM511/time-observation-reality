@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import renewal_body_figure
 import contact_figure
 import assembly_figure
 import hands_figure
@@ -91,6 +92,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert renewal_body_figure.render() == renewal_body_figure.OUT.read_text(), "Run python3 tools/renewal_body_figure.py"
     assert contact_figure.render() == contact_figure.OUT.read_text(), "Run python3 tools/contact_figure.py"
     assert assembly_figure.render() == assembly_figure.OUT.read_text(), "Run python3 tools/assembly_figure.py"
     assert hands_figure.render() == hands_figure.OUT.read_text(), "Run python3 tools/hands_figure.py"
@@ -1511,6 +1513,216 @@ def reversible_archive():
 
 
 
+def renewed_bodies():
+    """Independent counts, named lineage equations and a last-completion recursion."""
+    from functools import lru_cache
+    from math import comb, exp, factorial, log, prod
+    from decimal import Decimal as D, localcontext
+    q = Fraction
+    data = read(EXP / "renewed_bodies.json")
+    r, m, theta = data["r"], data["m"], q(data["theta"])
+
+    def weights(n):
+        w = [q(1)]
+        for k in range(n//2):
+            w.append(w[-1]*comb(n-2*k, 2)/(n*(k+1)))
+        return w
+
+    for row in data["graphs"]:
+        n = row["n"]
+        w = weights(n)
+        assert sum(w) == q(row["normalization"])
+        total = arcs = changed = 0
+        for k, mass in enumerate(w):
+            f = n-2*k
+            ways = int(mass*n**k)
+            total += ways*2**k
+            arcs += ways*2**k*comb(f, 2)*(k+2)*2
+            if k:
+                # For each old target position, fix the other donor values.
+                for j in range(k):
+                    times = ways*k*comb(k-1, j)*2*f
+                    arcs += times*(k+1)**2
+                    changed += times*2*(j+1)*(k-j)
+        assert (total, arcs, changed) == (row["states"], row["marked_arcs"],
+                                         row["changed_replacements"])
+
+    bell = [1]
+    for row in data["origins"]:
+        k = row["k"]
+        bell.append(sum(comb(k-1, i)*bell[i] for i in range(k)))
+        assert row["count"] == bell[k]
+        assert q(row["same"]) == prod(q(3*j, 3*j+2) for j in range(1, k))
+        assert q(row["equal"]) == prod(q(3*j+1, 3*j+2) for j in range(1, k))
+
+    for row in data["finite"]:
+        n, size, d, h = row["n"], row["r"], q(row["d"]), q(row["theta"])
+        w = weights(n)
+        val = {(k, a, i): q(x) for k, a, i, x in row["certificate"]}
+        joint = 0
+        for k in range(size, n//2+1):
+            joint += w[k]*val[k, size, size]
+            # Assign the cohort the first slots, then resolve the next donor
+            # by name. No use of the aggregated transition coefficients.
+            def lookup(pop, subset):
+                return val[pop, len(subset), sum(v < size for v in subset)]
+            for a in range(1, size+1):
+                for members in combinations(range(k), a):
+                    active = set(members)
+                    x = lookup(k, active)
+                    residual = q(0)
+                    if k < n//2:
+                        residual += d*comb(n-2*k, 2)/n*(lookup(k+1, active)-x)
+                    for slot in range(k):
+                        for death, rate in ((False, 1), (True, d)):
+                            if death and slot < size:
+                                after = 0
+                            elif slot not in active:
+                                after = lookup(k-death, active)
+                            else:
+                                tail = active-{slot}
+                                after = h*int(not tail)
+                                for donor in range(k):
+                                    if donor != slot:
+                                        after += lookup(k-death, tail | {donor})
+                                after /= k-1+h
+                            residual += rate*(after-x)
+                    assert residual == 0
+        assert joint/sum(w) == q(row["joint"])
+
+    for row in data["examples"]:
+        h = q(row["theta"])
+        same = prod(q(i)/(i+h) for i in range(1, r))
+        equal = prod((i+h/2)/(i+h) for i in range(1, r))
+        age = sum(1/(i*(i-1+h)) for i in range(1, r+1))
+        for name, value in [("agree", equal**m), ("same", same**m), ("single_mean_age", age)]:
+            assert abs(q(row[name])-value) <= q(1, 2*10**15)
+    success = prod(q(i)/(i+theta) for i in range(1, r))**m
+    cond = prod(q(i)/(i+theta/2) for i in range(1, r))**m
+    assert abs(q(data["same_given_agreement"])-cond) < q(1, 10**15)
+    assert abs(q(data["order"])-q(1, factorial(m))) < q(1, 10**15)
+    assert data["decoy"] == dict(correct_pairs=2**m, correct_after_one_change=m*2**m,
+                                tested_changes=m*4**m, correct_before_and_after=0)
+
+    # Advance one of the unfinished channels at a time, with a competing
+    # death. Keep both successful merges and failures in the denominator.
+    with localcontext() as c:
+        c.prec = 70
+        kappa = (3-D(5).sqrt())/4
+        h = D(theta.numerator)/theta.denominator
+        for row in data["limit"]:
+            b = q(row["b"])
+            beta = kappa*b.numerator/b.denominator
+
+            @lru_cache(None)
+            def finish(state):
+                if sum(state) == 0:
+                    return D(1)
+                num, den = D(0), r*beta
+                for j, count in enumerate(state, 1):
+                    if count:
+                        changes = list(state)
+                        changes[j-1] -= 1
+                        if j > 1:
+                            changes[j-2] += 1
+                        den += count*j*(j-1+h)
+                        num += count*j*(h if j == 1 else j-1)*finish(tuple(changes))
+                return num/den
+
+            assert abs(finish((0,)*(r-1)+(m,))-D(row["during_lives"])) < D("5.1e-37")
+            assert abs(beta-D(row["formations_per_time"])) < D("5.1e-16")
+
+        x = data["replacement"]
+        n, low, high = x["n"], x["low"], x["high"]
+        d = q(x["d"])
+        w, t, turns = x["w"], x["t"], x["turns"]
+        assert (n, low, high, d, w, t, turns) == (10**9+1, n//8, (n+3)//4,
+                                                  q(1, 10**6*n), 128, 2500*n, 40)
+        assert 9*q(4, 5)**1600*(1+n*t) < q(1, 10**30)
+        p = D(d.numerator)/d.denominator
+        terms = [D("1e-30"), r*p*t, r*m*(-h*2*t/n).exp(),
+                 m*h*(1+p)*w/(low-1),
+                 r*comb(m, 2)*(1+p)*t*(h/(low-1))**2,
+                 r*D(-w).exp()*sum(D(w)**j/factorial(j) for j in range(turns)),
+                 D(2*r*r)/(2**turns)+D(4*r*m*(r+1))/(n-2*high)]
+        for term, key in zip(terms, ("population", "life", "late", "recent", "simultaneous",
+                                    "few_changes", "reuse")):
+            value = x["either_direction_failure_caps"][key]
+            assert 0 <= D(value)-term < D("1e-18")
+        lower = D(success.numerator)/success.denominator-sum(terms)
+        upper = D("1e-30")+factorial(r)*(D(2*w)/(low-1))**(r-1)+D(-r*w).exp()
+        assert 0 <= D(x["ordinary_cap"])-upper < D("1e-15")
+        assert 0 <= lower-D(x["slow_floor"]) < D("1e-15")
+        assert 0 <= lower*lower-D(x["both_directions_floor"]) < D("1e-15")
+        assert q(x["rate_floor"]) <= d*low*(1-q(1,10**30))
+        assert q(x["rate_cap"]) >= d*(high+n*q(1,10**30))
+        more = theta+q(n, 10**6)
+        extra = prod(q(i)/(i+more) for i in range(1, r))**m
+        assert 0 <= q(data["extra_seed_cap"])-extra < q(1,10**55)
+
+    hold = data["handoff"]
+    s = q(hold["strict_s"])
+    assert s == q(1, 100000) and q(hold["strict_d"]) == d*s
+    floor = q(x["slow_floor"])-r*w*s-q(4*r*r, n-2*high)
+    assert 0 <= floor-q(hold["strict_floor"]) < q(1, 10**15)
+    assert 0 <= floor**2-q(hold["strict_both_floor"]) < q(1, 10**15)
+
+    # Propagate probabilities over all combinations of unresolved counts.
+    # Float comparison only. The archived bounds use interval arithmetic.
+    @lru_cache(None)
+    def trial(state):
+        if not sum(state):
+            return 1.
+        total, win = death, 0.
+        for j, count in enumerate(state, 1):
+            if not count:
+                continue
+            new = list(state)
+            new[j-1] -= 1
+            if j > 1:
+                new[j-2] += 1
+            win += count*j*(eta if j == 1 else j-1)*trial(tuple(new))
+            total += count*j*(j-1+eta)
+        return win/total
+
+    eta = float(theta)
+    N = hold["grid"]
+    left, cap = 1., 0.
+    best = (0., 0)
+    for j in range(1, N+1):
+        chance = (j/N)**3
+        death = r*float(kappa)*1e-6/chance
+        trial.cache_clear()
+        lifetime = trial((0,)*(r-1)+(m,))
+        if j == N:
+            keep = 0.
+        else:
+            delay = -2*log(chance)/(1-chance)
+            keep = (exp(-chance*delay)*(1-exp(-(1-chance)*delay/2))**2)**r
+            if j == hold["best_index"]:
+                assert abs(delay-float(hold["window"])) < 1e-11
+                assert abs(chance-float(hold["redraw"])) < 1e-13
+        cap = max(cap, lifetime*left)
+        best = max(best, (lifetime*keep, j))
+        left = keep
+    assert best[1] == hold["best_index"]
+    assert abs(best[0]-float(hold["feasible"])) < 1e-11
+    assert abs(cap-float(hold["global_cap"])) < 1e-11
+
+
+    for row in data["reversal"]:
+        k = row["k"]
+        noise = theta/(k-1+theta)
+        ratio = (2-noise)/noise
+        match_before = 1-theta/(2*(theta+1))
+        value = float(1-noise/2-match_before)*log(float(ratio))
+        flip = (1-noise)*(1-match_before)+noise/2
+        assert abs(float(row["single_witness_nats"])-value) < 1e-14
+        assert abs(q(row["change"])-flip) < q(1,10**15)
+    print("Research note 34 | checked replacement, common origins, lifetime, ordering and reversal.")
+
+
+
 def contact_history():
     """Independent forward sets, physical arrival counts and a quadrature check."""
     from math import comb, exp, factorial, fsum, log, sqrt
@@ -2420,6 +2632,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    renewed_bodies()
     contact_history()
     assembly_order()
     internal_clocks()

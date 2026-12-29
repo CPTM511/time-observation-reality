@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 34 · Can a body remember an event after replacing every part?](../research/34-renewed-bodies.md) | [Lifetime, descent and local retention](renewed_bodies.py) · [Results](renewed_bodies.json) · [Figure](../tools/renewal_body_figure.py) |
 | [Research note 33 · Can the shape of space reveal a shared past?](../research/33-contact-history.md) | [Separate components, common events and time order](contact_history.py) · [Results](contact_history.json) · [Figure](../tools/contact_figure.py) |
 | [Research note 32 · Can two bodies remember the order in which they formed?](../research/32-assembly-order.md) | [Bonds, first encounters and shared origin](assembly_order.py) · [Results](assembly_order.json) · [Figure](../tools/assembly_figure.py) |
 | [Research note 31 · Can clocks agree on a direction without sharing a history?](../research/31-internal-clocks.md) | [Signed motion, last and next events and joint answers](internal_clocks.py) · [Results](internal_clocks.json) · [Figure](../tools/hands_figure.py) |

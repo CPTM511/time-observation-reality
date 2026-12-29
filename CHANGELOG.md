@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.34 · 2026-12-29
+
+[Can a body remember an event after replacing every part?](research/34-renewed-bodies.md) · [Release notes](releases/v0.2.0-alpha.34.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Kept the entire stationary snapshot law fixed and bounded the chance of common events occurring during the lives of three bodies through complete material turnover. Derived the limiting lifetime law and checked small populations with rational certificates.
+- Excluded reimport during a final turnover. The original model fails this test. Bounded the optimum over the redraw probability and window for an additional local handoff rule.
+- Tested order, intervention, a disconnected substitute and reversal with the choice of donor visible. Added six source notes, a figure and reproducible checks. No new observations or release attachments.
+
 ## v0.2.0-alpha.33 · 2026-12-28
 
 [Can the shape of space reveal a shared past?](research/33-contact-history.md) · [Release notes](releases/v0.2.0-alpha.33.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -3490,6 +3490,34 @@ A. B. Shukla · 2016, preprint v3
 
 **Limits** · The probability of persistence and the event order come from the additional kinetic model.
 
+## U318
+
+**[Mean-Field Monomer-Dimer models. A review](https://arxiv.org/abs/1612.09181)**
+
+D. Alberici, P. Contucci and E. Mingione · 2016, review preprint
+
+[H01](../claims/H01.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Section 2, complete graph and the count of matchings.
+
+**Supports** · Provides the equilibrium setting for free units and hard-core pairs without a spatial grid.
+
+**Limits** · An equilibrium count gives neither a rule for following a pair through exchange nor a history of its readings.
+
+## U319
+
+**[Ferguson Distributions Via Polya Urn Schemes](https://users.wpi.edu/~balnan/Blackwell1973.pdf)**
+
+D. Blackwell and J. B. MacQueen · 1973
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H18](../claims/H18.md)
+
+**Location** · Annals of Statistics 1, 353–355, urn construction and mixture representation.
+
+**Supports** · The two-colour case relates exchangeable reinforced draws to a mixture of independent draws with a random bias.
+
+**Limits** · A latent bias accounts for snapshot statistics without identifying the transmission route at a given replacement.
+
 ## U32
 
 **[Scaling relations for gamma-ray burst afterglow light curves and centroid motion independent of jet structure and dynamics](https://arxiv.org/pdf/2310.08952)**
@@ -3503,6 +3531,62 @@ H. J. van Eerten, G. S. Ryan · 2024
 **Supports** · Under specified jet structure and dynamical conditions, the position, scale, and optical variability of features can be compared after rescaling with respect to different physical parameters.
 
 **Limits** · These scaling relations differ from those derived under the constraints of restricted light propagation and emission path.
+
+## U320
+
+**[Exchangeable partitions derived from Markovian coalescents](https://arxiv.org/abs/math/0603745)**
+
+R. Dong, A. Gnedin and J. Pitman · 2006, preprint
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Introduction, lines of descent, freezing and the classical Ewens partition.
+
+**Supports** · Places the common-origin calculation in the theory of exchangeable partitions obtained by following lines to their mutations.
+
+**Limits** · An origin partition does not date the formation of the recipients. It does not certify storage through turnover.
+
+## U321
+
+**[Asymptotic behaviour of the noisy voter model density process](https://arxiv.org/abs/2112.01478v2)**
+
+R. Pymar and N. Rivera · 2024, preprint v2
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Dual system and absorption of particles in the stationary construction.
+
+**Supports** · Supports backward tracking of copied values via walks that merge or terminate.
+
+**Limits** · The fixed underlying graph in that construction leaves a separate calculation for a varying number of bonds and death of a tracked object.
+
+## U322
+
+**[The multi-allelic Moran process as a multi-zealot voter model: exact results and consequences for diversity thresholds](https://arxiv.org/abs/2601.09816)**
+
+D. Braha and M. A. M. de Aguiar · 2026, preprint
+
+[H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and correspondence of well-mixed voter and Moran population models.
+
+**Supports** · Provides a recent population-level comparison for mutation and copying with stationary count distributions.
+
+**Limits** · The varying population of disjoint pairs, a cohort lifetime and a final interval without imports are extra conditions in note 34.
+
+## U323
+
+**[Entropy production for coarse-grained dynamics](https://arxiv.org/abs/1810.01833v2)**
+
+D. M. Busiello, J. Hidalgo and A. Maritan · 2019, preprint v2
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and discussion of different transport channels and their coarse description.
+
+**Supports** · Shows why information about microscopic currents can disappear after aggregation.
+
+**Limits** · The marked probability ratio in note 34 uses different transitions and needs an additional thermodynamic interpretation to measure heat.
 
 ## U33
 

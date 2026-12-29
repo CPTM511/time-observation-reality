@@ -474,6 +474,18 @@ A link that forms too late to transmit an event looks like one that formed in ti
 
 [Read the derivation](33-contact-history.md) · [Inspect the finite checks](../experiments/contact_history.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can a body remember an event after replacing every part?
+
+Two versions of a reversible process have exactly the same distribution of visible configurations. In both, bodies form from free units, replace one member at a time and eventually dissolve. Change the lifetime and the same readings can describe inherited information or events the recipients lived through.
+
+![An example of complete replacement, finite bounds for three recipients, and the stricter test with no incoming answers](../figures/renewed-bodies.svg)
+
+**Stop bringing in new copies.** An object that recovered its word from the population on every replacement fails this test. Allow the remaining member to transfer the word locally. Too many outside updates interrupt storage. Too few make it unlikely that a new common event reaches everyone before a body dissolves.
+
+**Reverse the actual encounters.** With an additional return channel the same three bodies can pass matching tests on both temporal sides. Keeping just one nominated donor under reflection exposes a statistical direction that was hidden in the movie of the visible states.
+
+[Read the derivation](34-renewed-bodies.md) · [Inspect the finite checks](../experiments/renewed_bodies.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

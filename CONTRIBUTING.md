@@ -57,6 +57,7 @@ python tools/news_figure.py
 python tools/hands_figure.py
 python tools/assembly_figure.py
 python tools/contact_figure.py
+python tools/renewal_body_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

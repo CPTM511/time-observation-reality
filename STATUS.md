@@ -1,10 +1,20 @@
 # Research assessment
 
-**28 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**29 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 34](research/34-renewed-bodies.md) allows a body to continue through successive exchanges until none of its original members remain. In a stationary reversible model, three disjoint bodies agree on eight bits with probability 98.84% given enough bodies. Leaving every snapshot distribution intact, changing the lifetime moves the probability of eight distinct common causes during their joint lives followed by turnover from below one in 39 billion to above 96.79%. The latter requires a mean lifetime above a quadrillion replacement times.
+
+**Was anything stored continuously?** The first mechanism can reimport the answers at every exchange. Its chance of uninterrupted local storage through complete turnover with no new imports is zero. A separate rule lets the member who stays pass on the word perfectly. At the same long lifetime scaling, the optimal limiting success probability for the strict test lies between 69.06% and 69.16%. Slowing formation and dissolution still further can raise the strict probability above 96.41%. We have no dynamical explanation for this large separation of rates.
+
+**Which way does the history run?** The eight answers alone leave 40,320 orders equally likely. With a return channel the same three objects can pass both temporal tests with high probability. Requiring a fixed, visible single donor on reflection instead exposes an asymmetry even when the movie of material states looks reversible. Thus the physical participants in a proposed law matter to its claim of reversibility.
+
+**What remains open?** We have a conditional example of separate carriers retaining common contents after all material is replaced. The assumptions include a binding rule, an alphabet, all-to-all contact, a stochastic time and, for the strict result, perfect local handoff. A decisive test would derive protection and chronological writing from the same local interactions and compare both directions with all participating channels included. Experience remains unexplained.
+
+## Can the shape of space reveal a shared past?
 
 [Research note 33](research/33-contact-history.md) asks whether space could be the surviving pattern of contact and whether that pattern can account for a common past. In one stationary reversible law, the same rate governs the abundance of separate components and how fast an event could reach them. For randomly chosen two-site trees in a growing population of such objects, at best about **13.53%** of pairs and **1.83%** of triples can have a common event after all their current bonds formed. These are sharp limiting fractions under the specified scaling. The calculation even allows transmission through connections that later vanish.
 
