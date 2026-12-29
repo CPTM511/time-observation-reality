@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.35 · 2026-12-29
+
+[What kind of space can carry reversible copies?](research/35-copying-geometry.md) · [Release notes](releases/v0.2.0-alpha.35.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Classified the contact graphs compatible with reversible replacement by one donor or a fresh local draw. Gave a four-step exception to a published one-dimensional statement and a sharp limiting bound on cubic grids.
+- Related the chance of finding a shared cause to the space and time occupied by its descendants. Bounded the chance that a designated event ever spreads that far.
+- Tested relative ages, joint chronology through complete replacement, substitute draws and reflection. Added six source records, a figure and reproducible checks. No new observations or attachments.
+
 ## v0.2.0-alpha.34 · 2026-12-29
 
 [Can a body remember an event after replacing every part?](research/34-renewed-bodies.md) · [Release notes](releases/v0.2.0-alpha.34.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

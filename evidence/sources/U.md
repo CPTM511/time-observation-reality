@@ -3588,6 +3588,90 @@ D. M. Busiello, J. Hidalgo and A. Maritan · 2019, preprint v2
 
 **Limits** · The marked probability ratio in note 34 uses different transitions and needs an additional thermodynamic interpretation to measure heat.
 
+## U324
+
+**[Aging and fluctuation-dissipation ratio in a nonequilibrium q-state lattice model](https://doi.org/10.1103/PhysRevE.82.011133)**
+
+M. O. Hase, T. Tomé and M. J. de Oliveira · 2010
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Eq. (3) and the discussion after Eq. (10), p. 011133-3. Also arXiv 1002.1842, pp. 3–4.
+
+**Supports** · Gives the lattice transition rate and a cycle comparison in dimension two. The text also makes a one-dimensional reversibility statement.
+
+**Limits** · Note 35 exhibits a four-position, three-colour exception to that statement. This check is restricted to stationary reversal of the stated rates.
+
+## U325
+
+**[The fluctuation-dissipation theorem and the linear Glauber model](https://arxiv.org/abs/cond-mat/0602318)**
+
+M. O. Hase, S. R. Salinas, T. Tomé and M. J. de Oliveira · 2006
+
+[H02](../claims/H02.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and model discussion for binary spins on hypercubic lattices.
+
+**Supports** · Establishes the background failure of detailed balance for linear binary updates in dimension two and above.
+
+**Limits** · The uniform error over all competing equilibrium flip ratios and the graph classification are separate questions.
+
+## U326
+
+**[The noisy voter model with general initial conditions](https://arxiv.org/abs/2507.16188)**
+
+P. Caddeo and E. Lubetzky · 2025, preprint
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Introduction, p. 2, comparison of the two-state cycle with Ising dynamics and deletion of a single edge.
+
+**Supports** · Identifies the sensitivity of equilibrium reversibility to opening a binary cycle under common noise.
+
+**Limits** · Adjustable endpoint rates, shared births and independent chronology tests require additional arguments.
+
+## U327
+
+**[Detailed balance = complex balance + cycle balance. A graph-theoretic proof for reaction networks and Markov chains](https://arxiv.org/abs/2003.05779v2)**
+
+S. Müller and B. Joshi · 2020, preprint v2
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H18](../claims/H18.md)
+
+**Location** · Cycle balance and detailed balance for Markov chains.
+
+**Supports** · Supplies general background for comparing the weights of a path and its reversal.
+
+**Limits** · The reduction to single-site rectangles and the explicit sweeps in note 35 use the special configuration space of that model.
+
+## U328
+
+**[Time-Dependent Statistics of the Ising Model](https://doi.org/10.1063/1.1703954)**
+
+R. J. Glauber · 1963
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · One-dimensional stochastic Ising spin dynamics and equilibrium.
+
+**Supports** · Provides the reference dynamics for reversible binary chains.
+
+**Limits** · An Ising interaction alone gives no choice of physical donor, emergence of a spatial direction or biological identity.
+
+## U329
+
+**[Dynamics on Graphs, chapter 7, Voter Models, Coalescing RWs](https://sites.math.duke.edu/~rtd/DoG/Chapter7.pdf)**
+
+R. Durrett · 2024, prepublication text
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Sections 7.1 and 7.2, especially p. 6, one-dimensional nearest-neighbour descendants.
+
+**Supports** · Explains the interval evolution and the fair walk for the number of descendants without new draws.
+
+**Limits** · In note 35 suppression of new draws only bounds the noisy process. A separate joint occupation calculation is needed to compare forward and retrospective sampling.
+
 ## U33
 
 **[Precession in the inner jet of 3C 345](https://arxiv.org/pdf/astro-ph/0311137)**

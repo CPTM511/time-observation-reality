@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import copying_figure
 import renewal_body_figure
 import contact_figure
 import assembly_figure
@@ -92,6 +93,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert copying_figure.render() == copying_figure.OUT.read_text(), "Run python3 tools/copying_figure.py"
     assert renewal_body_figure.render() == renewal_body_figure.OUT.read_text(), "Run python3 tools/renewal_body_figure.py"
     assert contact_figure.render() == contact_figure.OUT.read_text(), "Run python3 tools/contact_figure.py"
     assert assembly_figure.render() == assembly_figure.OUT.read_text(), "Run python3 tools/assembly_figure.py"
@@ -1513,6 +1515,175 @@ def reversible_archive():
 
 
 
+def copying_geometry():
+    """Check the ring, geometry, hit times and readout bounds independently."""
+    from collections import Counter
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    from math import comb, factorial, prod
+    data = read(EXP / "copying_geometry.json")
+    # Choose the connected component containing vertex 1.
+    connected = {1: 1}
+    for row in data["graphs"]:
+        n = row["n"]
+        connected[n] = 2**comb(n, 2) - sum(
+            comb(n-1, k-1)*connected[k]*2**comb(n-k, 2) for k in range(1, n))
+        assert row["connected"] == connected[n]
+        assert row["ternary"] == 1
+        assert row["binary"] == (1 if n < 4 else 1+factorial(n-1)//2)
+
+    ring = data["ring"]
+    pi = {w: Fraction(p) for w, p in ring["stationary"].items()}
+    assert len(pi) == 81 and sum(pi.values()) == 1 and min(pi.values()) > 0
+    # Allocate the 96 equiprobable outcomes to neighbours or local draws.
+    transitions = {}
+    income = Counter()
+    for w in pi:
+        t = Counter()
+        for i in range(4):
+            choices = "012"*2 + w[(i+1) % 4]*9 + w[i-1]*9
+            for c in choices:
+                t[w[:i]+c+w[i+1:]] += 1
+        assert sum(t.values()) == ring["denominator"] == 96
+        transitions[w] = t
+        for v, k in t.items():
+            income[v] += pi[w]*k
+    assert {w: p/96 for w, p in income.items()} == pi
+    assert sum(pi[w]*transitions[w][v] != pi[v]*transitions[v][w]
+               for w, v in combinations(pi, 2)) == ring["current_edges"] == 264
+    assert ring["path"] == ["0002", "0102", "0112", "0012", "0002"]
+    for label, step in (("forward", 1), ("backward", -1)):
+        path = ring["path"][::step]
+        assert ring[label] == [transitions[u][v] for u, v in zip(path, path[1:])]
+    assert Fraction(prod(ring["forward"]), prod(ring["backward"])) == Fraction(121, 40)
+    assert ring["ratio"] == "121/40"
+
+    # Close all maps achievable by internal donor replacement in short windows.
+    # Two lines cannot cross without merging. A complete turnover is possible.
+    for b in range(2, 6):
+        initial = (tuple(range(b)), 0)
+        seen, todo = {initial}, [initial]
+        while todo:
+            origins, touched = todo.pop()
+            assert tuple(sorted(origins)) == origins
+            for i in range(b):
+                for j in {i-1, i+1} & set(range(b)):
+                    child = (origins[:i]+(origins[j],)+origins[i+1:], touched | (1 << i))
+                    if child not in seen:
+                        seen.add(child)
+                        todo.append(child)
+        assert any(mask == (1 << b)-1 for _, mask in seen)
+
+    def check(stored, value, side=0):
+        z = D(stored)
+        unit = D(10)**z.as_tuple().exponent
+        if side:
+            assert 0 <= (z-value)*side < unit, (z, value)
+        else:
+            assert abs(z-value) <= unit/2, (z, value)
+
+    with localcontext() as ctx:
+        ctx.prec = 82
+        for row in data["cubic"]:
+            q = Fraction(row["copy"])
+            # Odds for a binary redraw written as exact rational rates.
+            rates = [(1-q)/2+q*i/6 for i in range(7)]
+            a = [D(p.numerator)/p.denominator for p in (x/(1-x) for x in rates)]
+            h = [p.ln() for p in a]
+            for v, f in zip(row["log_odds"], h[4:], strict=True):
+                check(v, f)
+            # Smallest radius for all pairs of allowed slope intervals to meet.
+            e = max((i*h[j+3]-j*h[i+3])/(i+j) for i, j in combinations(range(1, 4), 2))
+            check(row["loss"], e)
+            check(row["factor"], e.exp())
+            check(row["ising_coupling"], (h[6]-e)/12)
+            for s, v in zip(data["sweeps"], row["witnesses"], strict=True):
+                n = s["sites"]
+                assert s["length"]*100 == n
+                assert sum(s["counts"]) == n and sum(i*k for i, k in enumerate(s["counts"])) == 3*n
+                seam = (a[0]*a[2]/a[1]**2).ln()
+                check(v, e+20*seam/n, -1)
+                check(v, sum(f*k for f, k in zip(h, s["counts"], strict=True))/n, -1)
+
+        # Solve the discounted meeting recurrence on a truncated interval.
+        # Boundary ratios give both a lower and an upper value at every probe.
+        r = D("0.99")
+        mu = 2/(r+1/r)
+        noise = (1-r)**2/(1+r*r)
+        def hits(n, edge):
+            ratio = D(edge)
+            result = {}
+            for i in range(6500, 0, -1):
+                ratio = 1/(2+n*noise/mu-ratio)
+                if i <= 400:
+                    result[i] = ratio
+            return result
+        for edge in (0, 1):
+            p2, p3 = hits(2, edge), hits(3, edge)
+            for row in data["age"]:
+                d = row["distance"]
+                a, c = (prod(p[i] for i in range(1, d+1)) for p in (p2, p3))
+                check(row["same"], a)
+                check(row["order"], (1+a-c)/2)
+                check(row["mean"], 1/noise + d*(1+r*r)/(2*(1-r*r)))
+        scale = data["scale"]
+        k = D("1.5").sqrt()
+        c = (k.ln()/(k-1))
+        check(scale["best"], c)
+        check(scale["score"], (1+(-c).exp()*(1-1/k))/2)
+
+        row = data["isolated"]
+        b, m = row["b"], row["guard"]
+        assert (b, m) == (4097, 60)
+        w, r = D(b-1).ln(), D(4499)/4500
+        mu = 2/(r+1/r)
+        check(row["copy"], mu)
+        check(row["window"], w)
+        # Product of per-site probabilities for nonempty, permitted updates only.
+        outer = (w*(mu/2-1)).exp()-(-w).exp()
+        inner = (w*(mu-1)).exp()-(-w).exp()
+        g = outer**2*inner**(b-2)
+        check(row["eligible_floor"], g*g, -1)
+        check(row["eligible_cap"], g*g, 1)
+        fail = 2*(m*(1+(w/m).ln())).exp()/g
+        check(row["movement_failure_cap"], fail, 1)
+        a = (3/mu-1)/2
+        z = a-(a*a-1).sqrt()
+        gap = min(r**d-z**d for d in range(b-1-2*m, b))
+        check(row["order_floor"], (1+(1-fail)*gap)/2, -1)
+
+        row = data["far"]
+        b, d, m = row["b"], row["distance"], row["channels"]
+        assert (b, d, m) == (100, 1000, 8)
+        r = D("0.99999")
+        check(row["mean"], (1+r*r)/(1-r)**2 + d*(1+r*r)/(2*(1-r*r)))
+        # Probability of reaching the next size before loss, from each size.
+        ratio, reach = D(0), D(1)
+        for k in range(1, d+1):
+            ratio = 1/(2+k*(1-r)**2/(2*r)-ratio)
+            reach *= ratio
+        check(row["selected_floor"], reach, -1)
+        assert Fraction(row["selected_cap"]) == Fraction(1, d+1)
+        assert Fraction(row["eight_selected_cap"]) == Fraction(1, (d+1)**m)
+        assert 1-(1-r)**2*(d**3+3*d*d+2*d)/(24*r) < reach*(d+1) < 1
+        # Pair-time per successful birth from the occupation identity.
+        assert (d+1)*(r**d)*(1+r*r)/(1-r)**2 > D("1.98e13")
+        agree = ((1+r**d)/2)**m
+        check(row["agreement"], agree)
+        blocked = 1-((1+r)/2)**(m*(b-1))
+        for prefix, dist in [("", d), ("renewed_", d+2*b-2)]:
+            p = (r**dist)**m
+            check(row[prefix+("same_floor" if prefix else "same")], p, -1 if prefix else 0)
+            check(row[prefix+"short_cap"], D(1)/factorial(m)+blocked/p, 1)
+            check(row[prefix+"large_cap"], (agree/factorial(m)/p).sqrt(), 1)
+            check(row[prefix+"balanced_cap"], agree/factorial(m)/p, 1)
+        x = ((1+D(4)*b).sqrt()-1)/(2*b)
+        top = x*x*(1-x)**b*(1+x)**(b-2)
+        check(row["one_block_cap"], top, 1)
+        check(row["all_blocks_cap"], top**(2*m), 1)
+    print("Research note 35 | checked graph counts, ring flows, sweep bounds and local histories.")
+
+
 def renewed_bodies():
     """Independent counts, named lineage equations and a last-completion recursion."""
     from functools import lru_cache
@@ -2632,6 +2803,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    copying_geometry()
     renewed_bodies()
     contact_history()
     assembly_order()

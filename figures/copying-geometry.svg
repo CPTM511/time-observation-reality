@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1250" viewBox="0 0 1280 1250" role="img" aria-labelledby="tit desc">
+<title id="tit">Which events reach distant readers?</title>
+<desc id="desc">A sampled pair commonly traces back to one event. An event selected at birth rarely reaches two distant places. Eight shared causes leave little accessible evidence of their order. Three diagrams show the dependence on the contact geometry.</desc>
+<rect width="1280" height="1250" rx="15" fill="#f2f6f9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="64" text-anchor="start" font-size="45" font-weight="700" fill="#102e48">Which events reach distant readers?</text>
+<text x="54" y="107" text-anchor="start" font-size="24" font-weight="400" fill="#415d71">One stationary binary line    /    1,000 steps of separation    /    Neighbour correlation 0.99999</text>
+<rect x="44" y="141" width="584" height="430" rx="14" fill="white"/>
+<rect x="652" y="141" width="584" height="430" rx="14" fill="white"/>
+<text x="76" y="191" text-anchor="start" font-size="30" font-weight="700" fill="#102e48">Start from two readings</text>
+<text x="684" y="191" text-anchor="start" font-size="30" font-weight="700" fill="#102e48">Start from one new event</text>
+<text x="76" y="229" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Choose two sites at an ordinary instant.</text>
+<text x="684" y="229" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Choose one occurrence before it spreads.</text>
+<path d="M95 277 L572 277" stroke="#e1eaf2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="95" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="125" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="155" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="185" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="215" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="245" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="275" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="305" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="335" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="365" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="395" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="425" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="455" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="485" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="515" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="545" cy="277" r="6" fill="#bdcddd"/>
+<circle cx="575" cy="277" r="6" fill="#bdcddd"/>
+<path d="M125 277 L335 355" stroke="#006756" stroke-width="5" stroke-linecap="round"/>
+<circle cx="125" cy="277" r="11" fill="#006756"/>
+<path d="M545 277 L335 355" stroke="#006756" stroke-width="5" stroke-linecap="round"/>
+<circle cx="545" cy="277" r="11" fill="#006756"/>
+<circle cx="335" cy="355" r="11" fill="#006756"/>
+<text x="335" y="394" text-anchor="middle" font-size="20" font-weight="700" fill="#006756">One origin behind both signs</text>
+<path d="M731 277 L1151 277" stroke="#e1eaf2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="731" cy="277" r="11" fill="#9db2c2"/>
+<circle cx="1151" cy="277" r="11" fill="#9db2c2"/>
+<path d="M941 355 L870 303" stroke="#a23e1c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="870" cy="303" r="7" fill="#a23e1c"/>
+<path d="M941 355 L960 286" stroke="#a23e1c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="960" cy="286" r="7" fill="#a23e1c"/>
+<path d="M941 355 L996 322" stroke="#a23e1c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="996" cy="322" r="7" fill="#a23e1c"/>
+<circle cx="941" cy="355" r="11" fill="#a23e1c"/>
+<text x="941" y="394" text-anchor="middle" font-size="20" font-weight="700" fill="#a23e1c">Most families disappear early</text>
+<text x="76" y="464" text-anchor="start" font-size="52" font-weight="700" fill="#006756">99.005%</text>
+<text x="684" y="464" text-anchor="start" font-size="46" font-weight="700" fill="#a23e1c">At most 0.100%</text>
+<text x="76" y="511" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Chance of the same actual origin.</text>
+<text x="76" y="542" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Long-lived families fill more snapshots.</text>
+<text x="684" y="511" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Chance of simultaneous copies that far</text>
+<text x="684" y="542" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">apart, anywhere, with unlimited time.</text>
+<rect x="44" y="595" width="1192" height="287" rx="14" fill="white"/>
+<text x="76" y="644" text-anchor="start" font-size="30" font-weight="700" fill="#102e48">Can both readers date the same eight events?</text>
+<text x="76" y="685" text-anchor="start" font-size="22" font-weight="400" fill="#415d71">Two outward regions, 100 sites each. Each reader works alone at a stationary instant.</text>
+<text x="76" y="731" text-anchor="start" font-size="22" font-weight="400" fill="#102e48">All eight sign pairs agree</text>
+<rect x="531" y="713" width="492" height="19" rx="3" fill="#e1eaf2"/>
+<rect x="531" y="713" width="472.756" height="19" rx="1" fill="#285a9e"/>
+<text x="1196" y="731" text-anchor="end" font-size="23" font-weight="700" fill="#285a9e">96.0885%</text>
+<text x="76" y="785" text-anchor="start" font-size="22" font-weight="400" fill="#102e48">All eight origins shared</text>
+<rect x="531" y="767" width="492" height="19" rx="3" fill="#e1eaf2"/>
+<rect x="531" y="767" width="454.173" height="19" rx="1" fill="#006756"/>
+<text x="1196" y="785" text-anchor="end" font-size="23" font-weight="700" fill="#006756">92.3116%</text>
+<text x="76" y="839" text-anchor="start" font-size="22" font-weight="400" fill="#102e48">Both orders correct, given shared origins</text>
+<rect x="531" y="821" width="492" height="19" rx="3" fill="#e1eaf2"/>
+<rect x="531" y="821" width="2.119" height="19" rx="1" fill="#a23e1c"/>
+<text x="1196" y="839" text-anchor="end" font-size="23" font-weight="700" fill="#a23e1c">≤ 0.4307%</text>
+<text x="52" y="940" text-anchor="start" font-size="32" font-weight="700" fill="#102e48">Where can this rule run in reverse?</text>
+<rect x="44" y="966" width="392" height="231" rx="14" fill="white"/>
+<rect x="444" y="966" width="392" height="231" rx="14" fill="white"/>
+<rect x="844" y="966" width="392" height="231" rx="14" fill="white"/>
+<path d="M194 1012 L286 1012" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M286 1012 L286 1058" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M286 1058 L194 1058" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M194 1058 L194 1012" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="194" cy="1012" r="11" fill="#006756"/>
+<circle cx="286" cy="1012" r="11" fill="#285a9e"/>
+<circle cx="286" cy="1058" r="11" fill="#006756"/>
+<circle cx="194" cy="1058" r="11" fill="#285a9e"/>
+<text x="240" y="1111" text-anchor="middle" font-size="25" font-weight="700" fill="#006756">Binary ring</text>
+<text x="240" y="1148" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">A reversible equilibrium</text>
+<text x="240" y="1176" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">exists for every ring size.</text>
+<path d="M594 1012 L686 1012" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M686 1012 L686 1058" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M686 1058 L594 1058" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M594 1058 L594 1012" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="594" cy="1012" r="11" fill="#006756"/>
+<circle cx="686" cy="1012" r="11" fill="#285a9e"/>
+<circle cx="686" cy="1058" r="11" fill="#285a9e"/>
+<circle cx="594" cy="1058" r="11" fill="#a23e1c"/>
+<text x="640" y="1111" text-anchor="middle" font-size="25" font-weight="700" fill="#a23e1c">Three-colour ring</text>
+<text x="640" y="1148" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">Ratio at 75% copying</text>
+<text x="640" y="1176" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">121/40 on a four-step cycle.</text>
+<path d="M996 1029 L996 1076" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M996 1029 L1059 1029" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="996" cy="1029" r="6" fill="#285a9e"/>
+<path d="M996 1029 L1021 1004" stroke="#285a9e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="996" cy="1076" r="6" fill="#285a9e"/>
+<path d="M996 1076 L1021 1051" stroke="#285a9e" stroke-width="3" stroke-linecap="round"/>
+<path d="M1059 1029 L1059 1076" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M996 1076 L1059 1076" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1059" cy="1029" r="6" fill="#285a9e"/>
+<path d="M1059 1029 L1084 1004" stroke="#285a9e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1059" cy="1076" r="6" fill="#285a9e"/>
+<path d="M1059 1076 L1084 1051" stroke="#285a9e" stroke-width="3" stroke-linecap="round"/>
+<path d="M1021 1004 L1021 1051" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M1021 1004 L1084 1004" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1021" cy="1004" r="6" fill="#285a9e"/>
+<circle cx="1021" cy="1051" r="6" fill="#285a9e"/>
+<path d="M1084 1004 L1084 1051" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<path d="M1021 1051 L1084 1051" stroke="#415d71" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1084" cy="1004" r="6" fill="#285a9e"/>
+<circle cx="1084" cy="1051" r="6" fill="#285a9e"/>
+<text x="1040" y="1111" text-anchor="middle" font-size="25" font-weight="700" fill="#285a9e">Cubic grid</text>
+<text x="1040" y="1148" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">Best limiting odds factor</text>
+<text x="1040" y="1176" text-anchor="middle" font-size="21" font-weight="400" fill="#102e48">3.209 at 99% copying.</text>
+<text x="52" y="1232" text-anchor="start" font-size="19" font-weight="400" fill="#415d71">Conditional model results    /    Diagrams schematic    /    Time, Observation &amp; Reality    /    Research note 35</text>
+</g>
+</svg>

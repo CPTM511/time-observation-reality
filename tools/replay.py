@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    geometry = model("copying_geometry")
+    assert geometry == json.loads((base / "copying_geometry.json").read_text())
+    print("Research note 35 | graph classification, currents, cubic sweeps and chronology reproduced")
     renewal = model("renewed_bodies")
     assert renewal == json.loads((base / "renewed_bodies.json").read_text())
     print("Research note 34 | marked balance, origins, turnover and lifetime limits reproduced")

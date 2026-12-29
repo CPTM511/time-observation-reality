@@ -486,6 +486,18 @@ Two versions of a reversible process have exactly the same distribution of visib
 
 [Read the derivation](34-renewed-bodies.md) · [Inspect the finite checks](../experiments/renewed_bodies.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Which events reach distant readers?
+
+A record samples history selectively. Events that leave many long-lived copies have many more chances to appear in two observations made at an ordinary instant. The same process can make nearly every pair of readings share a cause while nearly every new event fails to spread that far.
+
+![Two ways of sampling events on a line. Shared origins are common, prospective spread and accurate order are rare, and the same rule fails on other contact graphs.](../figures/copying-geometry.svg)
+
+**Could an older event leave a wider pattern?** A reader can use spatial contrasts to identify the older of two events about 53.72% of the time in one example, without a date written on either event. The gain can survive complete replacement of the units in an isolated region, on a very rare set of histories. Reversing all participating channels gives a matching signal on the other temporal side.
+
+**Can the rule explain ordinary space?** Even on a ring, changing two possible labels to three breaks the symmetry on a four-step path. On a cubic grid a collective interaction restores equilibrium at a calculable price in the local odds. The emergence of the material carriers remains open.
+
+[Read the derivation](35-copying-geometry.md) · [Inspect the finite checks](../experiments/copying_geometry.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.
