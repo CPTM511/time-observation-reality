@@ -1,0 +1,592 @@
+{
+  "rings": [
+    {
+      "n": 4,
+      "live": true,
+      "states": 164,
+      "enlarged_inputs": 656,
+      "changes": 576
+    },
+    {
+      "n": 4,
+      "live": false,
+      "states": 164,
+      "enlarged_inputs": 656,
+      "changes": 0
+    },
+    {
+      "n": 6,
+      "live": true,
+      "states": 1460,
+      "enlarged_inputs": 11680,
+      "changes": 15552
+    },
+    {
+      "n": 6,
+      "live": false,
+      "states": 1460,
+      "enlarged_inputs": 11680,
+      "changes": 0
+    },
+    {
+      "n": 8,
+      "live": true,
+      "states": 13124,
+      "enlarged_inputs": 209984,
+      "changes": 373248
+    },
+    {
+      "n": 8,
+      "live": false,
+      "states": 13124,
+      "enlarged_inputs": 209984,
+      "changes": 0
+    }
+  ],
+  "flights": [
+    {
+      "n": 4,
+      "ordered_pair_checks": 128
+    },
+    {
+      "n": 6,
+      "ordered_pair_checks": 288
+    },
+    {
+      "n": 8,
+      "ordered_pair_checks": 512
+    },
+    {
+      "n": 16,
+      "ordered_pair_checks": 2048
+    },
+    {
+      "n": 32,
+      "ordered_pair_checks": 8192
+    },
+    {
+      "n": 64,
+      "ordered_pair_checks": 32768
+    }
+  ],
+  "projections": [
+    {
+      "n": 4,
+      "reverse": "0",
+      "states": 32,
+      "curve": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "n": 4,
+      "reverse": "1/4",
+      "states": 32,
+      "curve": [
+        "5/8",
+        "41/128",
+        "205/1024",
+        "4757/32768",
+        "31185/524288",
+        "174393/4194304",
+        "1983285/134217728"
+      ]
+    },
+    {
+      "n": 4,
+      "reverse": "1/2",
+      "states": 32,
+      "curve": [
+        "1/2",
+        "1/8",
+        "1/16",
+        "5/128",
+        "13/512",
+        "17/1024",
+        "89/8192"
+      ]
+    },
+    {
+      "n": 6,
+      "reverse": "0",
+      "states": 72,
+      "curve": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "n": 6,
+      "reverse": "1/4",
+      "states": 72,
+      "curve": [
+        "5/8",
+        "41/128",
+        "205/1024",
+        "4757/32768",
+        "30355/262144",
+        "410605/4194304",
+        "9129015/134217728",
+        "117734625/2147483648",
+        "1078380945/34359738368"
+      ]
+    },
+    {
+      "n": 6,
+      "reverse": "1/2",
+      "states": 72,
+      "curve": [
+        "1/2",
+        "1/8",
+        "1/16",
+        "5/128",
+        "7/256",
+        "21/1024",
+        "131/8192",
+        "417/32768",
+        "1341/131072"
+      ]
+    },
+    {
+      "n": 8,
+      "reverse": "0",
+      "states": 128,
+      "curve": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "n": 8,
+      "reverse": "1/4",
+      "states": 128,
+      "curve": [
+        "5/8",
+        "41/128",
+        "205/1024",
+        "4757/32768",
+        "30355/262144",
+        "410605/4194304",
+        "2880125/33554432",
+        "165564365/2147483648",
+        "2226295305/34359738368",
+        "15583849695/274877906944",
+        "364918451265/8796093022208"
+      ]
+    },
+    {
+      "n": 8,
+      "reverse": "1/2",
+      "states": 128,
+      "curve": [
+        "1/2",
+        "1/8",
+        "1/16",
+        "5/128",
+        "7/256",
+        "21/1024",
+        "33/2048",
+        "429/32768",
+        "1429/131072",
+        "2423/262144",
+        "16645/2097152"
+      ]
+    }
+  ],
+  "qubit": {
+    "first": "2/9",
+    "total": "7/27",
+    "squared": [
+      "2/9",
+      "1/36",
+      "1/144",
+      "1/576",
+      "1/2304",
+      "1/9216",
+      "1/36864"
+    ]
+  },
+  "delays": [
+    {
+      "delay": 1,
+      "sharp_squared": "2.50000000000000000E-1",
+      "normal_accuracy": "7.50000000000000000E-1"
+    },
+    {
+      "delay": 2,
+      "sharp_squared": "1.48148148148148148E-1",
+      "normal_accuracy": "6.92450089729875255E-1"
+    },
+    {
+      "delay": 4,
+      "sharp_squared": "8.19200000000000000E-2",
+      "normal_accuracy": "6.43108350559986541E-1"
+    },
+    {
+      "delay": 8,
+      "sharp_squared": "4.33049270143273192E-2",
+      "normal_accuracy": "6.04049179494995682E-1"
+    },
+    {
+      "delay": 16,
+      "sharp_squared": "2.22991371716433015E-2",
+      "normal_accuracy": "5.74664478119858478E-1"
+    },
+    {
+      "delay": 32,
+      "sharp_squared": "1.13198139845473242E-2",
+      "normal_accuracy": "5.53197307226370312E-1"
+    },
+    {
+      "delay": 64,
+      "sharp_squared": "5.70361435232266083E-3",
+      "normal_accuracy": "5.37761138596189935E-1"
+    },
+    {
+      "delay": 128,
+      "sharp_squared": "2.86288225273249732E-3",
+      "normal_accuracy": "5.26752954288884141E-1"
+    },
+    {
+      "delay": 256,
+      "sharp_squared": "1.43422874913162826E-3",
+      "normal_accuracy": "5.18935606335232761E-1"
+    },
+    {
+      "delay": 512,
+      "sharp_squared": "7.17813657620074750E-4",
+      "normal_accuracy": "5.13396022335194081E-1"
+    },
+    {
+      "delay": 1024,
+      "sharp_squared": "3.59081948048212894E-4",
+      "normal_accuracy": "5.09474728862191953E-1"
+    }
+  ],
+  "races": [
+    {
+      "half": 4,
+      "reverse": "0",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "1.00000000000000000E+0",
+      "opposite_order": "0",
+      "two_values": "1.00000000000000000E+0",
+      "all_distances": "1.00000000000000000E+0"
+    },
+    {
+      "half": 4,
+      "reverse": "1/10",
+      "newest": "9.93158108657363501E-1",
+      "genuine_order": "8.82822158366205383E-1",
+      "opposite_order": "9.26959943454342111E-7",
+      "two_values": "9.39700838087429430E-1",
+      "all_distances": "8.61144511751933918E-1"
+    },
+    {
+      "half": 4,
+      "reverse": "1/4",
+      "newest": "9.29752066115702479E-1",
+      "genuine_order": "6.22396011201420668E-1",
+      "opposite_order": "5.80561437060310088E-4",
+      "two_values": "7.93781162488901031E-1",
+      "all_distances": "5.89201557270678232E-1"
+    },
+    {
+      "half": 4,
+      "reverse": "9/20",
+      "newest": "6.18036901237230643E-1",
+      "genuine_order": "1.77421585282921783E-1",
+      "opposite_order": "4.91374657552308730E-2",
+      "two_values": "5.05504384389576270E-1",
+      "all_distances": "1.71849104851770863E-1"
+    },
+    {
+      "half": 4,
+      "reverse": "49/100",
+      "newest": "5.23984012022893301E-1",
+      "genuine_order": "1.13344749761040448E-1",
+      "opposite_order": "8.77422016231562288E-2",
+      "two_values": "4.59603928292032606E-1",
+      "all_distances": "1.12480533765377019E-1"
+    },
+    {
+      "half": 4,
+      "reverse": "1/2",
+      "newest": "5.00000000000000000E-1",
+      "genuine_order": "1.00000000000000000E-1",
+      "opposite_order": "1.00000000000000000E-1",
+      "two_values": "4.50000000000000000E-1",
+      "all_distances": "1.00000000000000000E-1"
+    },
+    {
+      "half": 16,
+      "reverse": "0",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "1.00000000000000000E+0",
+      "opposite_order": "0",
+      "two_values": "1.00000000000000000E+0",
+      "all_distances": "1.00000000000000000E+0"
+    },
+    {
+      "half": 16,
+      "reverse": "1/10",
+      "newest": "9.99997618503332323E-1",
+      "genuine_order": "8.88886772002962118E-1",
+      "opposite_order": "1.14239765953962222E-21",
+      "two_values": "9.44442790627314140E-1",
+      "all_distances": "8.81944444444444554E-1"
+    },
+    {
+      "half": 16,
+      "reverse": "1/4",
+      "newest": "9.99228520404055247E-1",
+      "genuine_order": "6.66152352094403807E-1",
+      "opposite_order": "1.19479422047612643E-11",
+      "two_values": "8.32883306151202701E-1",
+      "all_distances": "6.45833343819356048E-1"
+    },
+    {
+      "half": 16,
+      "reverse": "9/20",
+      "newest": "8.25796499928038597E-1",
+      "genuine_order": "1.55267868271474978E-1",
+      "opposite_order": "1.32087772891739616E-3",
+      "two_values": "5.34413278549976487E-1",
+      "all_distances": "1.41957187256882556E-1"
+    },
+    {
+      "half": 16,
+      "reverse": "49/100",
+      "newest": "5.78134224127526930E-1",
+      "genuine_order": "4.59477101307692102E-2",
+      "opposite_order": "1.76776263718337351E-2",
+      "two_values": "4.21926817690224771E-1",
+      "all_distances": "4.44706232507131613E-2"
+    },
+    {
+      "half": 16,
+      "reverse": "1/2",
+      "newest": "5.00000000000000000E-1",
+      "genuine_order": "2.94117647058823529E-2",
+      "opposite_order": "2.94117647058823529E-2",
+      "two_values": "3.97058823529411765E-1",
+      "all_distances": "2.94117647058823529E-2"
+    },
+    {
+      "half": 128,
+      "reverse": "0",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "1.00000000000000000E+0",
+      "opposite_order": "0",
+      "two_values": "1.00000000000000000E+0",
+      "all_distances": "1.00000000000000000E+0"
+    },
+    {
+      "half": 128,
+      "reverse": "1/10",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "8.88888888888888889E-1",
+      "opposite_order": "3.63727390032741987E-156",
+      "two_values": "9.44444444444444444E-1",
+      "all_distances": "8.88020833333333333E-1"
+    },
+    {
+      "half": 128,
+      "reverse": "1/4",
+      "newest": "9.99999999999999996E-1",
+      "genuine_order": "6.66666666666666664E-1",
+      "opposite_order": "2.38395479597696935E-79",
+      "two_values": "8.33333333333333331E-1",
+      "all_distances": "6.64062500000000000E-1"
+    },
+    {
+      "half": 128,
+      "reverse": "9/20",
+      "newest": "9.99885652744218345E-1",
+      "genuine_order": "1.81797391409080134E-1",
+      "opposite_order": "1.45425499755774250E-16",
+      "two_values": "5.90870108890594690E-1",
+      "all_distances": "1.75426136365689019E-1"
+    },
+    {
+      "half": 128,
+      "reverse": "49/100",
+      "newest": "9.07010016970493432E-1",
+      "genuine_order": "3.57742841654245047E-2",
+      "opposite_order": "2.19033599666217562E-5",
+      "two_values": "4.94645122165327266E-1",
+      "all_distances": "3.21219428250939907E-2"
+    },
+    {
+      "half": 128,
+      "reverse": "1/2",
+      "newest": "5.00000000000000000E-1",
+      "genuine_order": "3.87596899224806202E-3",
+      "opposite_order": "3.87596899224806202E-3",
+      "two_values": "3.77906976744186047E-1",
+      "all_distances": "3.87596899224806202E-3"
+    },
+    {
+      "half": 512,
+      "reverse": "0",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "1.00000000000000000E+0",
+      "opposite_order": "0",
+      "two_values": "1.00000000000000000E+0",
+      "all_distances": "1.00000000000000000E+0"
+    },
+    {
+      "half": 512,
+      "reverse": "1/10",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "8.88888888888888889E-1",
+      "opposite_order": "8.36202543228848728E-615",
+      "two_values": "9.44444444444444444E-1",
+      "all_distances": "8.88671875000000000E-1"
+    },
+    {
+      "half": 512,
+      "reverse": "1/4",
+      "newest": "1.00000000000000000E+0",
+      "genuine_order": "6.66666666666666667E-1",
+      "opposite_order": "5.71525693603331393E-309",
+      "two_values": "8.33333333333333333E-1",
+      "all_distances": "6.66015625000000000E-1"
+    },
+    {
+      "half": 512,
+      "reverse": "9/20",
+      "newest": "9.99999999999877044E-1",
+      "genuine_order": "1.81818181818159463E-1",
+      "opposite_order": "5.35176948417868578E-59",
+      "two_values": "5.90909090909048992E-1",
+      "all_distances": "1.80220170454545455E-1"
+    },
+    {
+      "half": 512,
+      "reverse": "49/100",
+      "newest": "9.99428487932392733E-1",
+      "genuine_order": "3.91932740844605329E-2",
+      "opposite_order": "2.85067716975816552E-14",
+      "two_values": "5.19453759025335576E-1",
+      "all_distances": "3.73391545054120939E-2"
+    },
+    {
+      "half": 512,
+      "reverse": "1/2",
+      "newest": "5.00000000000000000E-1",
+      "genuine_order": "9.74658869395711501E-4",
+      "opposite_order": "9.74658869395711501E-4",
+      "two_values": "3.75730994152046784E-1",
+      "all_distances": "9.74658869395711501E-4"
+    }
+  ],
+  "sizes": [
+    {
+      "half": 4,
+      "best": {
+        "wall_probability": "2.70132291329401346E-1",
+        "two_given_encounter": "1.51169751182424508E-1",
+        "fraction_two_opposite": "1.63343325066415244E-1",
+        "per_fixed_opposite_pair": "1.02089578166509527E-2"
+      },
+      "dilute": {
+        "wall_probability": "2.50000000000000000E-3",
+        "two_given_encounter": "9.85093438085351807E-1",
+        "fraction_two_opposite": "4.97478188554643936E-5",
+        "per_fixed_opposite_pair": "3.10923867846652460E-6"
+      },
+      "fixed": {
+        "wall_probability": "1.00000000000000000E-1",
+        "two_given_encounter": "5.31441000000000000E-1",
+        "fraction_two_opposite": "5.94425089967633722E-2",
+        "per_fixed_opposite_pair": "3.71515681229771076E-3"
+      }
+    },
+    {
+      "half": 16,
+      "best": {
+        "wall_probability": "6.88708520560125188E-2",
+        "two_given_encounter": "1.17570308764359098E-1",
+        "fraction_two_opposite": "1.29554677457438199E-1",
+        "per_fixed_opposite_pair": "5.06072958818117966E-4"
+      },
+      "dilute": {
+        "wall_probability": "6.25000000000000000E-4",
+        "two_given_encounter": "9.81418934832178527E-1",
+        "fraction_two_opposite": "4.95617932479851796E-5",
+        "per_fixed_opposite_pair": "1.93600754874942108E-7"
+      },
+      "fixed": {
+        "wall_probability": "1.00000000000000000E-1",
+        "two_given_encounter": "4.23911582752162035E-2",
+        "fraction_two_opposite": "1.04918785811690121E-1",
+        "per_fixed_opposite_pair": "4.09839007076914536E-4"
+      }
+    },
+    {
+      "half": 128,
+      "best": {
+        "wall_probability": "8.65623421555493338E-3",
+        "two_given_encounter": "1.09892251455837366E-1",
+        "fraction_two_opposite": "1.21760392585777389E-1",
+        "per_fixed_opposite_pair": "7.43166458653426444E-6"
+      },
+      "dilute": {
+        "wall_probability": "7.81250000000000000E-5",
+        "two_given_encounter": "9.80351081359828552E-1",
+        "fraction_two_opposite": "4.95077324167047793E-5",
+        "per_fixed_opposite_pair": "3.02171218363676632E-9"
+      },
+      "fixed": {
+        "wall_probability": "1.00000000000000000E-1",
+        "two_given_encounter": "2.38559874472702656E-12",
+        "fraction_two_opposite": "3.90856498335320765E-10",
+        "per_fixed_opposite_pair": "2.38559874472241678E-14"
+      }
+    },
+    {
+      "half": 512,
+      "best": {
+        "wall_probability": "2.16531800484945842E-3",
+        "two_given_encounter": "1.09114843557545166E-1",
+        "fraction_two_opposite": "1.20969387699960054E-1",
+        "per_fixed_opposite_pair": "4.61461592483368127E-7"
+      },
+      "dilute": {
+        "wall_probability": "1.95312500000000000E-5",
+        "two_given_encounter": "9.80236771984202787E-1",
+        "fraction_two_opposite": "4.95019454344722481E-5",
+        "per_fixed_opposite_pair": "1.88834935891999237E-10"
+      },
+      "fixed": {
+        "wall_probability": "1.00000000000000000E-1",
+        "two_given_encounter": "1.72125274945971347E-47",
+        "fraction_two_opposite": "4.51216080754367129E-44",
+        "per_fixed_opposite_pair": "1.72125274945971347E-49"
+      }
+    }
+  ]
+}

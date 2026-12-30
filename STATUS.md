@@ -6,6 +6,16 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 38](research/38-fresh-events.md) tests whether stationary reversible dynamics can retain an outcome unpredictable from the preceding system state. Under reversal symmetry of the full labelled experiment, a fresh fact that stays the same on reversal leaves no readable evidence in the retained output. The quantum counterpart requires symmetry of the instrument branches.
+
+**How long can a directed record last?** For stationary Markov evolution normal in the specified variance metric, the sum of optimal squared correlations with one conditionally centred event over all subsequent snapshots is at most one. This includes a class of quantum channels and ordinary detailed balance. A different readout is allowed at each delay. A ring with a velocity that reverses under time reversal falls outside the normal class. Its sum can grow with ring size.
+
+**What do separated readers get?** Two moving walls can read the latest two colours perfectly in a selected sector. They still cannot tell whether the colour changed at the latest encounter. With a 45% probability of taking a reverse step, at large separations in a 256-site ring the chance of locating the newest entry is 99.99%. Keeping both genuine origins in order succeeds only 18.18% of the time.
+
+**What remains?** The walls share a constrained domain, a parity schedule and a supply of fair exchange partners. Their number is conserved. The input is new relative to the ring and already present in a larger reversible account. The model gives a relative chronology and leaves the thermodynamic direction, the formation of independent observers and conscious experience open. Test whether an interaction that creates and repairs the bodies can maintain this chronology when their common domain breaks.
+
+## Can separate bodies recognize a common cause?
+
 [Research note 37](research/37-living-traces.md) asks whether the interaction that binds matter can give separate pieces a verifiable common past. A reversible equilibrium of bonds and signs produces distinct pairs that respond to a single input. Conditional on the present bonds, every disconnected component has an independent fair sign. All the detached signs together give zero information about the event even on a graph with loops.
 
 **Which events reach both regions?** On one large tree, a chosen central event has a genuine detached copy on both sides with probability above 99.9999999%. Pool all independent component events and the fraction reaching those two regions falls below $10^{-154}$. That dramatic contrast comes from the imposed geometry.

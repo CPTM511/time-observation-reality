@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1130" viewBox="0 0 1280 1130" role="img" aria-labelledby="t d">
+<title id="t">Which two events do the colours remember?</title>
+<desc id="d">Two walls read the same colours, with the latest behind each wall. In the ring model with a 45 percent reverse step probability, locating the latest write succeeds 99.99 percent of the time. Retaining both correct origins in order succeeds only 18.18 percent of the time.</desc>
+<rect width="1280" height="1130" rx="16" fill="#eff4f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="43" y="60" text-anchor="start" font-weight="700" font-size="38" fill="#102e47">Which two events do the colours remember?</text>
+<text x="44" y="103" text-anchor="start" font-weight="400" font-size="24" fill="#405a70">An equilibrium ring viewed along its circumference. The left and right ends join.</text>
+<rect x="32" y="132" width="1216" height="391" rx="12" fill="white"/>
+<text x="62" y="221" text-anchor="start" font-weight="700" font-size="25" fill="#102e47">Collision</text>
+<rect x="214" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="241" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="276" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="303" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="338" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="365" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="400" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="427" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="462" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="489" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="524" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="551" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="586" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="613" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="648" y="189" width="55" height="50" rx="6" fill="#006553"/>
+<text x="675" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="710" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="737" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="772" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="799" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="834" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="861" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="896" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="923" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="958" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="985" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1020" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1047" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1082" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1109" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1144" y="189" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1171" y="223" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<path d="M644.5 182 L644.5 246" stroke="#102e47" stroke-width="6" stroke-linecap="round"/>
+<path d="M644.5 172 L573.5 172" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M573.5 172 L584.5 165" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M573.5 172 L584.5 179" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M706.5 182 L706.5 246" stroke="#102e47" stroke-width="6" stroke-linecap="round"/>
+<path d="M706.5 172 L777.5 172" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M777.5 172 L766.5 165" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M777.5 172 L766.5 179" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<text x="62" y="338" text-anchor="start" font-weight="700" font-size="25" fill="#102e47">Later</text>
+<rect x="214" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="241" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="276" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="303" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="338" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="365" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="400" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="427" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="462" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="489" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="524" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="551" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="586" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="613" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="648" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="675" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="710" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="737" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="772" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="799" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="834" y="306" width="55" height="50" rx="6" fill="#006553"/>
+<text x="861" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">B</text>
+<rect x="896" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="923" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="958" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="985" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1020" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1047" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1082" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1109" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<rect x="1144" y="306" width="55" height="50" rx="6" fill="#2c5d9c"/>
+<text x="1171" y="340" text-anchor="middle" font-weight="700" font-size="25" fill="white">A</text>
+<path d="M458.5 299 L458.5 363" stroke="#102e47" stroke-width="6" stroke-linecap="round"/>
+<path d="M458.5 289 L387.5 289" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M387.5 289 L398.5 282" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M387.5 289 L398.5 296" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M892.5 299 L892.5 363" stroke="#102e47" stroke-width="6" stroke-linecap="round"/>
+<path d="M892.5 289 L963.5 289" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M963.5 289 L952.5 282" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<path d="M963.5 289 L952.5 296" stroke="#102e47" stroke-width="4" stroke-linecap="round"/>
+<text x="63" y="411" text-anchor="start" font-weight="700" font-size="26" fill="#102e47">Each wall reads B behind it and A ahead.</text>
+<text x="63" y="453" text-anchor="start" font-weight="400" font-size="23" fill="#405a70">B is the new colour. A came from the previous collision at the opposite side of the ring.</text>
+<text x="63" y="491" text-anchor="start" font-weight="400" font-size="22" fill="#405a70">The erased colour at this collision could also have been B. Did it change? The ring cannot tell.</text>
+<rect x="32" y="544" width="1216" height="542" rx="12" fill="white"/>
+<text x="62" y="595" text-anchor="start" font-weight="700" font-size="30" fill="#102e47">Repeated visits can erase the previous event</text>
+<text x="62" y="637" text-anchor="start" font-weight="400" font-size="23" fill="#405a70">256 sites with two opposite velocities, observed at separations of at least 64 edges</text>
+<text x="64" y="691" text-anchor="start" font-weight="700" font-size="21" fill="#405a70">Reverse steps</text>
+<text x="264" y="691" text-anchor="start" font-weight="700" font-size="21" fill="#006553">Latest located</text>
+<text x="596" y="691" text-anchor="start" font-weight="700" font-size="21" fill="#2c5d9c">Both values right</text>
+<text x="926" y="691" text-anchor="start" font-weight="700" font-size="21" fill="#a04218">Both origins in order</text>
+<text x="65" y="740" text-anchor="start" font-weight="400" font-size="23" fill="#102e47">0%</text>
+<rect x="264" y="722" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="722" width="173.0" height="15" rx="1" fill="#006553"/>
+<text x="554" y="739" text-anchor="end" font-weight="400" font-size="21" fill="#006553">100.00%</text>
+<rect x="596" y="722" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="722" width="173.0" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="739" text-anchor="end" font-weight="400" font-size="21" fill="#2c5d9c">100.00%</text>
+<rect x="926" y="722" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="722" width="173.0" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="739" text-anchor="end" font-weight="400" font-size="21" fill="#a04218">100.00%</text>
+<text x="65" y="792" text-anchor="start" font-weight="400" font-size="23" fill="#102e47">10%</text>
+<rect x="264" y="774" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="774" width="173.0" height="15" rx="1" fill="#006553"/>
+<text x="554" y="791" text-anchor="end" font-weight="400" font-size="21" fill="#006553">100.00%</text>
+<rect x="596" y="774" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="774" width="163.38888888888889" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="791" text-anchor="end" font-weight="400" font-size="21" fill="#2c5d9c">94.44%</text>
+<rect x="926" y="774" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="774" width="153.77777777777777" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="791" text-anchor="end" font-weight="400" font-size="21" fill="#a04218">88.89%</text>
+<text x="65" y="844" text-anchor="start" font-weight="400" font-size="23" fill="#102e47">25%</text>
+<rect x="264" y="826" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="826" width="173.0" height="15" rx="1" fill="#006553"/>
+<text x="554" y="843" text-anchor="end" font-weight="400" font-size="21" fill="#006553">100.00%</text>
+<rect x="596" y="826" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="826" width="144.16666666666669" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="843" text-anchor="end" font-weight="400" font-size="21" fill="#2c5d9c">83.33%</text>
+<rect x="926" y="826" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="826" width="115.33333333333333" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="843" text-anchor="end" font-weight="400" font-size="21" fill="#a04218">66.67%</text>
+<rect x="50" y="864" width="1174" height="47" rx="5" fill="#fef1dc"/>
+<text x="65" y="896" text-anchor="start" font-weight="700" font-size="23" fill="#102e47">45%</text>
+<rect x="264" y="878" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="878" width="172.98021792474978" height="15" rx="1" fill="#006553"/>
+<text x="554" y="895" text-anchor="end" font-weight="700" font-size="21" fill="#006553">99.99%</text>
+<rect x="596" y="878" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="878" width="102.22052883807288" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="895" text-anchor="end" font-weight="700" font-size="21" fill="#2c5d9c">59.09%</text>
+<rect x="926" y="878" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="878" width="31.450948713770863" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="895" text-anchor="end" font-weight="700" font-size="21" fill="#a04218">18.18%</text>
+<text x="65" y="948" text-anchor="start" font-weight="400" font-size="23" fill="#102e47">49%</text>
+<rect x="264" y="930" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="930" width="156.91273293589538" height="15" rx="1" fill="#006553"/>
+<text x="554" y="947" text-anchor="end" font-weight="400" font-size="21" fill="#006553">90.70%</text>
+<rect x="596" y="930" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="930" width="85.57360613460162" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="947" text-anchor="end" font-weight="400" font-size="21" fill="#2c5d9c">49.46%</text>
+<rect x="926" y="930" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="930" width="6.188951160618439" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="947" text-anchor="end" font-weight="400" font-size="21" fill="#a04218">3.58%</text>
+<text x="65" y="1000" text-anchor="start" font-weight="400" font-size="23" fill="#102e47">50%</text>
+<rect x="264" y="982" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="264" y="982" width="86.5" height="15" rx="1" fill="#006553"/>
+<text x="554" y="999" text-anchor="end" font-weight="400" font-size="21" fill="#006553">50.00%</text>
+<rect x="596" y="982" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="596" y="982" width="65.37790697674419" height="15" rx="1" fill="#2c5d9c"/>
+<text x="886" y="999" text-anchor="end" font-weight="400" font-size="21" fill="#2c5d9c">37.79%</text>
+<rect x="926" y="982" width="173" height="15" rx="2" fill="#dce6ed"/>
+<rect x="926" y="982" width="0.6705426356589147" height="15" rx="1" fill="#a04218"/>
+<text x="1216" y="999" text-anchor="end" font-weight="400" font-size="21" fill="#a04218">0.39%</text>
+<text x="62" y="1052" text-anchor="start" font-weight="400" font-size="22" fill="#405a70">A correct guess can survive the loss of a genuine record. Percentages are rounded.</text>
+<text x="43" y="1117" text-anchor="start" font-weight="400" font-size="20" fill="#405a70">Mathematical model. The two walls are read locally and share extended domains. No observational data.</text>
+</g></svg>

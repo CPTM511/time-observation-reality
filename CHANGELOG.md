@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.38 · 2026-12-30
+
+[Can two moving boundaries remember a genuinely new event?](research/38-fresh-events.md) · [Release notes](releases/v0.2.0-alpha.38.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bound recall of a fresh distinction across delays for normal stationary Markov evolutions, including quantum instruments in the specified metric. Test whether reversal preserves the event itself.
+- Construct a reversible finite-speed law that exceeds the bound through velocity reversal and nonnormal dynamics. Count the selected sector, accidental agreements and the chance of recovering two consecutive events.
+- Add a complete derivation, figure, finite calculations and independent checks, with sources U339–U342.
+
 ## v0.2.0-alpha.37 · 2026-12-30
 
 [Can separate bodies recognize a common cause?](research/37-living-traces.md) · [Release notes](releases/v0.2.0-alpha.37.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

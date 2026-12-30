@@ -189,6 +189,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 37 · Can separate bodies recognize a common cause?]"
                         "(../../research/37-living-traces.md)")
+        if hid in ("H02", "H04", "H05", "H07", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 38 · Can two moving boundaries remember a genuinely new event?]"
+                        "(../../research/38-fresh-events.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

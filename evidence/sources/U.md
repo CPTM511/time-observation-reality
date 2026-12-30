@@ -3812,6 +3812,20 @@ E. Abbe and E. Boix Adserà · 2019, v1
 
 **Limits** · The local observation law and the probability of picking a responding pair in note 37 require separate arguments.
 
+## U339
+
+**[Quantum Operation Time Reversal](https://arxiv.org/abs/0706.3749)**
+
+G. E. Crooks · 2007, preprint
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · PDF page 2, stationary reverse of each Kraus operator and equation 10.
+
+**Supports** · Supplies the stationary dual used to compare quantum branches under reversal.
+
+**Limits** · The invariance of the labelled branches and independence from the input are separate hypotheses in note 38.
+
 ## U34
 
 **[Hypotheses testing by convex optimization](https://arxiv.org/pdf/1311.6765)**
@@ -3825,6 +3839,48 @@ A. Goldenshluger, A. Juditsky, A. Nemirovski · 2016
 **Supports** · The nearest point among the convex mean sets and the fixed covariance can be used to construct an affine test.
 
 **Limits** · The convexity of a set must be proven first. The centroid difference of the two normalized brightness periods cannot be directly treated as a linear functional.
+
+## U340
+
+**[Memory traces in dynamical systems](https://ganguli-gang.stanford.edu/pdf/08.Memory.pdf)**
+
+S. Ganguli, D. Huh and H. Sompolinsky · 2008
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Normal networks, equations 4 and 5.
+
+**Supports** · Establishes the spectral factors and unit sum for Fisher memory in a normal linear network.
+
+**Limits** · Note 38 uses a conditionally centred event and a transition on all observables. Its guessing bounds and the test of consecutive encounters require separate arguments.
+
+## U341
+
+**[The χ²-divergence and Mixing times of quantum Markov processes](https://arxiv.org/abs/1005.2358)**
+
+K. Temme, M. J. Kastoryano, M. B. Ruskai, M. M. Wolf and F. Verstraete · 2024, v3
+
+[H02](../claims/H02.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · PDF page 13, discussion preceding Definition 16 and that definition.
+
+**Supports** · Explains the dependence of quantum detailed balance on the metric used for the adjoint.
+
+**Limits** · The bound in note 38 specifies the real variance inner product on Hermitian observables. Branch symmetry has to be checked independently.
+
+## U342
+
+**[Non-Reversible Parallel Tempering: a Scalable Highly Parallel MCMC Scheme](https://arxiv.org/abs/1905.02939)**
+
+S. Syed, A. Bouchard-Côté, G. Deligiannidis and A. Doucet · 2021, preprint revision
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · PDF pages 12–13, comparison of random and deterministic even–odd kernels on a lifted space.
+
+**Supports** · Gives a precedent for altering reversibility and transport by changing the update schedule while retaining a stationary law.
+
+**Limits** · The ring dynamics, event marks, restricted sampling and two-write provenance scores in note 38 are different tests.
 
 ## U35
 

@@ -78,17 +78,19 @@ In a [study of which events spread](research/35-copying-geometry.md), two distan
 
 A [study of collisions and handoffs](research/36-shared-distance.md) counts how often different new events can reach two distant readers. Under a speed limit and a bound on shared information across each unit of a dividing surface, doubling the required separation cuts the leading rate bound by a factor of four.
 
+In a [model of breaking bonds](research/37-living-traces.md), a collection of separate pieces can contain genuine copies yet give exactly zero information about a chosen event. With an extra memory of two local bonds, two readers can recover the content together with at least 94.88% accuracy in one example. Identifying a specific genuine copy remains extremely unlikely.
+
 ## Current investigation
 
-**Can separate bodies recognize a common cause?**
+**Can moving matter remember something genuinely new?**
 
-Imagine a rock breaking apart. Some fragments really do carry a mark from one earlier event. Others happen to look the same. Could anyone who missed the break work out what happened?
+Two boundaries meet on a ring. A colour spreads between them as they move apart. At opposite sides of the ring, each boundary can tell us the last two colours in order. Yet even a reader who sees the entire ring has only a **50%** chance of telling whether the colour changed at the collision. The old colour at that site has gone.
 
-[The latest study](research/37-living-traces.md) gives a reversible model in which two distant regions are almost certain to contain genuine copies of a chosen event. Even when the readers pool **all** the detached pieces, they can guess the event’s sign only **50%** of the time. The rest of the pieces hide the true copies exactly.
+[The latest study](research/38-fresh-events.md) asks how this is possible. Play the movie backwards. The outgoing colour becomes the incoming one. Whether the colour changed is the same question either way. That distinction gives a limit on memory in a time-symmetric world. A second result bounds how long new information can remain readable in a class of classical and quantum systems.
 
-**What changes the answer?** Give each potential pair one extra bit recording whether its last two bonds were present. In the same example two readers can now **both** recover the sign at least **94.88%** of the time. Even with every current sign and bond in view as well, the chance of identifying a particular genuine pair is below one in 300 million. [See the three tests](research/README.md#can-separate-bodies-recognize-a-common-cause).
+**When does the record fail?** In one model with frequent changes of direction, the two boundaries identify where the latest colour was written **99.99%** of the time. Only **18.18%** of the time do they retain the two most recent writes in the right order. Repeated visits can overwrite an event. [See how the two tests come apart](research/README.md#can-two-moving-boundaries-remember-a-genuinely-new-event).
 
-This example uses a vast branching network, a collective change with unlimited reach and a specially chosen location. The extra bits carry an initial supply of order. Can the interaction that keeps a body together generate this evidence locally, let the body remember several ordinary events in sequence and give distant bodies a reason to call the same direction past?
+Both readers use the same extended material. The ring assumes a clock, a supply of exchange partners and a specific arrangement of moving boundaries. Can separate bodies form under their own interactions and keep a verifiable history after the link between them breaks?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

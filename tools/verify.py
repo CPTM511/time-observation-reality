@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import event_figure
 import trace_figure
 import distance_figure
 import copying_figure
@@ -95,6 +96,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert event_figure.render() == event_figure.OUT.read_text(), "Run python3 tools/event_figure.py"
     assert trace_figure.render() == trace_figure.OUT.read_text(), "Run python3 tools/trace_figure.py"
     assert distance_figure.render() == distance_figure.OUT.read_text(), "Run python3 tools/distance_figure.py"
     assert copying_figure.render() == copying_figure.OUT.read_text(), "Run python3 tools/copying_figure.py"
@@ -1516,6 +1518,119 @@ def reversible_archive():
             optimum = log(3)
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
+
+
+
+def event_memory():
+    """Check the kinetic model by a killed walk and solve the exit equations."""
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    from math import comb
+    d = read(EXP / "event_memory.json")
+    f = Fraction
+    for r in d["rings"]:
+        n = r["n"]
+        states = 2*sum(comb(n, m)*2**max(1, m) for m in range(n+1))
+        assert states == r["states"] and r["enlarged_inputs"] == states*2**(n//2)
+        assert r["changes"] == r["live"]*n*4*3**(n-2)*2**(n//2)
+    for r in d["flights"]:
+        assert r["ordered_pair_checks"] == 8*r["n"]**2
+    for r in d["projections"]:
+        n, e = r["n"], f(r["reverse"])
+        assert r["states"] == 2*n*n
+        # A colour is forgotten when a walk exits either end.
+        a = [1-e]+[f()]*(n-2)+[e]
+        for target in r["curve"]:
+            assert sum(t*t for t in a) == f(target)
+            a = [(1-e)*(a[i-1] if i else 0)+e*(a[i+1] if i+1 < n else 0) for i in range(n)]
+        if e == f(1, 2):
+            assert sum(map(f, r["curve"])) <= 1
+
+    # Assemble the four quantum output densities and then propagate the
+    # signed state by the unconditional channel, using only rational entries.
+    def density(b, s):
+        return ((1+f(s, 2)+f(b, 3))/2, f(b, 6), (1-f(s, 2)-f(b, 3))/2)
+
+    def apply(rho, marked=False):
+        ans = [f()]*3
+        for b, s in product((1, -1), repeat=2):
+            u, v, w = density(b, s)
+            assert u+w == 1 and u*w > v*v
+            coeff = rho[0 if s == 1 else 2]*(b if marked else 1)/2
+            ans = [t+coeff*m for t, m in zip(ans, (u, v, w))]
+        return ans
+
+    pi = [f(1, 2), f(), f(1, 2)]
+    assert apply(pi) == pi
+    v = apply(pi, True)
+    for target in d["qubit"]["squared"]:
+        assert v[0] == -v[2] and 4*(v[0]**2+v[1]**2) == f(target)
+        v = apply(v)
+    assert f(d["qubit"]["total"]) == sum(map(f, d["qubit"]["squared"]))+4*v[0]**2*4/3
+
+    def check(x, expected):
+        assert abs(D(x)-expected) <= D("6e-18")*abs(expected), (x, expected)
+
+    def exit_law(l, left):
+        # Tridiagonal elimination for the probability of exiting to the left.
+        # Reflect and solve again for very small right-exit probabilities.
+        upper, rhs = [], []
+        for i in range(l):
+            denom = 1+left*upper[-1] if i else 1
+            upper.append(-(1-left)/denom)
+            rhs.append(left*rhs[-1]/denom if i else left)
+        for j in range(l-2, -1, -1):
+            rhs[j] -= upper[j]*rhs[j+1]
+        return rhs
+
+    with localcontext() as ctx:
+        ctx.prec = 84
+        for row in d["delays"]:
+            k = row["delay"]
+            u = D(k)/(k+1)
+            bound = u**k*(1-u)
+            check(row["sharp_squared"], bound)
+            check(row["normal_accuracy"], (1+bound.sqrt())/2)
+        for row in d["races"]:
+            l, fwd = row["half"], 1-f(row["reverse"])
+            p = D(fwd.numerator)/fwd.denominator
+            a = exit_law(l, p)
+            b = exit_law(l, 1-p)[::-1]
+            assert max(abs(x+y-1) for x, y in zip(a, b)) < D("1e-74")
+            far = range(l//4, 3*l//4)
+            latest = sum(a[j] for j in far)/len(far)
+            other = sum(b[j] for j in far)/len(far)
+            good, swapped = latest*a[-1], other*b[0]
+            check(row["newest"], latest)
+            check(row["genuine_order"], good)
+            check(row["opposite_order"], swapped)
+            check(row["all_distances"], sum(a)*a[-1]/l)
+            # Count exact matches of the two reports, including accidents.
+            accuracy = D(0)
+            for x, y, old in product((1, -1), repeat=3):
+                for prob, word in ((good, (x, y)), (swapped, (y, x)),
+                                   (latest*b[-1], (x, old)), (other*a[0], (y, old))):
+                    if word == (x, y):
+                        accuracy += prob/8
+            check(row["two_values"], accuracy)
+
+        for row in d["sizes"]:
+            l = row["half"]
+            p = D(1)/l
+            for _ in range(15):
+                p -= (l*p-1-(1-p)**(2*l))/(l+2*l*(1-p)**(2*l-1))
+            for key, prob in (("best", p), ("fixed", D("0.1")), ("dilute", D("0.01")/l)):
+                q = 1-prob
+                # Two sectors of zero walls. Sum the binomial counts of
+                # configurations with a specified wall pair occupied.
+                odds = prob/q
+                z = 1+(1+odds)**(2*l)
+                weight = odds**2/z
+                check(row[key]["wall_probability"], prob)
+                check(row[key]["fraction_two_opposite"], l*l*weight)
+                check(row[key]["per_fixed_opposite_pair"], weight)
+                check(row[key]["two_given_encounter"], 1/(1+odds)**(2*l-2))
+    print("Research note 38 | verified delayed recall, stationary counts, two-event order and quantum outputs.")
 
 
 
@@ -3024,6 +3139,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    event_memory()
     living_traces()
     shared_distance()
     copying_geometry()

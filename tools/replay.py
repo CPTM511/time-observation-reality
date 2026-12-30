@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    memory = model("event_memory")
+    assert memory == json.loads((base / "event_memory.json").read_text())
+    print("Research note 38 | innovation bounds, kinetic reversal and two-event histories reproduced")
     traces = model("living_traces")
     assert traces == json.loads((base / "living_traces.json").read_text())
     print("Research note 37 | cluster dynamics, local flags and origin bounds reproduced")

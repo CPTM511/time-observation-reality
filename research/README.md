@@ -522,6 +522,18 @@ Suppose every piece of material in a connected group takes on the same new sign.
 
 [Read the derivation](37-living-traces.md) · [Inspect the finite checks](../experiments/living_traces.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can two moving boundaries remember a genuinely new event?
+
+Consider two questions about a collision. What colour came out of it? Did the colour change? The first question depends on which way the movie runs. The second has the same answer under reversal.
+
+![Two moving walls carry the recent colours. More frequent reverse steps erase the previous write even when the newest is easy to locate.](../figures/fresh-events.svg)
+
+**Where is the memory?** A colour introduced at one contact spreads at finite speed. Two moving edges of the same domain can each read the latest two colours. The old value replaced at the contact has left the ring, so even a perfect picture cannot tell us whether that value changed.
+
+**Where does the arrow come from?** A local direction of motion tells each reader which side to read first. Reversing the whole movie also reverses that direction. The model gives us no reason to favour one overall orientation.
+
+[Read the derivation](38-fresh-events.md) · [Inspect the calculations](../experiments/event_memory.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.
