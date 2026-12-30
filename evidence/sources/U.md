@@ -3756,6 +3756,62 @@ A. Kundu, A. Dhar and S. Sabhapandit · 2019, preprint
 
 **Limits** · The identity of record carriers across a collision depends on a choice of tracer. The cited gas does not supply the new port rule.
 
+## U335
+
+**[Rapid mixing of Swendsen-Wang and single-bond dynamics in two dimensions](https://arxiv.org/abs/1202.6321)**
+
+M. Ullrich · 2012, v1
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Random-cluster and spin joint law and Swendsen–Wang construction on PDF pp. 2–3.
+
+**Supports** · Gives the component colouring and conditional bond laws behind the equilibrium example.
+
+**Limits** · The reversible exchanges, controlled sign intervention and detached-pair test in note 37 are additional specifications.
+
+## U336
+
+**[Broadcasting on Trees and the Ising Model](https://users.cms.caltech.edu/~schulman/Papers/evansKPS00Ising.pdf)**
+
+W. Evans, C. Kenyon, Y. Peres and L. J. Schulman · 2000
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorems 1.1–1.3 and the independent cluster construction following Theorem 1.1.
+
+**Supports** · Provides the tree representation and reconstruction comparison with a noisy binary broadcast.
+
+**Limits** · Observing boundary values differs from inferring the previous membership of a particular detached body.
+
+## U337
+
+**[Robust reconstruction on trees is determined by the second eigenvalue](https://arxiv.org/abs/math/0406447)**
+
+S. Janson and E. Mossel · 2004
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Theorems 1.2 and 1.4 and the definitions of robust reconstruction.
+
+**Supports** · Separates reconstruction with additional observation noise from transmission through the tree.
+
+**Limits** · The present preparation budget concerns independent registers with distance-dependent bias and two former bonds per candidate.
+
+## U338
+
+**[Subadditivity Beyond Trees and the Chi-Squared Mutual Information](https://arxiv.org/abs/1902.02431)**
+
+E. Abbe and E. Boix Adserà · 2019, v1
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorems 1.2–1.3 and Corollary 1.4 on path and percolation bounds.
+
+**Supports** · Provides context for combining independent observations through squared posterior means.
+
+**Limits** · The local observation law and the probability of picking a responding pair in note 37 require separate arguments.
+
 ## U34
 
 **[Hypotheses testing by convex optimization](https://arxiv.org/pdf/1311.6765)**

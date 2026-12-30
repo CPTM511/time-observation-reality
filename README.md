@@ -76,17 +76,19 @@ In a [study of complete material replacement](research/34-renewed-bodies.md), th
 
 In a [study of which events spread](research/35-copying-geometry.md), two distant marks have a 99% chance of sharing a cause in one example. Pick a cause first and its chance of leaving marks that far apart is below 0.1%. Long-lived families of copies appear in many more observations.
 
+A [study of collisions and handoffs](research/36-shared-distance.md) counts how often different new events can reach two distant readers. Under a speed limit and a bound on shared information across each unit of a dividing surface, doubling the required separation cuts the leading rate bound by a factor of four.
+
 ## Current investigation
 
-**How often can a new event leave two distant records?**
+**Can separate bodies recognize a common cause?**
 
-Imagine a collision. Two particles fly apart. Each hands its record to another particle. By the time we look, both original carriers have gone. Can the replacements tell us what happened?
+Imagine a rock breaking apart. Some fragments really do carry a mark from one earlier event. Others happen to look the same. Could anyone who missed the break work out what happened?
 
-[The latest study](research/36-shared-distance.md) finds a limit that applies even if many particles work together. When signals have a speed limit and the shared information across each unit of a dividing surface is bounded, doubling the required distance cuts the leading upper bound on the rate of new, independently readable pairs of records by a factor of four. This counts distinct facts with sufficiently small errors.
+[The latest study](research/37-living-traces.md) gives a reversible model in which two distant regions are almost certain to contain genuine copies of a chosen event. Even when the readers pool **all** the detached pieces, they can guess the event’s sign only **50%** of the time. The rest of the pieces hide the true copies exactly.
 
-**A working example reveals the cost.** In a reversible gas, both replacement carriers read correctly on **99.996%** of qualifying trials at a separation of at least 8,191 steps. Count every collision, including failures to reach that distance on time, and only **1.83%** succeed. [See how the two numbers fit together](research/README.md#how-often-can-a-new-event-leave-two-distant-records).
+**What changes the answer?** Give each potential pair one extra bit recording whether its last two bonds were present. In the same example two readers can now **both** recover the sign at least **94.88%** of the time. Even with every current sign and bond in view as well, the chance of identifying a particular genuine pair is below one in 300 million. [See the three tests](research/README.md#can-separate-bodies-recognize-a-common-cause).
 
-The example needs a dilute gas, stable transmission conditions and a supplied clock. Reversing the complete history gives an equally good account of the marks. Can the same interaction create the carriers, maintain the paths and let both readers identify the event and its place in time without being told where to look?
+This example uses a vast branching network, a collective change with unlimited reach and a specially chosen location. The extra bits carry an initial supply of order. Can the interaction that keeps a body together generate this evidence locally, let the body remember several ordinary events in sequence and give distant bodies a reason to call the same direction past?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

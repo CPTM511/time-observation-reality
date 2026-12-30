@@ -510,6 +510,18 @@ Two carriers can pass a record to two replacements. The farther apart the report
 
 [Read the derivation](36-shared-distance.md) · [Inspect the finite checks](../experiments/shared_distance.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can separate bodies recognize a common cause?
+
+Suppose every piece of material in a connected group takes on the same new sign. Links break and form again. Some pairs now sit on their own. If changing an earlier input would have changed both signs on a pair, we count it as a genuine copy.
+
+![Detached pairs can look identical even when only one responded to the event. A local flag makes the aggregate informative.](../figures/living-traces.svg)
+
+**Why does looking at more pieces fail?** For the equilibrium in this example, the complete list of separate pieces has exactly the same distribution for either sign of the chosen event. The link needed to interpret a mark has disappeared.
+
+**What if a pair remembers its last two links?** Many weak memories together can reveal a value that none of the readers can trace to an individual pair with confidence. The preparation required across all these memories grows even as the bias of each extra bit shrinks. A second mechanism can imitate those marks by guessing the former links from the present state.
+
+[Read the derivation](37-living-traces.md) · [Inspect the finite checks](../experiments/living_traces.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

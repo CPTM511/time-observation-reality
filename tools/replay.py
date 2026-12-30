@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    traces = model("living_traces")
+    assert traces == json.loads((base / "living_traces.json").read_text())
+    print("Research note 37 | cluster dynamics, local flags and origin bounds reproduced")
     distance = model("shared_distance")
     assert distance == json.loads((base / "shared_distance.json").read_text())
     print("Research note 36 | collision law, separated records, damage and handoff order reproduced")

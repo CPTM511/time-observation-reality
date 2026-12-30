@@ -1,10 +1,20 @@
 # Research assessment
 
-**29 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**30 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 37](research/37-living-traces.md) asks whether the interaction that binds matter can give separate pieces a verifiable common past. A reversible equilibrium of bonds and signs produces distinct pairs that respond to a single input. Conditional on the present bonds, every disconnected component has an independent fair sign. All the detached signs together give zero information about the event even on a graph with loops.
+
+**Which events reach both regions?** On one large tree, a chosen central event has a genuine detached copy on both sides with probability above 99.9999999%. Pool all independent component events and the fraction reaching those two regions falls below $10^{-154}$. That dramatic contrast comes from the imposed geometry.
+
+**What does memory buy?** A noisy bit about the last two bonds of each possible pair can restore reliable collective reading. In the same example, accurate local flags let both readers recover the event with probability at least 94.88%. Even an investigator given all the current signs and links and the local flags has less than one chance in 300 million of naming a genuine pair. For this family of independent registers the required initial entropy deficit for sustained reading grows exponentially with depth.
+
+**What remains?** The interaction acts on entire components at once. The pairs are temporary. A reconstruction produced after the fact matches the marked observations, and reversing the base history preserves its law. A shared value gives no sequence or preferred orientation. The next test should require finite-speed interactions to maintain an object and give it a locally checkable history of ordinary events, with all the resources for writing included. The connection to quantum outcomes and experience remains open.
+
+## How often can a new event leave two distant records?
 
 [Research note 36](research/36-shared-distance.md) counts how often an independent event can have two sufficiently accurate, separate reports. At a finite signal speed, the two readers' possible sources occupy opposite sides of many spatial divisions for many earlier layers. If the shared information per unit dividing surface is bounded in the ensemble used, the resulting rate per volume is at most proportional to the inverse square of separation. This applies in any fixed lattice dimension under the stated assumptions. A moving record model attains that scaling in one dimension.
 

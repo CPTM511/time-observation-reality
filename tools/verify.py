@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import trace_figure
 import distance_figure
 import copying_figure
 import renewal_body_figure
@@ -94,6 +95,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert trace_figure.render() == trace_figure.OUT.read_text(), "Run python3 tools/trace_figure.py"
     assert distance_figure.render() == distance_figure.OUT.read_text(), "Run python3 tools/distance_figure.py"
     assert copying_figure.render() == copying_figure.OUT.read_text(), "Run python3 tools/copying_figure.py"
     assert renewal_body_figure.render() == renewal_body_figure.OUT.read_text(), "Run python3 tools/renewal_body_figure.py"
@@ -1517,6 +1519,102 @@ def reversible_archive():
 
 
 
+def living_traces():
+    """Construct the posterior from Gibbs weights and test a small detached forest."""
+    from collections import Counter
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    data = read(EXP / "living_traces.json")
+    f = Fraction
+    for case in data["dynamics"]:
+        m = case["edges"]
+        # A matched edge gives two compatible bond states of total weight three.
+        states = sum(2**k for k in ([2]*2+[1]*4+[0]*2 if m == 2 else [3]*2+[1]*6))
+        mass = sum(3**k for k in ([2]*2+[1]*4+[0]*2 if m == 2 else [3]*2+[1]*6))
+        assert (states, states**2, mass*8*6**(2*m)) == (
+            case["states"], case["positive_flows"], case["weight"])
+        assert case["paired_inputs"] == states*8
+        assert case["changed_at_site_2"] == (16 if m == 2 else 96)*case["live"]
+
+    # Two pendant pairs on the same vertex. Enumerate the joint equilibrium
+    # spin weights, then condition both snapshots on the spins.
+    for t in (f(1, 2), f(1)):
+        visible, marked, history, current = (Counter() for _ in range(4))
+        edges = ((0, 1), (1, 2), (0, 3), (3, 4))
+        for spins in product((-1, 1), repeat=5):
+            x = spins[0]
+            eq = [spins[i] == spins[j] for i, j in edges]
+            for old in product(*[range(1+same) for same in eq]):
+                for now in product(*[range(1+same) for same in eq]):
+                    p = f(2**sum(old), 2*4**4)
+                    for i, j, same in zip(old, now, eq):
+                        p *= (1-t)*(i == j)+t*(f(2**j, 3) if same else 1)
+                    body = tuple(spins[k+1] if now[k:k+2] == (0, 1) else 0 for k in (0, 2))
+                    flags = tuple(2*int(all(old[k:k+2]))-1 for k in (0, 2))
+                    visible[now, body, x] += p
+                    y = tuple(s*m for s, m in zip(body, flags))
+                    marked[x, y] += p
+                    current[spins, now] += p
+                    history[spins, now, old] += p
+        assert sum(visible.values()) == 1
+        for w, body, x in visible:
+            assert visible[w, body, x] == visible[w, body, -x]
+        for (s, w, o), mass in history.items():
+            prob = current[s, w]
+            for (i, j), u, v in zip(edges, w, o):
+                a = (1-t)*u+f(2, 3)*t*(s[i] == s[j])
+                prob *= a if v else 1-a
+            assert mass == prob
+        z = f(1, 4)*t/3*(1-t/3)
+        assert sum(x*sum(y)*p for (x, y), p in marked.items()) == 4*z
+        assert sum(sum(y)**2*p for (_, y), p in marked.items()) == f(1, 2)+8*z*z
+
+    def check(x, y):
+        assert abs(D(x)-y) <= D("6e-19")*max(abs(y), D("1e-700")), (x, y)
+
+    with localcontext() as ctx:
+        ctx.prec = 82
+        for r in data["trees"]:
+            b, n, p, t = r["b"], r["n"], D(r["theta"]), D(r["turnover"])
+            a, u, d = 2*p/(1+p), p*(1-p), n-1
+            close = t*(1-a)
+            z = p*p*close*(1-close)
+            check(r["old_and_detached"], z)
+            # Work from path failure rather than success.
+            miss = 1-z
+            for _ in range(d):
+                miss = 1-p+p*miss**b
+            hit = 1-miss**b
+            check(r["both_have_copy"], hit**2)
+            size = 1+2*(b*(b**n-1)//(b-1)+b**n)
+            assert size == int(r["sites"])
+            check(r["fraction_of_events"], hit**2/(size-p*(size-1)))
+            check(r["expected_copies"], b**n*p**d*z)
+            check(r["select_upper"], a*t*(1-close)**n)
+            check(r["marked_select_upper"], (1-close)**d)
+            opt = min(D(1), (1+p)/((n+1)*(1-p)))
+            check(r["best_turnover"], opt)
+            check(r["uniform_upper"], a*opt*(1-opt*(1-a))**n)
+            for name, test in r["memory"].items():
+                growth = (b*p*p)**d
+                h = min(D(1), {"exact": D(1), "scaled": 4/growth.sqrt(), "weaker": 1/growth}[name])
+                check(test["bias"], h)
+                check(test["squared_bias_sum"], b**n*h*h)
+                # Propagate the unnormalized conditional mean and variance of
+                # the sum. Random parent signs add variance at every level.
+                mu, variance = 2*b*h*z, b*(u-(2*h*z)**2)
+                information = sum((h*z)**2/(u/2+e*h*(z-u/2)) for e in (-1, 1))*b
+                for _ in range(d):
+                    variance = b*(variance+mu*mu*(1-p*p))
+                    mu *= b*p
+                    information *= b*p*p
+                acc = (1+mu*mu/(variance+mu*mu))/2
+                check(test["success_lower"], acc)
+                check(test["both_lower"], acc*acc)
+                check(test["advantage_upper"], min(D(1), information.sqrt())/2)
+    print("Research note 37 | checked detached signs, former bonds, event frequencies and memory costs.")
+
+
 def shared_distance():
     """Independent finite records, direct sums and a two-reader game."""
     from collections import Counter
@@ -2926,6 +3024,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    living_traces()
     shared_distance()
     copying_geometry()
     renewed_bodies()

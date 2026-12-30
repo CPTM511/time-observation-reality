@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–36 clone with `--branch v0.2.0-alpha.36`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–37 clone with `--branch v0.2.0-alpha.37`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 37](research/37-living-traces.md) | Sum equilibrium flows with the sign change active and removed. Compare survival, ability to select an old copy and content recovery with noisy registers. | Exact integer flows and rational channels. Tree bounds at 64 and 96 decimal digits. Independent enumeration of two pairs and conditional variance propagation at 82 digits. No observations. |
 | [Research note 36](research/36-shared-distance.md) | Invert all 100 local inputs and both schedules on four-cell rings. Compare 512 paired histories. Compute the rate, accuracy and ordering tests for two distant carriers. | Exact counts, rational cuts and Arb at 192 and 288 bits. Independent finite Gibbs sums, local strategy enumeration and direct integration over discrete encounter times. No observations. |
 | [Research note 35](research/35-copying-geometry.md) | Enumerate connected graphs through six sites, solve all 81 ring states, sweep cubic grids and compute the spread and age of shared events. | Exact rational checks and Arb at 192 and 288 bits. The verifier independently counts stationary currents, brackets meeting transforms and solves a second hitting recurrence. No observations. |
 | [Research note 34](research/34-renewed-bodies.md) | Enumerate marked transitions through seven units, certify the finite coexisting sample, and bound common origins and retention without imports. | Rational calculations and Arb at 192 and 288 bits. The verifier labels the donors, solves a second race for the limiting probability and checks all 2,048 intervals in the handoff comparison. No physical observations. |

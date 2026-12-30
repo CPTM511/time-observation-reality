@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.37 · 2026-12-30
+
+[Can separate bodies recognize a common cause?](research/37-living-traces.md) · [Release notes](releases/v0.2.0-alpha.37.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Show why an equilibrium collection of detached components can have no information about a fresh sign even when many members respond to a change of input. Count ordinary events separately from the event at a chosen centre.
+- Bound the chance of identifying one genuine pair. Calculate the preparation required for separate readers to recover the content with a noisy bit about two local bonds. Compare a history reconstructed after the fact and reverse the protocol.
+- Add a complete derivation, figure, checks of equilibrium flows and posteriors, two evaluations of the tree bounds and sources U335–U338.
+
 ## v0.2.0-alpha.36 · 2026-12-29
 
 [How often can a new event leave two distant records?](research/36-shared-distance.md) · [Release notes](releases/v0.2.0-alpha.36.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
