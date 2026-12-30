@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1090" viewBox="0 0 1280 1090" role="img" aria-labelledby="t d">
+<title id="t">Who knows when to read the record?</title>
+<desc id="d">In the model the dial turns during contact, diffuses or stays locked. The motion changes whether the answer is new but leaves all statistics of one detached trip unchanged. Both readers succeed in 80.96 percent of eligible inspections, 16.78 percent of all splits. At a random detached time one guess with full information is at most 50.431 percent accurate.</desc>
+<rect width="1280" height="1090" rx="16" fill="#eef3f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="58" text-anchor="start" font-weight="700" font-size="39" fill="#132f45">Who knows when to read the record?</text>
+<text x="43" y="100" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">Two spatial dimensions, 512 dial positions. The question is which half the pointer occupied at the split.</text>
+<rect x="32" y="129" width="1216" height="218" rx="12" fill="white"/>
+<text x="63" y="177" text-anchor="start" font-weight="700" font-size="25" fill="#132f45">Contact</text>
+<text x="63" y="218" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">One shared dial</text>
+<text x="63" y="255" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">The split gives each</text>
+<text x="63" y="288" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">carrier its own copy.</text>
+<circle cx="399" cy="239" r="58" fill="#ead9cf" stroke="#132f45" stroke-width="2"/>
+<path d="M341 239 a58 58 0 0 1 116 0Z" fill="#8fd0bd" stroke="#132f45" stroke-width="2"/>
+<path d="M399 239 v-50" stroke="#132f45" stroke-width="5" stroke-linecap="round" transform="rotate(31 399 239)"/>
+<circle cx="399" cy="239" r="4.5" fill="#132f45"/>
+<path d="M481 239 H537 L627 191 H737 l-12 -7 m0 14 l12 -7" fill="none" stroke="#435b70" stroke-width="3.5"/>
+<circle cx="796" cy="191" r="40" fill="#ead9cf" stroke="#132f45" stroke-width="2"/>
+<path d="M756 191 a40 40 0 0 1 80 0Z" fill="#8fd0bd" stroke="#132f45" stroke-width="2"/>
+<path d="M796 191 v-32" stroke="#132f45" stroke-width="5" stroke-linecap="round" transform="rotate(4 796 191)"/>
+<circle cx="796" cy="191" r="4.5" fill="#132f45"/>
+<path d="M481 239 H537 L627 287 H737 l-12 -7 m0 14 l12 -7" fill="none" stroke="#435b70" stroke-width="3.5"/>
+<circle cx="796" cy="287" r="40" fill="#ead9cf" stroke="#132f45" stroke-width="2"/>
+<path d="M756 287 a40 40 0 0 1 80 0Z" fill="#8fd0bd" stroke="#132f45" stroke-width="2"/>
+<path d="M796 287 v-32" stroke="#132f45" stroke-width="5" stroke-linecap="round" transform="rotate(58 796 287)"/>
+<circle cx="796" cy="287" r="4.5" fill="#132f45"/>
+<text x="905" y="177" text-anchor="start" font-weight="700" font-size="25" fill="#132f45">After separation</text>
+<text x="905" y="219" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">The two pointers wander.</text>
+<text x="905" y="255" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">In this example both stay</text>
+<text x="905" y="290" text-anchor="start" font-weight="400" font-size="23" fill="#435b70">in the upper half.</text>
+<rect x="32" y="367" width="1216" height="323" rx="12" fill="white"/>
+<text x="62" y="418" text-anchor="start" font-weight="700" font-size="30" fill="#132f45">Was the answer already there?</text>
+<text x="63" y="457" text-anchor="start" font-weight="400" font-size="21" fill="#435b70">Replay only the motion during contact, keeping its initial state and duration. How often does the answer change?</text>
+<text x="65" y="507" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">Directed motion</text>
+<rect x="310" y="487" width="705" height="20" rx="3" fill="#e2eaf1"/>
+<rect x="310" y="487" width="630.481570077" height="20" rx="3" fill="#00665a"/>
+<text x="1194" y="507" text-anchor="end" font-weight="700" font-size="24" fill="#00665a">44.72%</text>
+<text x="65" y="556" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">Diffusion</text>
+<rect x="310" y="536" width="705" height="20" rx="3" fill="#e2eaf1"/>
+<rect x="310" y="536" width="191.882718645" height="20" rx="3" fill="#255698"/>
+<text x="1194" y="556" text-anchor="end" font-weight="700" font-size="24" fill="#255698">13.61%</text>
+<text x="65" y="605" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">Locked dial</text>
+<rect x="310" y="585" width="705" height="20" rx="3" fill="#e2eaf1"/>
+<text x="1194" y="605" text-anchor="end" font-weight="700" font-size="24" fill="#a4411f">0.00%</text>
+<text x="63" y="657" text-anchor="start" font-weight="400" font-size="20" fill="#435b70">The scale ends at 50%, the limit for two independent draws. All three rules give the same detached trip statistics.</text>
+<rect x="32" y="710" width="1216" height="323" rx="12" fill="white"/>
+<text x="62" y="761" text-anchor="start" font-weight="700" font-size="30" fill="#132f45">How much can a reader recover?</text>
+<text x="62" y="813" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">Eligible inspections</text>
+<text x="62" y="876" text-anchor="start" font-weight="700" font-size="47" fill="#00665a">80.96%</text>
+<text x="62" y="920" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">Both read the split correctly</text>
+<text x="62" y="954" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">given no reunion and a gap</text>
+<text x="62" y="988" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">of at least 32 along one axis.</text>
+<text x="470" y="813" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">All splits</text>
+<text x="470" y="876" text-anchor="start" font-weight="700" font-size="47" fill="#255698">16.78%</text>
+<text x="470" y="920" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">The trip meets both tests</text>
+<text x="470" y="954" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">and both carriers read</text>
+<text x="470" y="988" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">the split correctly.</text>
+<text x="864" y="813" text-anchor="start" font-weight="700" font-size="23" fill="#132f45">Random detached time</text>
+<text x="864" y="876" text-anchor="start" font-weight="700" font-size="47" fill="#a4411f">50.431%</text>
+<text x="864" y="920" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">Upper bound for one guess</text>
+<text x="864" y="954" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">using the entire current state.</text>
+<text x="864" y="988" text-anchor="start" font-weight="400" font-size="22" fill="#435b70">A fair guess scores 50%.</text>
+<text x="43" y="1072" text-anchor="start" font-weight="400" font-size="20" fill="#435b70">Model probabilities, rounded. The first two samples use a delay measured from the split. The third has no such cue.</text>
+</g></svg>

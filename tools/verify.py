@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import separation_memory_figure
 import event_figure
 import trace_figure
 import distance_figure
@@ -96,6 +97,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert separation_memory_figure.render() == separation_memory_figure.OUT.read_text(), "Run python3 tools/separation_memory_figure.py"
     assert event_figure.render() == event_figure.OUT.read_text(), "Run python3 tools/event_figure.py"
     assert trace_figure.render() == trace_figure.OUT.read_text(), "Run python3 tools/trace_figure.py"
     assert distance_figure.render() == distance_figure.OUT.read_text(), "Run python3 tools/distance_figure.py"
@@ -1518,6 +1520,164 @@ def reversible_archive():
             optimum = log(3)
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
+
+
+
+def after_separation():
+    """Recheck contact energies, phase modes and delayed observation without NumPy."""
+    from itertools import product
+    from math import sin, cos, exp, fsum, log, pi, ceil
+    from cmath import sqrt as csqrt
+    data = read(EXP / "after_separation.json")
+    for r in data["gates"]:
+        v = r["n"]**2
+        assert r["states"] == 2*v*(v+1)
+        bound = {True: 4, False: 5, None: 3}[r["live"]]
+        assert r["transitions"] == 2*v*(9*v+1+bound)
+        assert Fraction(r["mass"]) == 2*v*(v+Fraction(7, 4))
+    # A directed three-cycle, with a probability 1/2 of switching at every label.
+    f = (1, 0, -1)
+    forward, backward = [[Fraction(4*f[i]+2*f[(i+d) % 3]+f[(i-d) % 3], 7)
+                          for i in range(3)] for d in (1, -1)]
+    assert forward != backward
+    for d, prediction in ((1, forward), (-1, backward)):
+        assert all(2*prediction[i] == f[i]+prediction[(i+d) % 3] for i in range(3))
+        assert sum(x*x for x in prediction)/2 == Fraction(1, 7)
+        assert sum(x*y for x, y in zip(prediction, f))/2 == Fraction(5, 14)
+
+    # Solve for the probability of leaving on -- after entering at ++.
+    # A mismatch is equally likely to hit either boundary by spin reversal
+    # and exchanging the two parts. Try joint resets and separate ones.
+    for row in data["boundary"]:
+        u = Fraction(row["activity"])
+        for joint in (True, False):
+            loop = u/4 if joint else Fraction()
+            mixed = u/2 if joint else u
+            # Other events return immediately to ++.
+            q = (loop+mixed/2)/(1+loop*2+mixed)
+            assert q == Fraction(row["change"])
+            assert 2*q/(1-2*q) == Fraction(row["odds"])
+
+    def check(label, value):
+        assert isclose(float(t[label]), value, rel_tol=3e-8, abs_tol=1e-18), (n, m, label, value, t[label])
+
+    for t in data["trials"]:
+        n, m, r = t["n"], t["space"]+1, t["distance"]
+        x, y = n**-1.25, n**-1.5
+        assert r == ceil(.5/sqrt(m*y))
+        check("bound_time", 1/x)
+        check("delay", (1-y)/y)
+        flux = 1/(1/x+4*n**m)
+        gap = (1-cos(2*pi/n))/(4*m)
+        check("ordinary_upper", .5+.25/sqrt(4*n**m*gap))
+        check("per_tick", flux)
+        check("before_deadline", ceil(1/y)*flux)
+        # Diagonalize the two velocity modes over the complex numbers.
+        # A conjugate pair gives a real quadratic expression for each age.
+        modes = []
+        live = slow = 0.
+        for k in range(1, n//2, 2):
+            z = 2*pi*k/n
+            w = 8/(n*sin(z/2))**2
+            a, b, v = (1+cos(z))/2, 1/n, sin(z)/2
+            slow += w*x/(1-(1-x)*a*a)
+            h = csqrt(v*v-b*b).real
+            t0 = complex(a-b, h)
+            total = x/(1-(1-x)*abs(t0)**2)
+            diff = x/(1-(1-x)*t0**2)
+            live += w*((total+diff.real)/2+b/h*diff.imag+
+                       (b*b+v*v)/(h*h)*(total-diff.real)/2)
+            modes.append((k, w, (1-cos(z))/(2*m)))
+        check("live", live)
+        check("passive", slow)
+        check("change_live", (1-live)/2)
+        check("change_passive", (1-slow)/2)
+
+        # Integrate the inverse denominator by a Laplace transform on a log
+        # grid. The angular sum has half-integer modes for an odd phase tilt.
+        c = (1-y)/(2*m)
+        a0 = [1-cos(2*pi*j/n) for j in range(n)]
+        ah = [cos(2*pi*(j+.5)/n) for j in range(n//2)]
+        grid = []
+        for i in range(-216, ceil(log(68/y)/.18)+1):
+            s = exp(.18*i)
+            a = fsum(exp(-s*c*v) for v in a0)/n
+            grid.append((s*c, .18*s*exp(-s*y)*a**(m-1), a))
+        g0 = fsum(u*a for _, u, a in grid)
+        den = 1+(1-y)*g0/4
+        check("survival", 1/den)
+        # Sum the indicator of distant points in real Fourier modes.
+        far = [n-2*r+1]+[-sin((2*r-1)*pi*j/n)/sin(pi*j/n) for j in range(1, n)]
+        def distant(b):
+            return y/n*fsum(w/(y+(1-y)*b+c*v) for w, v in zip(far, a0))
+
+        hit = distant(0)/den
+        check("reach", hit)
+        ab = ax = 0.
+        omitted = 0.
+        for k, w, cost in modes:
+            ab += w*distant(cost)/den
+            value = w*distant(cost/2)
+            if abs(value) < 1e-14:
+                omitted += abs(value)
+                continue
+            rho = cos(pi*k/n)
+            terms = [1-rho*a for a in ah]
+            gk = fsum(u*fsum(exp(-s*v) for v in terms)*2/n for s, u, _ in grid)
+            ax += value/(1+(1-y)*gk/4)
+        assert omitted < 2e-11
+        correct = (hit+ab+2*ax)/4
+        check("conditional_both", correct/hit)
+        check("fraction_all", correct)
+        check("credited_rate", flux*correct)
+
+    # Smallest torus. No spectral formulas. Propagate the spatial difference
+    # and each of the two phases, dropping reunited paths before inspection.
+    t = data["trials"][0]
+    n, m, r = t["n"], t["space"]+1, t["distance"]
+    assert (n, m) == (8, 2)
+    y = n**-1.5
+    states = list(product(range(n), repeat=3))
+    neighbours = []
+    for i, a, b in states:
+        targets = []
+        for j in range(3):
+            for step in (-1, 1):
+                row = [i, a, b]
+                row[j] = (row[j]+step) % n
+                targets.append((row[0]*n*n+row[1]*n+row[2], (2 if j == 0 else 1)/16))
+        targets.append((i*n*n+a*n+b, .25 if i == 0 and a == b else .5))
+        neighbours.append(targets)
+    p = [2/n if i == 0 and a == b and a < n//2 else 0. for i, a, b in states]
+    alive = both = reach = 0.
+    for _ in range(720):
+        alive += y*sum(p)
+        for (i, a, b), v in zip(states, p):
+            if r <= i <= n-r:
+                reach += y*v
+                if a < n//2 and b < n//2:
+                    both += y*v
+        p = [(1-y)*sum(p[j]*w for j, w in neighbours[i]) for i in range(n**3)]
+    assert sum(p) < 1e-13
+    for label, value in (("survival", alive), ("reach", reach), ("fraction_all", both)):
+        check(label, value)
+    # Resolve the next join without the reflection and exchange reductions.
+    ordinary = data["ordinary"]
+    assert ordinary["states"] == len(states)
+    target = [(.25 if a < n//2 else -.25) if i == 0 and a == b else 0.
+              for i, a, b in states]
+    u = [0.]*len(states)
+    for _ in range(850):
+        u = [v+fsum(u[j]*w for j, w in adj) for v, adj in zip(target, neighbours)]
+    sq = fsum(v**2 for v in u)/len(u)
+    success = .5+.5*fsum(map(abs, u))/len(u)
+    corr = 4*fsum(tar*w for tar, w in zip(target, u))/n
+    for key, number in (("optimal", success), ("squared", sq), ("exit_correlation", corr)):
+        assert abs(number-Fraction(ordinary[key])) < 1e-12
+    gap = (1-cos(2*pi/n))/(4*m)
+    assert gap*sq <= corr*(1-corr)/256
+    assert success < float(t["ordinary_upper"])
+    print("Research note 39 | checked spontaneous contacts, tilted walks, two readers and phase dynamics.")
 
 
 
@@ -3139,6 +3299,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    after_separation()
     event_memory()
     living_traces()
     shared_distance()

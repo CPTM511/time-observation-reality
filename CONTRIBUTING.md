@@ -62,6 +62,7 @@ python tools/copying_figure.py
 python tools/distance_figure.py
 python tools/trace_figure.py
 python tools/event_figure.py
+python tools/separation_memory_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

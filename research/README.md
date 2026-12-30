@@ -534,6 +534,18 @@ Consider two questions about a collision. What colour came out of it? Did the co
 
 [Read the derivation](38-fresh-events.md) · [Inspect the calculations](../experiments/event_memory.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can matter write a shared record and keep it after separation?
+
+A shared dial becomes two local dials when a pair separates. Each carrier can later report the half of the circle its own pointer occupies. For a while the two readings can tell us what happened at the split.
+
+![Directed, diffusive and locked contacts give the same detached readings. A check scheduled from the split can find reliable pairs that a random snapshot misses.](../figures/after-separation.svg)
+
+**Did contact write the answer?** One possible rule admits only matching dials and keeps them locked. Another moves the pointer while the carriers are together. Watch either pair from the split until its next meeting and the two laws give identical statistics. Replaying the contact from the same entry state for the same duration exposes the difference.
+
+**How does a reader know when to look?** Quick returns make up many meetings. Long journeys take up much of the time. The two ways of selecting a record give sharply different results even when a reader at an ordinary time can examine the whole system.
+
+[Read the derivation](39-after-separation.md) · [Inspect the calculations](../experiments/after_separation.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

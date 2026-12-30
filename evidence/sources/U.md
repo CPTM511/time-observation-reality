@@ -3882,6 +3882,76 @@ S. Syed, A. Bouchard-Côté, G. Deligiannidis and A. Doucet · 2021, preprint re
 
 **Limits** · The ring dynamics, event marks, restricted sampling and two-write provenance scores in note 38 are different tests.
 
+## U343
+
+**[Kron Reduction of Graphs with Applications to Electrical Networks](https://arxiv.org/abs/1102.2950)**
+
+F. Dörfler and F. Bullo · 2011
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and section I on Schur complements and graph Laplacians.
+
+**Supports** · Gives the electrical network method for reducing an interior to a set of boundary vertices.
+
+**Limits** · Does not assert the comparison of changes at random switches or supply the physical interface in note 39.
+
+## U344
+
+**[Variance Reduction using Nonreversible Langevin Samplers](https://arxiv.org/abs/1506.04934)**
+
+A. B. Duncan, T. Lelièvre and G. A. Pavliotis · 2015, preprint revision
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Lemma 3, equation 28.
+
+**Supports** · Provides the symmetric part of an inverse for a symmetric operator plus a skew perturbation.
+
+**Limits** · The stochastic sampling problem differs from the finite contact and exit equations of note 39.
+
+## U345
+
+**[Designing the Optimal Bit: Balancing Energetic Cost, Speed and Reliability](https://arxiv.org/abs/1702.04950)**
+
+A. Deshpande, M. Gopalkrishnan, T. E. Ouldridge and N. S. Jones · 2017, preprint revision
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Discussion of reliability time and erasing a bit, PDF pages 3–5.
+
+**Supports** · Distinguishes reliable storage from changing a memory quickly and relates both to the physics of a controlled bit.
+
+**Limits** · The control protocol assumes resources. It gives no prediction for a spontaneous split or a conscious subject.
+
+## U346
+
+**[Lifting Markov Chains To Mix Faster: Limits and Opportunities](https://arxiv.org/abs/1705.08253)**
+
+S. Apers, F. Ticozzi and A. Sarlette · 2017
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H18](../claims/H18.md)
+
+**Location** · Example 1 on the lifted cycle.
+
+**Supports** · Shows why adding a direction of motion can change mixing on a cycle.
+
+**Limits** · Mixing by itself gives neither a memory of the latest contact nor a preferred time direction.
+
+## U347
+
+**[Random Walks on Lattices. Influence of Competing Reaction Centers on Diffusion-Controlled Processes](https://arxiv.org/abs/1711.00955)**
+
+E. Abad, T. Abil, A. Santos and J. J. Kozak · 2018, preprint revision
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 3 on generating functions for walks and trapping.
+
+**Supports** · Develops a periodic lattice calculation for return and trapping under diffusion.
+
+**Limits** · Note 39 also tracks two separate moving phases, a partially reactive contact and distance at a random observation time.
+
 ## U35
 
 **[Self-normalized processes: exponential inequalities, moment bounds and iterated logarithm laws](https://arxiv.org/pdf/math/0410102)**

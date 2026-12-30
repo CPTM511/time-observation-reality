@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    separated = model("after_separation")
+    assert separated == json.loads((base / "after_separation.json").read_text())
+    print("Research note 39 | stationary contact, release, distance and memory reproduced")
     memory = model("event_memory")
     assert memory == json.loads((base / "event_memory.json").read_text())
     print("Research note 38 | innovation bounds, kinetic reversal and two-event histories reproduced")

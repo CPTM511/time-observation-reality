@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 39 · Can matter write a shared record and keep it after separation?](../research/39-after-separation.md) | [Contact, separation and two ways to sample a record](after_separation.py) · [Results](after_separation.json) · [Figure](../tools/separation_memory_figure.py) |
 | [Research note 38 · Can two moving boundaries remember a genuinely new event?](../research/38-fresh-events.md) | [Events, moving walls and quantum readout](event_memory.py) · [Results](event_memory.json) · [Figure](../tools/event_figure.py) |
 | [Research note 37 · Can separate bodies recognize a common cause?](../research/37-living-traces.md) | [Reversible clusters, detached pairs and noisy registers](living_traces.py) · [Results](living_traces.json) · [Figure](../tools/trace_figure.py) |
 | [Research note 36 · How often can a new event leave two distant records?](../research/36-shared-distance.md) | [Scattering, separation and local chronology](shared_distance.py) · [Results](shared_distance.json) · [Figure](../tools/distance_figure.py) |

@@ -80,17 +80,19 @@ A [study of collisions and handoffs](research/36-shared-distance.md) counts how 
 
 In a [model of breaking bonds](research/37-living-traces.md), a collection of separate pieces can contain genuine copies yet give exactly zero information about a chosen event. With an extra memory of two local bonds, two readers can recover the content together with at least 94.88% accuracy in one example. Identifying a specific genuine copy remains extremely unlikely.
 
+[Two moving boundaries](research/38-fresh-events.md) can read the two latest colours of a shared domain. Even a complete snapshot cannot tell whether the latest collision changed the colour. Which facts survive depends on what counts as the same event when time is reversed.
+
 ## Current investigation
 
-**Can moving matter remember something genuinely new?**
+**Can separate pieces of matter recognize their own shared past?**
 
-Two boundaries meet on a ring. A colour spreads between them as they move apart. At opposite sides of the ring, each boundary can tell us the last two colours in order. Yet even a reader who sees the entire ring has only a **50%** chance of telling whether the colour changed at the collision. The old colour at that site has gone.
+Two objects meet, turn a shared dial and split. Each takes a copy of the dial. Later, can they tell which half of the circle the pointer was in when they parted?
 
-[The latest study](research/38-fresh-events.md) asks how this is possible. Play the movie backwards. The outgoing colour becomes the incoming one. Whether the colour changed is the same question either way. That distinction gives a limit on memory in a time-symmetric world. A second result bounds how long new information can remain readable in a class of classical and quantum systems.
+In [a reversible model](research/39-after-separation.md), the answer depends on **who chooses when to look**. Schedule a check from every split. In one example both objects read the answer correctly in **80.96%** of checks that find them far enough apart without a reunion. Only **16.78%** of all splits meet those conditions and give two correct answers. Look instead at a random time when the objects are separate. Even a reader with the whole present state gets at most **50.431%** for a single guess.
 
-**When does the record fail?** In one model with frequent changes of direction, the two boundaries identify where the latest colour was written **99.99%** of the time. Only **18.18%** of the time do they retain the two most recent writes in the right order. Repeated visits can overwrite an event. [See how the two tests come apart](research/README.md#can-two-moving-boundaries-remember-a-genuinely-new-event).
+There is also a way to get exactly the same evidence after separation without writing anything new. Let only objects that already agree join, and lock the dial while they are together. [See the comparison](research/README.md#can-matter-write-a-shared-record-and-keep-it-after-separation).
 
-Both readers use the same extended material. The ring assumes a clock, a supply of exchange partners and a specific arrangement of moving boundaries. Can separate bodies form under their own interactions and keep a verifiable history after the link between them breaks?
+The model assumes the carriers, a grid and the rule for splitting. Reversing the experiment gives equally good evidence about a future meeting. The next test is whether the same interaction can build the carriers and give them a way to recognize when and where a record came from, without an outside clock.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

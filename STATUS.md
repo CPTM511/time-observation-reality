@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 39](research/39-after-separation.md) separates three questions. Could the event have been different with the same starting state and duration? Do separate carriers remember the outcome? Can they find the record at an ordinary time without a cue from the event?
+
+**What changed?** One stationary reversible model lets a contact end completely, leaving two mobile carriers. In two or more spatial dimensions a positive fraction of splits can yield distant readings with conditional accuracy approaching one. At a stationary detached time even a reader of the whole system loses the ability to recover the last answer as size increases, in every dimension tested analytically. Both results concern a single pair in a growing volume.
+
+**What forces the difference?** A sharp inequality compares how readily a mark can change during contact and during storage. A second inequality bounds the recoverable information at an ordinary time using the mean duration of separation and the relaxation rate of the detached states. It also limits the fraction of times that an internal reader can select for accurate guesses. Motion with a preferred velocity does not by itself evade this second bound.
+
+**What would distinguish the mechanism?** Locking the dial at contact preserves the statistics of every single detached journey. At fixed entry and duration, resampling only the motion during contact changes the answer 44.72% of the time with directed rotation, 13.61% with diffusion and never under locking in a 512-position example. Evidence from across contact can distinguish these laws. An isolated record cannot.
+
+**What remains?** The model assumes a grid, potential carriers, a matching coordinate, stochastic choices and a common step. The reversed test works just as well. Neither a new physical origin of the random choices nor an arrow shared by observers nor conscious experience has been established. Test whether material repair at fixed density can itself provide accurate local evidence of the source and age of two successive events. Count false histories and ordinary times as well as successes after a selected event.
+
+## Can moving boundaries remember a fresh event?
+
 [Research note 38](research/38-fresh-events.md) tests whether stationary reversible dynamics can retain an outcome unpredictable from the preceding system state. Under reversal symmetry of the full labelled experiment, a fresh fact that stays the same on reversal leaves no readable evidence in the retained output. The quantum counterpart requires symmetry of the instrument branches.
 
 **How long can a directed record last?** For stationary Markov evolution normal in the specified variance metric, the sum of optimal squared correlations with one conditionally centred event over all subsequent snapshots is at most one. This includes a class of quantum channels and ordinary detailed balance. A different readout is allowed at each delay. A ring with a velocity that reverses under time reversal falls outside the normal class. Its sum can grow with ring size.

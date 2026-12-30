@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.39 · 2026-12-30
+
+[Can matter write a shared record and keep it after separation?](research/39-after-separation.md) · [Release notes](releases/v0.2.0-alpha.39.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Derive a sharp comparison for changing a mark during contact and retaining it until reunion. Bound recall at an ordinary time, including when a reader selects times from the current state.
+- Give a reversible example with fresh, distant readings after a split and vanishing predictive advantage at a random detached time. Remove all motion of the shared dial and match the entire following journey in distribution.
+- Add the derivation, figure, calculations, independent checks and sources U343–U347. Update the comparison across all eight directions.
+
 ## v0.2.0-alpha.38 · 2026-12-30
 
 [Can two moving boundaries remember a genuinely new event?](research/38-fresh-events.md) · [Release notes](releases/v0.2.0-alpha.38.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
