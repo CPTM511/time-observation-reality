@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1020" viewBox="0 0 1280 1020" role="img" aria-labelledby="t d">
+<title id="t">Two routes can agree on a history in either direction</title>
+<desc id="d">The long route starts at tick zero and returns at six. The short route starts at one and returns at five. Both turn at three. In a separate example with simultaneous starts, 62.5 percent match, 37.5 percent use both current inputs and 25 percent work for all four inputs.</desc>
+<rect width="1280" height="1020" rx="16" fill="#eef3f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="59" font-size="41" font-weight="700" text-anchor="start" fill="#102f46">Can two routes carry the same history?</text>
+<text x="46" y="101" font-size="24" font-weight="400" text-anchor="start" fill="#435e72">Two independent fair bits travel to two separate terminals. Both routes bring the signal back.</text>
+<rect x="32" y="133" width="1216" height="418" rx="14" fill="white"/>
+<text x="65" y="183" font-size="30" font-weight="700" text-anchor="start" fill="#102f46">A shorter round trip calls for a later start</text>
+<text x="65" y="222" font-size="23" font-weight="400" text-anchor="start" fill="#435e72">The two trips differ by two ticks. Delaying the second launch by one tick aligns the turns.</text>
+<rect x="684" y="253" width="72" height="192" rx="10" fill="#d9f1e9"/>
+<text x="68" y="284" font-size="22" font-weight="400" text-anchor="start" fill="#435e72">Tick</text>
+<text x="270" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">0</text>
+<path d="M270 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="420" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">1</text>
+<path d="M420 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="570" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">2</text>
+<path d="M570 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="720" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">3</text>
+<path d="M720 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="870" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">4</text>
+<path d="M870 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="1020" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">5</text>
+<path d="M1020 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="1170" y="284" font-size="23" font-weight="700" text-anchor="middle" fill="#102f46">6</text>
+<path d="M1170 302 v132" stroke="#9eb8c4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="68" y="344" font-size="24" font-weight="700" text-anchor="start" fill="#295b99">6 ticks</text>
+<path d="M270 337 H1170" stroke="#295b99" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="270" cy="337" r="10" fill="#295b99"/>
+<circle cx="1170" cy="337" r="10" fill="#295b99"/>
+<rect x="706" y="323" width="28" height="28" rx="3" fill="#295b99"/>
+<text x="68" y="420" font-size="24" font-weight="700" text-anchor="start" fill="#00685d">4 ticks</text>
+<path d="M420 413 H1020" stroke="#00685d" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="420" cy="413" r="10" fill="#00685d"/>
+<circle cx="1020" cy="413" r="10" fill="#00685d"/>
+<rect x="706" y="399" width="28" height="28" rx="3" fill="#00685d"/>
+<text x="270" y="474" font-size="22" font-weight="400" text-anchor="middle" fill="#102f46">Launch</text>
+<text x="420" y="474" font-size="22" font-weight="400" text-anchor="middle" fill="#102f46">Launch</text>
+<text x="720" y="474" font-size="22" font-weight="700" text-anchor="middle" fill="#102f46">Both turn</text>
+<text x="1020" y="474" font-size="22" font-weight="400" text-anchor="middle" fill="#102f46">Return</text>
+<text x="1170" y="474" font-size="22" font-weight="400" text-anchor="middle" fill="#102f46">Return</text>
+<text x="66" y="521" font-size="22" font-weight="700" text-anchor="start" fill="#00685d">With 1% independent errors on the delayed copies, both terminals read the pair correctly 98.01% of the time.</text>
+<rect x="32" y="573" width="1216" height="342" rx="14" fill="white"/>
+<text x="65" y="622" font-size="30" font-weight="700" text-anchor="start" fill="#102f46">What if both signals leave at the same tick?</text>
+<text x="65" y="660" font-size="23" font-weight="400" text-anchor="start" fill="#435e72">A reversible rule that attains the matching limit sometimes routes an older bit. All trials count.</text>
+<text x="67" y="719" font-size="23" font-weight="700" text-anchor="start" fill="#102f46">Both values match</text>
+<rect x="465" y="697" width="585" height="28" rx="5" fill="#e8eef2"/>
+<rect x="465" y="697" width="365.625" height="28" rx="5" fill="#295b99"/>
+<text x="1197" y="720" font-size="28" font-weight="700" text-anchor="end" fill="#295b99">62.5%</text>
+<text x="67" y="786" font-size="23" font-weight="700" text-anchor="start" fill="#102f46">Both come from the new inputs</text>
+<rect x="465" y="764" width="585" height="28" rx="5" fill="#e8eef2"/>
+<rect x="465" y="764" width="219.375" height="28" rx="5" fill="#00685d"/>
+<text x="1197" y="787" font-size="28" font-weight="700" text-anchor="end" fill="#00685d">37.5%</text>
+<text x="67" y="853" font-size="23" font-weight="700" text-anchor="start" fill="#102f46">Every alternative input works</text>
+<rect x="465" y="831" width="585" height="28" rx="5" fill="#e8eef2"/>
+<rect x="465" y="831" width="146.25" height="28" rx="5" fill="#a84423"/>
+<text x="1197" y="854" font-size="28" font-weight="700" text-anchor="end" fill="#a84423">25%</text>
+<text x="65" y="894" font-size="21" font-weight="400" text-anchor="start" fill="#435e72">The last test varies both new bits while keeping the previous state and random choices fixed.</text>
+<text x="49" y="961" font-size="24" font-weight="700" text-anchor="start" fill="#102f46">Reversing the history exchanges launches and returns. The same two turns still coincide.</text>
+<text x="50" y="995" font-size="23" font-weight="400" text-anchor="start" fill="#435e72">The timing relation alone cannot select a past.</text>
+</g>
+</svg>

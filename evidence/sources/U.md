@@ -4036,6 +4036,62 @@ O. Derzhko and J. Richter · 2006
 
 **Limits** · The quantum spin application is separate from the free carriers, thermal repair and source identification in note 40.
 
+## U353
+
+**[Information Symmetries in Irreversible Processes](https://arxiv.org/abs/1107.2168)**
+
+C. J. Ellison, J. R. Mahoney, R. G. James, J. P. Crutchfield and J. Reichardt · 2011
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract on stationary processes and hidden Markov representations.
+
+**Supports** · Studies reversibility and information in observed histories with hidden structure.
+
+**Limits** · The transformation of launch times requires a physical reversal of both sets of travelling slots.
+
+## U354
+
+**[Entropy production and fluctuation theorems for Langevin processes under continuous non-Markovian feedback control](https://arxiv.org/abs/1401.0771)**
+
+T. Munakata and M. L. Rosinberg · 2014
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract on the delay and reverse process.
+
+**Supports** · Demonstrates why feedback delay matters in relating reversal to dissipation.
+
+**Limits** · The feedback setting does not give the discrete timing bound or a heat cost for the conditional divergences in note 41.
+
+## U355
+
+**[Information Processing Capacity of Dynamical Systems](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400147/)**
+
+J. Dambre, D. Verstraeten, B. Schrauwen and S. Massar · 2012
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Theorems 4 and 7 on capacity and fading memory.
+
+**Supports** · Bounds the total capacity for orthogonal functions of an input history read with linear combinations of state signals.
+
+**Limits** · The finite memory inequality in note 41 uses mutual information and allows abstention and arbitrary measurements of a fixed record.
+
+## U356
+
+**[Efficient Coding for Multi-source Networks using Gács-Körner Common Information](https://arxiv.org/abs/1601.06882)**
+
+S. Salamatian, A. Cohen and M. Médard · 2016
+
+[H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Page 2, definition 2 and the following common information decomposition.
+
+**Supports** · Identifies the common part through connected components of a joint support graph.
+
+**Limits** · The network coding problem does not impose the independent forward and reverse relay laws compared here.
+
 ## U36
 
 **[On marginally resolved objects in optical interferometry](https://arxiv.org/pdf/astro-ph/0304259)**

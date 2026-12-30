@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.41 · 2026-12-31
+
+[How can two routes carry the same history?](research/41-return-times.md) · [Release notes](releases/v0.2.0-alpha.41.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bound access to old innovations for a fixed finite reader. Allow separate regions to search for their own recorders in a uniform product ensemble.
+- Derive a timing prediction from the reversal of two return paths, attain the simultaneous bound and separate correct answers from causal transmission. Compare delayed copies with independent signals and recirculation.
+- Test independent relay changes in both directions, repair by replacement and the information required across a narrow region. Update the eight directions, figure, verification and sources U353–U356.
+
 ## v0.2.0-alpha.40 · 2026-12-30
 
 [Can a reversible world give its records a direction?](research/40-oriented-memory.md) · [Release notes](releases/v0.2.0-alpha.40.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import return_time_figure
 import phase_memory_figure
 import separation_memory_figure
 import event_figure
@@ -98,6 +99,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert return_time_figure.render() == return_time_figure.OUT.read_text(), "Run python3 tools/return_time_figure.py"
     assert phase_memory_figure.render() == phase_memory_figure.OUT.read_text(), "Run python3 tools/phase_memory_figure.py"
     assert separation_memory_figure.render() == separation_memory_figure.OUT.read_text(), "Run python3 tools/separation_memory_figure.py"
     assert event_figure.render() == event_figure.OUT.read_text(), "Run python3 tools/event_figure.py"
@@ -1523,6 +1525,79 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def return_times():
+    """Count compatible histories without building a stationary transition table."""
+    from itertools import product
+    from math import comb, log2
+    f = Fraction
+    data = read(EXP/"return_times.json")
+    assert data["independent"] == {"policies": 5**4, "best": "1/2"}
+    assert len(data["paths"]) == 8
+
+    # A string of mismatches with j runs gives 2**j distinct short
+    # strings. Two initial long bits fix the remaining long values.
+    def support(length):
+        return 4*sum(comb(length+1, 2*j)*2**j for j in range((length+1)//2+1))
+
+    # Draw the pair of old alternatives, a starting branch and a fallback.
+    # Keep these fixed when changing both new inputs.
+    counts = [0, 0, 0]
+    for a, b, direct, reserve in product(range(2), repeat=4):
+        good = 0
+        for u, v in product(range(2), repeat=2):
+            left = u if direct else a
+            copy = reserve if u == a else direct
+            right = v if copy else b
+            good += (u, v) == (left, right)
+            counts[1] += direct*copy
+        counts[0] += good
+        counts[2] += 4*(good == 4)
+    values = [f(data["routes"][k]) for k in ("correct", "both_direct", "all_interventions")]
+    assert [f(x, 64) for x in counts] == values == [f(5, 8), f(3, 8), f(1, 4)]
+
+    for row in data["paths"]:
+        r, rule = row["R"], row["rule"]
+        assert row["states"] == (support(r) if rule == "runs" else 4**(r+1))
+        edges = support(r+1) if rule == "runs" else 4**(r+2)
+        assert row["transitions"] == edges
+        # At equal launch the two error counts against the shifted streams
+        # are independent fair binomials under *uniform edge counting*.
+        matches = 4*comb(2*(r+1), r+1)
+        assert row["failed_reverse_edges"] == (edges-matches if rule == "immediate" else 0)
+        assert row["checked_inverse_inputs"] == (edges if rule == "delay" else 0)
+        chance, noisy = f(1, 4), f(99, 100)**2
+        success = [list(map(f, pair)) for pair in row["direct_and_best"]]
+        if rule == "runs":
+            assert success == [[values[0]]*2, [chance, f(1, 2)], [values[0]]*2]
+        else:
+            offset = {"immediate": 0, "delay": 1, "cut": 5}[rule]
+            for lag, pair in enumerate(success):
+                overlap = max(0, 2-abs(offset-lag))
+                assert pair == [noisy if offset == lag else chance,
+                                f(99, 100)**overlap*f(1, 2)**(2-overlap)]
+    assert len(data["overlap"]) == 30
+    for k, h, pairs, same in data["overlap"]:
+        assert pairs == 2**(k+min(h, k)) and f(same) == f(1, 2**k)
+    assert data["repair"] == {"inputs": 8*4, "repair": "1/8"}
+
+    def entropy(p):
+        return -p*log2(p)-(1-p)*log2(1-p)
+
+    for flip, end, kl in data["relay"]:
+        change = 2*f(flip)*(1-f(flip))
+        assert f(end) == f(1, 100)+f(98, 100)*change
+        assert abs(float(kl)-entropy(float(f(end)))+entropy(.01)) < 5.1e-13
+    for length, m, tv in data["terminal"]:
+        assert f(tv) == 1-f(1, 2**max(0, m+1-length))
+    for r, p, rank in data["separator"]:
+        assert rank == (1 if f(p) == f(1, 2) else 2**r)
+    assert 10*(1-entropy(.01)) > 9.19
+    assert 5*(2-entropy(.0199)-.0199*log2(3)) > 8
+    for n, prob, distance in data["density"]:
+        assert distance == 2*n+3 and f(prob) == (f(1, n)-f(1, n+1))/2
+    print("Research note 41 | checked timing, provenance, relay loss and separator costs.")
 
 
 def oriented_memory():
@@ -3408,6 +3483,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    return_times()
     oriented_memory()
     after_separation()
     event_memory()

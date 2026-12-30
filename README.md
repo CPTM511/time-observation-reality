@@ -84,15 +84,19 @@ In a [model of breaking bonds](research/37-living-traces.md), a collection of se
 
 In a [study of two objects after separation](research/39-after-separation.md), a check timed from the split can find two accurate copies. At a random time when the objects are separate, even a reader with the entire state gets at most 50.431% on a single guess in one example.
 
+A [study of spontaneous order](research/40-oriented-memory.md) gives distant recorders the same preference for one direction of time. That common order transmits **zero bits** about the new events in a distant row.
+
 ## Current investigation
 
-**Could distant observers agree on which way time runs without sharing a single memory?**
+**If two places remember the same events, what had to connect them?**
 
-[The latest study](research/40-oriented-memory.md) gives a way for this to happen. Two neighbouring objects meet, separate and keep the same sequence of events. Each replaces every piece used to store the sequence. Far away, another pair remembers a different encounter. A common pattern of motion can tell us which side of time both pairs favour. It reveals **zero bits** about the new symbols they recorded.
+Imagine two paths that carry signals out and back in six and four ticks. In [the latest study](research/41-return-times.md), reversing the motion leaves the whole history equally probable. Two consecutive fair bits launched at the same time on both paths can match at most **62.5%** of the time. A different rule copies each bit onto the shorter path one tick later, so the two signals reach their turns together. Even with 1% independent errors on the copies, the terminals can both recover the pair with **98.01%** accuracy.
 
-**How often do two objects really remember the same event?** In one model, 3.58% of neighbouring positions in a row hold two free objects facing one another with matching readings. Among those matches at least **97.09%** retain the same two events through replacement and repair in the favoured direction. One object looking only at its own state has just a **9.63%** chance of a qualifying partner ahead. [See how the samples differ](research/README.md#can-a-reversible-world-give-its-records-a-direction).
+![A one-tick delay aligns the two turns. In a separate example, matching the values is easier than passing a test that changes the inputs.](figures/return-times.svg)
 
-There is a cost to the shared direction. The law specifies how a common motion moves information through a contact. Let half the contacts use the opposite convention at random and the directional advantage disappears. The next question is whether the same interactions that sustain matter can carry **both the direction and the contents** of a common past across distance.
+**Could the records be old material going round again?** Yes. In the noiseless case even watching both terminals continuously gives identical statistics until a signal has time to go round. And both mechanisms work just as well with the motion reversed. The example establishes how two records could agree on a sequence while leaving the origin of a shared past open.
+
+A more demanding test asks where the paths came from. The working example stores a growing amount of shared information across a narrow junction. A simple local thermal equilibrium with a fixed number of states at that junction cannot sustain it for arbitrarily long routes. Next we want to see whether the same interaction can form separate bodies, create enough connections between them and let them identify new events on their own.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

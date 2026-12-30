@@ -1,10 +1,22 @@
 # Research assessment
 
-**30 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**31 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 41](research/41-return-times.md) asks whether the same reversible interactions could keep material structures intact and give them a common past. It tests new outcomes, return times and transfer through independent replacements. It also lets two regions search for their own recorders in a world with a uniform distribution over all elementary states.
+
+**Which explanation failed?** In that uniform product world, even arbitrary separate searches in two fixed regions give at most 50% joint success on two fair bits and at most 25% for the least successful word. In a more general fixed world, even with correlated regions, a finite present reader loses its advantage for arbitrarily old questions that were uniform given the earlier material history. Accurate reports can become rare.
+
+**Which explanation survived?** In a stationary model with two round trips the relative launch delay required to exceed the direct matching bound is half the difference in trip times. With a two-tick difference the bound for simultaneous launches of two fair bits is 62.5%. One delayed tick allows 98.01% joint recovery at 1% error per copy. Recirculating old material preserves every snapshot. With no errors the two terminal records can detect the difference only after a sufficiently long observation. The reflected history works equally well.
+
+**What must the matter supply?** Independent relay changes in both directions require perfectly distinguishable classes for any common signal. Replacing all three parts of a travelling majority can preserve it through actual repairs. The mechanism prescribes that protection. Ten independent aligned bits at 1% average error require at least 9.19 bits of shared information, more than a 256-state region can mediate if conditioning on it separates the two sides.
+
+**What remains?** The model supplies geometry, contacts, a tick, exchange partners and a structured stationary law. It gives no autonomous formation of observers, universal orientation, quantum outcome rule or account of experience. Test whether forming and renewing matter can itself supply enough paths for a nonzero rate of new common events. Compare a pure circulation of existing material and an ordered phase that communicates direction alone.
+
+## Can a reversible world give its records a direction?
 
 [Research note 40](research/40-oriented-memory.md) asks whether spontaneous order can orient the memories of separate pieces of matter. At an ordinary time in a finite-density model, a pair can retain a sequence of two fresh symbols after every storage piece has been replaced and every group has recovered from damage. No inspection time measured from the split is needed.
 

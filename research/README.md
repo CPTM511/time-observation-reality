@@ -558,6 +558,18 @@ Imagine replacing all the parts of a recorder. Each time a group of parts suffer
 
 [Read the derivation](40-oriented-memory.md) · [Inspect the calculations](../experiments/oriented_memory.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### How can two routes carry the same history?
+
+Two paths take six and four ticks to return. A copy sent down the shorter path one tick later can reach its turn at exactly the same moment. Reversing the journey preserves this alignment.
+
+![Two paths with a common turning time. At equal launch times a sharp example gives 62.5% matching, 37.5% direct transmission and 25% success for every alternative input.](../figures/return-times.svg)
+
+**What makes a match convincing?** Two records can give the correct sequence when one quietly used an older value. Change each of the two original inputs in turn and sometimes the agreement disappears. A stronger test keeps the other physical conditions fixed and tries all four possible sequences.
+
+**What would an observer know?** Even two observers comparing every reading cannot tell a noiseless fresh supply from an old sequence circulating for less than one complete trip. The model supplies the paths. The more independent events they carry together, the more information the arrangement of matter must support across the divide.
+
+[Read the derivation](41-return-times.md) · [Inspect the calculations](../experiments/return_times.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

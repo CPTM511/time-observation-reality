@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–40 clone with `--branch v0.2.0-alpha.40`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–41 clone with `--branch v0.2.0-alpha.41`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 41](research/41-return-times.md) | Run `python experiments/return_times.py`. Count local policies and reversible path probabilities. Vary the inputs, remove new arrivals, test independent relays and reduce the aligned probability matrices. Regenerate the figure with `python tools/return_time_figure.py`. | Both regions can report correctly in at most half the uniform example. At simultaneous launches one rule gives 5/8, 3/8 and 1/4 for agreement, direct transmission and response to every input. With one tick of delay the noisy copy gives 9801/10000. |
 | [Research note 40](research/40-oriented-memory.md) | Run `python experiments/oriented_memory.py`. Count matched neighbours, actual thermal repairs, two ordered writes and the advantage in each time direction. | Rational transition checks and four-site dynamics. Algebraic results agree at 60 and 96 digits after rounding. Separate finite-ring, Fourier, forward shift, damage and replacement checks. No observations. |
 | [Research note 39](research/39-after-separation.md) | Run `python experiments/after_separation.py`. Compare three contact rules and a delayed inspection with a random detached time. | Exact flux and 512-state prediction checks. Independent eigenmode, Laplace integral, Fourier and propagation tests. Relative tolerance 3e-8 with absolute floor 1e-18 for the main numerical table. No observations. |
 | [Research note 38](research/38-fresh-events.md) | Invert all enlarged inputs on 4, 6 and 8 sites. Recover two event entries and test how reversals affect their origins. Propagate a qubit signal. | Exact transitions, rational checks and decimal tables at 64 and 96 digits. Separate checks by absorbing walks, tridiagonal elimination, direct qubit densities and stationary counts. No observations. |

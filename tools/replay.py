@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    routes = model("return_times")
+    assert routes == json.loads((base / "return_times.json").read_text())
+    print("Research note 41 | return times, independent relays and counterfactual records reproduced")
     oriented = model("oriented_memory")
     assert oriented == json.loads((base / "oriented_memory.json").read_text())
     print("Research note 40 | time orientation, repair and common origin reproduced")
