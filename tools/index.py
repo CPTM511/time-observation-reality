@@ -195,6 +195,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
             page.append("[Research note 39 · Can matter write a shared record and keep it after separation?]"
                         "(../../research/39-after-separation.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 40 · Can a reversible world give its records a direction?]"
+                        "(../../research/40-oriented-memory.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

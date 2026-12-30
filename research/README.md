@@ -546,6 +546,18 @@ A shared dial becomes two local dials when a pair separates. Each carrier can la
 
 [Read the derivation](39-after-separation.md) · [Inspect the calculations](../experiments/after_separation.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can a reversible world give its records a direction?
+
+Imagine replacing all the parts of a recorder. Each time a group of parts suffers damage, its remaining members can restore the reading. Now ask two recorders for the last two signals they encountered together. Could each recover the same sequence?
+
+![A pair keeps a common word after repairs. The time direction of other records can align far away while their actual symbols remain independent.](../figures/oriented-memory.svg)
+
+**Which way does the record point?** In one ordered phase, the same two readings are much better evidence for the last encounter than the next one. Reversing the phase reverses the advantage. The full mixture treats both directions equally.
+
+**What did they share?** A pair can remember two events in the right order yet have almost no idea how long ago the encounter ended. A distant pair can favour the same time direction while knowing nothing about those events. This gives separate tests of order, age and shared origin.
+
+[Read the derivation](40-oriented-memory.md) · [Inspect the calculations](../experiments/oriented_memory.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

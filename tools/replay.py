@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    oriented = model("oriented_memory")
+    assert oriented == json.loads((base / "oriented_memory.json").read_text())
+    print("Research note 40 | time orientation, repair and common origin reproduced")
     separated = model("after_separation")
     assert separated == json.loads((base / "after_separation.json").read_text())
     print("Research note 39 | stationary contact, release, distance and memory reproduced")

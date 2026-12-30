@@ -82,17 +82,17 @@ In a [model of breaking bonds](research/37-living-traces.md), a collection of se
 
 [Two moving boundaries](research/38-fresh-events.md) can read the two latest colours of a shared domain. Even a complete snapshot cannot tell whether the latest collision changed the colour. Which facts survive depends on what counts as the same event when time is reversed.
 
+In a [study of two objects after separation](research/39-after-separation.md), a check timed from the split can find two accurate copies. At a random time when the objects are separate, even a reader with the entire state gets at most 50.431% on a single guess in one example.
+
 ## Current investigation
 
-**Can separate pieces of matter recognize their own shared past?**
+**Could distant observers agree on which way time runs without sharing a single memory?**
 
-Two objects meet, turn a shared dial and split. Each takes a copy of the dial. Later, can they tell which half of the circle the pointer was in when they parted?
+[The latest study](research/40-oriented-memory.md) gives a way for this to happen. Two neighbouring objects meet, separate and keep the same sequence of events. Each replaces every piece used to store the sequence. Far away, another pair remembers a different encounter. A common pattern of motion can tell us which side of time both pairs favour. It reveals **zero bits** about the new symbols they recorded.
 
-In [a reversible model](research/39-after-separation.md), the answer depends on **who chooses when to look**. Schedule a check from every split. In one example both objects read the answer correctly in **80.96%** of checks that find them far enough apart without a reunion. Only **16.78%** of all splits meet those conditions and give two correct answers. Look instead at a random time when the objects are separate. Even a reader with the whole present state gets at most **50.431%** for a single guess.
+**How often do two objects really remember the same event?** In one model, 3.58% of neighbouring positions in a row hold two free objects facing one another with matching readings. Among those matches at least **97.09%** retain the same two events through replacement and repair in the favoured direction. One object looking only at its own state has just a **9.63%** chance of a qualifying partner ahead. [See how the samples differ](research/README.md#can-a-reversible-world-give-its-records-a-direction).
 
-There is also a way to get exactly the same evidence after separation without writing anything new. Let only objects that already agree join, and lock the dial while they are together. [See the comparison](research/README.md#can-matter-write-a-shared-record-and-keep-it-after-separation).
-
-The model assumes the carriers, a grid and the rule for splitting. Reversing the experiment gives equally good evidence about a future meeting. The next test is whether the same interaction can build the carriers and give them a way to recognize when and where a record came from, without an outside clock.
+There is a cost to the shared direction. The law specifies how a common motion moves information through a contact. Let half the contacts use the opposite convention at random and the directional advantage disappears. The next question is whether the same interactions that sustain matter can carry **both the direction and the contents** of a common past across distance.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

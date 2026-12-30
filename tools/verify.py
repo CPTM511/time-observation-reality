@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import phase_memory_figure
 import separation_memory_figure
 import event_figure
 import trace_figure
@@ -97,6 +98,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert phase_memory_figure.render() == phase_memory_figure.OUT.read_text(), "Run python3 tools/phase_memory_figure.py"
     assert separation_memory_figure.render() == separation_memory_figure.OUT.read_text(), "Run python3 tools/separation_memory_figure.py"
     assert event_figure.render() == event_figure.OUT.read_text(), "Run python3 tools/event_figure.py"
     assert trace_figure.render() == trace_figure.OUT.read_text(), "Run python3 tools/trace_figure.py"
@@ -1521,6 +1523,113 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def oriented_memory():
+    """Use microscopic shifts, four spatial modes and a stopped path automaton."""
+    from itertools import product
+    from math import comb, prod
+    f = Fraction
+    data = read(EXP/"oriented_memory.json")
+
+    def check(x, y):
+        assert abs(float(x)-float(y)) < 5.1e-12, (x, y)
+
+    # Forward pushes, including the untouched oldest input and both new bits.
+    counts = []
+    for a, b in product((1, -1), repeat=2):
+        count = 0
+        for c, x, y, u, v in product((0, 1), repeat=5):
+            q = (c, x, y)
+            r = (u, c, x) if b == 1 else (x, y, u)
+            end = (v, *r[:2]) if a == 1 else (*r[1:], v)
+            count += (r[0], q[0]) == end[1:]
+        counts.append(str(f(count, 32)))
+    assert counts == data["contact"]["backward"]
+    assert data["contact"]["swapped"] == 8*2*2
+    assert data["links"] == 4*4**4*2
+
+    # Four sites. Conditional spin expectation is 2/5 times the neighbour sum.
+    # Correlations from the high-temperature expansion of the four-cycle.
+    cov = [1, f(10, 17), f(8, 17), f(10, 17)]
+    for j in range(4):
+        score = 0
+        for k, freq in enumerate((f(1, 5), f(1), f(9, 5), f(1))):
+            cs = (1, 0, -1, 0)
+            amp = sum(x*cs[(i*k) % 4] for i, x in enumerate(cov))
+            w = 3/(3+freq)
+            score += amp*cs[(j*k) % 4]*(w/2+w*w/4)/(1+freq)/4
+        assert f(data["square"][j]) == score
+
+    # Count a finite ring with a designated free site, or two matching ones.
+    path = [1, 5]
+    for _ in range(18):
+        path.append(5*path[-1]+path[-2])
+    ring = path[-1]+path[-3]
+    check(data["per_site"], 4*path[-2]/ring)
+    check(data["eligible"], path[-3]/ring)
+    check(data["single"], 2*path[-3]/(4*path[-2]))
+
+    for row in data["repair"]:
+        n, z, rate = row["n"], f(row["z"]), row["nu"]
+        l, lam = n//2, 1+2*f(row["death"])
+        # Independent first-step solve. State = defects and progress in
+        # seeing unanimity, losing it and regaining it before inspection.
+        w = [comb(n, i)*z**i for i in range(l+1)]
+        states = [(i, phase) for phase in range(4) for i in range(l+1)
+                  if phase == 3 or (phase == 1) == (i == 0)]
+        system = []
+        for i, phase in states:
+            eq = [f(0)]*(len(states)+1)
+            eq[states.index((i, phase))] = lam
+            if phase == 3:
+                eq[-1] = lam
+            for j, sites in ((i-1, i), (i+1, n-i)):
+                if not sites:
+                    continue
+                x, y = z**i, z**min(j, n-j)
+                jump = rate*sites*y/(x+y)
+                eq[states.index((i, phase))] += jump
+                if j > l:
+                    continue
+                flag = phase
+                if (phase in (0, 2) and j == 0) or phase == 1:
+                    flag += 1
+                eq[states.index((j, flag))] -= jump
+            system.append(eq)
+        for j, rowj in enumerate(system):
+            for rowi in system[j+1:]:
+                if rowi[j]:
+                    q = rowi[j]/rowj[j]
+                    rowi[:] = [x-q*y for x, y in zip(rowi, rowj)]
+        v = [f(0)]*len(states)
+        for j in reversed(range(len(v))):
+            v[j] = (system[j][-1]-sum(x*y for x, y in zip(system[j], v)))/system[j][j]
+        one = sum(mass*v[states.index((i, int(i == 0)))] for i, mass in enumerate(w))/sum(w)
+        replaced = sum((-1)**j*comb(4*n, j)*lam/(lam+j*rate) for j in range(4*n+1))
+        lower = max(0, replaced-4*(1-one))/lam
+        upper = min(one, replaced)/lam
+        for key, x in (("excursion", one), ("replaced", replaced), ("lower", lower), ("upper", upper)):
+            check(row[key], x)
+        loss = 2*(n-l)*w[-1]*rate/(lam*sum(w))
+        check(row["age_max"], 1 if loss >= f(1, 2) else 1/(2-2*loss))
+        if (n, z, rate, lam) == (11, f(1, 100), 2000, f(501, 500)):
+            base = (lower, upper)
+
+    for row in data["phases"]:
+        r, q = row["rate"], row["sinh"]
+        m = (1-q**-4)**.125
+        b = float(f(row["chi"]))*m
+        low, high = [float(t)*(r/(1+r))**3 for t in base]
+        pair = low*max(0, 1-1.5*(1-b))
+        gap = b*(float(f(counts[0]))-float(f(counts[-1])))
+        values = dict(order=m, gap=gap, far=gap*m, audited_gap_min=low*gap,
+                      audited_gap_max=high*gap, correct_min=low*(3+5*b)/8,
+                      reverse_max=high*(5-3*b)/8, genuine_min=pair,
+                      edge_min=pair*path[-3]/ring, two_distant_min=max(0, 2*pair-1))
+        for name, value in values.items():
+            check(row[name], value)
+    print("Research note 40 | checked shifts, spatial modes, thermal repairs and time direction.")
 
 
 def after_separation():
@@ -3299,6 +3408,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    oriented_memory()
     after_separation()
     event_memory()
     living_traces()

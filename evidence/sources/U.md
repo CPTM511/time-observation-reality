@@ -3952,6 +3952,34 @@ E. Abad, T. Abil, A. Santos and J. J. Kozak · 2018, preprint revision
 
 **Limits** · Note 39 also tracks two separate moving phases, a partially reactive contact and distance at a random observation time.
 
+## U348
+
+**[Time Reversal Symmetry for Classical, Nonrelativistic Quantum and Spin Systems in Presence of Magnetic Fields](https://arxiv.org/abs/2104.13767)**
+
+D. Carbone, P. De Gregorio and L. Rondoni · 2022, preprint revision
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section 1.3 on transformations beyond the conventional momentum reversal.
+
+**Supports** · Shows why alternative ways of reversing a system matter when magnetic fields enter the equations.
+
+**Limits** · The equality of optimal record tests in note 40 concerns permitted readouts in a history ensemble.
+
+## U349
+
+**[The Spontaneous Magnetization of a Two-Dimensional Ising Model](https://doi.org/10.1103/PhysRev.85.808)**
+
+C. N. Yang · 1952
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Physical Review 85, 808–816. Abstract and result for spontaneous magnetization.
+
+**Supports** · Original derivation of spontaneous magnetization on the square lattice and its relation to long-range order. The explicit expression is also checked in U350.
+
+**Limits** · The time-odd interpretation and the laws for contacts and repair are additional assumptions of note 40.
+
 ## U35
 
 **[Self-normalized processes: exponential inequalities, moment bounds and iterated logarithm laws](https://arxiv.org/pdf/math/0410102)**
@@ -3965,6 +3993,48 @@ V. H. de la Peña, M. J. Klass, T. L. Lai · 2004
 **Supports** · The symmetry of conditions and the index variation of the measure constructed by the sample itself are systematically studied.
 
 **Limits** · The symmetry and independence of the radio error are additional assumptions and cannot be inferred from the file format.
+
+## U350
+
+**[The importance of the Ising model](https://arxiv.org/abs/1203.1456)**
+
+B. M. McCoy and J.-M. Maillard · 2012
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Section 3.2, equations 16 and 17.
+
+**Supports** · Gives the exact magnetization in terms of the two coupling strengths, used at equal couplings in note 40.
+
+**Limits** · The expression applies to the thermodynamic order parameter. It does not give the typical reading of a finite symmetric sample.
+
+## U351
+
+**[Random Currents and Continuity of Ising Model's Spontaneous Magnetization](https://arxiv.org/abs/1311.1937)**
+
+M. Aizenman, H. Duminil-Copin and V. Sidoravicius · 2014, preprint revision
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Section 1 on boundary conditions, limiting states and spontaneous magnetization.
+
+**Supports** · Distinguishes the plus and free boundary constructions and discusses continuity of the order parameter.
+
+**Limits** · The two-time response of a material register and its relation to a remote sign require an additional kinetic law.
+
+## U352
+
+**[Universal low-temperature behavior of frustrated quantum antiferromagnets in the vicinity of the saturation field](https://arxiv.org/abs/cond-mat/0604023)**
+
+O. Derzhko and J. Richter · 2006
+
+[H05](../claims/H05.md) · [H08](../claims/H08.md) · [H18](../claims/H18.md)
+
+**Location** · Section 3.2 on one-dimensional dimers and the transfer matrix.
+
+**Supports** · Provides the hard-dimer counting method for a row of mutually exclusive contacts.
+
+**Limits** · The quantum spin application is separate from the free carriers, thermal repair and source identification in note 40.
 
 ## U36
 

@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.40 · 2026-12-30
+
+[Can a reversible world give its records a direction?](research/40-oriented-memory.md) · [Release notes](releases/v0.2.0-alpha.40.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Relate the difference in accuracy between two directions of recall to spontaneous order and the bias of local contact rules. Derive a prediction for a distant sign and test a symmetry that cancels the effect.
+- Require a shared source for two ordered entries, replacement of every storage piece and actual repair at ordinary times. Compare age, content, partner identification and mobile carriers.
+- Update the foundation comparison, calculations, independent checks, figure and sources U348–U352.
+
 ## v0.2.0-alpha.39 · 2026-12-30
 
 [Can matter write a shared record and keep it after separation?](research/39-after-separation.md) · [Release notes](releases/v0.2.0-alpha.39.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 40](research/40-oriented-memory.md) asks whether spontaneous order can orient the memories of separate pieces of matter. At an ordinary time in a finite-density model, a pair can retain a sequence of two fresh symbols after every storage piece has been replaced and every group has recovered from damage. No inspection time measured from the split is needed.
+
+**Who can certify the history?** Among the 3.58% of horizontal edges that have two matching, mutually facing free carriers, at least 97.09% pass a strict common-origin test in one ordered phase. The lower bound over all horizontal edges is 3.47%. One free carrier has only a 9.63% chance of a qualifying partner ahead given its own state. In a separate age test with a shared split and uninterrupted readings, guessing which side of a specified duration the split falls on is at most 50.05% accurate.
+
+**What can align at a distance?** The normalized difference between the two directions of recall is three quarters of the product of phase magnetization and the bias in how each contact moves information. In a reversal-symmetric mixture, weighting the difference by a remote sign gives a long-distance limit with the magnetization squared. A distant row can learn the direction and still receive zero bits about the two new values.
+
+**What failed?** Let half the contacts use the opposite convention at random. Even with strong order the directional advantage disappears. Locking the two stored positions preserves every snapshot distribution but cuts transmission completely. Letting free carriers move gives a distance bound for a direct common origin when both can disappear. Joint ancestry through relays remains open.
+
+**What remains?** The stationary law supplies the lattice, grouping of parts, controller field, random exchanges and rate ratios. The mechanism for protection is independent of the order that steers the writing. It explains neither a unique thermodynamic arrow nor conscious experience. Test whether the carriers themselves can sustain an orientation and relay the same ordered events to two distant regions without an independent controller.
+
+## Can matter write a shared record and keep it after separation?
+
 [Research note 39](research/39-after-separation.md) separates three questions. Could the event have been different with the same starting state and duration? Do separate carriers remember the outcome? Can they find the record at an ordinary time without a cue from the event?
 
 **What changed?** One stationary reversible model lets a contact end completely, leaving two mobile carriers. In two or more spatial dimensions a positive fraction of splits can yield distant readings with conditional accuracy approaching one. At a stationary detached time even a reader of the whole system loses the ability to recover the last answer as size increases, in every dimension tested analytically. Both results concern a single pair in a growing volume.
@@ -354,6 +366,7 @@ Three separate tests limit the claim.
 | Formation and recording in the same encounter | Two unbound pairs can capture a common choice through a fast close pass. Timing, aiming and suitable relative velocities remain prepared. A common expansion permits opposite local changes. | Predict frequent velocity matching and repeatable capture from the full dynamics at controlled density, across both branches and without selecting successful encounters. |
 | Reversible attraction with a repulsive core | A shared coefficient governs radial stiffness and global expansion. The simplest force fails an orbital test. Prepared pairs can record on both branches. Dilute histories typically lack a second pair. | Show repeated formation of separate stable records at controlled density. Predict angular motion using parameters fixed independently. |
 | A common spatial response for binding, cooling and communication | Conditionally selects three integer dimensions. Fails to maintain a uniform flow of new information to arbitrary distances under passive thermal current noise and a fixed input budget. | Derive the necessary modes, resource supply and response exponents from a single microscopic rule and test them against a model with separate mechanisms. |
+| Spontaneous order aligns local histories and makes their contents public | Ordered motion can orient records in a stationary model when contact rules share a bias. Opposite conventions cancel the effect. The direction can correlate across regions with no shared messages. | Derive the bias and distant common contents from the same repair and transmission law, and count true events at ordinary times. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
