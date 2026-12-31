@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.42 · 2026-12-31
+
+[Can two objects tell that they share a past?](research/42-twin-origins.md) · [Release notes](releases/v0.2.0-alpha.42.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Relate the credibility of a past report to a physical prediction about the same partner in the future. Bound strict assembly rates with arbitrary motion within each stage.
+- Model spontaneous pair formation, component replacement and a future reunion. Compare encounters sampled by matching records and by individuals, with and without parity constraints.
+- Block the final link to test recycling, compare persistent motion with ordinary reversible rates, and update the eight directions, figure, calculations and sources U357–U361.
+
 ## v0.2.0-alpha.41 · 2026-12-31
 
 [How can two routes carry the same history?](research/41-return-times.md) · [Release notes](releases/v0.2.0-alpha.41.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

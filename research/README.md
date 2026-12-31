@@ -570,6 +570,18 @@ Two paths take six and four ticks to return. A copy sent down the shorter path o
 
 [Read the derivation](41-return-times.md) · [Inspect the calculations](../experiments/return_times.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can two objects tell that they share a past?
+
+Four units meet and acquire a sequence of marks. They separate as two bound pairs that can replace their members independently. Long after the original parts have left, the same two bonds can still carry the same sequence.
+
+![Two objects are formed, separate and meet again. Most matching pairs can be genuine even while almost every individual has lost its twin.](../figures/twin-origins.svg)
+
+**Why does the answer depend on whom we ask?** Selecting two matching records overlooks the large population of individuals with no surviving partner. Restrict every possible shape to an even population and the difference almost vanishes in one example. That is a substantial extra condition on the universe.
+
+**Which way is the past?** A rule that gives almost everyone a shared birth also predicts a future meeting with the same partner. The encounter can undo the marks one by one. Another rule gives identical snapshots while circulating old records. A test has to follow the earlier interaction.
+
+[Read the derivation](42-twin-origins.md) · [Inspect the calculations](../experiments/twin_origins.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

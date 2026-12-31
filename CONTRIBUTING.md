@@ -65,6 +65,7 @@ python tools/event_figure.py
 python tools/separation_memory_figure.py
 python tools/phase_memory_figure.py
 python tools/return_time_figure.py
+python tools/twin_origin_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

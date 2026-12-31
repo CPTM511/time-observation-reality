@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    twins = model("twin_origins")
+    assert twins == json.loads((base / "twin_origins.json").read_text())
+    print("Research note 42 | reversible assembly, shared origins and reverse encounters reproduced")
     routes = model("return_times")
     assert routes == json.loads((base / "return_times.json").read_text())
     print("Research note 41 | return times, independent relays and counterfactual records reproduced")

@@ -86,17 +86,21 @@ In a [study of two objects after separation](research/39-after-separation.md), a
 
 A [study of spontaneous order](research/40-oriented-memory.md) gives distant recorders the same preference for one direction of time. That common order transmits **zero bits** about the new events in a distant row.
 
+[Two routes with different travel times](research/41-return-times.md) can carry a common history if the shorter route delays its copy. Recirculating earlier signals gives the same snapshots. The timing of the records alone leaves the physical origin open.
+
 ## Current investigation
 
-**If two places remember the same events, what had to connect them?**
+**If you found another object with the same memories, how much would that tell you about your past?**
 
-Imagine two paths that carry signals out and back in six and four ticks. In [the latest study](research/41-return-times.md), reversing the motion leaves the whole history equally probable. Two consecutive fair bits launched at the same time on both paths can match at most **62.5%** of the time. A different rule copies each bit onto the shorter path one tick later, so the two signals reach their turns together. Even with 1% independent errors on the copies, the terminals can both recover the pair with **98.01%** accuracy.
+In [the latest study](research/42-twin-origins.md), four interchangeable units meet, build up a sequence of twelve marks and separate into two objects. Each can replace its constituents while retaining the marks. Over time, objects can lose their original partners and join others.
 
-![A one-tick delay aligns the two turns. In a separate example, matching the values is easier than passing a test that changes the inputs.](figures/return-times.svg)
+One version of this world has a striking property. Pick two objects with matching records and there is at least a **98.12%** chance they were born together. Pick one object on its own and the chance that its original partner is still present is **below 0.97%**. The few surviving pairs are excellent evidence for a shared birth. They tell us very little about how common such a history is.
 
-**Could the records be old material going round again?** Yes. In the noiseless case even watching both terminals continuously gives identical statistics until a signal has time to go round. And both mechanisms work just as well with the motion reversed. The example establishes how two records could agree on a sequence while leaving the origin of a shared past open.
+![Starting with matching records and starting with one object give very different answers. Requiring an even population of every shape changes the result.](figures/twin-origins.svg)
 
-A more demanding test asks where the paths came from. The working example stores a growing amount of shared information across a narrow junction. A simple local thermal equilibrium with a fixed number of states at that junction cannot sustain it for arbitrarily long routes. Next we want to see whether the same interaction can form separate bodies, create enough connections between them and let them identify new events on their own.
+**What would it take for almost everyone to have a twin?** One solution restricts every possible shape to an even population. In this example at least 98.64% of individual objects then pass a stronger test. They share a genuine sequence through changes of every part and will meet the same partner again to undo it in reverse order. Both directions of the history have equally good physical support.
+
+The two objects can meet regardless of distance. The next challenge is to let objects that formed separately build a common history through local interactions. We want to find out whether a few conservation laws could explain that agreement without imposing a separate condition on every possible record.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

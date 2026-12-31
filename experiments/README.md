@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 42 · Can two objects tell that they share a past?](../research/42-twin-origins.md) | [Reversible assembly, individual and pair sampling, and reunion](twin_origins.py) · [Results](twin_origins.json) · [Figure](../tools/twin_origin_figure.py) |
 | [Research note 41 · How can two routes carry the same history?](../research/41-return-times.md) | [Return paths, control inputs and separate relays](return_times.py) · [Results](return_times.json) · [Figure](../tools/return_time_figure.py) |
 | [Research note 40 · Can a reversible world give its records a direction?](../research/40-oriented-memory.md) | [Spontaneous order, local repair and paired records](oriented_memory.py) · [Results](oriented_memory.json) · [Figure](../tools/phase_memory_figure.py) |
 | [Research note 39 · Can matter write a shared record and keep it after separation?](../research/39-after-separation.md) | [Contact, separation and two ways to sample a record](after_separation.py) · [Results](after_separation.json) · [Figure](../tools/separation_memory_figure.py) |

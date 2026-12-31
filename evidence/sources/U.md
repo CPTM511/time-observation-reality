@@ -4092,6 +4092,48 @@ S. Salamatian, A. Cohen and M. Médard · 2016
 
 **Limits** · The network coding problem does not impose the independent forward and reverse relay laws compared here.
 
+## U357
+
+**[Reaction coordinates and rates from transition paths](https://pmc.ncbi.nlm.nih.gov/articles/PMC1100744/)**
+
+R. B. Best and G. Hummer · 2005
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H17](../claims/H17.md)
+
+**Location** · Theory, relation to splitting probabilities and momentum reversal.
+
+**Supports** · Relates probabilities of transition paths at a state to probabilities of reaching the endpoint sets, distinguishing odd motion from overdamped diffusion.
+
+**Limits** · The question about the identity of a surviving partner and ordered erasure in note 42 requires specifying the physical report.
+
+## U358
+
+**[Quantum walks, the discrete wave equation and Chebyshev polynomials](https://arxiv.org/abs/2402.07809)**
+
+S. Apers and L. Miclo · 2024
+
+[H01](../claims/H01.md) · [H18](../claims/H18.md)
+
+**Location** · Section 3.2 and equation 9 on the Varopoulos–Carne bound.
+
+**Supports** · Discusses the classical bound on travel in a given number of steps using the polynomial representation of powers of a self-adjoint contraction.
+
+**Limits** · The two endpoint fluxes and arbitrary time within each level in note 42 involve a different observable.
+
+## U359
+
+**[Product-form stationary distributions for deficiency zero chemical reaction networks](https://arxiv.org/abs/0803.3042)**
+
+D. F. Anderson, G. Craciun and T. G. Kurtz · 2010, v4
+
+[H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · Theorem 4.1 on complex balance and the stationary distribution in an irreducible class.
+
+**Supports** · Gives the product of Poisson weights for mass action systems satisfying the equilibrium condition.
+
+**Limits** · Stationary counts alone cannot determine who shared a birth or the direction of internal motion.
+
 ## U36
 
 **[On marginally resolved objects in optical interferometry](https://arxiv.org/pdf/astro-ph/0304259)**
@@ -4105,6 +4147,34 @@ R. Lachaume · 2003
 **Supports** · Approaching the zero baseline, the optical center enters the first-order phase term, and higher moments will cause deviations.
 
 **Limits** · Finite non-zero baseline cannot be directly zeroed at the zero-point derivative. The Fourier principle shared by this sky plane model.
+
+## U360
+
+**[Imaginary noise and parity conservation in the reaction A+A ⇌ 0](https://arxiv.org/abs/1603.01460)**
+
+O. Deloubrière, L. Frachebourg, H. J. Hilhorst and K. Kitahara · 2016, preprint posting
+
+[H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Sections 1 and 2, in particular the two-particle jumps in equation 2.
+
+**Supports** · Examines parity conservation in reversible creation and destruction of pairs.
+
+**Limits** · A separate population for each possible word and a fixed inventory of elementary units are further assumptions here.
+
+## U361
+
+**[A tutorial on Palm distributions for spatial point processes](https://arxiv.org/abs/1512.05871)**
+
+J.-F. Coeurjolly, J. Møller and R. Waagepetersen · 2016, v2
+
+[H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Section 5.1 on Poisson processes and the extended Slivnyak–Mecke theorem.
+
+**Supports** · Explains the law of the remaining points after sampling from a Poisson population.
+
+**Limits** · Conditioning on total mass and even counts modifies the ensemble. The finite coefficient calculation in note 42 handles those restrictions directly.
 
 ## U37
 

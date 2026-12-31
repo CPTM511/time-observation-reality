@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import twin_origin_figure
 import return_time_figure
 import phase_memory_figure
 import separation_memory_figure
@@ -99,6 +100,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert twin_origin_figure.render() == twin_origin_figure.OUT.read_text(), "Run python3 tools/twin_origin_figure.py"
     assert return_time_figure.render() == return_time_figure.OUT.read_text(), "Run python3 tools/return_time_figure.py"
     assert phase_memory_figure.render() == phase_memory_figure.OUT.read_text(), "Run python3 tools/phase_memory_figure.py"
     assert separation_memory_figure.render() == separation_memory_figure.OUT.read_text(), "Run python3 tools/separation_memory_figure.py"
@@ -1525,6 +1527,89 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def twin_origins():
+    """Independent coefficient recurrences and checks on the two sampling laws."""
+    from math import factorial, log2
+    f = Fraction
+    data = read(EXP/"twin_origins.json")
+
+    def check(given, x):
+        assert abs(float(given)-float(x)) < 5.2e-13, (given, x)
+
+    # Z' = (mu + 4*c*x**3 + 2*M*lambda*x*f'/f) Z.
+    # Obtain f'/f from its own differential equation, without powers of series.
+    M, N, lam = 4096, 126, f(1, 20)
+    c = f(13*M, 100)*lam**2
+    parts = []
+    assert len(data["samples"]) == 3
+    for row in data["samples"]:
+        assert row["N"] == N and row["k"] == 12
+        d = f(row["single"])
+        deriv = [f(0) if row["even"] else f(1)]
+        for j in range(N//2):
+            deriv.append((int(j == 0)-sum(deriv[i]*deriv[j-i] for i in range(j+1)))/(j+1))
+        weights = [deriv[j]*lam**(j+1) for j in range(N//2+1)]
+
+        def series(mu, m):
+            z = [f(1)]
+            for n in range(1, N+1):
+                r = mu*z[-1]+(4*c*z[n-4] if n >= 4 else 0)
+                r += 2*m*sum(weights[j]*z[n-2*j-2] for j in range(n//2))
+                z.append(r/n)
+            return z
+
+        z = series(100, M)
+        parts.append(z[N])
+        t = N-4
+        unmarked = series(0, M)
+        competitors = series(100, M-1)
+
+        def mean(i):
+            return sum(weights[j]*z[i-2*j-2] for j in range(i//2))/z[i]
+
+        k = mean(N)
+        r = lam**2*z[t]/z[N]/k
+        space = range(0, t//2+1, 2 if row["even"] else 1)
+        counts = {i: lam**i*competitors[t-2*i]/factorial(i)/z[t] for i in space}
+        assert sum(counts.values()) == 1 and sum(i*p for i, p in counts.items()) == mean(t)
+        q = 1/(1+2*d+2*mean(t))
+        high = sum(p/(1+2*d+2*i) for i, p in counts.items())
+        busy = 1-counts[0]
+        miss = sum(unmarked[t-i]*100**i/factorial(i)/(1+20*i) for i in range(t+1))/z[t]
+        for key, x in dict(bonds=M*k, free=100*z[N-1]/z[N], releases=M*r*k/2,
+                           candidates=r, residual=mean(t), crowded=busy, slot_loss=miss,
+                           pair_min=q, pair_max=high, one_min=r*q, one_max=r*high,
+                           unique_turnover_min=r*(q-busy-4*miss),
+                           both_turnover_min=r*(q*q-busy-8*miss),
+                           mean_duration=1/(r+d)).items():
+            if key == "mean_duration" and not row["even"] and not d:
+                assert row[key] is None
+            else:
+                check(row[key], x)
+    assert parts[1] == parts[2] and abs(log2(parts[1]/parts[0])-float(data["conditioning_bits"])) < 5.1e-11
+    for k, persistence, strict, whole in data["chronology"]:
+        p = f(persistence)
+        assert f(strict) == p**(k+1) and f(whole) == 1/(1+(k+1)*(1/p-1))
+    for n, width, case, a, b, flux, total in data["hidden"]:
+        x, y = float(f(flux)/a)**(1/n), float(f(flux)/b)**(1/n)
+        assert abs(float(total)-x-y) < 5.1e-11 and x+y <= 1
+        if not case:
+            assert f(flux)*2**n == a == b
+    for row in data["small"]:
+        q, both = f(row["pair"]), f(row["both"])
+        lo, hi = f(row["minimum"]), f(row["maximum"])
+        assert lo <= q <= hi and lo*lo <= both <= q and both >= 2*q-1
+    # At the threshold point, expand the integral after cancelling exp(-x).
+    # The alternating tail beyond degree 28 is below the first omitted term.
+    x, term, partial = f(9, 4), f(1), f(1)
+    for i in range(1, 29):
+        term *= -2*x/(2*i+1)
+        partial += term
+    assert x*partial < f(9, 14)
+    assert abs(float(data["poisson_bound"])-float(x*partial)) < 1e-11
+    print("Research note 42 | checked stationary weights, assembly, provenance and reverse encounters.")
 
 
 def return_times():
@@ -3483,6 +3568,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    twin_origins()
     return_times()
     oriented_memory()
     after_separation()

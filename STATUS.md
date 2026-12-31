@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 42](research/42-twin-origins.md) lets four interchangeable units assemble into two objects that each carry a sequence of twelve marks. One interaction creates the bonds and writes their common history. The objects can keep the word through replacement of every member. There is no permanent source or designated pair.
+
+**Whose past is shared?** At ordinary times in a 126-unit equilibrium with single births and deaths, at least 98.12% of matching pairs have a common birth. Fewer than 0.97% of individual objects have a surviving twin. In a special sector where every shape must occur an even number of times, at least 99.30% have a unique twin and a genuine common history through turnover. The restriction costs 116.38 bits of relative entropy against unrestricted equilibrium with the same inventory.
+
+**Can the same two meet again?** At least 98.64% in that restricted example also rejoin the same partner and undo the sequence in reverse order, with turnover on both sides. Under ordinary time reversal with a complete time-even Markov state, verifying a reported past predicts the reflected future with at least the original reliability. An internal velocity can break this bound. The two-sided estimate for the assembly model accounts for its velocities separately.
+
+**What causes the agreement?** With equal entry and release rates, an ordinary reversible Markov assembly has at most one strict passage in 8,192 releases through thirteen intermediate stages. This permits arbitrary internal motion within each stage. A persistent direction that reverses with time allows every passage to succeed. A blocked link recycles earlier records while preserving all snapshot statistics and endpoint rates.
+
+**What remains?** The successful model pays for a special sector, exact shape transfer, a stochastic clock and encounters at any distance. The two objects originate together. Test whether initially separate objects can generate a shared order through local contact with a small set of conserved quantities. A universal time orientation, a quantum outcome law and experience remain open.
+
+## How can two routes carry the same history?
+
 [Research note 41](research/41-return-times.md) asks whether the same reversible interactions could keep material structures intact and give them a common past. It tests new outcomes, return times and transfer through independent replacements. It also lets two regions search for their own recorders in a world with a uniform distribution over all elementary states.
 
 **Which explanation failed?** In that uniform product world, even arbitrary separate searches in two fixed regions give at most 50% joint success on two fair bits and at most 25% for the least successful word. In a more general fixed world, even with correlated regions, a finite present reader loses its advantage for arbitrarily old questions that were uniform given the earlier material history. Accurate reports can become rare.

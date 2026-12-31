@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1050" viewBox="0 0 1280 1050" role="img" aria-labelledby="t d">
+<title id="t">How many objects still have a twin?</title>
+<desc id="d">In a 126-unit equilibrium with single births allowed, over 98 percent of matching pairs share a birth but fewer than one percent of individual objects have a surviving twin. Requiring every shape to occur an even number of times changes both figures to over 99 percent.</desc>
+<rect width="1280" height="1050" rx="16" fill="#edf3f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="59" font-size="42" font-weight="700" text-anchor="start" fill="#102e44">How many objects still have a twin?</text>
+<text x="46" y="102" font-size="24" font-weight="400" text-anchor="start" fill="#456074">A reversible model of 126 interchangeable units. Each pair of bound units carries twelve marks.</text>
+<rect x="32" y="136" width="1216" height="313" rx="14" fill="white"/>
+<text x="65" y="187" font-size="30" font-weight="700" text-anchor="start" fill="#102e44">One shared birth can be followed by a shared undoing</text>
+<circle cx="110" cy="273" r="13" fill="#456074"/>
+<circle cx="165" cy="256" r="13" fill="#456074"/>
+<circle cx="190" cy="313" r="13" fill="#456074"/>
+<circle cx="135" cy="330" r="13" fill="#456074"/>
+<text x="150" y="388" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Free units</text>
+<path d="M243 293 L302 293" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M243 293 L253 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M302 293 L292 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M243 293 L253 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M302 293 L292 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<rect x="328" y="231" width="134" height="124" rx="25" fill="#e4ecf2"/>
+<path d="M395 265 L395 321" fill="none" stroke="#456074" stroke-width="5" stroke-linecap="round"/>
+<path d="M351 265 L439 265" fill="none" stroke="#00685e" stroke-width="7" stroke-linecap="round"/>
+<circle cx="351" cy="265" r="13" fill="#00685e"/>
+<circle cx="439" cy="265" r="13" fill="#00685e"/>
+<path d="M374 258 L374 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M388 258 L388 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M402 258 L402 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M416 258 L416 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M351 321 L439 321" fill="none" stroke="#275c9a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="351" cy="321" r="13" fill="#275c9a"/>
+<circle cx="439" cy="321" r="13" fill="#275c9a"/>
+<path d="M374 314 L374 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M388 314 L388 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M402 314 L402 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M416 314 L416 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<text x="395" y="388" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Form together</text>
+<path d="M488 293 L547 293" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M488 293 L498 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M547 293 L537 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M488 293 L498 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M547 293 L537 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M596 249 L684 249" fill="none" stroke="#00685e" stroke-width="7" stroke-linecap="round"/>
+<circle cx="596" cy="249" r="13" fill="#00685e"/>
+<circle cx="684" cy="249" r="13" fill="#00685e"/>
+<path d="M619 242 L619 256" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M633 242 L633 256" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M647 242 L647 256" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M661 242 L661 256" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M596 337 L684 337" fill="none" stroke="#275c9a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="596" cy="337" r="13" fill="#275c9a"/>
+<circle cx="684" cy="337" r="13" fill="#275c9a"/>
+<path d="M619 330 L619 344" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M633 330 L633 344" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M647 330 L647 344" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M661 330 L661 344" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<text x="640" y="388" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Separate</text>
+<path d="M733 293 L792 293" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M733 293 L743 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M792 293 L782 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M733 293 L743 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M792 293 L782 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<rect x="818" y="231" width="134" height="124" rx="25" fill="#e4ecf2"/>
+<path d="M885 265 L885 321" fill="none" stroke="#456074" stroke-width="5" stroke-linecap="round"/>
+<path d="M841 265 L929 265" fill="none" stroke="#00685e" stroke-width="7" stroke-linecap="round"/>
+<circle cx="841" cy="265" r="13" fill="#00685e"/>
+<circle cx="929" cy="265" r="13" fill="#00685e"/>
+<path d="M864 258 L864 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M878 258 L878 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M892 258 L892 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M906 258 L906 272" fill="none" stroke="#00685e" stroke-width="3" stroke-linecap="round"/>
+<path d="M841 321 L929 321" fill="none" stroke="#275c9a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="841" cy="321" r="13" fill="#275c9a"/>
+<circle cx="929" cy="321" r="13" fill="#275c9a"/>
+<path d="M864 314 L864 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M878 314 L878 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M892 314 L892 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<path d="M906 314 L906 328" fill="none" stroke="#275c9a" stroke-width="3" stroke-linecap="round"/>
+<text x="885" y="388" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Meet again</text>
+<path d="M978 293 L1037 293" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M978 293 L988 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M1037 293 L1027 284" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M978 293 L988 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<path d="M1037 293 L1027 302" fill="none" stroke="#7890a1" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1090" cy="273" r="13" fill="#456074"/>
+<circle cx="1145" cy="256" r="13" fill="#456074"/>
+<circle cx="1170" cy="313" r="13" fill="#456074"/>
+<circle cx="1115" cy="330" r="13" fill="#456074"/>
+<text x="1130" y="388" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Free units</text>
+<text x="640" y="427" font-size="21" font-weight="400" text-anchor="middle" fill="#456074">The same two records survive changes of parts. Their future reunion can erase the marks in reverse order.</text>
+<rect x="32" y="472" width="1216" height="461" rx="14" fill="white"/>
+<text x="64" y="523" font-size="30" font-weight="700" text-anchor="start" fill="#102e44">How the sampling rule changes the answer</text>
+<text x="66" y="573" font-size="26" font-weight="700" text-anchor="start" fill="#102e44">Start with a matching pair</text>
+<text x="66" y="607" font-size="23" font-weight="400" text-anchor="start" fill="#456074">Were they born together?</text>
+<text x="66" y="660" font-size="21" font-weight="400" text-anchor="start" fill="#456074">Single births and deaths allowed</text>
+<rect x="66" y="678" width="502" height="20" rx="4" fill="#e4ecf2"/>
+<rect x="66" y="678" width="492.61" height="20" rx="3" fill="#275c9a"/>
+<text x="66" y="730" font-size="25" font-weight="700" text-anchor="start" fill="#275c9a">98.12% to 99.37%</text>
+<text x="66" y="772" font-size="21" font-weight="400" text-anchor="start" fill="#456074">Even counts of every shape required</text>
+<rect x="66" y="790" width="502" height="20" rx="4" fill="#e4ecf2"/>
+<rect x="66" y="790" width="499.72" height="20" rx="3" fill="#00685e"/>
+<text x="66" y="842" font-size="25" font-weight="700" text-anchor="start" fill="#00685e">99.54% to 99.91%</text>
+<text x="665" y="573" font-size="26" font-weight="700" text-anchor="start" fill="#102e44">Start with one object</text>
+<text x="665" y="607" font-size="23" font-weight="400" text-anchor="start" fill="#456074">Is its twin still present?</text>
+<text x="665" y="660" font-size="21" font-weight="400" text-anchor="start" fill="#456074">Single births and deaths allowed</text>
+<rect x="665" y="678" width="502" height="20" rx="4" fill="#e4ecf2"/>
+<rect x="665" y="678" width="4.79" height="20" rx="3" fill="#275c9a"/>
+<text x="665" y="730" font-size="25" font-weight="700" text-anchor="start" fill="#275c9a">0.95% to 0.97%</text>
+<text x="665" y="772" font-size="21" font-weight="400" text-anchor="start" fill="#456074">Even counts of every shape required</text>
+<rect x="665" y="790" width="502" height="20" rx="4" fill="#e4ecf2"/>
+<rect x="665" y="790" width="500.1" height="20" rx="3" fill="#00685e"/>
+<text x="665" y="842" font-size="25" font-weight="700" text-anchor="start" fill="#00685e">99.62% to 99.99%</text>
+<path d="M626 552 L626 856" fill="none" stroke="#e4ecf2" stroke-width="3" stroke-linecap="round"/>
+<text x="65" y="897" font-size="21" font-weight="400" text-anchor="start" fill="#456074">Bars show lower bounds on a 0–100% scale. Each interval gives mathematical bounds, without sampling error.</text>
+<text x="47" y="986" font-size="28" font-weight="700" text-anchor="start" fill="#102e44">A rare match can carry strong evidence of a common birth.</text>
+<text x="48" y="1023" font-size="23" font-weight="400" text-anchor="start" fill="#456074">Most objects can still be alone. Both estimates count objects or pairs present at ordinary times.</text>
+</g>
+</svg>
