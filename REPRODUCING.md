@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–44 clone with `--branch v0.2.0-alpha.44`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–45 clone with `--branch v0.2.0-alpha.45`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 45](research/45-writing-and-repair.md) | Run `python experiments/writing_repair.py`. Compare the graph counts, the two-input admission bound and the repair probabilities with [the saved output](experiments/writing_repair.json). The verifier counts marked cycles, solves independent spin equations and checks all 16 configurations of a four-unit path. |
 | [Research note 44](research/44-reliable-past.md) | Run `python experiments/shared_renewal.py`. Enumerate the local changes, count matchings and solve the exact first-passage equations. Compare with occupation integrals in the verifier. Regenerate the figure with `python tools/shared_renewal_figure.py`. | At 48 units, 99.86% of ordinary times have three records. Fewer than 0.277 per million have three original carriers still marked from first receipt for the specified writing and covering rates. |
 | [Research note 43](research/43-shared-spin.md) | Run `python experiments/shared_spin.py`. Average over disjoint subsets, count spin multiplets and compare two priors using identical exchange matrices. Regenerate the figure with `python tools/shared_spin_figure.py`. | In 100 spins with total spin zero, 98.30% of A's reports after 384 prior readings have a partner. Only 6.64% of all windows give two reports. Reverse counting checks the probabilities. No instruments form in this calculation. |
 | [Research note 42](research/42-twin-origins.md) | Run `python experiments/twin_origins.py`. Compare stationary populations at 126 units, solve the competing encounter equations at eight units and check strict passage fluxes in hidden networks. Regenerate the figure with `python tools/twin_origin_figure.py`. | With rare single births and deaths, at least 98.12% of matched pairs share a birth. Fewer than 0.97% of individual dimers have a surviving twin. In the even sector at least 98.64% pass the two-sided turnover test. |

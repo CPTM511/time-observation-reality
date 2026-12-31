@@ -1,0 +1,179 @@
+{
+  "units": 257,
+  "alignment": "9999999/10000000",
+  "proposal": "1/100000",
+  "bond_rate": "1/10000000000000000",
+  "release": "1/1000000",
+  "inspection": "1/100000",
+  "freshness_window": 16,
+  "digits": 24,
+  "gates": {
+    "accept_given_eligible": "0.125000018750001875000156",
+    "passive_correct_at_each_margin": "0.999999850000007499999875",
+    "both_inputs_ceiling_per_admission": "0.000000000000014999999500",
+    "minimum_gate_probability": "0.000000000000000000000125",
+    "balanced_three_at_release": "0.125"
+  },
+  "comparisons": {
+    "involutive_both_per_admission": "2/3",
+    "positive_kernel_ceiling": "1/2"
+  },
+  "lengths": [
+    {
+      "length": 1,
+      "forced_response": "0.000000000000000000000000",
+      "passive_correlation": "0.000000000000000000000000",
+      "damage_response": "0.000009999900000999990000",
+      "before_damage": "0.999998900001099998900001"
+    },
+    {
+      "length": 2,
+      "forced_response": "0.495044925772978782437797",
+      "passive_correlation": "0.495046905953473946145055",
+      "damage_response": "0.495052004938120110760897",
+      "before_damage": "0.999996900010699962340132"
+    },
+    {
+      "length": 3,
+      "forced_response": "0.746255988689124624540641",
+      "passive_correlation": "0.746262207490970629988143",
+      "damage_response": "0.248762468756434928478830",
+      "before_damage": "0.999994900036699720642142"
+    },
+    {
+      "length": 4,
+      "forced_response": "0.830543160899872995650803",
+      "passive_correlation": "0.830554788486817114738034",
+      "damage_response": "0.166122675121390594267578",
+      "before_damage": "0.999992900087098841735544"
+    },
+    {
+      "length": 8,
+      "forced_response": "0.927176673839948154205303",
+      "passive_correlation": "0.927223031136712847387167",
+      "damage_response": "0.071349878639533966029258",
+      "before_damage": "0.999984900692663962135979"
+    },
+    {
+      "length": 16,
+      "forced_response": "0.965792045040953361970047",
+      "passive_correlation": "0.965971640911479003949402",
+      "damage_response": "0.033361041690890477329620",
+      "before_damage": "0.999968905505964271417293"
+    },
+    {
+      "length": 32,
+      "forced_response": "0.982747520721761868368341",
+      "passive_correlation": "0.983448372115232207612228",
+      "damage_response": "0.016226989760929153079191",
+      "before_damage": "0.999936943848658707498550"
+    },
+    {
+      "length": 48,
+      "forced_response": "0.987432917051700933159573",
+      "passive_correlation": "0.988991849048738888703104",
+      "damage_response": "0.010792207904763259223814",
+      "before_damage": "0.999905047628002182138620"
+    },
+    {
+      "length": 64,
+      "forced_response": "0.988944481569031745885615",
+      "passive_correlation": "0.991692903453828139435131",
+      "damage_response": "0.008144115083348738564095",
+      "before_damage": "0.999873249177104707388488"
+    },
+    {
+      "length": 96,
+      "forced_response": "0.988223256928005740386982",
+      "passive_correlation": "0.994312893328090444292208",
+      "damage_response": "0.005575497300182134381374",
+      "before_damage": "0.999810072803773621046840"
+    },
+    {
+      "length": 128,
+      "forced_response": "0.984920032297089383607962",
+      "passive_correlation": "0.995561704956009465069491",
+      "damage_response": "0.004351172051138486041818",
+      "before_damage": "0.999747663195750979636913"
+    },
+    {
+      "length": 192,
+      "forced_response": "0.973789574978110940789671",
+      "passive_correlation": "0.996710052524705632477178",
+      "damage_response": "0.003225340987749498959300",
+      "before_damage": "0.999626073895553577254610"
+    },
+    {
+      "length": 254,
+      "forced_response": "0.959210043112735178599948",
+      "passive_correlation": "0.997189477482061477267363",
+      "damage_response": "0.002755316472290312846084",
+      "before_damage": "0.999513689464111823497115"
+    }
+  ],
+  "ensembles": [
+    {
+      "activity": 1,
+      "eligible": "0.000000644565650215745152",
+      "admitted": "0.000000080570718362575294",
+      "passive_flux_per_time": "0.000000000000805706534462",
+      "singleton_given_eligible": "0.067581950323630141962758",
+      "forced_before_damage": "0.999972183062930007649815",
+      "forced_head_response": "0.839207911017070302732141",
+      "passive_head_correlation": "0.839472552247968367028316",
+      "damage_response": "0.091123630295353761760463",
+      "graph_loss_upper": "0.000014559050000000000000",
+      "freshness_loss_upper": "0.000160125211768000000000",
+      "contact_direction_lower": "0.937472519547197505737361",
+      "three_heads_without_donor_lower": "0.874972519547197505737361",
+      "one_head_without_donor": "0.5",
+      "passive_three_lower": "0.759033994110184550542474",
+      "forced_both_three_lower": "0.517365597978232931145872",
+      "forced_all_four_lower": "0.243994707092171645864481",
+      "forced_both_per_attempt_lower": "0.000000333476093060097515",
+      "forced_all_four_per_attempt_lower": "0.000000157270607026065902"
+    },
+    {
+      "activity": 5,
+      "eligible": "0.000000009292265118674863",
+      "admitted": "0.000000001161533314064346",
+      "passive_flux_per_time": "0.000000000000011615333005",
+      "singleton_given_eligible": "0.035366456222914233419023",
+      "forced_before_damage": "0.999948124382272852048866",
+      "forced_head_response": "0.903061358793877220279247",
+      "passive_head_correlation": "0.903923196065445047683735",
+      "damage_response": "0.059520213836351043685358",
+      "graph_loss_upper": "0.000072682170000000000000",
+      "freshness_loss_upper": "0.000160126057195200000000",
+      "contact_direction_lower": "0.937428055936704639036650",
+      "three_heads_without_donor_lower": "0.874928055936704639036650",
+      "one_head_without_donor": "0.5",
+      "passive_three_lower": "0.855651835870972371525602",
+      "forced_both_three_lower": "0.708795641301255016984344",
+      "forced_all_four_lower": "0.530234999792201885928269",
+      "forced_both_per_attempt_lower": "0.000000006586317013932432",
+      "forced_all_four_per_attempt_lower": "0.000000004927084193269650"
+    },
+    {
+      "activity": 20,
+      "eligible": "0.000000000172639699006654",
+      "admitted": "0.000000000021579965612826",
+      "passive_flux_per_time": "0.000000000000000215799656",
+      "singleton_given_eligible": "0.022888747663881513641617",
+      "forced_before_damage": "0.999923921668979217301013",
+      "forced_head_response": "0.930578461122663386541090",
+      "passive_head_correlation": "0.932319122540412033515264",
+      "damage_response": "0.043913990265284489868495",
+      "graph_loss_upper": "0.000290643870000000000000",
+      "freshness_loss_upper": "0.000160129227547200000000",
+      "contact_direction_lower": "0.937310830401734412975759",
+      "three_heads_without_donor_lower": "0.874810830401734412975759",
+      "one_head_without_donor": "0.5",
+      "passive_three_lower": "0.898027760713070850272896",
+      "forced_both_three_lower": "0.791056375277380611526310",
+      "forced_all_four_lower": "0.659314404481527141920823",
+      "forced_both_per_attempt_lower": "0.000000000136567734525182",
+      "forced_all_four_per_attempt_lower": "0.000000000113823840340442"
+    }
+  ]
+}

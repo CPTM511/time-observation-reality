@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import writing_repair_figure
 import shared_renewal_figure
 import shared_spin_figure
 import twin_origin_figure
@@ -102,6 +103,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert writing_repair_figure.render() == writing_repair_figure.OUT.read_text(), "Run python3 tools/writing_repair_figure.py"
     assert shared_renewal_figure.render() == shared_renewal_figure.OUT.read_text(), "Run python3 tools/shared_renewal_figure.py"
     assert shared_spin_figure.render() == shared_spin_figure.OUT.read_text(), "Run python3 tools/shared_spin_figure.py"
     assert twin_origin_figure.render() == twin_origin_figure.OUT.read_text(), "Run python3 tools/twin_origin_figure.py"
@@ -1531,6 +1533,147 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def writing_repair():
+    """Recount by marking rings. Solve spin means by tridiagonal elimination."""
+    from decimal import Decimal as D, localcontext
+    from math import comb, factorial
+    from itertools import product
+    data = read(EXP/"writing_repair.json")
+    assert data["units"] == 257 and data["digits"] == 24 and data["freshness_window"] == 16
+    assert (data["alignment"], data["proposal"], data["release"], data["inspection"],
+            data["bond_rate"]) == ("9999999/10000000", "1/100000", "1/1000000", "1/100000", "1/10000000000000000")
+    with localcontext() as ctx:
+        ctx.prec = 72
+        r, b, c = D("0.9999999"), D("1e-6"), D("1e-5")
+        one, zero = D(1), D(0)
+        h, a, d = r/(1+r*r), D("1e-5"), D("1e-16")
+
+        def check(row, key, value, tol="1.01e-24"):
+            assert abs(D(row[key])-value) < D(tol), (key, row[key], value)
+
+        def solve(rate, start, contact=False):
+            n = len(start)
+            if n == 1:
+                return [(rate*start[0]+(r if contact else zero))/(1+rate)]
+            rhs = [rate*x for x in start]
+            diag = [1+rate]*n
+            if contact:
+                rhs[0] += h
+            off = [-h if contact else -r]+[-h]*(n-2)
+            for j in range(1,n):
+                q = (-h if j < n-1 else -r)/diag[j-1]
+                diag[j] -= q*off[j-1]
+                rhs[j] -= q*rhs[j-1]
+            rhs[-1] /= diag[-1]
+            for j in reversed(range(n-1)):
+                rhs[j] = (rhs[j]-off[j]*rhs[j+1])/diag[j]
+            return rhs
+
+        responses = {}
+        for n in range(1,255):
+            start = solve(b,[zero]*n,True)
+            responses[n] = (solve(c,[zero]+start[1:])[0],
+                            solve(c,[zero]+[r**i for i in range(2,n+1)])[0],
+                            solve(c,[one]+[zero]*(n-1))[0], start[0])
+        for row in data["lengths"]:
+            for key,v in zip(("forced_response","passive_correlation","damage_response","before_damage"),
+                             responses[row["length"]],strict=True):
+                check(row,key,v)
+
+        # Construct the full 16-state spin law, invert both stopped generators
+        # and compare two opposite damage pulses against the linear method.
+        states = list(product((-1,1), repeat=4))
+        def equilibrium(s, x):
+            w = one if x is None else 1+r*x*s[0]
+            for u,v in zip(s,s[1:]):
+                w *= 1+r*u*v
+            return w/16
+
+        def evolve(rates, x, initial):
+            p = [equilibrium(s,x) for s in states]
+            q = [[zero]*16 for _ in states]
+            for i,s in enumerate(states):
+                for j,t in enumerate(states):
+                    if sum(u != v for u,v in zip(s,t)) == 1:
+                        q[i][j] = p[j]/(p[i]+p[j])
+                q[i][i] = -sum(q[i])
+            assert all(abs(p[i]*q[i][j]-p[j]*q[j][i]) < D("1e-68")
+                       for i in range(16) for j in range(16))
+            M = [[(rates if i==j else zero)-q[j][i] for j in range(16)]
+                 + [initial[i]*rates] for i in range(16)]
+            for i in range(16):
+                M[i] = [v/M[i][i] for v in M[i]]
+                for j in range(16):
+                    if i != j:
+                        M[j] = [v-M[j][i]*u for v,u in zip(M[j],M[i])]
+            return [row[-1] for row in M]
+
+        m,f,y,w = responses[4]
+        mean = lambda p: sum(t*s[0] for t,s in zip(p,states))
+        for x in (-1,1):
+            written = evolve(b,x,[equilibrium(s,None) for s in states])
+            assert abs(mean(written)-x*w) < D("1e-55")
+            for pulse in (-1,1):
+                for distribution,k in ((written,m),([equilibrium(s,x) for s in states],f)):
+                    damaged = [zero]*16
+                    for s,p in zip(states,distribution):
+                        damaged[states.index((pulse,)+s[1:])] += p
+                    assert abs(mean(evolve(c,None,damaged))-(x*k+pulse*y)) < D("1e-55")
+
+        gates = data["gates"]
+        err = (1-r)/2
+        check(gates,"accept_given_eligible",1/(1+r)**3)
+        check(gates,"passive_correct_at_each_margin",(1-err)**3)
+        check(gates,"both_inputs_ceiling_per_admission",6*err**2-4*err**3)
+        check(gates,"minimum_gate_probability",(err/(1-err))**3)
+        assert D(gates["balanced_three_at_release"]) == one/8
+        assert [row["activity"] for row in data["ensembles"]] == [1,5,20]
+        for row in data["ensembles"]:
+            z = row["activity"]
+            # Expand the excess weight of a ring by marking that ring.
+            # Marked vertices carry an arbitrary permutation. On the remaining
+            # vertices choose the domain and range of the partial map.
+            def counts(k):
+                base = [0]*258
+                for m0 in range(k,258):
+                    base[m0] = sum(comb(m0,j)*comb(m0-k,j)*factorial(j)*z**j
+                                   for j in range(m0-k+1))
+                power = [(r*z)**j for j in range(258)]
+                return [sum((comb(m0-k,j)*factorial(j)*base[m0-j]*power[j]
+                             for j in range(m0-k+1)),zero) for m0 in range(258)]
+
+            Z, two, three = (counts(k) for k in (0,2,3))
+            mass = {n: (factorial(253)//factorial(254-n))*z**(n-1)*two[256-n]/three[256]
+                    for n in range(1,255)}
+            assert abs(sum(mass.values())-1) < D("1e-65")
+            m,f,y,w = (sum(p*responses[i][j] for i,p in mass.items()) for j in range(4))
+            pe = three[256]/Z[257]
+            admitted = pe/(1+r)**3
+            hz = d*(257+2*z*257**2)
+            loss, stale = hz*(1/b+1/c), D(1)/8000000+16*(a+hz)
+            both = 3*(w+m)-5-loss-stale
+            all_four = both-3*y
+            check(row,"eligible",pe)
+            check(row,"admitted",admitted)
+            check(row,"singleton_given_eligible",mass[1])
+            check(row,"passive_flux_per_time",1/(1/(a*admitted)+1/b))
+            check(row,"graph_loss_upper",loss)
+            check(row,"freshness_loss_upper",stale)
+            check(row,"forced_before_damage",w)
+            check(row,"forced_head_response",m)
+            check(row,"passive_head_correlation",f)
+            check(row,"damage_response",y)
+            check(row,"contact_direction_lower",(D("1.875")-D("1.5")*(1-w)-hz/b)/2,"2e-24")
+            check(row,"three_heads_without_donor_lower",(D("1.75")-D("1.5")*(1-w)-hz/b)/2,"2e-24")
+            assert D(row["one_head_without_donor"]) == one/2
+            for key,v in (("forced_both_three_lower",both),("forced_all_four_lower",all_four),
+                          ("passive_three_lower",1-D("1.5")*(2-f-r)-loss-stale),
+                          ("forced_both_per_attempt_lower",pe*both),
+                          ("forced_all_four_per_attempt_lower",pe*all_four)):
+                assert 0 <= v-D(row[key]) < D("1.01e-23"), (key,v)
+    print("Research note 45 | marked cycles, independent spin equations and full state recovery checked.")
 
 
 def shared_renewal():
@@ -3803,6 +3946,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    writing_repair()
     shared_renewal()
     shared_spin()
     twin_origins()

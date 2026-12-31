@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1080" viewBox="0 0 1280 1080" role="img" aria-labelledby="t d">
+<title id="t">Can a chain restore a signal it never received?</title>
+<desc id="d">Selection alone can give three agreeing paths. Forced contact, overwrite and restoration test transfer. Combined readings can reveal direction when a single endpoint pair cannot.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1280" height="1080" rx="12" fill="#f0f5f7"/>
+<text x="44" y="62" font-size="43" fill="#122f45" font-weight="700" text-anchor="start">Did the event write the records?</text>
+<text x="46" y="105" font-size="25" fill="#405c70" font-weight="400" text-anchor="start">In the passive gas, contact favors chains whose ends already match the signal.</text>
+<rect x="32" y="138" width="1216" height="432" rx="12" fill="white"/>
+<text x="62" y="186" font-size="29" fill="#122f45" font-weight="700" text-anchor="start">Force a contact regardless of the existing answers</text>
+<text x="63" y="225" font-size="23" fill="#405c70" font-weight="400" text-anchor="start">One possible trial. Each row follows a separate chain. Read the leftmost unit.</text>
+<text x="188" y="277" font-size="24" fill="#122f45" font-weight="700" text-anchor="middle">Before contact</text>
+<rect x="132" y="317" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="132" cy="320" r="19" fill="#a84415"/>
+<text x="132" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="188" cy="320" r="19" fill="#a84415"/>
+<text x="188" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="244" cy="320" r="19" fill="#a84415"/>
+<text x="244" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<rect x="132" y="372" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="132" cy="375" r="19" fill="#00695d"/>
+<text x="132" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="188" cy="375" r="19" fill="#00695d"/>
+<text x="188" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="244" cy="375" r="19" fill="#00695d"/>
+<text x="244" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="132" y="427" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="132" cy="430" r="19" fill="#a84415"/>
+<text x="132" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="188" cy="430" r="19" fill="#a84415"/>
+<text x="188" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="244" cy="430" r="19" fill="#a84415"/>
+<text x="244" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<text x="337" y="385" font-size="40" fill="#405c70" font-weight="700" text-anchor="middle">→</text>
+<text x="486" y="277" font-size="24" fill="#122f45" font-weight="700" text-anchor="middle">Signal  +</text>
+<rect x="430" y="317" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="430" cy="320" r="19" fill="#00695d"/>
+<text x="430" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="486" cy="320" r="19" fill="#00695d"/>
+<text x="486" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="542" cy="320" r="19" fill="#00695d"/>
+<text x="542" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="430" y="372" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="430" cy="375" r="19" fill="#00695d"/>
+<text x="430" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="486" cy="375" r="19" fill="#00695d"/>
+<text x="486" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="542" cy="375" r="19" fill="#00695d"/>
+<text x="542" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="430" y="427" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="430" cy="430" r="19" fill="#00695d"/>
+<text x="430" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="486" cy="430" r="19" fill="#00695d"/>
+<text x="486" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="542" cy="430" r="19" fill="#00695d"/>
+<text x="542" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<text x="635" y="385" font-size="40" fill="#405c70" font-weight="700" text-anchor="middle">→</text>
+<text x="784" y="277" font-size="24" fill="#122f45" font-weight="700" text-anchor="middle">Overwrite  −</text>
+<rect x="728" y="317" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="728" cy="320" r="19" fill="#a84415"/>
+<text x="728" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="784" cy="320" r="19" fill="#00695d"/>
+<text x="784" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="840" cy="320" r="19" fill="#00695d"/>
+<text x="840" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="728" y="372" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="728" cy="375" r="19" fill="#a84415"/>
+<text x="728" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="784" cy="375" r="19" fill="#00695d"/>
+<text x="784" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="840" cy="375" r="19" fill="#00695d"/>
+<text x="840" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="728" y="427" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="728" cy="430" r="19" fill="#a84415"/>
+<text x="728" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">−</text>
+<circle cx="784" cy="430" r="19" fill="#00695d"/>
+<text x="784" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="840" cy="430" r="19" fill="#00695d"/>
+<text x="840" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<text x="933" y="385" font-size="40" fill="#405c70" font-weight="700" text-anchor="middle">→</text>
+<text x="1082" y="277" font-size="24" fill="#122f45" font-weight="700" text-anchor="middle">Local recovery</text>
+<rect x="1026" y="317" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="1026" cy="320" r="19" fill="#00695d"/>
+<text x="1026" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1082" cy="320" r="19" fill="#00695d"/>
+<text x="1082" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1138" cy="320" r="19" fill="#00695d"/>
+<text x="1138" y="328" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="1026" y="372" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="1026" cy="375" r="19" fill="#00695d"/>
+<text x="1026" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1082" cy="375" r="19" fill="#00695d"/>
+<text x="1082" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1138" cy="375" r="19" fill="#00695d"/>
+<text x="1138" y="383" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<rect x="1026" y="427" width="112" height="6" rx="1" fill="#405c70"/>
+<circle cx="1026" cy="430" r="19" fill="#00695d"/>
+<text x="1026" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1082" cy="430" r="19" fill="#00695d"/>
+<text x="1082" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<circle cx="1138" cy="430" r="19" fill="#00695d"/>
+<text x="1138" y="438" font-size="25" fill="white" font-weight="700" text-anchor="middle">+</text>
+<text x="63" y="498" font-size="23" fill="#00695d" font-weight="700" text-anchor="start">At least 65.93% of eligible trials pass for both signals and both overwrites with shared updates.</text>
+<text x="63" y="539" font-size="22" fill="#405c70" font-weight="400" text-anchor="start">Only about 1 in 5.79 billion random proposals has an isolated donor and three available heads.</text>
+<rect x="32" y="596" width="1216" height="450" rx="12" fill="white"/>
+<text x="62" y="647" font-size="30" fill="#122f45" font-weight="700" text-anchor="start">Which way is the contact playing?</text>
+<text x="63" y="689" font-size="23" fill="#405c70" font-weight="400" text-anchor="start">Compare the forced encounter with its reversal, before the overwrite. Each is equally likely.</text>
+<text x="64" y="757" font-size="23" fill="#122f45" font-weight="700" text-anchor="start">One head at both endpoints</text>
+<rect x="470" y="735" width="540" height="28" rx="5" fill="#dbe5ea"/>
+<rect x="470" y="735" width="270.0" height="28" rx="5" fill="#405c70"/>
+<text x="1044" y="757" font-size="25" fill="#405c70" font-weight="700" text-anchor="start">50.00%</text>
+<text x="64" y="828" font-size="23" fill="#122f45" font-weight="700" text-anchor="start">Three heads, donor hidden</text>
+<rect x="470" y="806" width="540" height="28" rx="5" fill="#dbe5ea"/>
+<rect x="470" y="806" width="472.398" height="28" rx="5" fill="#00695d"/>
+<text x="1044" y="828" font-size="25" fill="#00695d" font-weight="700" text-anchor="start">≥ 87.48%</text>
+<text x="64" y="899" font-size="23" fill="#122f45" font-weight="700" text-anchor="start">Three heads and the donor</text>
+<rect x="470" y="877" width="540" height="28" rx="5" fill="#dbe5ea"/>
+<rect x="470" y="877" width="506.148" height="28" rx="5" fill="#00695d"/>
+<text x="1044" y="899" font-size="25" fill="#00695d" font-weight="700" text-anchor="start">≥ 93.73%</text>
+<text x="64" y="961" font-size="23" fill="#405c70" font-weight="400" text-anchor="start">Passive contact gives 50% at every level of access, even for a reader of the entire movie.</text>
+<text x="64" y="1005" font-size="21" fill="#405c70" font-weight="400" text-anchor="start">257 units, bond activity 20. The controlled trial uses externally imposed admission and isolation.</text>
+</g>
+</svg>

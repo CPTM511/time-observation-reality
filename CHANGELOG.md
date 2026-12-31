@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.45 · 2027-01-01
+
+[Did the event write the records?](research/45-writing-and-repair.md) · [Release notes](releases/v0.2.0-alpha.45.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Bound paired success when a passive contact must write either input on the same material. Check the boundary with a reversible scattering example.
+- Compare a gas of changing paths and rings with a frozen contact that gives the same release and recovery data. Force admission, overwrite the heads and test restoration under isolation.
+- Distinguish directional evidence in joint signs from local access. Include all attempted assemblies, a separate graph count, a full spin check, the eight-direction assessment and sources U374–U377.
+
 ## v0.2.0-alpha.44 · 2026-12-31
 
 [How often does matter acquire a new shared memory?](research/44-reliable-past.md) · [Release notes](releases/v0.2.0-alpha.44.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

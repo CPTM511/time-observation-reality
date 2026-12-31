@@ -92,19 +92,23 @@ In a [study of objects that form together](research/42-twin-origins.md), at leas
 
 In a [study of quantum records](research/43-shared-spin.md), replacing a distant recorder with random particle swaps preserves every observation available on the other side. Asking for an earlier bit after a second encounter can distinguish the devices.
 
+In [a gas of changing pairs](research/44-reliable-past.md), slowing bond turnover leaves the distribution of snapshots unchanged. At over 97.51% of observation times in one slow regime, at least three original pairs have lost their first record and acquired it again.
+
 ## Current investigation
 
-**If three objects remember an event correctly, did they keep the memory all along?**
+**Three objects agree. Did the event write the records?**
 
-In [the latest study](research/44-reliable-past.md), interchangeable units form pairs. One pair exposes a signal. Others can acquire it and keep it under a new surface mark. Every pair can dissolve. The rule imposes one strong restriction on the whole population. Opposite signals cannot coexist.
+Imagine three chains that can form or break on their own. A fourth, isolated unit supplies a signal. After the encounter, a second signal overwrites the exposed end of every chain. Cut off the first source. If the original answers return, what have we learned?
 
-At a random time in the 48-unit model, the chance of finding at least three accurate records is **99.86%**. Yet the chance that even three of the pairs present at the beginning have survived is below **1.66 per million** at the ordinary rates.
+In [the latest study](research/45-writing-and-repair.md), the ordinary encounter favors chains that already agree with the source. Freeze everything during contact and the entire distribution at separation stays the same. Even the later recovery of the answers looks identical.
 
-![The prevalence of accurate records stays the same when the lifetime of each pair changes. Very few pairs keep their first record without interruption.](figures/shared-renewal.svg)
+**Change which encounters go ahead.** Force contact even when the initial answers disagree, then try both values of each signal on the same materials. In one model at least **65.93% of eligible trials** recover the first answer on all three chains for all four combinations. Only **one proposal in about 5.79 billion** has the required donor and available chains.
 
-**Make the material last longer.** Slow the formation and breakup of pairs by a factor of a trillion. The picture at any one instant still looks the same. Now, at more than **97.51%** of observation times, at least three original pairs have lost their first record and acquired the same content again. Changing the original signal changes these later answers too. A gap in memory can pass a test of common origin.
+![A forced encounter can write three records. Reading the direction of the encounter is easier with all three records than with a single pair of signs.](figures/writing-repair.svg)
 
-The records also predict the signal at the end of the episode. They leave the direction of time open. The next test will cut the objects off from the population and ask whether they can repair their own records after a second event has changed the surroundings.
+**Whose time direction is it?** Hide the source. The two endpoint signs on any one chain give exactly 50% success in distinguishing the forced encounter from its reversal. Pooling the three chains gives at least 87.48%. The direction comes from the way the encounter was prepared. Ordinary equilibrium encounters give 50% even with complete access.
+
+The next test asks whether an event arising inside a collision can leave each separated object enough evidence to infer the order on its own. The current model supplies the contact rule, the timing and the isolation.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -143,7 +147,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/record_window.py` and compare the output with the [saved results](experiments/record_window.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/writing_repair.py` and compare the output with the [saved results](experiments/writing_repair.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

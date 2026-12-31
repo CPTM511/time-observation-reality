@@ -606,6 +606,18 @@ Every recovered copy still responds correctly if we change the original input. T
 
 [Read the derivation](44-reliable-past.md) · [Inspect the calculations](../experiments/shared_renewal.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Did the event write the records?
+
+An encounter can favor bodies that already carry the right answer. Even if the encounter does nothing to them, they may later restore their exposed copies from internal evidence.
+
+![Three chains and a donor. Force contact, cover the head of each chain and let each recover in isolation.](../figures/writing-repair.svg)
+
+To test writing, change the donor sign while keeping the bodies fixed. Count the failed encounters. Under ordinary detailed balance with a preserved input, at most half the admitted cases can also succeed with the opposite input.
+
+By opening the contact even in unfavorable cases, we can test actual writing and repair. In the strongest conditional example at least 65.93% of eligible trials succeed across both signals and both overwrites. The same intervention puts a direction into the joint records. The two endpoint signs of one chain alone cannot identify it.
+
+[Read the derivation](45-writing-and-repair.md) · [Inspect the calculations](../experiments/writing_repair.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

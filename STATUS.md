@@ -1,10 +1,24 @@
 # Research assessment
 
-**31 December 2026** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**1 January 2027** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 45](research/45-writing-and-repair.md) asks whether reversible interactions that form stable objects also let a new event write their common history. The objects are paths in a changing graph. The signal belongs to a unit that happens to be isolated.
+
+**Which explanation fails?** In an equilibrium contact that keeps its input label and obeys ordinary continuous-time detailed balance, let q be the accuracy among admitted encounters. At most 2q(1 − q) of the admissions can also work with the opposite input applied to the same background. Count rejection as failure. Even arbitrary internal repair cannot raise this ceiling above one half. A reversible scattering map can reach two thirds outside this class.
+
+**Could apparent recovery come from selection?** Yes. Removing every change during the encounter preserves the full release distribution at each duration and all subsequent recovery tests launched from release. Agreement was selected on entry. With unbiased admission and compensating equilibrium exit rates, the probability of three matching head signs at release falls to one eighth.
+
+**What restores genuine transfer?** Forcing eligible encounters to proceed changes the initial distribution for the coupled system. Three different chains can now repair their overwritten ends from their own interiors. At bond activity 20, at least 65.93% of eligible trials work for both inputs and both later overwrites with shared updates. About one in 5.79 billion proposals is eligible. The mechanism requires very slow turnover, an imposed second event and isolation.
+
+**What has happened to time?** A single head’s two signs give no information about the direction of this controlled encounter with the donor hidden. Three heads together reach at least 87.48% accuracy. Reversing an ordinary encounter leaves the complete probability law unchanged. Deriving direction separately inside each object, physical space, autonomous agency and a definite conscious experience remains open.
+
+**Next test.** Create an alternative during a collision without a preserved input port. Account for its reverse, include the controller and require separate objects to recover local order before pooling information. Compare with redistribution of an unobserved incoming sign.
+
+## How long do the original objects keep the memory?
 
 [Research note 44](research/44-reliable-past.md) lets material objects form and the locations of their reports depend on the state. A local report must be supported by the contents of the object, including any clock or reference it needs.
 

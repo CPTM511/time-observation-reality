@@ -4358,6 +4358,62 @@ P. Flajolet and R. Sedgewick · 2009
 
 **Limits** · The weighted matching distribution, killing probabilities and threshold for continuous material survival in note 44 require additional analysis.
 
+## U374
+
+**[Probabilities of Causation: Bounds and Identification](https://arxiv.org/abs/1301.3898)**
+
+J. Tian and J. Pearl · 2000, arXiv 2013
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section 3.2.2, equation 14, marginal bounds for the probability of necessity and sufficiency.
+
+**Supports** · An intervention on each input separately can leave the probability of success across both inputs unidentified.
+
+**Limits** · The equilibrium boundary measure, rejection of a proposal and a common physical coupling of repairs are additional assumptions in note 45.
+
+## U375
+
+**[Combinatorics and distributions of partial injections](https://arxiv.org/abs/math/0511431)**
+
+O. Ganyushkin and V. Mazorchuk · 2005
+
+[H01](../claims/H01.md) · [H18](../claims/H18.md)
+
+**Location** · Opening definitions and discussion of chains and cycles of partial injective transformations.
+
+**Supports** · Supplies the combinatorial description of a system with at most one input and one output bond per unit.
+
+**Limits** · The signed weights, free inputs and specified singleton are features of the present gas.
+
+## U376
+
+**[Dynamical Monte Carlo Study of Equilibrium Polymers (II): The Role of Rings](https://arxiv.org/abs/cond-mat/0006465)**
+
+J. P. Wittmer, P. van der Schoot, A. Milchev and J.-L. Barrat · 2000
+
+[H01](../claims/H01.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and comparison of linear chains and closed loops in equilibrium polymer systems.
+
+**Supports** · Gives a physical precedent for letting open paths and rings compete for the same material.
+
+**Limits** · These solution simulations do not supply the parameters or confirm the nonspatial model in note 45.
+
+## U377
+
+**[Response of non-equilibrium systems at criticality: Exact results for the Glauber-Ising chain](https://arxiv.org/abs/cond-mat/9911348)**
+
+C. Godrèche and J. M. Luck · 1999
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Opening heat-bath probabilities and section 2 on the equations for spin averages.
+
+**Supports** · Provides the linear spin dynamics used inside a path.
+
+**Limits** · The finite path endpoints, exponential release, intervention on admission and damage pulse are derived separately.
+
 ## U38
 
 **[A tight Gaussian bound for weighted sums of Rademacher random variables](https://arxiv.org/pdf/1307.3451)**

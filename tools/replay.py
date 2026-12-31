@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    repair = model("writing_repair")
+    assert repair == json.loads((base / "writing_repair.json").read_text())
+    print("Research note 45 | passive contact, material assembly and repair after isolation reproduced")
     shared = model("shared_renewal")
     assert shared == json.loads((base / "shared_renewal.json").read_text())
     print("Research note 44 | independent reports, reversible matches and ages of records reproduced")
