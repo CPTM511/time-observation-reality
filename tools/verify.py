@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import shared_spin_figure
 import twin_origin_figure
 import return_time_figure
 import phase_memory_figure
@@ -100,6 +101,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert shared_spin_figure.render() == shared_spin_figure.OUT.read_text(), "Run python3 tools/shared_spin_figure.py"
     assert twin_origin_figure.render() == twin_origin_figure.OUT.read_text(), "Run python3 tools/twin_origin_figure.py"
     assert return_time_figure.render() == return_time_figure.OUT.read_text(), "Run python3 tools/return_time_figure.py"
     assert phase_memory_figure.render() == phase_memory_figure.OUT.read_text(), "Run python3 tools/phase_memory_figure.py"
@@ -1527,6 +1529,106 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def shared_spin():
+    """Separate checks by branching, magnetic amplitudes and backward probabilities."""
+    from math import comb
+    f = Fraction
+    d = read(EXP/"shared_spin.json")
+    for n, a, b, count in d["slices"]:
+        assert count == comb(n, a+b)*comb(a+b, b)
+    assert len(d["slices"]) == 4 and len(d["spins"]) == 11
+    for n, a, b, first, second in d["spins"]:
+        r = f(a*b, (n-a)*(n-b))
+        assert f(first) == r
+        assert f(second) == r*f((a-1)*(b-1), (n-a-1)*(n-b-1)) <= r*r
+    assert [100, 2, 2, "1/2401", "1/22591009"] in d["spins"]
+    # Spin one at magnetic weight one. Normalize the three one-down vectors.
+    basis = [(1,-1,0,0), (0,0,1,-1), (1,1,-1,-1)]
+    def dot(u, v):
+        return sum(a*b for a, b in zip(u, v))
+    def scatter(u, v):
+        w = (u[0], u[2], u[1], u[3])
+        return f(u == v, 3)+f(2*dot(w,v)**2, 3*dot(u,u)*dot(v,v))
+    t0, t1, t2 = [[[f(x) for x in row] for row in matrix] for matrix in d["transitions"]]
+    assert t0 == [[f(1, 2)]*2]*2 and t2 == [[1]]
+    assert t1 == [[scatter(u,v) for v in basis] for u in basis]
+    assert all(row == list(col) and sum(row) == 1 for row, col in zip(t1, zip(*t1)))
+
+    # Independently propagate amplitudes from the product of two singlets.
+    # Bits 3,2,1,0 represent spins 1,2,3,4.
+    def exchange(psi, i):
+        return [psi[w ^ (3 << i)] if ((w >> i) & 3) in (1, 2) else psi[w] for w in range(16)]
+
+    def pulse(psi, sign=1):
+        return [(a-sign*1j*sqrt(2)*b)/sqrt(3) for a,b in zip(psi, exchange(psi, 1))]
+
+    def part(psi, triplet, i=2):
+        return [(a+(1 if triplet else -1)*b)/2 for a,b in zip(psi, exchange(psi, i))]
+
+    def same(v, w):
+        return max(abs(a-b) for a,b in zip(v, w)) < 1e-13
+
+    def weight(v):
+        return sum(abs(a)**2 for a in v)
+
+    initial = [{5:0.5, 6:-0.5, 9:-0.5, 10:0.5}.get(w,0) for w in range(16)]
+    after = pulse(initial)
+    assert same(pulse(after,-1), initial)
+    echo = 0
+    for first in (0,1):
+        state = part(after, first)
+        assert same(state, part(after, first, 0))
+        echo += weight(part(pulse(state,-1), 0))
+        for coin in (0,1):
+            turned = exchange(state,0) if coin else state
+            for second in (0,1):
+                final = part(pulse(turned), second)
+                assert abs(weight(final)-0.25) < 1e-13
+                assert same(final, part(final, second, 0))
+                # The normalized final ray is fixed by the last reading alone.
+                target = part(after, second)
+                overlap = sum(a.conjugate()*b for a,b in zip(target, final))
+                assert abs(abs(overlap)**2-weight(target)*weight(final)) < 1e-13
+    assert abs(echo-0.5) < 1e-13
+
+    # Count singlets by adding spins one by one, including the outer branches.
+    outer = [1]
+    for _ in range(96):
+        outer = [(outer[j-1] if j else 0)+(outer[j+1] if j+1 < len(outer) else 0)
+                 for j in range(len(outer)+1)]
+    weights = [2*outer[0], 3*outer[2], outer[4]]
+    cases = [(d["monitoring"], [f(w, sum(weights)) for w in weights], f(25, 97)),
+             (d["unrestricted"], [f(w, 16) for w in (2,9,5)], f(1, 4))]
+    lengths = [0,12,48,96,192,384,768]
+    for study, prior, cap in cases:
+        assert study["n"] == 100 and [f(x) for x in study["weights"]] == prior
+        assert f(study["solo"]) == cap == (prior[0]/2)/(prior[0]/2+prior[1]/3)
+        assert [row["L"] for row in study["table"]] == lengths
+
+    # Condition on the last ST and walk into its past. Count arrivals at ST.
+    past = [(1,0,0)]
+    for length in range(max(lengths)+1):
+        if length in lengths:
+            k = (5*length+11)//12
+            assert sum(sum(t) for t in past) == 6**length
+            g = 1-f(sum(comb(length,i) for i in range(k)), 2**length)
+            bad = 1-f(sum(sum(t) for t in past[:k]), 6**length)
+            for study, prior, cap in cases:
+                row = study["table"][lengths.index(length)]
+                assert row["threshold"] == k
+                p, q = prior[0]*g/2, prior[1]*bad/3
+                for key, expected in dict(accept=p+q, both=p, false=q,
+                                          retained=g, precision=p/(p+q)).items():
+                    assert abs(f(row[key])-expected) <= f(1, 2*10**12)
+        newer = [[0,0,0] for _ in range(len(past)+1)]
+        for i, (a,b,c) in enumerate(past):
+            newer[i+1][0] = 3*a+b+2*c
+            newer[i][1] = a+3*b+2*c
+            newer[i][2] = 2*(a+b+c)
+        past = newer
+    print("Research note 43 | spin multiplicities, exchange probabilities and reverse histories checked.")
 
 
 def twin_origins():
@@ -3568,6 +3670,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    shared_spin()
     twin_origins()
     return_times()
     oriented_memory()

@@ -4176,6 +4176,90 @@ J.-F. Coeurjolly, J. Møller and R. Waagepetersen · 2016, v2
 
 **Limits** · Conditioning on total mass and even counts modifies the ensemble. The finite coefficient calculation in note 42 handles those restrictions directly.
 
+## U362
+
+**[Entanglement of zero angular momentum mixtures and black hole entropy](https://arxiv.org/abs/quant-ph/0502043)**
+
+E. R. Livine and D. R. Terno · 2005, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Pages 1–2 on Schur duality, multiplicities and coupling to a singlet.
+
+**Supports** · Supplies the decomposition into spin and permutation representations and the dimensions needed to count invariant states.
+
+**Limits** · The application to small local records and exchange incidence in note 43 requires further arguments. No entropy law for the observed universe is inferred.
+
+## U363
+
+**[A New Quantum Data Processing Inequality](https://arxiv.org/abs/1210.1689)**
+
+S. Beigi · 2012, v5 2023
+
+[H08](../claims/H08.md) · [H16](../claims/H16.md)
+
+**Location** · Abstract and definition of quantum maximal correlation.
+
+**Supports** · Provides a precedent for bounding what local processing can achieve with a shared quantum state.
+
+**Limits** · Note 43 optimizes the correlation of measured real scores for one ensemble and includes a separate rotational restriction.
+
+## U364
+
+**[Orthogonal basis for functions over a slice of the Boolean hypercube](https://arxiv.org/abs/1406.0142)**
+
+Y. Filmus · 2014, v2 2022
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md)
+
+**Location** · Abstract and introduction on the Johnson and Kneser graphs and harmonic degree.
+
+**Supports** · Provides the mathematical setting for decomposing functions of a fixed-size subset into orthogonal degrees.
+
+**Limits** · The rectangular averaging calculation and removal of the linear component for invariant spin tests are given in note 43.
+
+## U365
+
+**[The exchange-only singlet-only spin qubit](https://arxiv.org/abs/1702.01650)**
+
+A. Sala and J. Danon · 2017, v2
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and opening description of the four-spin encoding and exchange control.
+
+**Supports** · Proposes control of a qubit in the two singlets of four spin halves.
+
+**Limits** · An engineered device proposal assumes the constituent systems and control resources.
+
+## U366
+
+**[Decoherence-Free Quantum Information Processing with Four-Photon Entangled States](https://arxiv.org/abs/quant-ph/0309041)**
+
+M. Bourennane, M. Eibl, S. Gaertner, C. Kurtsiefer, A. Cabello and H. Weinfurter · 2003, v2 2004
+
+[H07](../claims/H07.md) · [H08](../claims/H08.md)
+
+**Location** · Abstract on four-photon state preparation and tomography under collective noise.
+
+**Supports** · Reports a physical demonstration of an encoding protected against collective noise.
+
+**Limits** · The optical experiment did not perform the repeated local recognition or delayed recall protocols of note 43.
+
+## U367
+
+**[Symmetry Protected Quantum Computation](https://arxiv.org/abs/2105.04649)**
+
+M. H. Freedman, M. B. Hastings and M. Shokrian Zini · 2021, v3
+
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract on pairwise total-spin measurements and symmetry.
+
+**Supports** · Studies computations using the rotationally invariant distinction between singlet and triplet.
+
+**Limits** · Access to measurements is a resource here. The origin of durable instruments in a closed universe is open.
+
 ## U37
 
 **[Log-Concavity and Strong Log-Concavity: a review](https://arxiv.org/pdf/1404.5886)**

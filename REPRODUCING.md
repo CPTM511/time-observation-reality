@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–42 clone with `--branch v0.2.0-alpha.42`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–43 clone with `--branch v0.2.0-alpha.43`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 43](research/43-shared-spin.md) | Run `python experiments/shared_spin.py`. Average over disjoint subsets, count spin multiplets and compare two priors using identical exchange matrices. Regenerate the figure with `python tools/shared_spin_figure.py`. | In 100 spins with total spin zero, 98.30% of A's reports after 384 prior readings have a partner. Only 6.64% of all windows give two reports. Reverse counting checks the probabilities. No instruments form in this calculation. |
 | [Research note 42](research/42-twin-origins.md) | Run `python experiments/twin_origins.py`. Compare stationary populations at 126 units, solve the competing encounter equations at eight units and check strict passage fluxes in hidden networks. Regenerate the figure with `python tools/twin_origin_figure.py`. | With rare single births and deaths, at least 98.12% of matched pairs share a birth. Fewer than 0.97% of individual dimers have a surviving twin. In the even sector at least 98.64% pass the two-sided turnover test. |
 | [Research note 41](research/41-return-times.md) | Run `python experiments/return_times.py`. Count local policies and reversible path probabilities. Vary the inputs, remove new arrivals, test independent relays and reduce the aligned probability matrices. Regenerate the figure with `python tools/return_time_figure.py`. | Both regions can report correctly in at most half the uniform example. At simultaneous launches one rule gives 5/8, 3/8 and 1/4 for agreement, direct transmission and response to every input. With one tick of delay the noisy copy gives 9801/10000. |
 | [Research note 40](research/40-oriented-memory.md) | Run `python experiments/oriented_memory.py`. Count matched neighbours, actual thermal repairs, two ordered writes and the advantage in each time direction. | Rational transition checks and four-site dynamics. Algebraic results agree at 60 and 96 digits after rounding. Separate finite-ring, Fourier, forward shift, damage and replacement checks. No observations. |

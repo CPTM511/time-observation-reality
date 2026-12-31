@@ -582,6 +582,18 @@ Four units meet and acquire a sequence of marks. They separate as two bound pair
 
 [Read the derivation](42-twin-origins.md) · [Inspect the calculations](../experiments/twin_origins.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can separate observers recognize a common quantum event?
+
+Two pairs of spins start in a product of singlets. Bring one spin from each pair into contact. With a suitable interaction, both pairs now give the same random answer to the question of whether their own spin is zero.
+
+![A measurement on each of two pairs follows every exchange. A long history improves the credibility of a report much more than the frequency of finding two reports.](../figures/shared-spin.svg)
+
+In a larger system the pairs need a way to recognize when that guarantee applies. Repeated measurements on both sides change the statistics and allow each side to make a reliable decision. With 100 spins and 384 earlier readings, 98.30% of one side’s reports have a partner. Only 6.64% of all windows yield a match.
+
+Remove one recorder and randomly swap that pair instead. The other side sees exactly the same sequence probabilities. Ask for an old result after the next pulse to test whether the second record survived. All the stationary histories also work in reverse.
+
+[Read the derivation](43-shared-spin.md) · [Inspect the calculations](../experiments/shared_spin.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

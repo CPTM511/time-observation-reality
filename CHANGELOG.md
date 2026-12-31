@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.43 · 2026-12-31
+
+[Can separate observers recognize a common quantum event?](research/43-shared-spin.md) · [Release notes](releases/v0.2.0-alpha.43.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Recover incidence from exchanges, derive sharp correlation limits with and without a common frame, and bound redundant records in the uniform singlet ensemble.
+- Test two initially uncorrelated pairs, repeated local recognition and its frequency. Remove the global state constraint and separately replace the second recorder by random swaps.
+- Compare a delayed recall test with time reversal. Add forward and backward probability calculations, the eight-direction assessment, figure and sources U362–U367.
+
 ## v0.2.0-alpha.42 · 2026-12-31
 
 [Can two objects tell that they share a past?](research/42-twin-origins.md) · [Release notes](releases/v0.2.0-alpha.42.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

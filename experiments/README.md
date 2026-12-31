@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 43 · Can separate observers recognize a common quantum event?](../research/43-shared-spin.md) | [Disjoint spin measurements, two ensembles and local recognition](shared_spin.py) · [Results](shared_spin.json) · [Figure](../tools/shared_spin_figure.py) |
 | [Research note 42 · Can two objects tell that they share a past?](../research/42-twin-origins.md) | [Reversible assembly, individual and pair sampling, and reunion](twin_origins.py) · [Results](twin_origins.json) · [Figure](../tools/twin_origin_figure.py) |
 | [Research note 41 · How can two routes carry the same history?](../research/41-return-times.md) | [Return paths, control inputs and separate relays](return_times.py) · [Results](return_times.json) · [Figure](../tools/return_time_figure.py) |
 | [Research note 40 · Can a reversible world give its records a direction?](../research/40-oriented-memory.md) | [Spontaneous order, local repair and paired records](oriented_memory.py) · [Results](oriented_memory.json) · [Figure](../tools/phase_memory_figure.py) |

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1010" viewBox="0 0 1280 1010" role="img" aria-labelledby="t d">
+<title id="t">When two pairs of spins keep meeting</title>
+<desc id="d">Two pairs read their own total spin after repeated contacts. After 384 earlier readings, over 98 percent of one side’s reports are matched. Only 6.64 percent of all windows give two reports. Starting with independent spins gives nearly the same result.</desc>
+<rect width="1280" height="1010" rx="16" fill="#edf3f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45" y="60" font-size="42" font-weight="700" text-anchor="start" fill="#102e44">Can I tell when the other pair agrees?</text>
+<text x="46" y="104" font-size="24" font-weight="400" text-anchor="start" fill="#456074">Each side reads just its own pair of spins. Both follow the same schedule. Neither sends its reports.</text>
+<rect x="32" y="136" width="1216" height="238" rx="14" fill="white"/>
+<rect x="104" y="172" width="274" height="108" rx="54" fill="#e2f3ef"/>
+<circle cx="173" cy="226" r="35" fill="#00685e"/>
+<text x="173" y="236" font-size="30" font-weight="700" text-anchor="middle" fill="white">1</text>
+<circle cx="309" cy="226" r="35" fill="#00685e"/>
+<text x="309" y="236" font-size="30" font-weight="700" text-anchor="middle" fill="white">2</text>
+<text x="241" y="330" font-size="28" font-weight="700" text-anchor="middle" fill="#00685e">Pair A</text>
+<rect x="902" y="172" width="274" height="108" rx="54" fill="#e7f0fb"/>
+<circle cx="971" cy="226" r="35" fill="#275c9a"/>
+<text x="971" y="236" font-size="30" font-weight="700" text-anchor="middle" fill="white">3</text>
+<circle cx="1107" cy="226" r="35" fill="#275c9a"/>
+<text x="1107" y="236" font-size="30" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text x="1039" y="330" font-size="28" font-weight="700" text-anchor="middle" fill="#275c9a">Pair B</text>
+<text x="640" y="203" font-size="26" font-weight="700" text-anchor="middle" fill="#102e44">Spins 2 and 3 interact</text>
+<path d="M363 226 H917 M378 214 L363 226 L378 238 M902 214 L917 226 L902 238" fill="none" stroke="#718699" stroke-width="4"/>
+<text x="640" y="277" font-size="23" font-weight="400" text-anchor="middle" fill="#456074">Then each side checks whether</text>
+<text x="640" y="308" font-size="23" font-weight="400" text-anchor="middle" fill="#456074">its total spin is zero. Repeat.</text>
+<rect x="32" y="397" width="1216" height="462" rx="14" fill="white"/>
+<text x="64" y="452" font-size="31" font-weight="700" text-anchor="start" fill="#102e44">100 spins with total spin zero</text>
+<text x="64" y="493" font-size="23" font-weight="400" text-anchor="start" fill="#456074">Report if the current reading is zero and at least 5 in 12 earlier readings were zero.</text>
+<text x="66" y="552" font-size="22" font-weight="700" text-anchor="start" fill="#102e44">Earlier readings</text>
+<text x="284" y="552" font-size="22" font-weight="700" text-anchor="start" fill="#00685e">A’s reports matched by B</text>
+<text x="797" y="552" font-size="22" font-weight="700" text-anchor="start" fill="#275c9a">All windows with both reports</text>
+<text x="160" y="601" font-size="23" font-weight="700" text-anchor="middle" fill="#102e44">0</text>
+<rect x="284" y="582" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="284" y="582" width="76.030927835085" height="24" rx="5" fill="#00685e"/>
+<text x="597" y="602" font-size="23" font-weight="700" text-anchor="start" fill="#00685e">25.77%</text>
+<rect x="797" y="582" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="797" y="582" width="19.58372383635" height="24" rx="5" fill="#275c9a"/>
+<text x="1110" y="602" font-size="23" font-weight="700" text-anchor="start" fill="#275c9a">6.64%</text>
+<text x="160" y="653" font-size="23" font-weight="700" text-anchor="middle" fill="#102e44">48</text>
+<rect x="284" y="634" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="284" y="634" width="172.40591270770997" height="24" rx="5" fill="#00685e"/>
+<text x="597" y="654" font-size="23" font-weight="700" text-anchor="start" fill="#00685e">58.44%</text>
+<rect x="797" y="634" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="797" y="634" width="17.68985384611" height="24" rx="5" fill="#275c9a"/>
+<text x="1110" y="654" font-size="23" font-weight="700" text-anchor="start" fill="#275c9a">6.00%</text>
+<text x="160" y="705" font-size="23" font-weight="700" text-anchor="middle" fill="#102e44">192</text>
+<rect x="284" y="686" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="284" y="686" width="263.658712552915" height="24" rx="5" fill="#00685e"/>
+<text x="597" y="706" font-size="23" font-weight="700" text-anchor="start" fill="#00685e">89.38%</text>
+<rect x="797" y="686" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="797" y="686" width="19.41714405881" height="24" rx="5" fill="#275c9a"/>
+<text x="1110" y="706" font-size="23" font-weight="700" text-anchor="start" fill="#275c9a">6.58%</text>
+<text x="160" y="757" font-size="23" font-weight="700" text-anchor="middle" fill="#102e44">384</text>
+<rect x="284" y="738" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="284" y="738" width="289.980823681755" height="24" rx="5" fill="#00685e"/>
+<text x="597" y="758" font-size="23" font-weight="700" text-anchor="start" fill="#00685e">98.30%</text>
+<rect x="797" y="738" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="797" y="738" width="19.575044020375003" height="24" rx="5" fill="#275c9a"/>
+<text x="1110" y="758" font-size="23" font-weight="700" text-anchor="start" fill="#275c9a">6.64%</text>
+<text x="160" y="809" font-size="23" font-weight="700" text-anchor="middle" fill="#102e44">768</text>
+<rect x="284" y="790" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="284" y="790" width="294.858557817035" height="24" rx="5" fill="#00685e"/>
+<text x="597" y="810" font-size="23" font-weight="700" text-anchor="start" fill="#00685e">99.95%</text>
+<rect x="797" y="790" width="295" height="24" rx="5" fill="#e4ecf2"/>
+<rect x="797" y="790" width="19.583693680565002" height="24" rx="5" fill="#275c9a"/>
+<text x="1110" y="810" font-size="23" font-weight="700" text-anchor="start" fill="#275c9a">6.64%</text>
+<text x="48" y="914" font-size="27" font-weight="700" text-anchor="start" fill="#102e44">Remove the condition on all 100 spins</text>
+<text x="48" y="953" font-size="23" font-weight="400" text-anchor="start" fill="#456074">With initially independent, fully mixed spins, the 384-reading test gives 98.23% and 6.25%.</text>
+<text x="48" y="984" font-size="22" font-weight="400" text-anchor="start" fill="#456074">The percentages pool many preparations. The same four spins keep their total spin throughout a run.</text>
+</g>
+</svg>

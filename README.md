@@ -88,19 +88,21 @@ A [study of spontaneous order](research/40-oriented-memory.md) gives distant rec
 
 [Two routes with different travel times](research/41-return-times.md) can carry a common history if the shorter route delays its copy. Recirculating earlier signals gives the same snapshots. The timing of the records alone leaves the physical origin open.
 
+In a [study of objects that form together](research/42-twin-origins.md), at least 98.12% of matching pairs in one model share a birth. Fewer than 0.97% of individual objects have a surviving twin. The answer depends on whether we start with an individual or with a match.
+
 ## Current investigation
 
-**If you found another object with the same memories, how much would that tell you about your past?**
+**Can two objects with no shared memory meet once and both remember the encounter?**
 
-In [the latest study](research/42-twin-origins.md), four interchangeable units meet, build up a sequence of twelve marks and separate into two objects. Each can replace its constituents while retaining the marks. Over time, objects can lose their original partners and join others.
+In [the latest study](research/43-shared-spin.md), two pairs of particles begin in independent quantum states. Let one particle from each pair interact. Now ask each side whether its own pair has zero total spin. With the right interaction both answers are unpredictable and they agree every time. The catch is that the two instruments are reading the same physical quantity in two places. How would either side know when that is possible in a much larger world?
 
-One version of this world has a striking property. Pick two objects with matching records and there is at least a **98.12%** chance they were born together. Pick one object on its own and the chance that its original partner is still present is **below 0.97%**. The few surviving pairs are excellent evidence for a shared birth. They tell us very little about how common such a history is.
+![Two pairs of spins interact repeatedly. After 384 readings 98.30 percent of one side’s reports have a partner. Only 6.64 percent of all windows yield two reports.](figures/shared-spin.svg)
 
-![Starting with matching records and starting with one object give very different answers. Requiring an even population of every shape changes the result.](figures/twin-origins.svg)
+With repeated contact and separate instruments, each side learns when to trust the match. After 384 earlier readings, **98.30%** of reports by one side are matched by the other. Both report in only **6.64%** of all sampled windows. Starting with completely random, independent spins gives almost the same results.
 
-**What would it take for almost everyone to have a twin?** One solution restricts every possible shape to an even population. In this example at least 98.64% of individual objects then pass a stronger test. They share a genuine sequence through changes of every part and will meet the same partner again to undo it in reverse order. Both directions of the history have equally good physical support.
+**What if nobody on the other side kept a record?** Replace the other instrument with random swaps of its two particles. Every observation available on the first side has exactly the same probability as before. To separate the two explanations, ask the other side to recall an earlier answer after the next encounter has overwritten it.
 
-The two objects can meet regardless of distance. The next challenge is to let objects that formed separately build a common history through local interactions. We want to find out whether a few conservation laws could explain that agreement without imposing a separate condition on every possible record.
+The sequence of readings is equally probable in reverse. We still supply the measuring devices, their memory and a schedule. The next challenge is to let matter assemble its own recorders and explain why separate records point toward a common past.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

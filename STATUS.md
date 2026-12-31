@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 43](research/43-shared-spin.md) replaces a condition on every possible record shape with one conserved vector. The exchange operators identify which potential interactions share a constituent. If all exchanges are available they recover a complete graph, leaving the metric and the physical selection of interactions open.
+
+**How much agreement does the symmetry buy?** For a uniform state of spin halves at total spin zero, note 43 derives the maximum correlation achievable by any two disjoint local measurements, with and without a shared axis. Three disjoint regions without a shared frame have at most 62.5% worst-case joint success on a fair bit from an ordinary snapshot. Waiting under any closed evolution preserving total spin leaves that ensemble unchanged.
+
+**How can two sides do better?** Start with two separate singlets. One exchange between them gives a common fair reading with a suitable pulse. Within a larger system, each side can learn to recognize this opportunity using a measuring apparatus and many contacts. After 384 preceding readings in the 100-spin example, 98.30% of one side's reports have a partner. Only 6.64% of windows across preparations have two reports. Removing the global singlet restriction gives 98.23% and 6.25%. The effect survives the removal.
+
+**What can the records establish?** Random swaps on the other side preserve the complete local transcript without keeping a second log. An ideal delayed question after two pulses distinguishes these two models with success probabilities of one and one half for recalling the first bit, given a verified product start. The stationary label histories have exactly the same probability in reverse.
+
+**What remains?** The physical state of two pairs can factorize without explaining independent formation. The successful test adds instruments, clocks, protected contact and memory. Seek three independently assembled systems that preserve an earlier event past a new encounter. Include the resources in the reversible dynamics, count failed formation, and test the reversed histories. The quantum outcome rule, common arrow and experience remain open.
+
+## Can two objects tell that they share a past?
+
 [Research note 42](research/42-twin-origins.md) lets four interchangeable units assemble into two objects that each carry a sequence of twelve marks. One interaction creates the bonds and writes their common history. The objects can keep the word through replacement of every member. There is no permanent source or designated pair.
 
 **Whose past is shared?** At ordinary times in a 126-unit equilibrium with single births and deaths, at least 98.12% of matching pairs have a common birth. Fewer than 0.97% of individual objects have a surviving twin. In a special sector where every shape must occur an even number of times, at least 99.30% have a unique twin and a genuine common history through turnover. The restriction costs 116.38 bits of relative entropy against unrestricted equilibrium with the same inventory.
