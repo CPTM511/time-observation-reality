@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import shared_renewal_figure
 import shared_spin_figure
 import twin_origin_figure
 import return_time_figure
@@ -101,6 +102,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert shared_renewal_figure.render() == shared_renewal_figure.OUT.read_text(), "Run python3 tools/shared_renewal_figure.py"
     assert shared_spin_figure.render() == shared_spin_figure.OUT.read_text(), "Run python3 tools/shared_spin_figure.py"
     assert twin_origin_figure.render() == twin_origin_figure.OUT.read_text(), "Run python3 tools/twin_origin_figure.py"
     assert return_time_figure.render() == return_time_figure.OUT.read_text(), "Run python3 tools/return_time_figure.py"
@@ -1529,6 +1531,137 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def shared_renewal():
+    """Check note 44 by an independent-state Green function, with no killed matrix solve."""
+    from decimal import Decimal as D, localcontext
+    from math import comb
+    data = read(EXP/"shared_renewal.json")
+    assert data["grid"] == dict(truth=[256]*2, reports=[512-7**3]*2, three=[1]*2)
+    assert data["changed_bit_paths"] == 2**7
+    assert data["controls"] == dict(no_transfer="1/8", hidden="1/2", erased_states_per_input=64)
+
+    # Compare all pairs of snapshots for the row and column reports.
+    rows = [0b111 << (3*i) for i in range(3)]
+    cols = [0b001001001 << i for i in range(3)]
+    assert sum((r & c).bit_count() == 1 for r in rows for c in cols) == 9
+    for p in range(512):
+        for q in range(512):
+            conflicts = sum((r & c & p & ~q) != 0 for r in rows if p & r == r
+                            for c in cols if not q & c)
+            assert conflicts <= (p ^ q).bit_count()
+    # A line with equal edge conductances has crossing rate 1/L^2.
+    for length in (2,3,9,25):
+        p = [Fraction(0), Fraction(1,length)]
+        for _ in range(1,length):
+            p.append(2*p[-1]-p[-2])
+        assert p[-1] == 1 and p[1]/length == Fraction(1,length**2)
+        assert sum((p[i+1]-p[i])**2 for i in range(length))/length == p[1]/length
+
+    def weights(n):
+        # Recursion on the partner of one specified atom.
+        prev, cur = [1], [1]
+        for k in range(2, n+1):
+            nxt = cur+[0]*(k//2+1-len(cur))
+            for i,v in enumerate(prev):
+                nxt[i+1] += (k-1)*v
+            prev,cur = cur,nxt
+        return cur
+
+    m = data["microscopic"]
+    assert m["n"] == 6 and m["proposals"] == 90*m["states"]
+    assert m["states"] == sum(c*(2*5**i-2**i) for i,c in enumerate(weights(6)))
+    assert [r["n"] for r in data["sizes"]] == list(range(12,57,4))
+    for row in data["sizes"]:
+        n = row["n"]
+        counts = weights(n)
+        z2 = sum(c*2**i for i,c in enumerate(counts))
+        z5 = sum(c*5**i for i,c in enumerate(counts))
+        z = 2*z5-z2
+        assert z == int(row["z"])
+        # Mark the two atoms of a distinguished unmarked bond.
+        starts = 2*comb(n,2)*sum(c*2**i for i,c in enumerate(weights(n-2)))
+        # Reverse flux from two marks, with at least one of them exposed.
+        reverse = 2*comb(n,2)*comb(n-2,2)*3*sum(c*2**i for i,c in enumerate(weights(n-4)))
+        expected = dict(empty=z2, rate=starts, spacing=Fraction(z*z,starts),
+                        uninterrupted_cap=min(z,Fraction(2*(n//2)*starts,3)),
+                        second_rate=reverse, varied_rates_cap=min(z,(n//2-1)*reverse),
+                        ordinary_survivor_cap=min(z,4*(n//2)*starts))
+        for name,k in (("three",3), ("five",5)):
+            small = sum(c*comb(i,j)*2**j*3**(i-j) for i,c in enumerate(counts)
+                        for j in range(min(i+1,k)))
+            expected[name] = 2*(z5-small)
+        for key,total in expected.items():
+            digits = len(row[key].split(".")[1])
+            assert abs(Fraction(row[key])-Fraction(total,z)) <= Fraction(1,2*10**digits)
+
+    # One bond has a 3 by 3 killed generator. Expand products of its three
+    # exponential modes and integrate over time. The first-hit transform is
+    # the occupation integral divided by its value from the empty state.
+    def green(row, trial):
+        n = row["n"]
+        eps = D(1)/trial["slow"]
+        half = D("0.5")
+        d = half*(1+eps)
+
+        def det(x):
+            return (d-x)*((3-x)*(1-x)-2)-half*(1-x)
+
+        roots = []
+        for low,high in ((D(0),half),(half,D(2)),(D(2),D(5))):
+            assert det(low)*det(high) < 0
+            for _ in range(265):
+                mid = (low+high)/2
+                if det(low)*det(mid) <= 0:
+                    high = mid
+                else:
+                    low = mid
+            roots.append((low+high)/2)
+        coeff = [[],[],[]]
+        for i,x in enumerate(roots):
+            y,z = roots[(i+1)%3],roots[(i+2)%3]
+            denom = (x-y)*(x-z)
+            for j,v in enumerate(((d-y)*(d-z)+half, y+z-d-3, D(1))):
+                coeff[j].append(v/denom)
+        assert all(abs(sum(v)-int(i==0)) < D("1e-65") for i,v in enumerate(coeff))
+        polynomials = {(0,0): {(0,0):D(1)}}
+        p = q = D(0)
+        for ell,w in enumerate(weights(n)[1:],1):
+            old,polynomials = polynomials,{}
+            rates = {(r,s):1/(r*roots[0]+s*roots[1]+(ell-r-s)*roots[2]+eps*comb(n-2*ell,2))
+                     for r in range(ell+1) for s in range(ell-r+1)}
+            for a in range(ell+1):
+                for b in range(ell-a+1):
+                    j = 1 if a else (2 if b else 0)
+                    values = {}
+                    for (r,s),c in old[a-int(j==1), b-int(j==2)].items():
+                        for addr,v in zip(((r+1,s),(r,s+1),(r,s)),coeff[j]):
+                            values[addr] = values.get(addr,0)+c*v
+                    polynomials[a,b] = values
+                    if b < 5 and a+b:
+                        continue
+                    integral = sum(c*rates[t] for t,c in values.items())
+                    if a+b == 0:
+                        base = integral
+                    else:
+                        h = integral/base
+                        assert 0 <= h <= 1
+                        mass = w*comb(ell,a)*comb(ell-a,b)*2**(ell-a+1)
+                        p += mass*h
+                        q += mass*h*h
+        for key,answer in (("past",p),("both",q)):
+            assert abs(D(trial[key])-answer/int(row["z"])) <= D("5.01e-33"), (key,trial,answer)
+
+    study, = [r for r in data["sizes"] if r["n"] == 48]
+    assert [v["slow"] for v in study["strict"]] == [1,10**6,10**9,10**12]
+    assert (Fraction(study["strict"][-1]["both"])-Fraction(study["uninterrupted_cap"])
+            > Fraction(97513525,10**8))
+    with localcontext() as context:
+        context.prec = 86
+        for trial in study["strict"]:
+            green(study, trial)
+    print("Research note 44 | certificate geometry, passage rates, matching counts and occupation integrals checked.")
 
 
 def shared_spin():
@@ -3670,6 +3803,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    shared_renewal()
     shared_spin()
     twin_origins()
     return_times()

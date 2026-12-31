@@ -594,6 +594,18 @@ Remove one recorder and randomly swap that pair instead. The other side sees exa
 
 [Read the derivation](43-shared-spin.md) · [Inspect the calculations](../experiments/shared_spin.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### How often does matter acquire a new shared memory?
+
+A record can be true even if the object that holds it formed much later. Can we tell whether the same piece of matter kept the record all the way through?
+
+![Accurate records grow common as the start of a new episode becomes rare. Slowing the turnover of the material fails to protect the first memory.](../figures/shared-renewal.svg)
+
+A rule that forbids opposite marks lets changing pairs share the same signal. In a 48-unit example, 99.86% of ordinary times have at least three records. Making the bonds last vastly longer leaves those odds unchanged. In the slowest example at least three original pairs have lost and recovered the signal at more than 97.51% of ordinary times.
+
+Every recovered copy still responds correctly if we change the original input. The next question is whether a body can restore a memory after losing access to the population that supplies the answer.
+
+[Read the derivation](44-reliable-past.md) · [Inspect the calculations](../experiments/shared_renewal.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

@@ -4260,6 +4260,34 @@ M. H. Freedman, M. B. Hastings and M. Shokrian Zini · 2021, v3
 
 **Limits** · Access to measurements is a resource here. The origin of durable instruments in a closed universe is open.
 
+## U368
+
+**[Proof of the Van den Berg–Kesten Conjecture](https://doi.org/10.1017/S0963548399004113)**
+
+D. Reimer · 2000
+
+[H04](../claims/H04.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Abstract and main disjoint occurrence inequality.
+
+**Supports** · Bounds the probability of disjoint occurrences under a product measure, even when the witnesses depend on the configuration.
+
+**Limits** · The product premise needs its own justification. An event that a report exists can hold without the report being true.
+
+## U369
+
+**[The van den Berg–Kesten–Reimer operator and inequality for infinite spaces](https://arxiv.org/abs/1508.05337)**
+
+R. Arratia, S. Garibaldi and A. W. Hales · 2015, v3
+
+[H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 10, in particular equation 30 for several events, and the preceding discussion of finite witnesses.
+
+**Supports** · Supports the use of several disjoint sets of coordinates, including repeated instances of the same event.
+
+**Limits** · Note 44 only needs finite classical coordinates. Quantum measurements with incompatible supports require separate treatment.
+
 ## U37
 
 **[Log-Concavity and Strong Log-Concavity: a review](https://arxiv.org/pdf/1404.5886)**
@@ -4273,6 +4301,62 @@ A. Saumard, J. A. Wellner · 2014
 **Supports** · Prékopa edge theorem is used to prove that the probability of Gaussian noise falling into a given convex acceptance region is a function of the mean logarithmic concavity.
 
 **Limits** · The non-convex domain cannot be treated in the same way. Convex mean value set and convex data acceptance domain are two conditions.
+
+## U370
+
+**[Low-Sensitivity Functions from Unambiguous Certificates](https://arxiv.org/abs/1605.07084)**
+
+S. Ben-David, P. Hatami and A. Tal · 2016, v2 2017
+
+[H01](../claims/H01.md) · [H04](../claims/H04.md) · [H08](../claims/H08.md) · [H18](../claims/H18.md)
+
+**Location** · Page 5 of the PDF, definitions of consistent partial assignments and certificates.
+
+**Supports** · Describes the partial assignments that force an output of a Boolean function.
+
+**Limits** · The intersection count for two families of material records and the rate comparison in note 44 impose additional assumptions.
+
+## U371
+
+**[Tunneling and Metastability of continuous time Markov chains](https://arxiv.org/abs/0910.4088)**
+
+J. Beltrán and C. Landim · 2009
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H17](../claims/H17.md)
+
+**Location** · Section 2.4 and the appendix on Dirichlet forms and capacities between sets.
+
+**Supports** · Supplies the potential theory for bounding transitions in reversible processes.
+
+**Limits** · The discrete-time distance and intermediate occupancy bounds in note 44 are derived separately. Velocity reversal alone does not imply ordinary detailed balance.
+
+## U372
+
+**[Low-temperature behavior of the multicomponent Widom-Rowlison model on finite square lattices](https://arxiv.org/abs/1701.09185)**
+
+A. Zocca · 2017, v2
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and opening discussion of hard-core exclusion between unlike species and slow transitions.
+
+**Supports** · Provides a physical precedent for studying incompatible marks and slow transitions between ordered populations.
+
+**Limits** · The geometry in that paper is a finite lattice. The matching model uses a global constraint with internal states and its own rates.
+
+## U373
+
+**[Analytic Combinatorics](https://algo.inria.fr/flajolet/Publications/book.pdf#page=708)**
+
+P. Flajolet and R. Sedgewick · 2009
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H05](../claims/H05.md)
+
+**Location** · Chapter IX, singletons of a random involution following the application of Theorem IX.13.
+
+**Supports** · Records the Gaussian limit, square-root mean and fourth-root fluctuation scale for unpaired sites in uniform random involutions.
+
+**Limits** · The weighted matching distribution, killing probabilities and threshold for continuous material survival in note 44 require additional analysis.
 
 ## U38
 

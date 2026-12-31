@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.44 · 2026-12-31
+
+[How often does matter acquire a new shared memory?](research/44-reliable-past.md) · [Release notes](releases/v0.2.0-alpha.44.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Allow disjoint reports to appear anywhere. Bound their reliability under product sampling and derive limits on the rate of replacing a consistent answer.
+- Count accurate copies, original bodies and uninterrupted local records in a reversible gas. Derive the large-system threshold for retaining the whole matching and test changes in four kinetic rates.
+- Remove sign transfer, disconnect the founding input and reverse the histories. Add an independent occupation-time calculation, a figure, the eight-direction assessment and sources U368–U373.
+
 ## v0.2.0-alpha.43 · 2026-12-31
 
 [Can separate observers recognize a common quantum event?](research/43-shared-spin.md) · [Release notes](releases/v0.2.0-alpha.43.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    shared = model("shared_renewal")
+    assert shared == json.loads((base / "shared_renewal.json").read_text())
+    print("Research note 44 | independent reports, reversible matches and ages of records reproduced")
     spin = model("shared_spin")
     assert spin == json.loads((base / "shared_spin.json").read_text())
     print("Research note 43 | disjoint spin measurements and recognition histories reproduced")

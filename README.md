@@ -90,19 +90,21 @@ A [study of spontaneous order](research/40-oriented-memory.md) gives distant rec
 
 In a [study of objects that form together](research/42-twin-origins.md), at least 98.12% of matching pairs in one model share a birth. Fewer than 0.97% of individual objects have a surviving twin. The answer depends on whether we start with an individual or with a match.
 
+In a [study of quantum records](research/43-shared-spin.md), replacing a distant recorder with random particle swaps preserves every observation available on the other side. Asking for an earlier bit after a second encounter can distinguish the devices.
+
 ## Current investigation
 
-**Can two objects with no shared memory meet once and both remember the encounter?**
+**If three objects remember an event correctly, did they keep the memory all along?**
 
-In [the latest study](research/43-shared-spin.md), two pairs of particles begin in independent quantum states. Let one particle from each pair interact. Now ask each side whether its own pair has zero total spin. With the right interaction both answers are unpredictable and they agree every time. The catch is that the two instruments are reading the same physical quantity in two places. How would either side know when that is possible in a much larger world?
+In [the latest study](research/44-reliable-past.md), interchangeable units form pairs. One pair exposes a signal. Others can acquire it and keep it under a new surface mark. Every pair can dissolve. The rule imposes one strong restriction on the whole population. Opposite signals cannot coexist.
 
-![Two pairs of spins interact repeatedly. After 384 readings 98.30 percent of one side’s reports have a partner. Only 6.64 percent of all windows yield two reports.](figures/shared-spin.svg)
+At a random time in the 48-unit model, the chance of finding at least three accurate records is **99.86%**. Yet the chance that even three of the pairs present at the beginning have survived is below **1.66 per million** at the ordinary rates.
 
-With repeated contact and separate instruments, each side learns when to trust the match. After 384 earlier readings, **98.30%** of reports by one side are matched by the other. Both report in only **6.64%** of all sampled windows. Starting with completely random, independent spins gives almost the same results.
+![The prevalence of accurate records stays the same when the lifetime of each pair changes. Very few pairs keep their first record without interruption.](figures/shared-renewal.svg)
 
-**What if nobody on the other side kept a record?** Replace the other instrument with random swaps of its two particles. Every observation available on the first side has exactly the same probability as before. To separate the two explanations, ask the other side to recall an earlier answer after the next encounter has overwritten it.
+**Make the material last longer.** Slow the formation and breakup of pairs by a factor of a trillion. The picture at any one instant still looks the same. Now, at more than **97.51%** of observation times, at least three original pairs have lost their first record and acquired the same content again. Changing the original signal changes these later answers too. A gap in memory can pass a test of common origin.
 
-The sequence of readings is equally probable in reverse. We still supply the measuring devices, their memory and a schedule. The next challenge is to let matter assemble its own recorders and explain why separate records point toward a common past.
+The records also predict the signal at the end of the episode. They leave the direction of time open. The next test will cut the objects off from the population and ask whether they can repair their own records after a second event has changed the surroundings.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 

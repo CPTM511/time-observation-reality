@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1160" viewBox="0 0 1280 1160" role="img" aria-labelledby="t d">
+<title id="t">How old are the objects carrying the record?</title>
+<desc id="d">A reversible model has more copies and less frequent renewal as it grows. At 48 units slowing bond changes greatly improves physical survival, yet three uninterrupted records from original objects remain extremely rare.</desc>
+<rect width="1280" height="1160" rx="16" fill="#eff4f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="61" font-size="42" font-weight="700" text-anchor="start" fill="#102e44">How old are the objects carrying the record?</text>
+<text x="46" y="104" font-size="24" font-weight="400" text-anchor="start" fill="#415b6e">In this model pairs form, receive a common signal and can keep it under a new surface mark.</text>
+<rect x="32" y="138" width="1216" height="460" fill="white" rx="14"/>
+<text x="65" y="191" font-size="31" font-weight="700" text-anchor="start" fill="#102e44">Records grow more common as new beginnings grow rarer</text>
+<text x="65" y="234" font-size="23" font-weight="700" text-anchor="start" fill="#102e44">Units</text>
+<text x="196" y="234" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">Times with 3 or more records</text>
+<text x="696" y="234" font-size="23" font-weight="700" text-anchor="start" fill="#265799">Mean gap between beginnings</text>
+<text x="92" y="285" font-size="24" font-weight="700" text-anchor="middle" fill="#102e44">12</text>
+<rect x="195" y="265" width="305" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="195" y="265" width="110.9702851987374" height="24" fill="#00695d" rx="5"/>
+<text x="518" y="285" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">36.38%</text>
+<rect x="697" y="265" width="300" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="697" y="265" width="49.35902252354493" height="24" fill="#265799" rx="5"/>
+<text x="1013" y="285" font-size="23" font-weight="700" text-anchor="start" fill="#265799">44</text>
+<text x="92" y="340" font-size="24" font-weight="700" text-anchor="middle" fill="#102e44">24</text>
+<rect x="195" y="320" width="305" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="195" y="320" width="267.22130636020967" height="24" fill="#00695d" rx="5"/>
+<text x="518" y="340" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">87.61%</text>
+<rect x="697" y="320" width="300" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="697" y="320" width="106.1482501682612" height="24" fill="#265799" rx="5"/>
+<text x="1013" y="340" font-size="23" font-weight="700" text-anchor="start" fill="#265799">3,454</text>
+<text x="92" y="395" font-size="24" font-weight="700" text-anchor="middle" fill="#102e44">36</text>
+<rect x="195" y="375" width="305" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="195" y="375" width="300.55592050628405" height="24" fill="#00695d" rx="5"/>
+<text x="518" y="395" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">98.54%</text>
+<rect x="697" y="375" width="300" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="697" y="375" width="168.36337525600277" height="24" fill="#265799" rx="5"/>
+<text x="1013" y="395" font-size="23" font-weight="700" text-anchor="start" fill="#265799">409,367</text>
+<text x="92" y="450" font-size="24" font-weight="700" text-anchor="middle" fill="#102e44">48</text>
+<rect x="195" y="430" width="305" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="195" y="430" width="304.5877785402997" height="24" fill="#00695d" rx="5"/>
+<text x="518" y="450" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">99.86%</text>
+<rect x="697" y="430" width="300" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="697" y="430" width="232.88211961098384" height="24" fill="#265799" rx="5"/>
+<text x="1013" y="450" font-size="23" font-weight="700" text-anchor="start" fill="#265799">57,907,834</text>
+<text x="92" y="505" font-size="24" font-weight="700" text-anchor="middle" fill="#102e44">56</text>
+<rect x="195" y="485" width="305" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="195" y="485" width="304.9220117778724" height="24" fill="#00695d" rx="5"/>
+<text x="518" y="505" font-size="23" font-weight="700" text-anchor="start" fill="#00695d">99.97%</text>
+<rect x="697" y="485" width="300" height="24" fill="#e3ecf1" rx="5"/>
+<rect x="697" y="485" width="276.6472030105479" height="24" fill="#265799" rx="5"/>
+<text x="1013" y="505" font-size="23" font-weight="700" text-anchor="start" fill="#265799">1,665,610,438</text>
+<text x="65" y="564" font-size="22" font-weight="400" text-anchor="start" fill="#415b6e">Right bars use a log scale. One unit of time gives each bond one marking attempt on average.</text>
+<rect x="32" y="622" width="1216" height="504" fill="white" rx="14"/>
+<text x="65" y="678" font-size="31" font-weight="700" text-anchor="start" fill="#102e44">48 units with exactly the same distribution of snapshots</text>
+<text x="65" y="724" font-size="22" font-weight="700" text-anchor="start" fill="#102e44">Making and breaking bonds</text>
+<text x="585" y="724" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">Ordinary rate</text>
+<text x="1005" y="724" font-size="22" font-weight="700" text-anchor="middle" fill="#102e44">One trillion times slower</text>
+<rect x="52" y="745" width="1176" height="62" fill="#e8f5f1" rx="8"/>
+<text x="67" y="784" font-size="23" font-weight="700" text-anchor="start" fill="#102e44">At least 3 records now</text>
+<text x="585" y="784" font-size="24" font-weight="700" text-anchor="middle" fill="#00695d">99.86%</text>
+<text x="1005" y="784" font-size="24" font-weight="700" text-anchor="middle" fill="#00695d">99.86%</text>
+<rect x="52" y="817" width="1176" height="62" fill="#ebf1fa" rx="8"/>
+<text x="67" y="856" font-size="23" font-weight="700" text-anchor="start" fill="#102e44">Full matching survives</text>
+<text x="585" y="856" font-size="24" font-weight="700" text-anchor="middle" fill="#265799">Below 1 in a trillion</text>
+<text x="1005" y="856" font-size="24" font-weight="700" text-anchor="middle" fill="#265799">97.51%</text>
+<rect x="52" y="889" width="1176" height="62" fill="#fcf1eb" rx="8"/>
+<text x="67" y="928" font-size="23" font-weight="700" text-anchor="start" fill="#102e44">3 uninterrupted records</text>
+<text x="585" y="928" font-size="24" font-weight="700" text-anchor="middle" fill="#92411a">Below 0.277 per million</text>
+<text x="1005" y="928" font-size="24" font-weight="700" text-anchor="middle" fill="#92411a">Below 0.277 per million</text>
+<text x="65" y="991" font-size="22" font-weight="400" text-anchor="start" fill="#415b6e">The middle test requires 5 covered records now and no change of partners through the episode.</text>
+<text x="65" y="1030" font-size="22" font-weight="400" text-anchor="start" fill="#415b6e">It allows a lost signal to be acquired again. The last row bounds the chance that 3 original bonds</text>
+<text x="65" y="1063" font-size="22" font-weight="400" text-anchor="start" fill="#415b6e">each kept the signal from first receipt to the current covered state, even if other bonds changed.</text>
+<text x="65" y="1100" font-size="22" font-weight="700" text-anchor="start" fill="#415b6e">All fractions count ordinary observation times, including episodes that fail the test.</text>
+</g>
+</svg>

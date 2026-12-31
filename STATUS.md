@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 44](research/44-reliable-past.md) lets material objects form and the locations of their reports depend on the state. A local report must be supported by the contents of the object, including any clock or reference it needs.
+
+**Does a large universe solve the problem by providing enough potential witnesses?** Under a product distribution, even a search through the entire system has at most 25% worst-case success in finding three disjoint reports of a fair bit when no false alternative ever appears. Free recombination and universal consistency force at least nine coordinates to differ between states with three witnesses to opposite answers. The study relates this distance to the rate at which a shared answer can change.
+
+**What if a common constraint enforces agreement?** In a gas where incompatible marks cannot coexist, pairs form, acquire the signal of a first pair and retain it under a later surface mark. At 48 units the probability of three records is 99.86%. With the ordinary rates, even three survivors from the original population occur less than 1.66 times per million snapshots. New episodes begin on average once per 57.9 million units of time, each defined by one expected marking attempt per existing bond.
+
+**Does lasting matter protect its memory?** Slowing both formation and dissolution by a factor of a trillion leaves every material snapshot distribution unchanged. In over 97.51% of all snapshots at least three original pairs must have lost the mark and reacquired it. Even varying all four symmetric rate multipliers cannot raise the probability of three original pairs continuously marked from first receipt and now covered above 12.34 per million. The argument permits other bonds to change.
+
+**What remains?** The rule supplies long-range exclusion, possible pair states and a sequence of encounters. The sign also predicts the last removal in reverse. A hidden input can preserve current statistics while changing which earlier event caused the records. Test local repair after isolation and a subsequent independent change. Agency, conscious memory, the direction of time and quantum outcomes remain open.
+
+## Can separate observers recognize a common quantum event?
+
 [Research note 43](research/43-shared-spin.md) replaces a condition on every possible record shape with one conserved vector. The exchange operators identify which potential interactions share a constituent. If all exchanges are available they recover a complete graph, leaving the metric and the physical selection of interactions open.
 
 **How much agreement does the symmetry buy?** For a uniform state of spin halves at total spin zero, note 43 derives the maximum correlation achievable by any two disjoint local measurements, with and without a shared axis. Three disjoint regions without a shared frame have at most 62.5% worst-case joint success on a fair bit from an ordinary snapshot. Waiting under any closed evolution preserving total spin leaves that ensemble unchanged.
