@@ -100,21 +100,25 @@ In [a study of timing](research/46-collision-order-and-evidence.md), three newly
 
 A [separate timing study](research/47-age-and-order.md) showed how three pairs could preserve both the facts and their order under a rare condition. The pairs had almost no way to tell when the condition held. Any explanation of a common past has to account for when a record can be trusted.
 
+In [the equilibrium study](research/48-between-the-records.md), the space between three groups still held the history after their bonds broke. When the intervening state makes the two sides statistically independent, it must be able to predict reliable joint reports.
+
 ## Current investigation
 
-**Can the space between two witnesses forget what they both remember?**
+**Can a universe write tomorrow’s history in the same matter that records today’s?**
 
-A signal passes two observatories. Each keeps an accurate log. Could all the material between them return to its old state while both logs remain reliable?
+Imagine two observatories that agree on a new reading every day. Someone watching the signal between them sees a random bit, whatever day they look. Can the signal still explain the agreement?
 
-[The latest study](research/48-between-the-records.md) gives a test. In a class of local equilibrium models, the physical state of a complete region separating the two observatories has to reveal the contents of a reliable shared entry. It must also indicate when the joint record is trustworthy. The result applies to a specific kind of statistical separation and allows quantum systems in the middle.
+[The latest study](research/49-reusing-records.md) builds a reversible example and proves a more general result. Suppose both sides read the same binary event at each inspection, share no further information once that reading is known and can retrace their local exchanges. The complete log of signals crossing between them must reveal **every change in the readings**. A single known reading on any date then settles the whole history.
 
-![Three bodies, one continuous record. Changing the rate of retraction changes reliability without changing the photographs. Independent boundaries reduce agreement.](figures/between-records.svg)
+![Each crossing on a wire looks random in isolation. Together the crossings reveal when a record changed. A second calculation shows the capacity needed to correct independent faults.](figures/reuse-records.svg)
 
-**Can records form without a permanent sender?** In a reversible model, two events happen at a fluctuating location. An ordered region grows and bonds form and break inside it. In one regime, three distinct groups retain both original facts and their order on **46.11% of all snapshots**. When one of the three locations speaks, there is at least a **93.19%** chance all three pass the test.
+**Can three observers tell whether they started with the right record?** In the same device, start the three displays independently at random and let each event have four equally likely values. Even if all three compare their entire histories and see all the traffic, the best chance that all three have the right values is **one in four**. They could share the same initial mistake. A known bias in the events can break this ambiguity.
 
-**What holds them together?** The bonds can break while the material in the gaps still carries the history. The records also predict an eventual loss of order in the reverse sequence. This mechanism gives the groups the same chronology without explaining why they should agree on a past distinct from the future.
+**Does that give everyone the same past?** The two rows at the top of the figure run in opposite directions. Every change is the same. Even someone who sees all the traffic can lose the distinction between forward and backward.
 
-The next test asks how a universe could keep supplying usable memory after the material between records has forgotten the event. Reversible copying can do it once with blank registers. Where do the next blanks come from?
+**What keeps the records reliable?** In the example a single moving carrier updates several displays without a fresh blank at every visit. It also preserves every initial disagreement. If each of six data bits can flip independently with probability 1% per round and the disturbance never returns, keeping all six correct for 1,000 rounds with at least 99% probability requires at least **600 initially blank bits**. This holds even for an ideal repairer given the correct answers. Letting the same disturbance return and undo each error removes that cost.
+
+**The next test** asks whether the interaction that binds matter can also create a new event, record it in separate bodies and carry the errors away. It must explain why all the bodies would identify the same direction of time without assuming the answer in the way we prepare them.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -153,7 +157,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/between_records.py` and compare the output with the [saved results](experiments/between_records.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/reuse_records.py` and compare the output with the [saved results](experiments/reuse_records.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

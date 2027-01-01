@@ -4722,6 +4722,34 @@ D. E. Bruschi et al. · 2014, v2 2015
 
 **Limits** · A divergence in bits has an extra factor of ln 2. A state cost relative to a chosen Gibbs reference is not a universal dissipation rate.
 
+## U398
+
+**[Efficient Communication Using Partial Information](https://www.math.ias.edu/files/Braverman_Rao.pdf)**
+
+M. Braverman and A. Rao · 2010
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Page 3, discussion of internal and external information cost.
+
+**Supports** · The comparison of information costs for an interactive transcript gives the familiar inequality for the residual mutual information of the inputs.
+
+**Limits** · The ability to reconstruct a physical exchange from every date and the evidence held by the two sides require separate assumptions.
+
+## U399
+
+**[Communication Complexity of Estimating Correlations](https://arxiv.org/abs/1901.09100)**
+
+U. Hadar, J. Liu, Y. Polyanskiy and O. Shayevitz · 2019
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Equations 17–19, alternating messages and the change in mutual information.
+
+**Supports** · Sets the change of a correlation under interactive messages in a quantitative information framework.
+
+**Limits** · Their bound in equation 19 controls how large a decrease can be. The proof in note 49 only needs its nonnegative sign and gives that proof directly.
+
 ## U40
 
 **[Tight Bounds for Symmetric Divergence Measures and a New Inequality Relating f-Divergences](https://arxiv.org/pdf/1502.06428)**
@@ -4735,6 +4763,90 @@ I. Sason · 2015
 **Supports** · Two distributions with a fixed total variation have a lower bound of Jensen–Shannon -type divergence that can be achieved by a two-point distribution.
 
 **Limits** · Be sure to note the normalization factor of two and the logarithmic base. It must be further demonstrated that, under the physical constraints, the same optimal distribution can be achieved when converting to the mechanical domain.
+
+## U400
+
+**[Above and Beyond the Landauer Bound: Thermodynamics of Modularity](https://arxiv.org/abs/1708.03030)**
+
+A. B. Boyd, D. Mandal and J. P. Crutchfield · 2017
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and discussion of sequential information processing by local operations.
+
+**Supports** · Shows why correlation with degrees outside a local operation can matter to the thermodynamic cost of processing information.
+
+**Limits** · A dimension used to store unknown faults cannot be converted to an energy or entropy production rate without a physical reset model.
+
+## U401
+
+**[Fixed-length lossy compression in the finite blocklength regime](https://arxiv.org/abs/1102.3944)**
+
+V. Kostina and S. Verdú · 2011, v3 2014
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Equation 64 and Appendix A, zero distortion with a nonzero probability of error.
+
+**Supports** · The mass covered by a limited number of distinct strings is a finite source coding problem.
+
+**Limits** · A code for a complete block still needs a demonstration that it can work reversibly while intermediate records must be correct.
+
+## U402
+
+**[Bath dimension and initial entropy for closed repeated use of a quantum channel](https://arxiv.org/abs/2609.18267)**
+
+S. Douglas · 2026
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Preprint abstract, resource definition and comparison of dimension and entropy rates.
+
+**Supports** · Poses an asymptotic repeated channel problem with a closed bath, a fixed repeated unitary and adaptive users.
+
+**Limits** · Note 49 scores a finite sequence of specified visible targets under classical faults. It grants a time-dependent controller. No asymptotic channel theorem is required for the proof.
+
+## U403
+
+**[Deccoherent Histories and Measurement of Temporal Correlation Functions for Leggett-Garg Inequalities](https://arxiv.org/abs/1604.01659)**
+
+J. J. Halliwell · 2016
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Preprint v5, histories classified by agreement or disagreement of two successive values. Title follows the archive spelling.
+
+**Supports** · A comparison at two dates can be a measurable physical quantity distinct from the individual values.
+
+**Limits** · The carrier test in note 49 uses a distinct input ensemble, a controlled operation and a calibration of the outward state.
+
+## U404
+
+**[Complementary classical fidelities as an efficient criterion for the evaluation of experimentally realized quantum operations](https://arxiv.org/abs/quant-ph/0409083)**
+
+H. F. Hofmann · 2004, v3 2005
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and process fidelity bounds using complementary input bases.
+
+**Supports** · Two complementary sets of preparations constrain the same quantum operation.
+
+**Limits** · The relation between the two calibration scores and the best decision about a returned carrier is derived separately for the stated circuit.
+
+## U405
+
+**[Energetic Costs of Subspace Quantum Error Correction](https://arxiv.org/abs/2609.03825)**
+
+J. Czartowski and F. C. Binder · 2026
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Preprint abstract, effective syndrome state, measurement inefficiency and erasure of processed records.
+
+**Supports** · The physical resources required to reuse a memory for error information depend on the code, noise and retained representation.
+
+**Limits** · Note 49 allows a known word, counts capacity and imposes a test at every date. The energetic cost of maintaining unknown quantum code states is a different question.
 
 ## U41
 

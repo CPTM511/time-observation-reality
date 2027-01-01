@@ -1,0 +1,209 @@
+{
+  "route": {
+    "all_inputs": 2048,
+    "ready_inputs": 32,
+    "rolling_pairs": 512
+  },
+  "timing": [
+    {
+      "length": 100,
+      "sites": [
+        90,
+        92,
+        94
+      ],
+      "ticks": 201,
+      "declared": [
+        179,
+        183,
+        187
+      ],
+      "joint": 179,
+      "frequency": "0.89054726368159204",
+      "precision": "0.95721925133689840"
+    },
+    {
+      "length": 1000,
+      "sites": [
+        900,
+        920,
+        940
+      ],
+      "ticks": 2001,
+      "declared": [
+        1799,
+        1839,
+        1879
+      ],
+      "joint": 1799,
+      "frequency": "0.89905047476261869",
+      "precision": "0.95742416178818520"
+    },
+    {
+      "length": 10000,
+      "sites": [
+        9000,
+        9200,
+        9400
+      ],
+      "ticks": 20001,
+      "declared": [
+        17999,
+        18399,
+        18799
+      ],
+      "joint": 17999,
+      "frequency": "0.89990500474976251",
+      "precision": "0.95744454492260227"
+    }
+  ],
+  "trajectories": {
+    "crossing_classes": 64,
+    "paths_per_class": 2,
+    "oriented_rings": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "example": "001011",
+    "changes": "011101"
+  },
+  "recognition": {
+    "runs": 16384,
+    "coalitions": [
+      {
+        "readers": 1,
+        "views": 256,
+        "compatible": 256,
+        "maximum": "0.015625"
+      },
+      {
+        "readers": 2,
+        "views": 1024,
+        "compatible": 256,
+        "maximum": "0.0625"
+      },
+      {
+        "readers": 3,
+        "views": 4096,
+        "compatible": 256,
+        "maximum": "0.25"
+      }
+    ]
+  },
+  "biased": [
+    {
+      "readings": 2,
+      "error": "0.25",
+      "uncertainty_bits": "0.66812224599330076",
+      "changes_bits": "0.95443400292496496"
+    },
+    {
+      "readings": 9,
+      "error": "0.04892730712890625",
+      "uncertainty_bits": "0.19312230660388179",
+      "changes_bits": "7.1083808135283140"
+    },
+    {
+      "readings": 17,
+      "error": "0.012384779402054846",
+      "uncertainty_bits": "0.051752941843237856",
+      "changes_bits": "13.739975173962021"
+    },
+    {
+      "readings": 33,
+      "error": "0.00095095999561715670",
+      "uncertainty_bits": "0.0041677393986996729",
+      "changes_bits": "26.768010367752685"
+    },
+    {
+      "readings": 65,
+      "error": "0.0000070810551320386712",
+      "uncertainty_bits": "0.000032119634032348200",
+      "changes_bits": "52.733045970209604"
+    }
+  ],
+  "repair": [
+    {
+      "rounds": 1,
+      "including_formation_bits": 9,
+      "six_blank_bits": "1",
+      "bits_for_99": 3,
+      "one_bit_less": "0.970009850898",
+      "attained": "0.998635611996",
+      "perfect_bits": 6,
+      "mean_error_floor_bits": "0.41631226895070022"
+    },
+    {
+      "rounds": 10,
+      "including_formation_bits": 21,
+      "six_blank_bits": "0.87893420852975703",
+      "bits_for_99": 15,
+      "one_bit_less": "0.98578634744781820",
+      "attained": "0.99502537008819012",
+      "perfect_bits": 60,
+      "mean_error_floor_bits": "4.1631226895070022"
+    },
+    {
+      "rounds": 100,
+      "including_formation_bits": 88,
+      "six_blank_bits": "0.0039354697494181313",
+      "bits_for_99": 82,
+      "one_bit_less": "0.98680147896398296",
+      "attained": "0.99152708173115089",
+      "perfect_bits": 600,
+      "mean_error_floor_bits": "41.631226895070022"
+    },
+    {
+      "rounds": 1000,
+      "including_formation_bits": 606,
+      "six_blank_bits": "1.0593693539145948e-26",
+      "bits_for_99": 600,
+      "one_bit_less": "0.98986918246033483",
+      "attained": "0.99016631801025720",
+      "perfect_bits": 6000,
+      "mean_error_floor_bits": "416.31226895070022"
+    }
+  ],
+  "online": {
+    "bijective_inputs": 256,
+    "perfect_paths": 4,
+    "mixed_controller_pairs": 576,
+    "mixed_optimum": "0.5625"
+  },
+  "probe": [
+    {
+      "outward_error": "0",
+      "best_change_score": "0.50000000000000000",
+      "final_error": "0"
+    },
+    {
+      "outward_error": "0.001",
+      "best_change_score": "0.54467661580737735",
+      "final_error": "0"
+    },
+    {
+      "outward_error": "0.01",
+      "best_change_score": "0.64000000000000000",
+      "final_error": "0"
+    },
+    {
+      "outward_error": "0.05",
+      "best_change_score": "0.80000000000000000",
+      "final_error": "0"
+    },
+    {
+      "outward_error": "0.125",
+      "best_change_score": "0.93301270189221932",
+      "final_error": "0"
+    },
+    {
+      "outward_error": "0.25",
+      "best_change_score": "1.0000000000000000",
+      "final_error": "0"
+    }
+  ]
+}

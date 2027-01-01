@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.49 · 2027-01-02
+
+[Can a reversible universe reuse yesterday’s records?](research/49-reusing-records.md) · [Release notes](releases/v0.2.0-alpha.49.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+* Proved a constraint on complete classical exchanges at repeated inspections. Showed how every binary change can cross a gap while individual samples reveal nothing. Gave two opposite histories with the same evidence of change.
+* Built a reversible carrier that updates several displays and preserves every initial discrepancy. Bounded how well a coalition can recognize a correct start. Tested paired interventions, a disconnected replay and a source of returning errors.
+* Found the exact probability of keeping all readings correct with finite spare memory under specified classical faults, including coherent controllers. Derived a tight bound on how well an intervening instrument can read a two-basis change. Added checks and sources U398–U405.
+
 ## v0.2.0-alpha.48 · 2027-01-01
 
 [What must remain between two records of the same event?](research/48-between-the-records.md) · [Release notes](releases/v0.2.0-alpha.48.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

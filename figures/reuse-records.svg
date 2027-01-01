@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1032" viewBox="0 0 1240 1032" role="img" aria-labelledby="t d">
+<title id="t">What travels between successive records?</title>
+<desc id="d">Both a six-bit word and its complement fit the same sequence of crossings. Each crossing alone is random. Keeping six visible bits correct with independent one percent faults requires more clean storage as the horizon grows.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1240" height="1032" rx="0" fill="white"/>
+<text x="48" y="66" text-anchor="start" font-size="44" font-weight="700" fill="#102f46">What travels between successive records?</text>
+<text x="50" y="114" text-anchor="start" font-size="26" font-weight="400" fill="#3f566c">Each crossing shows a fair bit. Pair the crossings and every change becomes visible.</text>
+<text x="55" y="186" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">One possible history</text>
+<rect x="378" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="425" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<rect x="510" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="557" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<rect x="642" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="689" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<rect x="774" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="821" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<rect x="906" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="953" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<rect x="1038" y="150" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="1085" y="187" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<text x="55" y="258" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">Another possible history</text>
+<rect x="378" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="425" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<rect x="510" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="557" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<rect x="642" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="689" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<rect x="774" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="821" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">1</text>
+<rect x="906" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="953" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<rect x="1038" y="222" width="94" height="52" rx="8" fill="#eef4f7"/>
+<text x="1085" y="259" text-anchor="middle" font-size="32" font-weight="700" fill="#102f46">0</text>
+<text x="55" y="330" text-anchor="start" font-size="24" font-weight="700" fill="#00685c">Values on the wire</text>
+<rect x="378" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="425" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<rect x="510" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="557" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<rect x="642" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="689" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">0</text>
+<rect x="774" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="821" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<rect x="906" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="953" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">0</text>
+<rect x="1038" y="294" width="94" height="52" rx="8" fill="#00685c"/>
+<text x="1085" y="331" text-anchor="middle" font-size="32" font-weight="700" fill="white">0</text>
+<text x="55" y="402" text-anchor="start" font-size="24" font-weight="700" fill="#a13e15">Change since last visit</text>
+<line x1="425" y1="346" x2="491" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<line x1="557" y1="346" x2="491" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<rect x="444" y="366" width="94" height="52" rx="8" fill="#a13e15"/>
+<text x="491" y="403" text-anchor="middle" font-size="32" font-weight="700" fill="white">0</text>
+<line x1="557" y1="346" x2="623" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<line x1="689" y1="346" x2="623" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<rect x="576" y="366" width="94" height="52" rx="8" fill="#a13e15"/>
+<text x="623" y="403" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<line x1="689" y1="346" x2="755" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<line x1="821" y1="346" x2="755" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<rect x="708" y="366" width="94" height="52" rx="8" fill="#a13e15"/>
+<text x="755" y="403" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<line x1="821" y1="346" x2="887" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<line x1="953" y1="346" x2="887" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<rect x="840" y="366" width="94" height="52" rx="8" fill="#a13e15"/>
+<text x="887" y="403" text-anchor="middle" font-size="32" font-weight="700" fill="white">1</text>
+<line x1="953" y1="346" x2="1019" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<line x1="1085" y1="346" x2="1019" y2="374" stroke="#d6e3eb" stroke-width="3"/>
+<rect x="972" y="366" width="94" height="52" rx="8" fill="#a13e15"/>
+<text x="1019" y="403" text-anchor="middle" font-size="32" font-weight="700" fill="white">0</text>
+<text x="54" y="466" text-anchor="start" font-size="24" font-weight="400" fill="#3f566c">0 means the reading stayed the same. 1 means it changed. Either history fits every crossing.</text>
+<text x="54" y="504" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">One reliable reading on any date would settle which history occurred.</text>
+<line x1="50" y1="537" x2="1190" y2="537" stroke="#d6e3eb" stroke-width="2"/>
+<text x="48" y="598" text-anchor="start" font-size="36" font-weight="700" fill="#102f46">How much spare memory does repair need?</text>
+<text x="50" y="641" text-anchor="start" font-size="24" font-weight="400" fill="#3f566c">Protect six bits. Each can flip independently with probability 1% per round. The faults never return.</text>
+<text x="50" y="688" text-anchor="start" font-size="23" font-weight="700" fill="#102f46">Rounds</text>
+<text x="228" y="688" text-anchor="start" font-size="23" font-weight="700" fill="#102f46">Fewest blank bits for a 99% chance of getting every report right</text>
+<text x="55" y="737" text-anchor="start" font-size="25" font-weight="400" fill="#102f46">1</text>
+<rect x="228" y="711" width="846" height="32" rx="3" fill="#eef4f7"/>
+<rect x="228" y="711" width="4.23" height="32" rx="3" fill="#00685c"/>
+<text x="1168" y="737" text-anchor="end" font-size="26" font-weight="700" fill="#00685c">3</text>
+<text x="55" y="793" text-anchor="start" font-size="25" font-weight="400" fill="#102f46">10</text>
+<rect x="228" y="767" width="846" height="32" rx="3" fill="#eef4f7"/>
+<rect x="228" y="767" width="21.15" height="32" rx="3" fill="#00685c"/>
+<text x="1168" y="793" text-anchor="end" font-size="26" font-weight="700" fill="#00685c">15</text>
+<text x="55" y="849" text-anchor="start" font-size="25" font-weight="400" fill="#102f46">100</text>
+<rect x="228" y="823" width="846" height="32" rx="3" fill="#eef4f7"/>
+<rect x="228" y="823" width="115.62" height="32" rx="3" fill="#00685c"/>
+<text x="1168" y="849" text-anchor="end" font-size="26" font-weight="700" fill="#00685c">82</text>
+<text x="55" y="905" text-anchor="start" font-size="25" font-weight="400" fill="#102f46">1,000</text>
+<rect x="228" y="879" width="846" height="32" rx="3" fill="#eef4f7"/>
+<rect x="228" y="879" width="846.0" height="32" rx="3" fill="#00685c"/>
+<text x="1168" y="905" text-anchor="end" font-size="26" font-weight="700" fill="#00685c">600</text>
+<text x="50" y="958" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">The repairer knows the correct data. It can rearrange its entire memory after each round.</text>
+<text x="50" y="996" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">Starting with six random cells and requiring a correct first write costs six more blank bits.</text>
+</g>
+</svg>

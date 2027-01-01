@@ -648,6 +648,18 @@ In a class of equilibrium models a complete separating region must contain evide
 
 [Read the derivation](48-between-the-records.md) · [Inspect the calculations](../experiments/between_records.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can a reversible universe reuse yesterday’s records?
+
+A carrier visits each display twice. Each time it passes a given spot, its value looks random. Compare the two passages and the change becomes visible. All participating displays can now agree on a new reading. They can just as easily preserve an old error.
+
+![Two opposite histories have the same change pattern. Repairing faults costs spare space when the original disturbance never returns.](../figures/reuse-records.svg)
+
+If the sides have no shared information beyond the current reading at each inspection, a complete record of classical exchanges between them must reveal every change under the stated reconstruction assumptions. For a common binary reading, knowing the value at any one inspection resolves every other value. The two histories in the figure illustrate how the direction can remain hidden without that information.
+
+Maintaining six visible bits under independent 1% flips for 1,000 rounds is another test. Even with the correct answers supplied and a quantum memory available, 599 blank bits give at most 98.9869% probability of passing every inspection. A reversible controller with 600 can attain 99.0166%. This comparison assumes the disturbance carriers are lost. Bringing them back can cancel every flip.
+
+[Read the derivation](49-reusing-records.md) · [Inspect the calculations](../experiments/reuse_records.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

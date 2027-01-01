@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import reuse_records_figure
 import between_records_figure
 import age_order_figure
 import collision_evidence_figure
@@ -106,6 +107,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert reuse_records_figure.render() == reuse_records_figure.OUT.read_text(), "Run python3 tools/reuse_records_figure.py"
     assert between_records_figure.render() == between_records_figure.OUT.read_text(), "Run python3 tools/between_records_figure.py"
     assert age_order_figure.render() == age_order_figure.OUT.read_text(), "Run python3 tools/age_order_figure.py"
     assert collision_evidence_figure.render() == collision_evidence_figure.OUT.read_text(), "Run python3 tools/collision_evidence_figure.py"
@@ -1539,6 +1541,105 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def reuse_records():
+    """Check note 49 from word counts, binomial recurrences and two rotations."""
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    from math import comb, factorial
+    F = Fraction
+    data = read(EXP/"reuse_records.json")
+    assert data["route"] == dict(all_inputs=2**11,ready_inputs=2**5,rolling_pairs=2**9)
+    for row,scale in zip(data["timing"],(1,10,100),strict=True):
+        assert row["sites"] == [i*scale for i in (90,92,94)]
+        assert row["length"] == 100*scale and row["ticks"] == 2*row["length"]+1
+        d = [2*j-1 for j in row["sites"]]
+        assert row["declared"] == d and row["joint"] == min(d)
+        assert abs(F(row["frequency"])-F(min(d),row["ticks"])) < F(1,10**17)
+        assert abs(F(row["precision"])-F(min(d),max(d))) < F(1,10**17)
+    # Three free wheel positions, a carrier and three independent displays.
+    # A view fixes the initial carrier, two changes and each visible display.
+    r = data["recognition"]
+    assert r["runs"] == 4**7
+    for h,v in enumerate(r["coalitions"],1):
+        assert v["readers"] == h and v["views"] == 4**(3+h)
+        assert v["compatible"] == 4**4
+        assert F(v["maximum"]) == F(1,4**(4-h))
+    assert len(r["coalitions"]) == 3
+    t = data["trajectories"]
+    w = t["example"]
+    assert w == "001011" and t["changes"] == "".join(str(int(x!=y)) for x,y in zip(w,w[1:]+w[:1]))
+    assert w[::-1] not in w+w and all(x!=y for x,y in zip(w,w[::-1]))
+    # Burnside counts for necklaces, then remove the reflection-invariant ones.
+    from math import gcd
+    for n,k in enumerate(t["oriented_rings"],1):
+        total = sum(2**gcd(i,n) for i in range(n))//n
+        sym = 2**((n+1)//2) if n%2 else 3*2**(n//2-1)
+        assert total-sym==k
+    assert len(t["oriented_rings"])==6 and t["crossing_classes"]==2**6 and t["paths_per_class"]==2
+    assert data["online"]==dict(bijective_inputs=4**4,perfect_paths=4,
+                                mixed_controller_pairs=factorial(4)**2,mixed_optimum="0.5625")
+    # Arbitrary orthogonal controllers with rational entries, real amplitudes.
+    # Order the working basis by visible bit then auxiliary index.
+    def rotate(i,j,x):
+        a = list(x)
+        a[i],a[j] = (3*x[i]-4*x[j])/5,(4*x[i]+3*x[j])/5
+        return a
+    weights = []
+    for a,u,v in product(range(2),repeat=3):
+        x = [F(i==a) for i in range(2)]
+        for fault,j in ((u,1),(v,0)):
+            y = [F(0),F(0)]
+            z = x+y if not fault else y+x
+            x = rotate(0,2+j,rotate(1,3-j,rotate(0,1,z)))[:2]
+        weights.append(sum(t**2 for t in x))
+    assert sum(weights)==2 and all(0<t<1 for t in weights)
+    assert sum(x*y for x,y in zip(weights,[21,3,9,15,7,1,3,5]))<=36
+
+    def close(v,x):
+        assert abs(D(v)/x-1)<D("1e-16"), (v,x)
+    def h(p):
+        return -(p*p.ln()+(1-p)*(1-p).ln())/D(2).ln()
+    with localcontext() as c:
+        c.prec=70
+        for r,m in zip(data["biased"],(2,9,17,33,65),strict=True):
+            assert r["readings"]==m
+            tail = entropy = D(0)
+            for j in range(m+1):
+                prob = D(comb(m,j))*D(3)**(m-j)/4**m
+                tail += prob*(int(j*2>m)+D("0.5")*int(j*2==m))
+                entropy += prob*(1+D(3)**(2*j-m)).ln()/D(2).ln()
+            close(r["error"],tail)
+            close(r["uncertainty_bits"],entropy)
+            close(r["changes_bits"],m*h(D(".25"))-entropy)
+        for r,n,b in zip(data["repair"],(1,10,100,1000),(3,15,82,600),strict=True):
+            m = n*6
+            assert (r["rounds"],r["bits_for_99"],r["perfect_bits"])==(n,b,m)
+            assert r["including_formation_bits"]==b+6
+            def mass(bits,unprepared=0):
+                slots = 1<<bits
+                same = 1<<unprepared
+                unit = D(".99")**m/same
+                result = D(0)
+                for j in range(m+1):
+                    result += min(same,slots)*unit
+                    slots -= same
+                    if slots<=0:
+                        return result
+                    same = same*(m-j)//(j+1)
+                    unit /= 99
+                return result
+            close(r["six_blank_bits"],mass(6))
+            close(r["one_bit_less"],mass(b-1))
+            close(r["attained"],mass(b))
+            assert mass(b-1)<D(".99")<=mass(b)
+            assert mass(b+5,6)<D(".99")<=mass(b+6,6)
+            close(r["mean_error_floor_bits"],m*(h(D(".01"))-h(D(".001"))))
+        for r,e in zip(data["probe"],map(D,("0",".001",".01",".05",".125",".25")),strict=True):
+            assert e==D(r["outward_error"]) and D(r["final_error"])==0
+            close(r["best_change_score"],(1+(1-(1-4*e)**2).sqrt())/2)
+    print("Research note 49 | history ambiguities, finite repair thresholds and spin test checked")
 
 
 def between_records():
@@ -4382,6 +4483,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    reuse_records()
     between_records()
     age_order()
     collision_evidence()

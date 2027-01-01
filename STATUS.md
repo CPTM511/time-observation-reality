@@ -1,10 +1,24 @@
 # Research assessment
 
-**1 January 2027** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
+**2 January 2027** · [Overview](README.md) · [English brief](paper/time-observation-reality-en.pdf) · [Hypothesis register](evidence/README.md) · [Open studies](https://github.com/CPTM511/time-observation-reality/milestone/1)
 
 The strongest result so far is a set of conditional links between **what a system records, which operations remain possible and what can be recovered about time**. The data still permit different physical explanations for those links. No result here requires an observer to be conscious for a measuring device to register an outcome.
 
 ## What the latest attempt at unification explains
+
+[Research note 49](research/49-reusing-records.md) asks whether reversible interactions can continually reuse old agreement to produce fresh records and a common direction of time. The distinction between maintaining agreement, establishing it and correcting it changes the answer.
+
+**What survives?** One carrier can update arbitrarily many prepared displays with no new blank per visit. In the classical exchange model, if the complete sides at each inspection share only the current reading, every change in a perfect common binary history can be recovered from the complete crossing log. A single sample of the traveling carrier can convey zero information. With a known bias of one in four, even the absolute 33-bit history can be guessed from changes alone with error below 0.1%.
+
+**What fails?** Every preparation error in the ideal displays persists. The specified ready sector for three two-bit displays with lamps occupies 1/512 of the uniform home states. Even with the lamps prepared, one display can have the same entire local history distribution as in the calibrated world. For a uniform wheel of independent four-way readings and random displays, the best chance of full correctness given all three display histories and every crossing is 1/4. Opposite rotations of a six-bit wheel allow the very same changes at every date. The common record of change supplies no universal arrow. Prepared disconnected systems can replay the passive evidence and fail the local intervention.
+
+**How much can repair do?** For inaccessible classical flips, the optimum probability of passing every word test equals the total weight of the most likely initial-state and fault-history pairs that fit in the store. A quantum controller obeys the same bound. At 1% independent flips on six visible bits, 99% success over 1,000 rounds costs 600 blank bits with perfect initial records and 606 with an extra first write to random cells. If each disturbance returns to cancel itself there is no accumulating cost. The time direction of the lost inputs was assumed.
+
+**What can an internal observer test?** In a two-basis quantum example an intervening instrument can recover the change perfectly with zero final carrier error. A random test limiting outward disturbance to 1% reduces the optimal single-trial score to 64%. This is a prediction under specified controls. No physical trial or inference about consciousness follows.
+
+**Next test.** Require the interaction that forms a durable body to generate an independently variable event and carry away its errors. Include returns and reverse encounters. Remove the transfer while matching the survival of the bodies. No law has yet derived stable material, shared orientation and a definite experienced history together.
+
+## What must remain between two records of the same event?
 
 [Research note 48](research/48-between-the-records.md) tests the idea that one local ordering process makes matter, writes common records and selects a past. It gets further on reliable recording. Its dependence on a continuous region of order and its symmetry under reversal leave the unification proposal open.
 

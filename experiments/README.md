@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 49 · Can a reversible universe reuse yesterday’s records?](../research/49-reusing-records.md) | [Signal histories, repair and quantum probe](reuse_records.py) · [Results](reuse_records.json) |
 | [Research note 48 · What must remain between two records of the same event?](../research/48-between-the-records.md) | [Separating regions, moving intervals and cuts](between_records.py) · [Results](between_records.json) |
 | [Research note 47 · Can matter tell how old its records are?](../research/47-age-and-order.md) | [Single inspections, fixed labels and three moving records](age_order.py) · [Results](age_order.json) |
 | [Research note 46 · Can three separate bodies tell when an event happened?](../research/46-collision-order-and-evidence.md) | [Changing links, common charges and timing](collision_evidence.py) · [Results](collision_evidence.json) · [Figure](../tools/collision_evidence_figure.py) |

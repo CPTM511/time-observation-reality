@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    reuse = model("reuse_records")
+    assert reuse == json.loads((base / "reuse_records.json").read_text())
+    print("Research note 49 | carrier histories, controller limits and two bases reproduced")
     bridge = model("between_records")
     assert bridge == json.loads((base / "between_records.json").read_text())
     print("Research note 48 | separating regions, ordered intervals and extra cuts reproduced")
