@@ -96,21 +96,23 @@ In [a gas of changing pairs](research/44-reliable-past.md), slowing bond turnove
 
 In [a study of repair](research/45-writing-and-repair.md), an encounter favors chains whose ends already match the signal. Freezing every change during contact leaves the release and recovery data intact. Forcing contact even when the answers disagree exposes genuine transfer and puts a direction into the joint records.
 
+In [a study of timing](research/46-collision-order-and-evidence.md), three newly formed pairs can tell that a turn took place during a meeting. Moving the turn from before the meeting to after it leaves the entire final state unchanged. A record of overlap answers only part of the question about time.
+
 ## Current investigation
 
-**Can separate pieces of matter work out when an event happened?**
+**Could the same motion that holds matter together give it a common past?**
 
-Imagine three pairs of particles that meet and separate. A particle can turn at any point. Can each pair tell when it turned, without asking the others?
+Imagine three objects, each with two small dials. The dials are already turning. One encounter changes the first dial on each object. Another changes the second. Can each object tell what happened and which encounter came first?
 
-In [the latest study](research/46-collision-order-and-evidence.md), the links that form during a meeting also carry the effect of the turn. Under a particular arrangement, every pair can distinguish a turn **before contact** from one **during contact**. Move that same turn from before the meeting to after it, and the entire final state stays the same. The records can establish that two events overlapped while leaving the direction of time unresolved.
+In [the latest study](research/47-age-and-order.md), six moving parts form three pairs without a permanent sender. Each encounter mixes three bits. When the dials arrive at the right positions, all three pairs can read both answers. With 4,096 positions per dial, the probability that all three also get the order right exceeds **91.41%** on those histories.
 
-![Before, during and after a contact. A retained record of an intermediate charge can make a later question about timing harder to answer.](figures/collision-evidence.svg)
+![How the starting positions affect the records. Larger dials improve the conditional guarantee for order while making the required histories much rarer.](figures/age-order.svg)
 
-**What can one object conclude?** The perfect comparison assumes neutral initial readings and two possible schedules. In a wider sample of encounters with a neutral start, one turn and three surviving pairs, a randomly chosen pair that sees a change has only a **0.89%** chance that all three changed together.
+**Could a pair know when to trust this reading?** Only about **5.69 × 10⁻²⁴** of random snapshots meet the conditions above. Even the most favorable reading on one pair provides very little evidence that they hold. Count the last actual collision on each channel without selecting the starting positions, and even two of the three reports plus every final position leave both incoming bits completely uncertain.
 
-**Can keeping a fact cost us its timing?** In one three-way quantum contact, the timing information resides in relative phases. If an outside witness retains the intermediate reading with 99% accuracy, the remaining system can distinguish the two schedules with at most **57.66%** accuracy. A perfect witness reduces the score to chance. This limit leaves open the possibility of a clock that records order through a different physical change.
+**Does ordering require a clock?** A separate model uses labels that stay fixed throughout each visit. With a wide enough range of lifetimes, they identify the older of two visits over 98% of the time. They predict which visit will last longer just as well. This gives a way to distinguish signs of a long lifetime from evidence of a shared time direction.
 
-The next test asks how such a clock could form inside the same system, keep running across more than one encounter and preserve both the intermediate fact and its place in the sequence.
+The next test asks whether the process that binds matter can also prepare it to record an event, and whether each body can tell when that preparation worked before consulting another body.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -149,7 +151,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/collision_evidence.py` and compare the output with the [saved results](experiments/collision_evidence.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/age_order.py` and compare the output with the [saved results](experiments/age_order.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

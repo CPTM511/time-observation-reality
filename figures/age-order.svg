@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="950" viewBox="0 0 1280 950" role="img" aria-labelledby="t d">
+<title id="t">What can three pairs learn from two collisions?</title>
+<desc id="d">With two unknown starting offsets a pair cannot recover the incoming bits. Starting at a particular phase clears the offsets. More positions let three pairs compare order more accurately in these histories, while the histories grow rarer.</desc>
+<rect width="1280" height="950" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="62" text-anchor="start" font-size="42" font-weight="700" fill="#102f46">Can three pairs recover the same two events?</text>
+<text x="54" y="109" text-anchor="start" font-size="26" font-weight="400" fill="#395672">Each collision mixes three incoming bits. Its parity is 1 if an odd number of them are 1.</text>
+<rect x="52" y="143" width="570" height="253" rx="10" fill="#9a421f" fill-opacity=".06"/>
+<text x="76" y="184" text-anchor="start" font-size="28" font-weight="700" fill="#9a421f">Unknown starting positions</text>
+<text x="78" y="225" text-anchor="start" font-size="22" font-weight="400" fill="#102f46">Incoming parity</text>
+<circle cx="327" cy="216" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="327" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">1</text>
+<circle cx="434" cy="216" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="434" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">1</text>
+<circle cx="541" cy="216" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="541" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">1</text>
+<text x="78" y="273" text-anchor="start" font-size="22" font-weight="400" fill="#102f46">Position offset</text>
+<circle cx="327" cy="264" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="327" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">0</text>
+<circle cx="434" cy="264" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="434" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">1</text>
+<circle cx="541" cy="264" r="19" fill="white" stroke="#9a421f" stroke-width="2"/>
+<text x="541" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#9a421f">1</text>
+<text x="78" y="321" text-anchor="start" font-size="22" font-weight="700" fill="#102f46">Outgoing bit</text>
+<circle cx="327" cy="312" r="19" fill="#9a421f" stroke="#9a421f" stroke-width="2"/>
+<text x="327" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">1</text>
+<circle cx="434" cy="312" r="19" fill="#9a421f" stroke="#9a421f" stroke-width="2"/>
+<text x="434" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">0</text>
+<circle cx="541" cy="312" r="19" fill="#9a421f" stroke="#9a421f" stroke-width="2"/>
+<text x="541" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">0</text>
+<text x="77" y="374" text-anchor="start" font-size="24" font-weight="700" fill="#9a421f">A position can hide the signal.</text>
+<rect x="658" y="143" width="570" height="253" rx="10" fill="#00695d" fill-opacity=".06"/>
+<text x="682" y="184" text-anchor="start" font-size="28" font-weight="700" fill="#00695d">All three start at the reference</text>
+<text x="684" y="225" text-anchor="start" font-size="22" font-weight="400" fill="#102f46">Incoming parity</text>
+<circle cx="933" cy="216" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="933" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">1</text>
+<circle cx="1040" cy="216" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="1040" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">1</text>
+<circle cx="1147" cy="216" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="1147" y="224" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">1</text>
+<text x="684" y="273" text-anchor="start" font-size="22" font-weight="400" fill="#102f46">Position offset</text>
+<circle cx="933" cy="264" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="933" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">0</text>
+<circle cx="1040" cy="264" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="1040" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">0</text>
+<circle cx="1147" cy="264" r="19" fill="white" stroke="#00695d" stroke-width="2"/>
+<text x="1147" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#00695d">0</text>
+<text x="684" y="321" text-anchor="start" font-size="22" font-weight="700" fill="#102f46">Outgoing bit</text>
+<circle cx="933" cy="312" r="19" fill="#00695d" stroke="#00695d" stroke-width="2"/>
+<text x="933" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">1</text>
+<circle cx="1040" cy="312" r="19" fill="#00695d" stroke="#00695d" stroke-width="2"/>
+<text x="1040" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">1</text>
+<circle cx="1147" cy="312" r="19" fill="#00695d" stroke="#00695d" stroke-width="2"/>
+<text x="1147" y="320" text-anchor="middle" font-size="22" font-weight="700" fill="white">1</text>
+<text x="683" y="374" text-anchor="start" font-size="24" font-weight="700" fill="#00695d">Each pair can read the signal.</text>
+<text x="52" y="455" text-anchor="start" font-size="32" font-weight="700" fill="#102f46">More positions sharpen the clock. They also make the start rarer.</text>
+<text x="52" y="494" text-anchor="start" font-size="23" font-weight="400" fill="#395672">One collision on each channel, with all six offsets initially zero. Each step right quadruples the dial size.</text>
+<text x="52" y="553" text-anchor="start" font-size="27" font-weight="700" fill="#00695d">All three report both bits and order</text>
+<text x="52" y="589" text-anchor="start" font-size="22" font-weight="400" fill="#395672">Lower bound given this start</text>
+<text x="119" y="641" text-anchor="end" font-size="20" font-weight="400" fill="#395672">100%</text>
+<line x1="132" y1="634" x2="617" y2="634" stroke="#d2dfe7" stroke-width="2"/>
+<text x="119" y="686" text-anchor="end" font-size="20" font-weight="400" fill="#395672">80%</text>
+<line x1="132" y1="679" x2="617" y2="679" stroke="#d2dfe7" stroke-width="2"/>
+<text x="119" y="731" text-anchor="end" font-size="20" font-weight="400" fill="#395672">60%</text>
+<line x1="132" y1="724" x2="617" y2="724" stroke="#d2dfe7" stroke-width="2"/>
+<text x="119" y="776" text-anchor="end" font-size="20" font-weight="400" fill="#395672">40%</text>
+<line x1="132" y1="769" x2="617" y2="769" stroke="#d2dfe7" stroke-width="2"/>
+<text x="119" y="821" text-anchor="end" font-size="20" font-weight="400" fill="#395672">20%</text>
+<line x1="132" y1="814" x2="617" y2="814" stroke="#d2dfe7" stroke-width="2"/>
+<text x="165" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">64</text>
+<text x="270" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">256</text>
+<text x="375" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">1,024</text>
+<text x="480" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">4,096</text>
+<text x="585" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">16,384</text>
+<line x1="165" y1="782.415630416425" x2="270" y2="706.57012184035" stroke="#00695d" stroke-width="4"/>
+<line x1="270" y1="706.57012184035" x2="375" y2="671.06016131035" stroke="#00695d" stroke-width="4"/>
+<line x1="375" y1="671.06016131035" x2="480" y2="653.32564933855" stroke="#00695d" stroke-width="4"/>
+<line x1="480" y1="653.32564933855" x2="585" y2="644.165227604875" stroke="#00695d" stroke-width="4"/>
+<circle cx="165" cy="782.415630416425" r="8" fill="#00695d" stroke="white" stroke-width="2"/>
+<circle cx="270" cy="706.57012184035" r="8" fill="#00695d" stroke="white" stroke-width="2"/>
+<circle cx="375" cy="671.06016131035" r="8" fill="#00695d" stroke="white" stroke-width="2"/>
+<circle cx="480" cy="653.32564933855" r="8" fill="#00695d" stroke="white" stroke-width="2"/>
+<circle cx="585" cy="644.165227604875" r="8" fill="#00695d" stroke="white" stroke-width="2"/>
+<text x="658" y="553" text-anchor="start" font-size="27" font-weight="700" fill="#9a421f">Chance of finding this history</text>
+<text x="658" y="589" text-anchor="start" font-size="22" font-weight="400" fill="#395672">Fraction of all snapshots, log scale</text>
+<text x="725" y="641" text-anchor="end" font-size="20" font-weight="400" fill="#395672">10⁻¹²</text>
+<line x1="738" y1="634" x2="1223" y2="634" stroke="#d2dfe7" stroke-width="2"/>
+<text x="725" y="686" text-anchor="end" font-size="20" font-weight="400" fill="#395672">10⁻¹⁶</text>
+<line x1="738" y1="679" x2="1223" y2="679" stroke="#d2dfe7" stroke-width="2"/>
+<text x="725" y="731" text-anchor="end" font-size="20" font-weight="400" fill="#395672">10⁻²⁰</text>
+<line x1="738" y1="724" x2="1223" y2="724" stroke="#d2dfe7" stroke-width="2"/>
+<text x="725" y="776" text-anchor="end" font-size="20" font-weight="400" fill="#395672">10⁻²⁴</text>
+<line x1="738" y1="769" x2="1223" y2="769" stroke="#d2dfe7" stroke-width="2"/>
+<text x="725" y="821" text-anchor="end" font-size="20" font-weight="400" fill="#395672">10⁻²⁸</text>
+<line x1="738" y1="814" x2="1223" y2="814" stroke="#d2dfe7" stroke-width="2"/>
+<text x="771" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">64</text>
+<text x="876" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">256</text>
+<text x="981" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">1,024</text>
+<text x="1086" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">4,096</text>
+<text x="1191" y="854" text-anchor="middle" font-size="21" font-weight="400" fill="#395672">16,384</text>
+<line x1="771" y1="638.5906790514223" x2="876" y2="679.2297284660598" stroke="#9a421f" stroke-width="4"/>
+<line x1="876" y1="679.2297284660598" x2="981" y2="719.8687778806972" stroke="#9a421f" stroke-width="4"/>
+<line x1="981" y1="719.8687778806972" x2="1086" y2="760.5078272953347" stroke="#9a421f" stroke-width="4"/>
+<line x1="1086" y1="760.5078272953347" x2="1191" y2="801.146876709972" stroke="#9a421f" stroke-width="4"/>
+<circle cx="771" cy="638.5906790514223" r="8" fill="#9a421f" stroke="white" stroke-width="2"/>
+<circle cx="876" cy="679.2297284660598" r="8" fill="#9a421f" stroke="white" stroke-width="2"/>
+<circle cx="981" cy="719.8687778806972" r="8" fill="#9a421f" stroke="white" stroke-width="2"/>
+<circle cx="1086" cy="760.5078272953347" r="8" fill="#9a421f" stroke="white" stroke-width="2"/>
+<circle cx="1191" cy="801.146876709972" r="8" fill="#9a421f" stroke="white" stroke-width="2"/>
+<text x="638" y="915" text-anchor="middle" font-size="22" font-weight="400" fill="#395672">Dial positions per unit   ·   Six units, three changing pairs, two channels   ·   Model calculation</text>
+</g>
+</svg>

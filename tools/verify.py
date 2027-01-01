@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import age_order_figure
 import collision_evidence_figure
 import writing_repair_figure
 import shared_renewal_figure
@@ -104,6 +105,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert age_order_figure.render() == age_order_figure.OUT.read_text(), "Run python3 tools/age_order_figure.py"
     assert collision_evidence_figure.render() == collision_evidence_figure.OUT.read_text(), "Run python3 tools/collision_evidence_figure.py"
     assert writing_repair_figure.render() == writing_repair_figure.OUT.read_text(), "Run python3 tools/writing_repair_figure.py"
     assert shared_renewal_figure.render() == shared_renewal_figure.OUT.read_text(), "Run python3 tools/shared_renewal_figure.py"
@@ -1535,6 +1537,142 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def age_order():
+    """Independent checks on the age limits and note 47's equilibrium law."""
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    from math import comb
+    F = Fraction
+    data = read(EXP/"age_order.json")
+    age = data["age"]
+
+    def close(value, ref):
+        assert abs(D(value)/ref-1) < D("1e-16"), (value, ref)
+
+    def above(value, ref, digits=12):
+        assert 0 <= D(value)-ref <= D(10)**(-digits), (value, ref)
+
+    # Enumerate directed partial matchings by choosing a partner or leaving
+    # the first vertex out. Confirm the conditional count for one known edge.
+    def graphs(vertices):
+        if not vertices:
+            yield ()
+            return
+        i, others = vertices[0], vertices[1:]
+        yield from graphs(others)
+        for j in others:
+            for rest in graphs([a for a in others if a!=j]):
+                for e in [(i,j),(j,i)]:
+                    yield (e,)+rest
+
+    gs = list(graphs(list(range(6))))
+    counts = [sum(len(v)==k for v in gs) for k in range(4)]
+    assert counts == data["directed_matchings"] and len(set(gs))==331
+    known = [v for v in gs if (0,1) in v]
+    prob = F(counts[-1],len(gs))
+    joint = F(sum(len(v)==3 for v in known),len(known))
+    assert joint == F(12,25)
+    # Competing continuous rates h=g=1 in units of 3/lambda. Integrate
+    # T^2 exp(-3T) and (1-exp(-T))^2 exp(-T) over the matching age.
+    once = F(2,3**3)
+    both = 1-2*F(1,2)+F(1,3)
+    assert F(data["once_fraction"])==prob*once and F(data["both_fraction"])==prob*both
+    assert F(data["comparison_fraction"])==prob*once/64/27
+
+    # Reconstruct input bits from the output, varying just one missing bit.
+    contexts = 0
+    ready = []
+    for w,c in product(range(8),repeat=2):
+        b = w ^ (7*(c.bit_count()%2))
+        u = c ^ (7*(b.bit_count()%2))
+        if u==0:
+            ready.append((b,w,c))
+        for i in range(3):
+            if c & (1<<i):
+                continue
+            d = c | (1<<i)
+            alt = w ^ (7*(d.bit_count()%2))
+            assert b^alt == 7 and (b.bit_count()+alt.bit_count())%2 == 1
+            contexts += 1
+    assert len(ready)==8 and set((w,c) for b,w,c in ready)==set(product([0,3,5,6],[0,7]))
+    assert data["collision"] == dict(band_states=64,blind_contexts=contexts,reflection_states=1000,
+                                     parity_flips=24,input_pairs=64,clockless_words=[1,2])
+    # Reversing a stride and applying the rule again includes n=2, where
+    # both phase levels belong to the special band.
+    for n in (2,3,4,6):
+        def move_then_reverse(k,b):
+            if any(i<n-2 for i in k):
+                return tuple(n-1-(i+2)%n for i in k),b
+            u = sum((j+2-n)<<i for i,j in enumerate(k))
+            c = u ^ (7*(b.bit_count()%2))
+            w = b ^ (7*(c.bit_count()%2))
+            return tuple(n-2+((w>>i)&1) for i in range(3)),c
+        for k,b in product(product(range(n),repeat=3),range(8)):
+            assert move_then_reverse(*move_then_reverse(k,b))==(k,b)
+
+    with localcontext() as ctx:
+        ctx.prec=65
+        pi = D("3.14159265358979323846264338327950288419716939937510582")
+        close(age["log_mse_even"],pi*pi/6)
+        close(age["log_mse_odd_hidden_floor"],pi*pi/12)
+        limit = age["terms"]-1
+        assert limit==128
+        s = sum(D(comb(2*j,j))/4**j/D((4*j+1)**3).sqrt() for j in range(limit+1))
+        hi = 4*(s+1/(8*limit*D(3).sqrt()))/D("3.14159").sqrt()**3
+        above(age["coefficient_upper"],hi)
+        above(age["factor_1_1_upper"],hi*D("1.1").ln())
+        assert D(age["factor_1_1_upper"]) < D("0.07422")
+        y = D("1.21")
+        close(age["exponential_success"],y**(-1/(y-1))*(1-1/y))
+        assert [t["classes"] for t in data["fixed"]]==[2,32]
+        for row in data["fixed"]:
+            n = row["classes"]
+            assert row["ratio"]==100
+            rates = [D(100)**i for i in range(n)]
+            chances = [max(a,b)/(a+b) for a,b in product(rates,repeat=2)]
+            close(row["accuracy"],sum(chances)/n**2)
+            tau = sum((2*x-1)**2 for x in chances)/n**2
+            close(row["kendall"],tau)
+            close(row["accuracy_ceiling"],(1+tau.sqrt())/2)
+        assert [t["n"] for t in data["wheels"]]==[2,8,64,256,1024,4096,16384]
+        H = [D(0)]
+        for row in data["wheels"]:
+            n = row["n"]
+            while len(H)<n:
+                H.append(H[-1]+D(1)/len(H))
+            diff = sum((x-y)**2 for x,y in zip(H,reversed(H)))
+            close(row["log_mse"],pi*pi/6-diff/(2*n))
+            close(row["hidden"],pi*pi/6-diff/(4*n))
+        assert [t["n"] for t in data["trials"]]==[64,256,1024,4096,16384]
+        for row in data["trials"]:
+            n = row["n"]
+            k = n.bit_length()-1
+            assert F(row["rate"]) == F(k,n)
+            lam = D(k)/n
+            q = 1/(1+lam)
+            r = 2/(2+lam+(lam**2+4*lam).sqrt())
+            # Condition on the signed noise instead of the excess ticks.
+            c = (1-r)/(1+r)
+            fail = c*r*(1-q)+1/(1+r)-c*q*q/(1-r*q)
+            # Sum the negative binomial probabilities from the other end.
+            term = (1-q)**2
+            wrap = D(1)
+            for j in range(n-1):
+                wrap -= (j+1)*term
+                term *= q
+            above(row["insufficient_margin_upper"],fail)
+            above(row["wrap_upper"],wrap)
+            bound = D(row["all_three_lower"])
+            assert 0<=1-3*(fail+wrap)-bound<=D("1e-12")
+            def decimal(x):
+                return D(x.numerator)/x.denominator
+            p = decimal(prob*once/n**6)
+            close(row["prepared_fraction"],p)
+            close(row["certified_fraction_rounded"],p*bound)
+            above(row["local_posterior_ceiling"],decimal(joint*once/n**4),36)
+    print("Research note 47 | age, order, missing reports and stationary weights checked")
 
 
 def collision_evidence():
@@ -4058,6 +4196,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    age_order()
     collision_evidence()
     writing_repair()
     shared_renewal()

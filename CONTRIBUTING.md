@@ -70,6 +70,7 @@ python tools/shared_spin_figure.py
 python tools/shared_renewal_figure.py
 python tools/writing_repair_figure.py
 python tools/collision_evidence_figure.py
+python tools/age_order_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

@@ -4540,6 +4540,62 @@ L. DiCarlo et al. · 2010
 
 **Limits** · The superconducting three-qubit experiment does not test the proposed ternary gas, collision history or temporal interpretation.
 
+## U386
+
+**[Entry and return times for semi-flows](https://arxiv.org/abs/1605.02715)**
+
+J. Marklof · 2016, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Proposition 4, equation (31), page 6 of the preprint.
+
+**Supports** · The Palm inversion formula relates ordinary time sampling to integration between consecutive points of a stationary process.
+
+**Limits** · The split of log age prediction error by physical reversal and the single-state concentration bound are separate calculations.
+
+## U387
+
+**[Modelling lifetimes with bivariate Schur-constant equilibrium distributions from renewal theory](https://doi.org/10.1007/s40300-014-0045-0)**
+
+N. Nair and P. Sankaran · 2014
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md)
+
+**Location** · METRON 72, 331–349. Abstract indexed at https://ideas.repec.org/a/spr/metron/v72y2014i3p331-349.html.
+
+**Supports** · Provides prior work on paired backward and forward recurrence times under renewal sampling.
+
+**Limits** · Only the bibliographic record and abstract were used. No estimate here requires a renewal assumption or a theorem taken from the full paper.
+
+## U388
+
+**[Reversible Markov Chains and Random Walks on Graphs](https://www.stat.berkeley.edu/users/aldous/RWG/Book_Ralph/Ch3.S5.html)**
+
+D. Aldous and J. A. Fill · 2002
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Chapter 3, section 3.5, complete monotonicity and hitting times.
+
+**Supports** · A killed reversible chain observed from stationarity gives an exponential mixture of survival probabilities.
+
+**Limits** · The mixture describes interval statistics. A particular device with fixed labels can have different accessible internal states.
+
+## U389
+
+**[Optimal time estimation and the clock uncertainty relation for stochastic processes](https://arxiv.org/abs/2406.19450)**
+
+K. Prech et al. · 2024, v2 2025
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and the description of clock estimation from the sequence of visited states.
+
+**Supports** · Provides a benchmark for estimating elapsed time when a record of jumps is available.
+
+**Limits** · An observer of the current state at a random time in a visit has a different input and target. The comparison supplies no universal clock cost.
+
 ## U39
 
 **[Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A](https://arxiv.org/pdf/1710.05834)**

@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–46 clone with `--branch v0.2.0-alpha.46`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–47 clone with `--branch v0.2.0-alpha.47`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 47](research/47-age-and-order.md) | Run `python experiments/age_order.py` and compare with the [saved results](experiments/age_order.json). Regenerate the figure with `python tools/age_order_figure.py`. The verifier works backward from missing bits, sums the wrap tail by its complement and checks clock errors from conditional means. | The bounds concern single inspections and a specified stationary model. The three readers receive a usable start together only in a selected fraction of histories. |
 | [Research note 46](research/46-collision-order-and-evidence.md) | Run `python experiments/collision_evidence.py`. Compare the exact return masses, charge support counts and timing bounds with [the saved results](experiments/collision_evidence.json). The verifier sums the occupancy walk in its eigenbasis and reconstructs the three-site operations by complex amplitudes. |
 | [Research note 45](research/45-writing-and-repair.md) | Run `python experiments/writing_repair.py`. Compare the graph counts, the two-input admission bound and the repair probabilities with [the saved output](experiments/writing_repair.json). The verifier counts marked cycles, solves independent spin equations and checks all 16 configurations of a four-unit path. |
 | [Research note 44](research/44-reliable-past.md) | Run `python experiments/shared_renewal.py`. Enumerate the local changes, count matchings and solve the exact first-passage equations. Compare with occupation integrals in the verifier. Regenerate the figure with `python tools/shared_renewal_figure.py`. | At 48 units, 99.86% of ordinary times have three records. Fewer than 0.277 per million have three original carriers still marked from first receipt for the specified writing and covering rates. |

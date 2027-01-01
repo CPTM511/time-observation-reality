@@ -628,6 +628,16 @@ A second question can compete with the first. In a triangle the pairs can all re
 
 [Read the derivation](46-collision-order-and-evidence.md) · [Inspect the calculations](../experiments/collision_evidence.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can matter tell how old its records are?
+
+A longer-lived structure is more likely to have been around for a long time. It is also likely to last longer from now on. Even an unchanging label can use this difference to put two events in order. Telling age from a single reading is a different task.
+
+![Starting positions can hide two incoming bits. Larger dials improve the conditional order guarantee, while usable histories become rarer.](../figures/age-order.svg)
+
+Give six parts persistent motion and let them form pairs. On selected histories, each pair can remember two events and tell which happened first. The difficult question is how a pair could recognize these histories. Without the condition on starting positions, even knowing what two pairs report and where every dial points cannot recover the two incoming bits in the last-collision test.
+
+[Read the derivation](47-age-and-order.md) · [Inspect the calculations](../experiments/age_order.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

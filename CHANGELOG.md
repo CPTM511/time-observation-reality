@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.47 · 2027-01-01
+
+[Can matter tell how old its records are?](research/47-age-and-order.md) · [Release notes](releases/v0.2.0-alpha.47.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+* Derived a single-state log age identity under physical reversal and a factor-of-1.1 probability limit under ordinary detailed balance. A stationary model with fixed labels can still rank two ages correctly more than 98% of the time.
+* Built two unscheduled collisions into a gas of changing pairs. Three pairs can retain both facts and their order under a quantified starting condition. Even two reports and every final position hide both facts when that condition is removed on the last-collision test.
+* Compared stopped hands, an interaction without transfer and an extra three-state memory. Added the full proof, arithmetic bounds, independent checks and sources U386–U389.
+
 ## v0.2.0-alpha.46 · 2027-01-01
 
 [Can three separate bodies tell when an event happened?](research/46-collision-order-and-evidence.md) · [Release notes](releases/v0.2.0-alpha.46.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

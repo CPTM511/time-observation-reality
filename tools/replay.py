@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    age = model("age_order")
+    assert age == json.loads((base / "age_order.json").read_text())
+    print("Research note 47 | dating visits, frozen labels and moving records reproduced")
     turns = model("collision_evidence")
     assert turns == json.loads((base / "collision_evidence.json").read_text())
     print("Research note 46 | stationary encounters, three records and order tests reproduced")

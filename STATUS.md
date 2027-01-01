@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 47](research/47-age-and-order.md) tests whether recurrent motion can supply an internal clock, a common record and an arrow of time. Three pairs can recover two facts and their order without a permanent signal source. The strongest form of the proposal fails on the question of **when they can trust their own readings**.
+
+**What survives?** Moving parts with locally readable directions can time a collision. A stationary model with 4,096 positions gives all three pairs the facts and correct order with probability above 91.41% given two suitable starts in a single spell of binding. Stopping the motion reduces the order score to chance while leaving the facts legible. Adding a prepared three-state memory can restore order even with motion stopped.
+
+**What fails?** The starts and encounter pattern occur in about 5.69 × 10⁻²⁴ of ordinary snapshots. No single pair's state raises their probability above 1.264 × 10⁻¹⁶ given its bond. In the wider test of the last actual collision per port, even a reader with all positions, the order and two of the three output bits per collision has only a one-in-four chance of recovering the two incoming parities.
+
+**What is general?** Under ordinary detailed balance and the stated stationary inspection conditions, the best mean squared log age error from one complete state is π²/6. Fewer than 7.422% of ages can be estimated within a factor of 1.1. A fixed label can still rank ages well and predict remaining lifetimes equally well. If physical reversal changes a velocity, the age identity has an extra term and the probability bound need no longer apply.
+
+**What remains?** The pairs have assigned ports and direct access to a collective interaction. Binding does not supply the clock mechanism, recognizable preparation or a preferred direction. Test declarations made independently by each body, including their false positives, against a model with only preexisting correlations. The connections to quantum outcomes, agency and conscious experience remain open.
+
+## Can three separate bodies tell when an event happened?
+
 [Research note 46](research/46-collision-order-and-evidence.md) lets three pairs form in a changing graph. A turn inside one unit takes the place of a transmitter that keeps an input throughout the encounter.
 
 **Can each body tell the order?** All three can distinguish an earlier turn from a turn during a suitable contact, given a neutral start. The same turn before and after the entire encounter has exactly the same material effect. A shared record of overlap cannot by itself supply a time direction.
