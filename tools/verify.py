@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import between_records_figure
 import age_order_figure
 import collision_evidence_figure
 import writing_repair_figure
@@ -105,6 +106,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert between_records_figure.render() == between_records_figure.OUT.read_text(), "Run python3 tools/between_records_figure.py"
     assert age_order_figure.render() == age_order_figure.OUT.read_text(), "Run python3 tools/age_order_figure.py"
     assert collision_evidence_figure.render() == collision_evidence_figure.OUT.read_text(), "Run python3 tools/collision_evidence_figure.py"
     assert writing_repair_figure.render() == writing_repair_figure.OUT.read_text(), "Run python3 tools/writing_repair_figure.py"
@@ -1537,6 +1539,190 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def between_records():
+    """Verify note 48 by eliminating resistors and counting weighted strings."""
+    from decimal import Decimal as D, localcontext
+    from itertools import combinations, combinations_with_replacement, product
+    F = Fraction
+    data = read(EXP/"between_records.json")
+
+    def dec(x):
+        return x if isinstance(x,D) else D(x.numerator)/D(x.denominator)
+
+    def close(v,x):
+        assert abs(D(v)/dec(x)-1)<D("1e-16"), (v,x)
+
+    def conductance(n,s,g):
+        # Wire every target to node R and every return to node L.
+        net = {"L": {}, "R": {}}
+        mid = (n+1)//2
+
+        def key(i,j):
+            return "R" if i<=mid-s and j>=mid+s else (i,j)
+
+        def edge(i,j,w):
+            if i!=j:
+                for a,b in ((i,j),(j,i)):
+                    nb = net.setdefault(a,{})
+                    nb[b] = nb.get(b,F(0))+w
+
+        for i in range(1,n+1):
+            edge("L",key(i,i),g)
+            for j in range(i+1,n+1):
+                for a,b in [(i+1,j),(i,j-1)]:
+                    edge(key(i,j),key(a,b),F(1))
+        # Star-mesh reduction in order of increasing interval length.
+        for k in sorted((k for k in net if isinstance(k,tuple)),key=lambda p:p[1]-p[0]):
+            e = net.pop(k)
+            z = sum(e.values())
+            for a in e:
+                net[a].pop(k)
+            for a,b in combinations(e,2):
+                edge(a,b,e[a]*e[b]/z)
+        return net["L"]["R"]
+
+    def chain(n,den,positions):
+        # Integer counts ending in each of five classes, restricting the
+        # given positions to one specified word. Sum over cuts at each step.
+        start = (8,8,8,1,7)
+        v = start
+        for i in range(1,n+1):
+            if i>1:
+                l,r,p,w,u = v
+                mass = sum(v)
+                extend = (8*l,8*mass,8*l,l+8*w,7*l+8*u)
+                v = tuple((den or 1)*x+(mass*y if den else 0) for x,y in zip(extend,start))
+            if i in positions:
+                v = (0,0,0,v[3],0)
+        return sum(v)
+
+    # Directly check that local activation and pairwise grammar agree on
+    # the possible strings, without using the construction by intervals.
+    labels = "LRabcd01234567"
+    legal = {"L":labels,"R":"R",**{b:"R" for b in "abcd"},
+             **{b:b+"R" for b in "01234567"}}
+    strings = ["L"]
+    for _ in range(6):
+        strings = [s+a for s in strings for a in legal[s[-1]]]
+    assert len(strings)==199 and data["swaps"]==8**3
+    assert len(data["balance"])==6
+    for a in data["balance"]:
+        alpha = F(a["alpha"])
+        z = sum(F(1,4)**sum(i in "abcd" for i in x)
+                * F(1,8)**sum(x[k-1]=="L" and x[k].isdigit() for k in range(1,7))
+                * alpha**sum(x[k-1]==x[k] and x[k].isdigit() for k in range(1,7))
+                for x in strings)
+        assert F(a["partition"])==z and a["states"]==199
+        assert a["flows"]==2*(6+2*4*6+8*6+2*8*15)
+    assert len(data["first_hit"])==4
+    for a in data["first_hit"]:
+        g = F(a["gamma"])
+        cap = conductance(a["n"],a["spacing"],g)
+        assert cap==F(a["capacity"])
+        close(a["fraction_of_first_entries"],cap/(a["n"]*g))
+
+    with localcontext() as ctx:
+        ctx.prec = 60
+        def surprise(p):
+            return -dec(p)*dec(p).ln()/D(2).ln() if p else D(0)
+
+        def erased(c,rates):
+            h = surprise(1-c)+8*surprise(c/8)
+            return (len(rates)-1)*h-sum(surprise(c)+surprise(d-c)-surprise(d) for d in rates)
+
+        assert [t["readers"] for t in data["bridge"]]==[2,3,5]
+        for row in data["bridge"]:
+            r = row["readers"]
+            p = D(2)**(-D(1)/r)
+            close(row["equalizing_rate"],p)
+            close(row["factor"],1/(p**(1-r)-1))
+            close(row["honest_95_erased_bits"],erased(F(19,20),[F(1)]*r))
+            # Conditional product laws with silence, two words and a
+            # fractional chance that a unanimous answer is authentic.
+            probs = [(D(i)/4,D(j)/4) for i in range(5) for j in range(5-i)]
+            for table in combinations_with_replacement(probs,r):
+                d = sum(x+y for x,y in table)/r
+                a,b = D(1),D(1)
+                for x,y in table:
+                    a,b = a*x,b*y
+                for f,g in product([D(0),D("0.5"),D(1)],repeat=2):
+                    t,u = f*a,g*b
+                    e = 1-max(t,u,1-t-u)
+                    assert (2*p-1)*e <= d-t-u+D("1e-56")
+
+        assert [t["n"] for t in data["inspections"]]==[101,1001,10001,1001,1001]
+        for row in data["inspections"]:
+            n,s,g = row["n"],row["spacing"],F(row["gamma"])
+            k = n//2+1
+            z = 2*n+1+sum(range(1,n+1))
+            assert z==row["partition"]
+            # Count possible placements of the start for each length.
+            def cover(a,b):
+                return F(sum(max(0,min(a,n-l+1)-max(1,b-l+1)+1) for l in range(1,n+1)),z)
+            d,m,b = cover(k-s,k-s),cover(k,k),cover(k-s,k+s)
+            beta = 1/(1+g/2)
+            c = beta*b
+            for field,val in dict(edge=d,center=m,all_active=b,authentic=c,
+                                  precision=c/m,both_directions=beta*c,first_word=c+(b-c)/2,
+                                  middle_error=m-c,pair_bound=dec(d-c)*(1+D(2).sqrt()),
+                                  erased_bits=erased(c,[d,m,d]),first_entries=2*n*g/(2+g)/z,
+                                  successes_lower=beta*g*(2*s+1)/z/(1+4*s*g),
+                                  successes_upper=beta*g*n/z/(1+s*g)).items():
+                close(row[field],val)
+        # Resolve each gap by the two end bonds and one bit telling
+        # whether every intermediate bond is present. No inclusion-exclusion.
+        assert len(data["bodies"])==5 and len(data["links"])==2
+        def gap(s,p):
+            h = p**(s-2)
+            for u,v,w in product((0,1),repeat=3):
+                yield u,v,u*v*w,p**(u+v)*(1-p)**(2-u-v)*(h if w else 1-h)
+        def mass(s,p,out):
+            good,lost = F(0),F(0)
+            for x,y in product(gap(s,p),repeat=2):
+                prob = x[3]*y[3]
+                if x[2] or y[2]:
+                    lost += prob
+                elif x[1] or y[0]:
+                    good += prob*(x[0] or out)*(y[1] or out)
+            return good,lost
+        for t in data["links"]:
+            assert t["interval_states"]==247 and t["balanced_edges"]==889
+            assert mass(3,F(t["p"]),F(0))[0] == F(t["three_bodies_given_cover"])
+        for t in data["bodies"]:
+            n,s,p,g = t["n"],t["spacing"],F(t["bond"]),F(t["gamma"])
+            k = (n+1)//2
+            z = 2*n+1+n*(n+1)//2
+            def active(i):
+                # Sum over rectangles by whether each outer bond can exist.
+                return sum(F((i-1 if u else 1)*(n-i if v else 1),z)*(1-(1-p)**(u+v))
+                           for u,v in product((0,1),repeat=2))
+            a,d = active(k-s),active(k)
+            passed,same = mass(s,p,p*F(k-s-1,k-s))
+            prob = F((k-s)**2,z)
+            c = passed*prob/(1+g/2)
+            for field,v in dict(edge=a,center=d,authentic=c,precision=c/d,
+                                both_directions=c/(1+g/2),same_component=prob*same,
+                                erased_bits=max(D(0),erased(c,[a,d,a]))).items():
+                if v==0:
+                    assert D(t[field])==0
+                else:
+                    close(t[field],v)
+        assert [F(a["cut"]) for a in data["cuts"]]==[F(0)]+[F(1,10**p) for p in (10,8,6,4,2,0)]
+        for row in data["cuts"]:
+            k = F(row["cut"])
+            den = k.denominator if k else 0
+            n,s = row["n"],row["spacing"]
+            m = (n+1)//2
+            z = chain(n,den,set())
+            mid = 8*chain(n,den,{m})
+            same = 8*chain(n,den,{m-s,m,m+s})
+            no_cuts = chain(n,0,set())*(den or 1)**(n-1)
+            for field,v in dict(no_cut=F(no_cuts,z),center=F(mid,z),agree=F(same,z),
+                                precision_ceiling=F(same,mid)).items():
+                close(row[field],v)
+    print("Research note 48 | calibrated reports, conductances and intervening states checked")
 
 
 def age_order():
@@ -4196,6 +4382,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    between_records()
     age_order()
     collision_evidence()
     writing_repair()

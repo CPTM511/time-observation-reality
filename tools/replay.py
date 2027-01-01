@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    bridge = model("between_records")
+    assert bridge == json.loads((base / "between_records.json").read_text())
+    print("Research note 48 | separating regions, ordered intervals and extra cuts reproduced")
     age = model("age_order")
     assert age == json.loads((base / "age_order.json").read_text())
     print("Research note 47 | dating visits, frozen labels and moving records reproduced")

@@ -638,6 +638,16 @@ Give six parts persistent motion and let them form pairs. On selected histories,
 
 [Read the derivation](47-age-and-order.md) · [Inspect the calculations](../experiments/age_order.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### What must remain between two records of the same event?
+
+Three groups form when neighbouring cells bind. They can lose physical contact and still recover two changes and their order. Check the gaps and the same word is there, even though the strong bonds have gone.
+
+![Separate bonded groups, reliability of their records and the effect of additional independent intervals.](../figures/between-records.svg)
+
+In a class of equilibrium models a complete separating region must contain evidence of a reliable shared history. The proof includes the decision to speak or stay silent. A reversible copying circuit with initially blank memories shows how to escape this conclusion at a quantified cost. The rate at which the model can write new facts and the time direction of the records require separate tests.
+
+[Read the derivation](48-between-the-records.md) · [Inspect the calculations](../experiments/between_records.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

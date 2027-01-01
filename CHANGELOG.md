@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.48 · 2027-01-01
+
+[What must remain between two records of the same event?](research/48-between-the-records.md) · [Release notes](releases/v0.2.0-alpha.48.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+* Derived a sharp bound on how reliably a separating system can identify genuine shared records, including failed declarations and silence. Extended the test to quantum systems and quantified the cost of a blank middle relative to an exactly screening state.
+* Gave a reversible law that writes two facts and their order into three distinct bonded groups. Changed the chance of retaining the originals without changing any stationary snapshot probability.
+* Counted new successful episodes separately from time spent in success. Tested independent intervals, stronger binding, a frozen history and time reversal. Added numerical checks and sources U390–U397.
+
 ## v0.2.0-alpha.47 · 2027-01-01
 
 [Can matter tell how old its records are?](research/47-age-and-order.md) · [Release notes](releases/v0.2.0-alpha.47.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

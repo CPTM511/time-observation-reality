@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 48](research/48-between-the-records.md) tests the idea that one local ordering process makes matter, writes common records and selects a past. It gets further on reliable recording. Its dependence on a continuous region of order and its symmetry under reversal leave the unification proposal open.
+
+**What must the material between two records know?** Suppose the two present regions become statistically independent given the complete intervening state. When they issue reliable joint reports, that state can predict the verified answer, including when to stay silent. The error is at most 1 + √2 times the mean fraction of inspections where an individual speaks without full success. The bound is sharp. The paper gives the corresponding quantum condition and a cost relative to equilibrium for a system with an entirely blank middle.
+
+**What can form on its own?** In a 10,001-cell equilibrium model, bonds that extend an ordered region also transfer two facts and their order. With 90% bond probability and slow undoing of the second event, three different connected groups retain the original history in 46.11% of all inspections. A local declaration predicts this with at least 93.19% probability. The same distribution of physical snapshots permits a change to 8.56% by making the second event easier to undo and repeat.
+
+**What fails?** The material between the bodies still carries the record. Making additional independent intervals possible destroys the large-distance guarantee. At balanced growth the rate of successful new episodes falls as the inverse square of separation at fixed fractional spacing. A positive fraction of snapshots can revisit the same history. The records identify a mirrored future loss with the same reliability as past formation.
+
+**What remains?** A supplied line, phase constraints and stochastic moves still organize the model. Test whether a self-maintaining process can restore its capacity for fresh records under repeated use. Include what it exports, what conditions its environment needs and what an internal observer can measure. A shared mathematical constraint has stronger support than any common ontology.
+
+## Can matter tell how old its records are?
+
 [Research note 47](research/47-age-and-order.md) tests whether recurrent motion can supply an internal clock, a common record and an arrow of time. Three pairs can recover two facts and their order without a permanent signal source. The strongest form of the proposal fails on the question of **when they can trust their own readings**.
 
 **What survives?** Moving parts with locally readable directions can time a collision. A stationary model with 4,096 positions gives all three pairs the facts and correct order with probability above 91.41% given two suitable starts in a single spell of binding. Stopping the motion reduces the order score to chance while leaving the facts legible. Adding a prepared three-state memory can restore order even with motion stopped.

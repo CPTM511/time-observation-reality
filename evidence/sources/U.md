@@ -4610,6 +4610,118 @@ B. P. Abbott et al., LIGO, Virgo, Fermi GBM, INTEGRAL · 2017
 
 **Limits** · The time difference cannot be decomposed separately into the emission delay and the propagation difference. The same propagation speed does not guarantee the same amplitude distance.
 
+## U390
+
+**[Structure of states which satisfy strong subadditivity of quantum entropy with equality](https://arxiv.org/abs/quant-ph/0304007)**
+
+P. Hayden, R. Jozsa, D. Petz and A. Winter · 2003, v2
+
+[H01](../claims/H01.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 6, direct-sum decomposition of the conditioning system.
+
+**Supports** · At equality in strong subadditivity, a block label in the middle separates the two outer quantum systems.
+
+**Limits** · The theorem concerns exact equality. The audit and its error coefficient require additional reasoning.
+
+## U391
+
+**[Quantum Markov Networks and Commuting Hamiltonians](https://arxiv.org/abs/1206.0755)**
+
+W. Brown and D. Poulin · 2012
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Theorem 3, local commuting Hamiltonians.
+
+**Supports** · Supplies a physical class of quantum Gibbs states with exact screening on a graph.
+
+**Limits** · Spatial separation or a Gibbs description alone is insufficient when the Hamiltonian has general noncommuting terms.
+
+## U392
+
+**[Squashed entanglement for multipartite states and entanglement measures based on the mixed convex roof](https://arxiv.org/abs/0704.2236)**
+
+D. Yang et al. · 2007, v3 2009
+
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Conditional multipartite information and its decomposition into conditional mutual informations.
+
+**Supports** · Gives the entropy framework for many regions sharing a conditioning system.
+
+**Limits** · The quantity used here is evaluated on a fixed physical system. We do not optimize over extensions or infer entanglement from an audit.
+
+## U393
+
+**[Robustness of quantum Markov chains](https://arxiv.org/abs/quant-ph/0611057)**
+
+B. Ibinson, N. Linden and A. Winter · 2006
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 4, inequality (51).
+
+**Supports** · Relative entropy to an exact quantum Markov state dominates the conditional mutual information.
+
+**Limits** · The reverse inequality need not hold. The audit uses a specified reference and derives the many-region inequality explicitly.
+
+## U394
+
+**[The operational meaning of min- and max-entropy](https://arxiv.org/abs/0807.1338)**
+
+R. König, R. Renner and C. Schaffner · 2008, v2 2015
+
+[H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Theorem 1, classical information conditioned on a quantum system.
+
+**Supports** · Conditional min-entropy gives an operational guessing probability for a classical word.
+
+**Limits** · The measurement can be collective and need not be feasible for an internal observer.
+
+## U395
+
+**[General non-existence theorem for phase transitions in one-dimensional systems with short range interactions, and physical examples of such transitions](https://arxiv.org/abs/cond-mat/0306354)**
+
+J. A. Cuesta and A. Sánchez · 2003, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Discussion of Kittel’s model and Theorem 1 on finite nonnegative matrices.
+
+**Supports** · Explains why hard constraints and transfer matrix reducibility matter for order in a one-dimensional model.
+
+**Limits** · The inverse cubic comparison of partition weights concerns the specific cut rule in note 48.
+
+## U396
+
+**[Dynamical signatures of discontinuous phase transitions: How phase coexistence determines exponential versus power-law scaling](https://arxiv.org/abs/2407.07832)**
+
+K. Ptaszyński and M. Esposito · 2024, v3
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Sections on molecular zippers, coexistence, and the finite-size scaling of dynamical quantities.
+
+**Supports** · Compares exponential and power-law kinetic scales at discontinuous phase transitions.
+
+**Limits** · The two moving ends, first completion test and rate of distinct successes are separate calculations here. No Liouvillian gap is inferred.
+
+## U397
+
+**[The thermodynamics of creating correlations: Limitations and optimal protocols](https://arxiv.org/abs/1409.4647)**
+
+D. E. Bruschi et al. · 2014, v2 2015
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Page 3, relation of free energy difference to relative entropy with thermal reference.
+
+**Supports** · Connects a relative entropy in natural units with free energy above a Gibbs state.
+
+**Limits** · A divergence in bits has an extra factor of ln 2. A state cost relative to a chosen Gibbs reference is not a universal dissipation rate.
+
 ## U40
 
 **[Tight Bounds for Symmetric Divergence Measures and a New Inequality Relating f-Divergences](https://arxiv.org/pdf/1502.06428)**

@@ -98,21 +98,23 @@ In [a study of repair](research/45-writing-and-repair.md), an encounter favors c
 
 In [a study of timing](research/46-collision-order-and-evidence.md), three newly formed pairs can tell that a turn took place during a meeting. Moving the turn from before the meeting to after it leaves the entire final state unchanged. A record of overlap answers only part of the question about time.
 
+A [separate timing study](research/47-age-and-order.md) showed how three pairs could preserve both the facts and their order under a rare condition. The pairs had almost no way to tell when the condition held. Any explanation of a common past has to account for when a record can be trusted.
+
 ## Current investigation
 
-**Could the same motion that holds matter together give it a common past?**
+**Can the space between two witnesses forget what they both remember?**
 
-Imagine three objects, each with two small dials. The dials are already turning. One encounter changes the first dial on each object. Another changes the second. Can each object tell what happened and which encounter came first?
+A signal passes two observatories. Each keeps an accurate log. Could all the material between them return to its old state while both logs remain reliable?
 
-In [the latest study](research/47-age-and-order.md), six moving parts form three pairs without a permanent sender. Each encounter mixes three bits. When the dials arrive at the right positions, all three pairs can read both answers. With 4,096 positions per dial, the probability that all three also get the order right exceeds **91.41%** on those histories.
+[The latest study](research/48-between-the-records.md) gives a test. In a class of local equilibrium models, the physical state of a complete region separating the two observatories has to reveal the contents of a reliable shared entry. It must also indicate when the joint record is trustworthy. The result applies to a specific kind of statistical separation and allows quantum systems in the middle.
 
-![How the starting positions affect the records. Larger dials improve the conditional guarantee for order while making the required histories much rarer.](figures/age-order.svg)
+![Three bodies, one continuous record. Changing the rate of retraction changes reliability without changing the photographs. Independent boundaries reduce agreement.](figures/between-records.svg)
 
-**Could a pair know when to trust this reading?** Only about **5.69 × 10⁻²⁴** of random snapshots meet the conditions above. Even the most favorable reading on one pair provides very little evidence that they hold. Count the last actual collision on each channel without selecting the starting positions, and even two of the three reports plus every final position leave both incoming bits completely uncertain.
+**Can records form without a permanent sender?** In a reversible model, two events happen at a fluctuating location. An ordered region grows and bonds form and break inside it. In one regime, three distinct groups retain both original facts and their order on **46.11% of all snapshots**. When one of the three locations speaks, there is at least a **93.19%** chance all three pass the test.
 
-**Does ordering require a clock?** A separate model uses labels that stay fixed throughout each visit. With a wide enough range of lifetimes, they identify the older of two visits over 98% of the time. They predict which visit will last longer just as well. This gives a way to distinguish signs of a long lifetime from evidence of a shared time direction.
+**What holds them together?** The bonds can break while the material in the gaps still carries the history. The records also predict an eventual loss of order in the reverse sequence. This mechanism gives the groups the same chronology without explaining why they should agree on a past distinct from the future.
 
-The next test asks whether the process that binds matter can also prepare it to record an event, and whether each body can tell when that preparation worked before consulting another body.
+The next test asks how a universe could keep supplying usable memory after the material between records has forgotten the event. Reversible copying can do it once with blank registers. Where do the next blanks come from?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -151,7 +153,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/age_order.py` and compare the output with the [saved results](experiments/age_order.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/between_records.py` and compare the output with the [saved results](experiments/between_records.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 
