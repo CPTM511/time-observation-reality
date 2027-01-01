@@ -6,6 +6,7 @@ The initial technical archive has 183 Python programs and modules. Some search f
 
 | Calculation | Programs and saved results |
 |---|---|
+| [Research note 46 · Can three separate bodies tell when an event happened?](../research/46-collision-order-and-evidence.md) | [Changing links, common charges and timing](collision_evidence.py) · [Results](collision_evidence.json) · [Figure](../tools/collision_evidence_figure.py) |
 | [Research note 45 · Did the event write the records?](../research/45-writing-and-repair.md) | [Passive contact, self-assembly and repair](writing_repair.py) · [Results](writing_repair.json) · [Figure](../tools/writing_repair_figure.py) |
 | [Research note 44 · How often does matter acquire a new shared memory?](../research/44-reliable-past.md) | [Adaptive witnesses, reversible bonds and continuous retention](shared_renewal.py) · [Results](shared_renewal.json) · [Figure](../tools/shared_renewal_figure.py) |
 | [Research note 43 · Can separate observers recognize a common quantum event?](../research/43-shared-spin.md) | [Disjoint spin measurements, two ensembles and local recognition](shared_spin.py) · [Results](shared_spin.json) · [Figure](../tools/shared_spin_figure.py) |

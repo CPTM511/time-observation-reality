@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import collision_evidence_figure
 import writing_repair_figure
 import shared_renewal_figure
 import shared_spin_figure
@@ -103,6 +104,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert collision_evidence_figure.render() == collision_evidence_figure.OUT.read_text(), "Run python3 tools/collision_evidence_figure.py"
     assert writing_repair_figure.render() == writing_repair_figure.OUT.read_text(), "Run python3 tools/writing_repair_figure.py"
     assert shared_renewal_figure.render() == shared_renewal_figure.OUT.read_text(), "Run python3 tools/shared_renewal_figure.py"
     assert shared_spin_figure.render() == shared_spin_figure.OUT.read_text(), "Run python3 tools/shared_spin_figure.py"
@@ -1533,6 +1535,116 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def collision_evidence():
+    """Check note 46 by the Boolean cube resolvent and complex amplitudes."""
+    import cmath
+    from itertools import product
+    from math import comb, pi
+    F = Fraction
+    data = read(EXP/"collision_evidence.json")
+    gas = data["stationary"]
+
+    def hits(n,rate=F(5,7)):
+        # Walsh eigenvalues of the unrestricted, killed hypercube walk.
+        def g(j):
+            return sum(F((-1)**a*comb(j,a)*comb(n-j,b),1)/(1-rate*(n-2*(a+b))/15)
+                       for a in range(j+1) for b in range(n-j+1))
+        return [g(j)/g(0) for j in range(n+1)]
+
+    def near(s,exact):
+        assert abs(F(s)/exact-1)<F(1,10**17), (s, exact)
+
+    h, e = hits(12), hits(8)
+    assert h == list(map(F,gas["first_hits"])) and e == list(map(F,gas["restricted_hits"]))
+    match = F(5*3,2**15)
+    assert match == F(gas["matching"])
+    # Enumerate all unsigned graphs at the turn. Integrate the two
+    # independent signs by their conditional zero probabilities.
+    W = dict.fromkeys(gas["classes"],F(0))
+    by_size = [F(0)]*13
+    for mask in range(1,4096):
+        j = mask.bit_count()
+        u,v = (mask & 3).bit_count(), ((mask>>2) & 3).bit_count()
+        no = (F(1),F(0),F(1,2))
+        during = (1-no[u])*(1-no[v])/2
+        partial = 1-no[u]*no[v]-during
+        by_size[j] += during
+        W["during"] += during*h[j]**2
+        W["partial"] += partial*h[j]**2
+        if u+v:
+            W["cancel"] += no[u]*no[v]*h[j]**2
+        else:
+            W["never"] += e[j]**2
+            W["early"] += e[j]*(h[j]-e[j])
+            W["late"] += e[j]*(h[j]-e[j])
+            W["gap"] += (h[j]-e[j])**2
+    total = sum(W.values())
+    near(gas["local_nonzero_precision"],3*W["during"]/(3*W["during"]+2*W["partial"]))
+    for key,x in {**W,"one_turn":total,"aligned_triangle":h[3]**2/3,
+                  "balanced_comparison":2*min(W["early"],W["during"])}.items():
+        row = gas["classes"][key] if key in W else gas[key]
+        mass = 2*x/7
+        assert F(row["mass_given_matching"]) == mass
+        near(row["per_tick"],match*mass)
+        near(row["given_one_turn_return"],x/total)
+        near(row["neutral_per_tick"],match*mass/27)
+    assert F(gas["one_more_intact_step"])==F(2,7)
+    near(gas["survival_ten_quiet_steps"],F(2,7)**10)
+    for row in gas["lifetime"]:
+        t, rate = row["steps"], F(row["rate"])
+        q = hits(12,rate)
+        core = sum(m*x*x for m,x in zip(by_size,q))
+        near(row["per_tick"],match*core*(1-rate)**(t+1)/27)
+        near(row["leading_ratio"],core/(8*(rate/15)**4))
+
+    # Fourier transform the physical interaction directly and work in
+    # momentum space with arbitrary incoming momenta. All tests are local.
+    w = cmath.exp(2j*pi/3)
+    states = list(product(range(3),repeat=3))
+    def close(x,y):
+        assert abs(x-y)<2e-12, (x,y)
+    def vector(o):
+        phase = [w**sum((x[i]-x[(i+1)%3]-o[i])%3==0 for i in range(3)) for x in states]
+        return {q:sum(a*w**(-sum(i*j for i,j in zip(x,q))) for x,a in zip(states,phase))/27
+                for q in states}
+
+    shifts = [(j,)*3 for j in range(3)]
+    twirl = [[0j]*3 for _ in range(3)]
+    for a,b in product(range(3),repeat=2):
+        amplitudes = vector((a,b,(-a-b)%3))
+        f = [amplitudes[q] for q in shifts]
+        for i,j in product(range(3),repeat=2):
+            twirl[i][j] += f[i]*f[j].conjugate()/9
+            close(abs(f[j])**2,1/3)
+        for k in states:
+            for site in range(3):
+                for turn in (0,1,2):
+                    for result in range(3):
+                        paths = [f[i]*w**(-turn*(k[site]+i))*f[(i-result)%3].conjugate()
+                                 for i in range(3)]
+                        close(abs(sum(paths))**2,int(result==turn))
+                        close(sum(abs(v)**2 for v in paths),1/3)
+    for i,j in product(range(3),repeat=2):
+        close(twirl[i][j],int(i==j)/3)
+    base = vector((0,0,0))
+    f = [base[q] for q in shifts]
+    def correlation(ny):
+        return -abs(f[0])**2+2*(f[2].conjugate()*f[1]*1j**ny).real
+    close(correlation(0)-3*correlation(2),float(F(data["tests"]["mermin"])))
+    assert data["contacts"] == dict(contact_patterns=343, support_counts={"1":1,"3":72,"9":270},
+                                     aligned=18, signed_turns=2058)
+    for row in data["tests"]["timing_limits"]:
+        p = float(F(row["witness"]))
+        v = (1-p)/2
+        neutral = (sqrt(p)+2*sqrt(v))**2/3
+        close(float(row["ordinary"]),(1+3*neutral)/4)
+        # The positive eigenvalue of the off-diagonal branch matrix.
+        d = (float(row["best_with_side_information"])-0.5)*4/3
+        close(d*d-v*d-2*p*v,0)
+        assert 0 <= d <= 2/3+1e-12 and float(row["ordinary"]) <= float(row["best_with_side_information"])+1e-12
+    print("Research note 46 | first returns, reversed turns, triangle phases and timing tradeoffs checked.")
 
 
 def writing_repair():
@@ -3946,6 +4058,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    collision_evidence()
     writing_repair()
     shared_renewal()
     shared_spin()

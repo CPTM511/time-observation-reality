@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 46](research/46-collision-order-and-evidence.md) lets three pairs form in a changing graph. A turn inside one unit takes the place of a transmitter that keeps an input throughout the encounter.
+
+**Can each body tell the order?** All three can distinguish an earlier turn from a turn during a suitable contact, given a neutral start. The same turn before and after the entire encounter has exactly the same material effect. A shared record of overlap cannot by itself supply a time direction.
+
+**How typical is the result?** The incoming sector has weight 1/27 among three pairs. Under the stated one-turn test, counting formation, returns, neutrality and failed contacts, a common change occurs about once per 3.07 billion starting ticks. A changed reading on a random pair predicts a change in all three with only 0.89% probability among the neutral one-turn returns. An optimized rate for holding the same pairs for another T ticks decays as the inverse fourth power of T for long holds in this model.
+
+**What could falsify the quantum account?** In a three-way collision with order encoded solely in phase, a surviving witness with 99% accuracy limits binary timing accuracy in the rest to 57.66%. A classical model with hidden positions and measurement disturbance reproduces the entire charge transcript. Extra coherent measurement settings yield a proposed Mermin sum of 10/3 against a local bound of two. Isolation and calibrated phases are additional requirements.
+
+**What remains?** An autonomous clock would need to retain order in a separate variable while other bodies keep the intermediate fact. Include clock formation and reversal, then remove its coupling. The origin of stable matter, space, unique outcomes, agency and conscious experience remains open.
+
+## Did the event write the records?
+
 [Research note 45](research/45-writing-and-repair.md) asks whether reversible interactions that form stable objects also let a new event write their common history. The objects are paths in a changing graph. The signal belongs to a unit that happens to be isolated.
 
 **Which explanation fails?** In an equilibrium contact that keeps its input label and obeys ordinary continuous-time detailed balance, let q be the accuracy among admitted encounters. At most 2q(1 − q) of the admissions can also work with the opposite input applied to the same background. Count rejection as failure. Even arbitrary internal repair cannot raise this ceiling above one half. A reversible scattering map can reach two thirds outside this class.

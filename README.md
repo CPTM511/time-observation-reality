@@ -94,21 +94,23 @@ In a [study of quantum records](research/43-shared-spin.md), replacing a distant
 
 In [a gas of changing pairs](research/44-reliable-past.md), slowing bond turnover leaves the distribution of snapshots unchanged. At over 97.51% of observation times in one slow regime, at least three original pairs have lost their first record and acquired it again.
 
+In [a study of repair](research/45-writing-and-repair.md), an encounter favors chains whose ends already match the signal. Freezing every change during contact leaves the release and recovery data intact. Forcing contact even when the answers disagree exposes genuine transfer and puts a direction into the joint records.
+
 ## Current investigation
 
-**Three objects agree. Did the event write the records?**
+**Can separate pieces of matter work out when an event happened?**
 
-Imagine three chains that can form or break on their own. A fourth, isolated unit supplies a signal. After the encounter, a second signal overwrites the exposed end of every chain. Cut off the first source. If the original answers return, what have we learned?
+Imagine three pairs of particles that meet and separate. A particle can turn at any point. Can each pair tell when it turned, without asking the others?
 
-In [the latest study](research/45-writing-and-repair.md), the ordinary encounter favors chains that already agree with the source. Freeze everything during contact and the entire distribution at separation stays the same. Even the later recovery of the answers looks identical.
+In [the latest study](research/46-collision-order-and-evidence.md), the links that form during a meeting also carry the effect of the turn. Under a particular arrangement, every pair can distinguish a turn **before contact** from one **during contact**. Move that same turn from before the meeting to after it, and the entire final state stays the same. The records can establish that two events overlapped while leaving the direction of time unresolved.
 
-**Change which encounters go ahead.** Force contact even when the initial answers disagree, then try both values of each signal on the same materials. In one model at least **65.93% of eligible trials** recover the first answer on all three chains for all four combinations. Only **one proposal in about 5.79 billion** has the required donor and available chains.
+![Before, during and after a contact. A retained record of an intermediate charge can make a later question about timing harder to answer.](figures/collision-evidence.svg)
 
-![A forced encounter can write three records. Reading the direction of the encounter is easier with all three records than with a single pair of signs.](figures/writing-repair.svg)
+**What can one object conclude?** The perfect comparison assumes neutral initial readings and two possible schedules. In a wider sample of encounters with a neutral start, one turn and three surviving pairs, a randomly chosen pair that sees a change has only a **0.89%** chance that all three changed together.
 
-**Whose time direction is it?** Hide the source. The two endpoint signs on any one chain give exactly 50% success in distinguishing the forced encounter from its reversal. Pooling the three chains gives at least 87.48%. The direction comes from the way the encounter was prepared. Ordinary equilibrium encounters give 50% even with complete access.
+**Can keeping a fact cost us its timing?** In one three-way quantum contact, the timing information resides in relative phases. If an outside witness retains the intermediate reading with 99% accuracy, the remaining system can distinguish the two schedules with at most **57.66%** accuracy. A perfect witness reduces the score to chance. This limit leaves open the possibility of a clock that records order through a different physical change.
 
-The next test asks whether an event arising inside a collision can leave each separated object enough evidence to infer the order on its own. The current model supplies the contact rule, the timing and the isolation.
+The next test asks how such a clock could form inside the same system, keep running across more than one encounter and preserve both the intermediate fact and its place in the sequence.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -147,7 +149,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/writing_repair.py` and compare the output with the [saved results](experiments/writing_repair.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/collision_evidence.py` and compare the output with the [saved results](experiments/collision_evidence.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

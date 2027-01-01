@@ -4414,6 +4414,34 @@ C. Godrèche and J. M. Luck · 1999
 
 **Limits** · The finite path endpoints, exponential release, intervention on admission and damage pulse are derived separately.
 
+## U378
+
+**[Quantum Shannon Theory](https://arxiv.org/abs/1604.07450)**
+
+J. Preskill · 2016
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Section 10.6.2 on accessible information and the Holevo bound.
+
+**Supports** · Bounds the information available from measurements of the local ensemble in the imperfect order test.
+
+**Limits** · The third-order shift and the set of allowed histories are additional hypotheses.
+
+## U379
+
+**[Graph States Under the Action of Local Clifford Group in Non-Binary Case](https://arxiv.org/abs/quant-ph/0610267)**
+
+M. Bahramgiri and S. Beigi · 2006, v2 2007
+
+[H01](../claims/H01.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Graph states and the treatment of nonbinary local operations.
+
+**Supports** · Background for the three-level graph phases and the distinction between graph representation and measurement basis.
+
+**Limits** · The spontaneous encounter process, local charge criterion and return rates are separate constructions.
+
 ## U38
 
 **[A tight Gaussian bound for weighted sums of Rademacher random variables](https://arxiv.org/pdf/1307.3451)**
@@ -4427,6 +4455,90 @@ V. Bentkus, D. Dzindzalieta · 2015
 **Supports** · The normalized weighted sum of the asymmetric symmetry symbols has a single-sided tail no greater than the standard normal tail multiplied by 1/[4Φ(−√2)].
 
 **Limits** · Ensure the input from independent symbols. If different observational groups are subject to uncorrected drift, the sample group size cannot be compensated for.
+
+## U380
+
+**[Probing quantum information propagation with out-of-time-ordered correlators](https://arxiv.org/abs/2102.11751)**
+
+J. Braumüller et al. · 2021, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H08](../claims/H08.md) · [H17](../claims/H17.md)
+
+**Location** · Opening discussion and echo sequence with an intervening local operator.
+
+**Supports** · A physical precedent for resolving the effect of a local perturbation by undoing an interaction.
+
+**Limits** · The experiment concerns controlled hardware and an echo protocol. It gives no frequencies or validation of the stationary gas.
+
+## U381
+
+**[Duality games and operational duality relations](https://arxiv.org/abs/1708.03968)**
+
+E. Bagan, J. Calsamiglia, J. A. Bergou and M. Hillery · 2017
+
+[H02](../claims/H02.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · Lemma 1, equation 9, and the games for guessing a path or phase.
+
+**Supports** · Supplies the tight multipath comparison relevant to the fixed neutral-return test.
+
+**Limits** · Note 46 also treats a binary mixture of two nontrivial phases and allows access to a correlated flag.
+
+## U382
+
+**[Hudson's Theorem for finite-dimensional quantum systems](https://arxiv.org/abs/quant-ph/0602001)**
+
+D. Gross · 2006, v3 2007
+
+[H04](../claims/H04.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Discrete Wigner functions and positivity in odd dimensions.
+
+**Supports** · Provides the finite phase-space setting for the classical imitation.
+
+**Limits** · Positivity and the simulation apply to a specified preparation and operations. They do not settle interpretation or locality for arbitrary measurements.
+
+## U383
+
+**[Spekkens' toy model in all dimensions and its relationship with stabilizer quantum mechanics](https://arxiv.org/abs/1701.07801)**
+
+L. Catani and D. E. Browne · 2017
+
+[H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Measurement updates and the correspondence with stabilizer theory in odd dimensions.
+
+**Supports** · Establishes the precedent for a classical update that reproduces sequential measurement statistics in the allowed subtheory.
+
+**Limits** · The specific history cuts, labels and charge operations in the gas are defined in note 46.
+
+## U384
+
+**[Extreme quantum entanglement in a superposition of macroscopically distinct states](https://doi.org/10.1103/PhysRevLett.65.1838)**
+
+N. D. Mermin · 1990
+
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Bell inequality for multipartite correlations.
+
+**Supports** · Supplies the basis for challenging local predetermined assignments with incompatible settings.
+
+**Limits** · The three-level observables and the weighting of the neutral sector are chosen here.
+
+## U385
+
+**[Preparation and Measurement of Three-Qubit Entanglement in a Superconducting Circuit](https://arxiv.org/abs/1004.4324)**
+
+L. DiCarlo et al. · 2010
+
+[H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md)
+
+**Location** · PDF page 4, first Mermin sum and bound for a local hidden-variable theory.
+
+**Supports** · Gives the sign convention and experimental context for the four triple correlators.
+
+**Limits** · The superconducting three-qubit experiment does not test the proposed ternary gas, collision history or temporal interpretation.
 
 ## U39
 

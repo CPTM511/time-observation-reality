@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.46 · 2027-01-01
+
+[Can three separate bodies tell when an event happened?](research/46-collision-order-and-evidence.md) · [Release notes](releases/v0.2.0-alpha.46.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Remove the permanent input label. Derive who responds to an internal turn and why the resulting charges can identify overlap while remaining blind to reversal.
+- Count every excursion length in a six-unit gas and bound the preparation cost of reliable local readings. Derive the long-hold rate for three intact pairs.
+- Bound the timing evidence left when a witness keeps an intermediate result. Construct a classical rival and a separate measurement test. Include independent computations, a figure and sources U378–U385.
+
 ## v0.2.0-alpha.45 · 2027-01-01
 
 [Did the event write the records?](research/45-writing-and-repair.md) · [Release notes](releases/v0.2.0-alpha.45.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

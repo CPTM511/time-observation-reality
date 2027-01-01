@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    turns = model("collision_evidence")
+    assert turns == json.loads((base / "collision_evidence.json").read_text())
+    print("Research note 46 | stationary encounters, three records and order tests reproduced")
     repair = model("writing_repair")
     assert repair == json.loads((base / "writing_repair.json").read_text())
     print("Research note 45 | passive contact, material assembly and repair after isolation reproduced")

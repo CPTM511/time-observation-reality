@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–45 clone with `--branch v0.2.0-alpha.45`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–46 clone with `--branch v0.2.0-alpha.46`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 46](research/46-collision-order-and-evidence.md) | Run `python experiments/collision_evidence.py`. Compare the exact return masses, charge support counts and timing bounds with [the saved results](experiments/collision_evidence.json). The verifier sums the occupancy walk in its eigenbasis and reconstructs the three-site operations by complex amplitudes. |
 | [Research note 45](research/45-writing-and-repair.md) | Run `python experiments/writing_repair.py`. Compare the graph counts, the two-input admission bound and the repair probabilities with [the saved output](experiments/writing_repair.json). The verifier counts marked cycles, solves independent spin equations and checks all 16 configurations of a four-unit path. |
 | [Research note 44](research/44-reliable-past.md) | Run `python experiments/shared_renewal.py`. Enumerate the local changes, count matchings and solve the exact first-passage equations. Compare with occupation integrals in the verifier. Regenerate the figure with `python tools/shared_renewal_figure.py`. | At 48 units, 99.86% of ordinary times have three records. Fewer than 0.277 per million have three original carriers still marked from first receipt for the specified writing and covering rates. |
 | [Research note 43](research/43-shared-spin.md) | Run `python experiments/shared_spin.py`. Average over disjoint subsets, count spin multiplets and compare two priors using identical exchange matrices. Regenerate the figure with `python tools/shared_spin_figure.py`. | In 100 spins with total spin zero, 98.30% of A's reports after 384 prior readings have a partner. Only 6.64% of all windows give two reports. Reverse counting checks the probabilities. No instruments form in this calculation. |

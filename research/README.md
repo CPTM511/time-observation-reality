@@ -618,6 +618,16 @@ By opening the contact even in unfavorable cases, we can test actual writing and
 
 [Read the derivation](45-writing-and-repair.md) · [Inspect the calculations](../experiments/writing_repair.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can three separate bodies tell when an event happened?
+
+Let a unit turn while pairs form and lose connections. The effect travels to neighbours that were linked to it at that moment. Each pair can sometimes detect the overlap in isolation. The same device cannot tell whether an outside turn came before the entire meeting or after it.
+
+![Three charges, two indistinguishable endpoint histories and a limit on records of timing.](../figures/collision-evidence.svg)
+
+A second question can compete with the first. In a triangle the pairs can all read a common intermediate charge. Keeping one perfect record of that charge leaves the rest with no information about the timing in this phase experiment. A classical model with a disturbance on reading also passes these tests. The paper describes an extra set of measurement choices that could separate the explanations.
+
+[Read the derivation](46-collision-order-and-evidence.md) · [Inspect the calculations](../experiments/collision_evidence.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.
