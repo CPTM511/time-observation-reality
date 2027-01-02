@@ -1,0 +1,274 @@
+{
+  "local": {
+    "both_respond": [
+      16,
+      0
+    ],
+    "cases": 16,
+    "target_minus": "1/2",
+    "first": "99/100",
+    "later": "99/100",
+    "after": "2551/5000",
+    "changed": "2399/5000"
+  },
+  "bounds": {
+    "n": 10000,
+    "k": 9987,
+    "threshold": "0.792893218813453",
+    "info_floor": "0.858276788964412",
+    "aligned_information": "9192.068641040888271",
+    "slot_direct_upper": "0.502820912656111",
+    "window16_upper": "0.523548200450310",
+    "needed_for_99": 9193,
+    "one_lower": "0.874349999999999",
+    "two_lower": "0.811099999999999"
+  },
+  "census": [
+    {
+      "n": 2,
+      "m": 2,
+      "states": 64,
+      "orbits": 22,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "1",
+      "same_history_opposite_target": null
+    },
+    {
+      "n": 2,
+      "m": 3,
+      "states": 128,
+      "orbits": 24,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "11/16",
+      "same_history_opposite_target": "1/4"
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "states": 4096,
+      "orbits": 550,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          8,
+          480
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "1",
+      "same_history_opposite_target": null
+    },
+    {
+      "n": 4,
+      "m": 5,
+      "states": 8192,
+      "orbits": 288,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          60
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          40,
+          180
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "163/256",
+      "same_history_opposite_target": "1/4"
+    },
+    {
+      "n": 6,
+      "m": 6,
+      "states": 262144,
+      "orbits": 22212,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          6,
+          670
+        ],
+        [
+          12,
+          21500
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "1",
+      "same_history_opposite_target": null
+    },
+    {
+      "n": 6,
+      "m": 7,
+      "states": 524288,
+      "orbits": 7040,
+      "periods": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          36
+        ],
+        [
+          12,
+          670
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          21,
+          36
+        ],
+        [
+          28,
+          54
+        ],
+        [
+          42,
+          162
+        ],
+        [
+          84,
+          6030
+        ]
+      ],
+      "uniform": "1/2",
+      "best_direct": "1255/2048",
+      "same_history_opposite_target": "1/4"
+    }
+  ],
+  "necklace_checks": [
+    {
+      "n": 8,
+      "views": 3072,
+      "covered": 30720,
+      "missed": 1536,
+      "paired_inputs": 61440,
+      "classes_by_parity": [
+        2,
+        4
+      ]
+    },
+    {
+      "n": 10,
+      "views": 61440,
+      "covered": 860160,
+      "missed": 59382,
+      "paired_inputs": 1720320,
+      "classes_by_parity": [
+        12,
+        18
+      ]
+    }
+  ]
+}

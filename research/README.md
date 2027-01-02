@@ -684,6 +684,18 @@ The storage required by this example is enormous. Reversing the whole history le
 
 [Read the proof](51-local-pasts.md) · [Inspect the bounds](../experiments/local_pasts.json) · [Propose a counterexample](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Two records or one message read twice?
+
+Both objects give the right answer about a fair binary event on 99% of trials. Suppose that before looking at the answer the first object is statistically independent of the remaining material. Exchange it for an independent copy with the same distribution. Now the later answer can be right at most 51.02% of the time. This gives an intervention that can reveal a relay.
+
+![The replacement test and two different return geometries. A matched path permits perfect repeated writing. One extra step can reduce direct reading almost to chance.](../figures/returning-carriers.svg)
+
+Now let material on two paths share correlations. It can repeatedly acquire accurate copies at a junction and carry them away. With equal return times a pair can keep coming back together. Change the length of one path by a single slot and the same material faces a different partner after every return.
+
+At 10,000 and 10,001 steps, even perfect knowledge of every second-arm sign throughout time leaves some opposite event histories indistinguishable. The ceiling is 87.5% for one event and 81.25% for two in order. A construction with a carefully prepared pattern of correlations comes close to both bounds. The reason for that preparation and a common direction of time remain open.
+
+[Read the derivation](52-returning-carriers.md) · [Check the calculations](../experiments/returning_carriers.json) · [Discuss the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

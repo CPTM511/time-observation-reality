@@ -5044,6 +5044,20 @@ P. Arrighi, V. Nesme and R. Werner · 2007, v3 2009
 
 **Limits** · Note 51 assumes a local circuit and cancellation. Its conditional discrimination bound is derived for that circuit without invoking a global discrete step.
 
+## U419
+
+**[Private Private Information](https://arxiv.org/abs/2112.14356)**
+
+K. He, F. Sandomirskiy and O. Tamuz · 2021, v5 2025
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Introduction, Pareto comparisons of independent signals and the binary state example with a symmetric signal.
+
+**Supports** · Analyzes how signals that are independent of one another can each inform an agent about the same state.
+
+**Limits** · The intervention on a physical reader and the costs of returning material require an explicit causal model.
+
 ## U42
 
 **[On the Fractional Parts of Polynomials Modulo p](https://arxiv.org/pdf/2607.21259)**
@@ -5057,6 +5071,34 @@ X. Guo, C. Lin, Z. Xu · 2026
 **Supports** · Gives full plus polynomial index and Weil boundary, and only the number of primes is taken.
 
 **Limits** · Only using the whole-period boundary, the continuous angle window function and sector estimation are further verified.
+
+## U420
+
+**[Feasible Joint Posterior Beliefs](https://arxiv.org/abs/2002.11362)**
+
+I. Arieli, Y. Babichenko, F. Sandomirskiy and O. Tamuz · 2020, v4
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and two-agent feasibility results for a binary state with a common prior.
+
+**Supports** · Provides a general comparison for joint inferences about a common event and restrictions on posterior distributions.
+
+**Limits** · The binary report objective in note 52 is a decision problem. A feasible pair of readings need not have the proposed physical history.
+
+## U421
+
+**[Ranking Binary Unlabelled Necklaces in Polynomial Time](https://arxiv.org/abs/2205.13916)**
+
+D. Adamson · 2022, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and definitions of cyclic equivalence and alphabet relabelling.
+
+**Supports** · Provides context for using rotations and complementation to organize binary words.
+
+**Limits** · The construction in note 52 uses elementary orbit counts. It assumes access to a codebook and derives no physical encoding device.
 
 ## U43
 

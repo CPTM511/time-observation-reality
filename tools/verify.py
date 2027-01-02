@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import returning_carriers_figure
 import local_pasts_figure
 import common_assembly_figure
 import reuse_records_figure
@@ -109,6 +110,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert returning_carriers_figure.render() == returning_carriers_figure.OUT.read_text(), "Run python3 tools/returning_carriers_figure.py"
     assert local_pasts_figure.render() == local_pasts_figure.OUT.read_text(), "Run python3 tools/local_pasts_figure.py"
     assert common_assembly_figure.render() == common_assembly_figure.OUT.read_text(), "Run python3 tools/common_assembly_figure.py"
     assert reuse_records_figure.render() == reuse_records_figure.OUT.read_text(), "Run python3 tools/reuse_records_figure.py"
@@ -1545,6 +1547,105 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def returning_carriers():
+    """Check the probability inequalities and follow complete streams separately."""
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    from math import log2
+    d = read(EXP/"returning_carriers.json")
+    f = Fraction
+    loc = d["local"]
+    e = f(1, 100)
+    assert loc["cases"] == 16 and loc["both_respond"] == [16, 0]
+    assert f(loc["target_minus"]) == f(1, 2)
+    assert f(loc["first"]) == f(loc["later"]) == 1-e
+    assert f(loc["after"]) == f(1, 2)+e+2*e**2
+    assert f(loc["changed"]) == 1-e-f(loc["after"])
+
+    def entropy(probs):
+        return -sum(p*log2(p) for p in probs if p > 0)
+
+    # Include biased reports and all overlaps of the error sets at fixed grid size.
+    for steps in (10, 24):
+        counts = [(a, b, c, steps-a-b-c) for a in range(steps+1)
+                  for b in range(steps-a+1) for c in range(steps-a-b+1)]
+        lowest = [10.0]*(steps+1)
+        for one in counts:
+            if one[2]+one[3] > 0.415*steps or one[1]+one[3] > 0.415*steps:
+                continue
+            for two in counts:
+                bad = max(one[2]+one[3]+two[2]+two[3], one[1]+one[3]+two[1]+two[3])
+                if bad*1000 > 415*steps:
+                    continue
+                joint = [(a+b)/(2*steps) for a, b in zip(one, reversed(two))]
+                p, q = joint[0]+joint[1], joint[0]+joint[2]
+                mi = entropy([p, 1-p])+entropy([q, 1-q])-entropy(joint)
+                lowest[bad] = min(lowest[bad], mi)
+        for i in range(int((sqrt(2)-1)*steps)+1):
+            r = i/(2*steps)
+            bound = 2*entropy([.5+r, .5-r])-entropy([.5, r, r, .5-2*r])
+            assert abs(lowest[i]-bound) < 1e-12
+
+    for c in d["census"]:
+        n, m = c["n"], c["m"]
+        assert sum(a*b for a, b in c["periods"]) == c["states"] == 2**(2*n+m)
+        assert sum(b for _, b in c["periods"]) == c["orbits"]
+        assert f(c["uniform"]) == f(1, 2)
+        if m == n:
+            assert f(c["best_direct"]) == 1
+            continue
+        assert m == n+1 and f(c["same_history_opposite_target"]) == f(1, 4)
+        # For every possible 2n-bit history, propagate one free initial sign
+        # along a single returning carrier. Its opposite reverses every error.
+        total = 0
+        for x in product((-1, 1), repeat=2*n):
+            b, match = 1, 0
+            for step in range(2*n):
+                t = step*m % (2*n)
+                b *= x[t]*x[(t+n) % (2*n)]
+                match += b == x[t]
+            assert b == 1
+            total += max(match, 2*n-match)
+        assert f(total, 2*n*4**n) == f(c["best_direct"])
+
+    for c in d["necklace_checks"]:
+        n = c["n"]
+        kinds = [0, 0]
+        for w in product((0, 1), repeat=n):
+            orbit = {t[i:]+t[:i] for t in (w, w[::-1]) for i in range(n)}
+            if len(orbit) == 2*n:
+                kinds[sum(w) % 2] += 1
+        assert [b//(2*n) for b in kinds] == c["classes_by_parity"]
+        assert c["views"] == sum(kinds)*2**n//n
+        assert c["covered"] == c["views"]*2*(n+1-n.bit_length())
+        assert c["paired_inputs"] == 2*c["covered"]
+
+    row = d["bounds"]
+    n, k = row["n"], row["k"]
+    assert n == 10000 and 2**k*(n+1) <= 2**(n+1) < 2**(k+1)*(n+1)
+    assert (3*n-1)*10**24 < 2**(n//2)
+    for r, key, extra in [(1, "one_lower", f(n-k, 2*n)), (2, "two_lower", f(n-k+1, n))]:
+        exact = f(3, 4)+f(1, 2**(r+2))-extra
+        assert f(1, 10**24) <= exact-f(row[key]) <= f(1, 10**15)
+    with localcontext() as ctx:
+        ctx.prec = 50
+        def h(x):
+            return (-x*x.ln()-(1-x)*(1-x).ln())/D(2).ln()
+        a, half = D("0.01"), D("0.5")
+        info = 2*h(half+a)-h(2*a)-(1-2*a)*h(half/(1-2*a))-2*a
+        assert 0 <= info-D(row["info_floor"]) < D("1e-15")
+        assert 0 <= n*(1-h(a))-D(row["aligned_information"]) < D("1e-15")
+        assert row["needed_for_99"] == 9193
+        central = half
+        for i in range(1, n+1):
+            central *= D(2*i-1)/(2*i)
+        for value, key in [(half+central, "slot_direct_upper"),
+                           (half+(8*D(2).ln()/n).sqrt(), "window16_upper"),
+                           (1-(D(2).sqrt()-1)/2, "threshold")]:
+            assert 0 <= D(row[key])-value < D("1e-15")
+    print("Research note 52 | biased reports, returning signs, cyclic classes and memory bounds checked")
 
 
 def local_pasts():
@@ -4728,6 +4829,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    returning_carriers()
     local_pasts()
     common_assembly()
     reuse_records()

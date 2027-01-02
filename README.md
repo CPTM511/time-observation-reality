@@ -106,19 +106,21 @@ A [reversible model of repeated writing](research/49-reusing-records.md) shows h
 
 [Three strands that grow together](research/50-common-assembly.md) can look identical for 101 frames in two reversible worlds. In one, 99.90% of changes help form a lasting common history. In the other, 0.10% do. A film spanning a whole pause can distinguish the models.
 
+In a [model of local contacts](research/51-local-pasts.md), at least 15,625 disjoint pairs can hold the same old report while no event first reaches both outer regions for 256 local time units. This joint event has probability above 98.51% in a tuned example with enormous storage.
+
 ## Current investigation
 
-**Can a shared past keep growing?**
+**Two records or one message read twice?**
 
-Imagine a chain of neighbors who can meet, part and meet again. No one broadcasts a message to the whole chain. A mark from one encounter can travel through later meetings. Now ask two questions. At a random time, how many neighbors remember the same events? When something new happens, how far will the news travel?
+Two objects, far apart, each identify the outcome of a fair binary event on 99% of trials. Did they acquire separate copies? Could one message have reached them in turn?
 
-[The latest study](research/51-local-pasts.md) finds a striking difference in a reversible model with a million sites. With probability above **98.51%**, at least **15,625 disjoint pairs** keep reading the same two events in order over 256 local time units, while **no event reaches both outer regions for the first time** in that interval.
+[The latest study](research/52-returning-carriers.md) proposes a test. Replace the first object with a statistically identical one, drawn independently. If the first object and the rest of the physical inputs were independent before sorting by outcome, the later accuracy must fall to **51.02% or less**. If neither reading can affect the other, two such accurate reports must already share at least **0.85827 bits** of information.
 
-![A chain of encounters preserves the same ordered pair. The chance of keeping an old report and the chance that a fresh encounter reaches both outer regions differ sharply.](figures/local-pasts.svg)
+![A test for dependence by replacing a reader and a reversible model in which the extra travel time of one carrier changes the information it can deliver.](figures/returning-carriers.svg)
 
-**Why does this happen?** A random inspection favors long-lived records. The successful example is tuned close to the point where the mean storage diverges. It holds over 10³⁶ contacts on average. Even allowing every possible retry, the rate at which distinct events can reach both ends falls toward zero as the chain grows. That limit holds across the entire stationary range of this rule.
+**Can material take a record away and come back for another?** Yes, in a model with coordinated return paths. Every encounter sends two signs away in different directions. When both paths take 10,000 steps, the signs can always give the correct answer. Give one path 10,001 steps and keep the same collision rule. The best direct reading on that path drops to **50.2821%**. Even its complete history cannot take the score above **87.5%**.
 
-**What remains open?** The pairs have separate stores but still depend on a connected history of contacts. Undo every link between them and the inherited copies cannot survive. Running the whole history backward is just as probable. The next test lets a physical carrier leave with a record, then return. Can separate bodies keep receiving new evidence and infer a common direction of time without a supply of prepared memory?
+**What is still missing?** The successful case requires correlations between the returning carriers. The model preserves that arrangement and eventually repeats its inputs. It gives equal weight to the reversed account. The next test asks whether the interactions can form their own routes and restore the correlations when the partners change.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -157,7 +159,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-With the [core packages](requirements.txt) installed, run `python3 experiments/local_pasts.py` and compare the output with the [saved results](experiments/local_pasts.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+Run `python3 experiments/returning_carriers.py` and compare the output with the [saved results](experiments/returning_carriers.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

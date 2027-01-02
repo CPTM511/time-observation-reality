@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.52 · 2027-01-02
+
+[Two records or one message read twice?](research/52-returning-carriers.md) · [Release notes](releases/v0.2.0-alpha.52.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Proved a sharp replacement test for two accurate readers of a fair bit and a minimum correlation cost for separate reports with arbitrary biases.
+- Allowed material to carry signs away and return. Computed the optimum direct reading when one arm takes one extra step. Derived a fixed-window information bound and an ambiguity that persists even in the complete history.
+- Constructed stationary, reversal-symmetric encodings close to the full-history limits. Added local changes of input, a rival with identical passive displays, finite state enumeration and separate checks.
+
 ## v0.2.0-alpha.51 · 2027-01-02
 
 [Can a shared past keep growing?](research/51-local-pasts.md) · [Release notes](releases/v0.2.0-alpha.51.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    returns = model("returning_carriers")
+    assert returns == json.loads((base / "returning_carriers.json").read_text())
+    print("Research note 52 | replacement, return cycles and delayed records reproduced")
     local = model("local_pasts")
     assert local == json.loads((base / "local_pasts.json").read_text())
     print("Research note 51 | separate pairs, retained reports and fresh arrivals reproduced")

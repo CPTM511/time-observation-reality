@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1080" viewBox="0 0 1240 1080" role="img" aria-labelledby="t d">
+<title id="t">Two records or one message read twice?</title>
+<desc id="d">Two tests. At a product cut, replacing the first of two 99 percent accurate readers reduces the later accuracy to at most 51.02 percent. With prior correlations and paired return paths, direct reading can be perfect. One extra step drops the optimal direct score to 50.2821 percent in a particular model.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1240" height="1080" rx="0" fill="white"/>
+<text x="47" y="64" text-anchor="start" font-size="43" font-weight="700" fill="#102f46">Two records or one message read twice?</text>
+<text x="49" y="110" text-anchor="start" font-size="26" font-weight="400" fill="#3f566c">Both readers answer the same question about a fair binary event.</text>
+<rect x="47" y="143" width="1146" height="310" rx="14" fill="#eef4f7"/>
+<text x="74" y="190" text-anchor="start" font-size="29" font-weight="700" fill="#102f46">1    Exchange the first reader for a statistically identical one</text>
+<text x="76" y="256" text-anchor="start" font-size="24" font-weight="400" fill="#102f46">Before the exchange</text>
+<rect x="368" y="228" width="563" height="38" rx="4" fill="#d6e3eb"/>
+<rect x="368" y="228" width="557.37" height="38" rx="4" fill="#00685c"/>
+<text x="1160" y="256" text-anchor="end" font-size="25" font-weight="700" fill="#00685c">99.00%</text>
+<text x="76" y="323" text-anchor="start" font-size="24" font-weight="400" fill="#102f46">After the exchange</text>
+<rect x="368" y="295" width="563" height="38" rx="4" fill="#d6e3eb"/>
+<rect x="368" y="295" width="287.2426" height="38" rx="4" fill="#a13e15"/>
+<text x="1160" y="323" text-anchor="end" font-size="25" font-weight="700" fill="#a13e15">At most 51.02%</text>
+<text x="75" y="391" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">The first reader was also 99% accurate. Before the exchange its complete state was</text>
+<text x="75" y="425" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">independent of everything still available to the second reader, averaged over events.</text>
+<text x="49" y="515" text-anchor="start" font-size="29" font-weight="700" fill="#102f46">2    Allow shared correlations and change one return time</text>
+<text x="49" y="562" text-anchor="start" font-size="24" font-weight="400" fill="#3f566c">A reversible collision sends a sign down each arm. Carriers leave, circulate and return.</text>
+<path d="M309 649 C309 569 108 569 108 649 C108 729 309 729 309 649" stroke="#00685c" fill="none" stroke-width="4"/>
+<text x="207" y="657" text-anchor="middle" font-size="24" font-weight="700" fill="#00685c">10,000</text>
+<polygon points="215,579 196,589 215,599" fill="#00685c"/>
+<path d="M309 649 C309 569 510 569 510 649 C510 729 309 729 309 649" stroke="#00685c" fill="none" stroke-width="4"/>
+<text x="411" y="657" text-anchor="middle" font-size="24" font-weight="700" fill="#00685c">10,000</text>
+<polygon points="403,579 422,589 403,599" fill="#00685c"/>
+<rect x="297" y="637" width="24" height="24" rx="5" fill="#102f46"/>
+<text x="591" y="640" text-anchor="start" font-size="25" font-weight="700" fill="#102f46">Equal return times</text>
+<text x="591" y="685" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">Best direct reading</text>
+<text x="1171" y="685" text-anchor="end" font-size="34" font-weight="700" fill="#00685c">100%</text>
+<path d="M309 809 C309 729 108 729 108 809 C108 889 309 889 309 809" stroke="#00685c" fill="none" stroke-width="4"/>
+<text x="207" y="817" text-anchor="middle" font-size="24" font-weight="700" fill="#00685c">10,000</text>
+<polygon points="215,739 196,749 215,759" fill="#00685c"/>
+<path d="M309 809 C309 729 510 729 510 809 C510 889 309 889 309 809" stroke="#a13e15" fill="none" stroke-width="4"/>
+<text x="411" y="817" text-anchor="middle" font-size="24" font-weight="700" fill="#a13e15">10,001</text>
+<polygon points="403,739 422,749 403,759" fill="#a13e15"/>
+<rect x="297" y="797" width="24" height="24" rx="5" fill="#102f46"/>
+<text x="591" y="800" text-anchor="start" font-size="25" font-weight="700" fill="#102f46">One extra step on the right</text>
+<text x="591" y="845" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">Best direct reading</text>
+<text x="1171" y="845" text-anchor="end" font-size="34" font-weight="700" fill="#a13e15">50.2821%</text>
+<line x1="49" y1="902" x2="1190" y2="902" stroke="#d6e3eb" stroke-width="2"/>
+<text x="51" y="953" text-anchor="start" font-size="27" font-weight="700" fill="#102f46">Even the complete history of the delayed arm cannot identify every event.</text>
+<text x="51" y="998" text-anchor="start" font-size="25" font-weight="700" fill="#00685c">The ceiling is 87.5% for one event and 81.25% for two events in order.</text>
+<text x="51" y="1042" text-anchor="start" font-size="21" font-weight="400" fill="#3f566c">The second test fixes the collision rule and 20,000 independent inputs before repetition.</text>
+</g>
+</svg>

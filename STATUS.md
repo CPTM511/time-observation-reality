@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 52](research/52-returning-carriers.md) lets carriers part without undoing the collision. It tests whether several accurate readings require a chain of influence, how much correlation truly separate reports need, and whether those correlations survive a change of return partners.
+
+**What does accuracy imply?** In a reversible network with a product law on every relevant cut, all readings of one fair bit with individual accuracy above 79.2894% must lie on a directed path. For two readings at 99%, replacing the first object with an independent draw from its marginal reduces the later success to at most 51.02%. Two causally separate 99% reports require at least 0.85827 bits of mutual information between their answers. Both calculations allow biased readers.
+
+**What can separation achieve?** One local involution can send a relative sign away on distinct paths, overwrite both carriers when they return and respond to a changed input. The aligned case preserves earlier discrepancies. Perfect reading on paths of length n requires n bits of correlation in this construction. Replacing the tested event with a different variable preserves all passive display histories in a matched control.
+
+**What breaks the agreement?** At lengths 10,000 and 10,001 the best direct reading on the second arm is 50.2821% for the specified 20,000 independent signs before repetition. Complete access to that arm gives at most 87.5% for one event and 81.25% for two in order. Carefully coordinated stationary ensembles come close to both. At delivery, the same limits apply to newly controlled inputs when only the earlier transcript and the new outputs are available.
+
+**Next test.** Derive the choice and repair of return routes from the same interactions that produce the carriers. A stationary ensemble can have no preferred initial date while containing extensive prior coordination. Neither the origin of this coordination nor a common cosmic arrow follows from the example.
+
+## Can a shared past keep growing?
+
 [Research note 51](research/51-local-pasts.md) removes coordinated motion. Each encounter binds two neighbors, registers their relative orientation and can pass on a pair of earlier marks. A contact can be undone once both participants expose it. The model uses local orders and stationary sampling.
 
 **Can distinct groups agree about an actual past?** At the quarter activity the two endpoints have one third of an event in common on average, regardless of chain length. At a million sites the chance of even one is below 2.679 × 10⁻¹¹. Move within a relative gap of about 10⁻³⁶ of the first pole and supply addressable memory. With probability above 99.997%, at least 15,625 disjoint pairs keep reading the same ordered pair of events for 256 local time units. The mean number of contacts exceeds 10³⁶.
@@ -507,6 +519,7 @@ Three separate tests limit the claim.
 | Spontaneous order aligns local histories and makes their contents public | Ordered motion can orient records in a stationary model when contact rules share a bias. Opposite conventions cancel the effect. The direction can correlate across regions with no shared messages. | Derive the bias and distant common contents from the same repair and transmission law, and count true events at ordinary times. |
 | Binding, the release of old information and a common recording direction | Three separate strands can form and record a shared fact at the same encounter. Even long films can miss the difference between a retained history and a temporary replacement. | Derive persistent motion and communication between the tips from local interactions. Count unsuccessful passages, returning debris and clocks in the same law. |
 | Local encounters and the order of the contacts that survive | Disjoint pairs can hold the same ordered report through continuing changes. At fixed local rates the total supply of distinct events reaching both ends vanishes with distance under this undo rule. | Permit physical separation with returning carriers. Derive the supply of memory and compare the histories on both sides of each report. |
+| Reversible scattering and returning carriers | Local replacement tests dependence. Matched paths preserve distinct records, but an extra slot can force direct accuracy toward chance even under optimal stationary preparation. | Form the routes, vary the returning partners and restore lost coordination with no uncounted store. Test both temporal orientations. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.
