@@ -104,21 +104,21 @@ In [the equilibrium study](research/48-between-the-records.md), the space betwee
 
 A [reversible model of repeated writing](research/49-reusing-records.md) shows how all the changes in a history can be visible even when its direction remains hidden. The same device preserves an initial mistake through every update.
 
+[Three strands that grow together](research/50-common-assembly.md) can look identical for 101 frames in two reversible worlds. In one, 99.90% of changes help form a lasting common history. In the other, 0.10% do. A film spanning a whole pause can distinguish the models.
+
 ## Current investigation
 
-**Did the same events build all three records?**
+**Can a shared past keep growing?**
 
-Imagine watching three strands of matter grow. Each new bond carries a mark that all three can read. Sometimes the strands pause, pull apart and try again. Can someone watching the marks tell which changes will be part of a complete shared history?
+Imagine a chain of neighbors who can meet, part and meet again. No one broadcasts a message to the whole chain. A mark from one encounter can travel through later meetings. Now ask two questions. At a random time, how many neighbors remember the same events? When something new happens, how far will the news travel?
 
-[The latest study](research/50-common-assembly.md) compares two reversible worlds. In both, a contact forms three separate units and writes the same fact into each. **Every film of up to 101 consecutive frames has the same probability in both worlds**, even if it shows every mark. Yet the histories behind the films differ sharply.
+[The latest study](research/51-local-pasts.md) finds a striking difference in a reversible model with a million sites. With probability above **98.51%**, at least **15,625 disjoint pairs** keep reading the same two events in order over 256 local time units, while **no event reaches both outer regions for the first time** in that interval.
 
-![Two possible continuations after a pause. The chance that a change survives as part of a new assembly depends on the hidden motion.](figures/common-assembly.svg)
+![A chain of encounters preserves the same ordered pair. The chance of keeping an old report and the chance that a fresh encounter reaches both outer regions differ sharply.](figures/local-pasts.svg)
 
-**What counts as a success?** Read each change toward the longer strand. Check that this round began with the strands absent and that the new row remains until the strands reach full length. In one world **99.90%** of changes pass. In the other **0.10%** pass. Both write individual marks accurately.
+**Why does this happen?** A random inspection favors long-lived records. The successful example is tuned close to the point where the mean storage diverges. It holds over 10³⁶ contacts on average. Even allowing every possible retry, the rate at which distinct events can reach both ends falls toward zero as the chain grows. That limit holds across the entire stationary range of this rule.
 
-**How can we tell the worlds apart?** Film a complete pause and the changes on both sides of it. Here that spans 102 frames. With an accurate clock, one observer can get the same evidence by remembering a single bit from the first length and comparing it with the last. The motion usually continues in one world. In the other it reverses half the time. Longer pauses can hide the difference for any chosen finite observation time.
-
-**What does this tell us about time?** Reversible motion can give separate records a reliable common direction during assembly. The model supplies coordinated movement, storage for the displaced information and a special distribution of growth attempts. The complete history is equally probable in reverse. The next test removes the common movement and asks whether local encounters alone can keep distant records in step.
+**What remains open?** The pairs have separate stores but still depend on a connected history of contacts. Undo every link between them and the inherited copies cannot survive. Running the whole history backward is just as probable. The next test lets a physical carrier leave with a record, then return. Can separate bodies keep receiving new evidence and infer a common direction of time without a supply of prepared memory?
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -157,7 +157,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/common_assembly.py` and compare the output with the [saved results](experiments/common_assembly.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+With the [core packages](requirements.txt) installed, run `python3 experiments/local_pasts.py` and compare the output with the [saved results](experiments/local_pasts.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

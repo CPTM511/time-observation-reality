@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.51 · 2027-01-02
+
+[Can a shared past keep growing?](research/51-local-pasts.md) · [Release notes](releases/v0.2.0-alpha.51.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+- Replaced simultaneous growth with reversible local contacts. Computed the exact chance of common ancestry at quarter activity and proved a persistence bound for locally identified pairs near the first pole.
+- Bounded the total rate of first arrivals at both ends uniformly over stationary activities. In one tuned world, old records persist while no event first reaches both outer regions during the test interval with probability above 98.51%.
+- Separated disjoint storage from physical detachment, tested the recording intervention and a carrier alternative, and retained the time-reversal ambiguity. Added an illustrated derivation, finite enumerations, interval bounds and independent checks.
+
 ## v0.2.0-alpha.50 · 2027-01-02
 
 [Did the same events build all three records?](research/50-common-assembly.md) · [Release notes](releases/v0.2.0-alpha.50.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

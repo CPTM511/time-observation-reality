@@ -4946,6 +4946,104 @@ P. Taranto, F. A. Pollock, S. Milz, M. Tomamichel and K. Modi · 2018, v3 2019
 
 **Limits** · The passive probe bound here follows from a classical input ensemble with quantum outputs. It does not cover general interventions on a quantum environment.
 
+## U412
+
+**[Integrability of graph combinatorics via random walks and heaps of dimers](https://arxiv.org/abs/math/0506542)**
+
+P. Di Francesco and E. Guitter · 2005
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section 3 and Appendix A. Inversion for hard dimers on a segment and heaps.
+
+**Supports** · Explains the relation of heaps to the alternating sum over sets of disjoint dimers.
+
+**Limits** · The asynchronous addition and removal rates, memory law and arrival test require separate derivations.
+
+## U413
+
+**[Uniform and Bernoulli measures on the boundary of trace monoids](https://arxiv.org/abs/1407.5879)**
+
+S. Abbes and J. Mairesse · 2014, v3 2015
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Section 2, especially the Möbius polynomial in equation 15 and its smallest positive root.
+
+**Supports** · Provides the probabilistic setting for weighting partially commuting words and identifying the critical parameter.
+
+**Limits** · An infinite trace measure and a normalizable distribution on finite heaps answer different questions.
+
+## U414
+
+**[Uniform generation of infinite concurrent runs: the case of trace monoids](https://arxiv.org/abs/1712.02120)**
+
+S. Abbes and V. Jugé · 2017
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · PDF pages 7–9 on pyramidal elements and successive occurrences of a given letter.
+
+**Supports** · The split at a chosen occurrence is an established technique for counting partially ordered histories.
+
+**Limits** · The generation algorithm does not by itself give a persistence or arrival rate for retracting contacts.
+
+## U415
+
+**[Synchronization of Bernoulli sequences on shared letters](https://arxiv.org/abs/1506.06537)**
+
+S. Abbes · 2015, v2 2016
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Introduction and distributed reconstruction of traces from local sequences.
+
+**Supports** · Gives a prior framework for combining histories of components through shared events.
+
+**Limits** · The deletion dynamics, equilibrium sampling and rate of first completion here are additional assumptions and questions.
+
+## U416
+
+**[Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.org/pubs/time-clocks.pdf)**
+
+L. Lamport · 1978
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Communications of the ACM 21, 558–565. The partial ordering of events.
+
+**Supports** · Shows how local order and communication can define precedence without a shared clock reading.
+
+**Limits** · A partial order on a distributed computation does not supply a cosmological arrow or derive the participants.
+
+## U417
+
+**[On the resemblance and containment of documents](https://doi.org/10.1109/SEQUEN.1997.666900)**
+
+A. Z. Broder · 1997
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H18](../claims/H18.md)
+
+**Location** · Theorem 1 on common random permutations and minima of sets.
+
+**Supports** · Explains the use of the minimum under one random ranking to sample an element of an overlapping collection.
+
+**Limits** · A realization in local material requires a consistent priority convention, storage, tie handling and physical transfer.
+
+## U418
+
+**[Unitarity plus causality implies localizability](https://arxiv.org/abs/0711.3975)**
+
+P. Arrighi, V. Nesme and R. Werner · 2007, v3 2009
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and main locality result for unitary dynamics on graphs.
+
+**Supports** · Provides context on causal dependence and local implementation for a graph of quantum systems.
+
+**Limits** · Note 51 assumes a local circuit and cancellation. Its conditional discrimination bound is derived for that circuit without invoking a global discrete step.
+
 ## U42
 
 **[On the Fractional Parts of Polynomials Modulo p](https://arxiv.org/pdf/2607.21259)**

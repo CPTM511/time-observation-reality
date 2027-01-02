@@ -4,7 +4,7 @@
 
 ## 1. Check the saved results offline
 
-Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–50 clone with `--branch v0.2.0-alpha.50`. The offline translation baseline remains at `v0.1.2`.
+Use Python 3.11 or later in the repository root. Leave assertions enabled. For research notes 1–51 clone with `--branch v0.2.0-alpha.51`. The offline translation baseline remains at `v0.1.2`.
 
 ```sh
 python3 tools/verify.py
@@ -30,6 +30,7 @@ python3.12 -m venv .venv
 
 | Scope | Recomputed | Limits |
 |---|---|---|
+| [Research note 51](research/51-local-pasts.md) | Run `python experiments/local_pasts.py` with the core packages and compare the [results](experiments/local_pasts.json). Rebuild with `python tools/local_pasts_figure.py`. The verifier checks five series against enumeration, counts small walks independently and recomputes the interval bounds with decimals. | The large results are analytic bounds for a stationary path. No large system was simulated. The turnover bound counts distinct first arrivals. |
 | [Research note 50](research/50-common-assembly.md) | Run `python experiments/common_assembly.py` and compare the [saved results](experiments/common_assembly.json). Rebuild with `python tools/common_assembly_figure.py`. Independent checks use rational elimination on 64 passage laws, counts of visible movies and a separate optimization of the traffic bound. | Enumerations use small alphabets. Large examples use hitting equations. The model supplies coordinated movement and no physical time unit. |
 | [Research note 49](research/49-reusing-records.md) | Run `python experiments/reuse_records.py` and compare the [saved results](experiments/reuse_records.json). Regenerate with `python tools/reuse_records_figure.py`. Independent checks include coalition views, reflection counts, binomial tails, a 70-digit fault recurrence, rational rotations and the bound on a two-basis probe. | The visible success test fixes every bit. The capacity calculation grants a scheduled controller and known answers. All trials are synthetic. |
 | [Research note 48](research/48-between-the-records.md) | Run `python experiments/between_records.py` and compare with the [saved results](experiments/between_records.json). Regenerate with `python tools/between_records_figure.py`. Checks include graph reduction, a five-class count of strings and separate enumeration of gap connectivity. | Stationary probabilities differ from rates of new records. The cut experiment changes the ensemble. Exact screening is an assumption to test. |

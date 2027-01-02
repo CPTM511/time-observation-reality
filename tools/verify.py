@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import local_pasts_figure
 import common_assembly_figure
 import reuse_records_figure
 import between_records_figure
@@ -108,6 +109,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert local_pasts_figure.render() == local_pasts_figure.OUT.read_text(), "Run python3 tools/local_pasts_figure.py"
     assert common_assembly_figure.render() == common_assembly_figure.OUT.read_text(), "Run python3 tools/common_assembly_figure.py"
     assert reuse_records_figure.render() == reuse_records_figure.OUT.read_text(), "Run python3 tools/reuse_records_figure.py"
     assert between_records_figure.render() == between_records_figure.OUT.read_text(), "Run python3 tools/between_records_figure.py"
@@ -1543,6 +1545,144 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def local_pasts():
+    """Independent series coefficients, small walks and real arithmetic for note 51."""
+    from decimal import Decimal as D, localcontext
+    from math import comb, fsum
+    d = read(EXP/"local_pasts.json")
+    width = 8
+
+    def add(*terms):
+        return [sum(col) for col in zip(*terms)]
+
+    def mul(a, b):
+        return [sum(x*y for x, y in zip(a, b[i::-1])) for i in range(width)]
+
+    def sub(a, b):
+        return [x-y for x, y in zip(a, b)]
+
+    def derivative(a):  # z d/dz
+        return [i*v for i, v in enumerate(a)]
+
+    def inv(a):
+        assert a[0] == 1
+        r = [1]
+        for i in range(1, width):
+            r.append(-sum(x*y for x, y in zip(a[1:], reversed(r))))
+        return r
+
+    def q(n):
+        return [(-1)**i * comb(n-i, i) if i <= n//2 else 0 for i in range(width)]
+
+    def z(n):
+        return inv(q(n))
+
+    def mean(n):
+        return mul(derivative(z(n)), q(n))
+
+    def a(r):
+        return mul(q(r-1), z(r)) if r else [0]*width
+
+    for n in range(2, 7):
+        absent = add(*(mul(sub(a(r), a(r-1)), a(n-r)) for r in range(1, n)))
+        shared = sub(z(n), mul(z(n-2), absent))
+        volume = mul(z(n), sub(add(mean(n), mean(n-2)), add(mean(n-1), mean(n-1))))
+        maxima = [0]+[(n-1)*v for v in z(n)[:-1]]
+        j = n//2
+        without = mul(z(j), z(n-j))
+        ratio = mul(without, mul(q(j-1), q(n-j-1)))
+        one = [0]+mul(without, ratio)[:-1]
+        outside = add(derivative(without), mul(mul(z(n), inv(without)), derivative(one)))
+        columns = [z(n), shared, volume, maxima, outside]
+        assert d["heaps"][str(n)] == list(map(list, zip(*columns)))
+    for m, (count, moves) in enumerate(d["cones"], 1):
+        assert 2*count == comb(2*m, m) and moves-count == 4**m//2
+
+    # For cap 4 enumerate legal histories as ordered words, without merging
+    # commuting orders. A deletion can take any currently exposed letter.
+    for cap, size, lo, hi in d["five_sites_edge_one_quarter"]:
+        lower, upper = map(Fraction, (lo, hi))
+        assert 0 < lower < upper < 1
+        if cap > 4:
+            assert lower > last_lo and upper < last_hi
+        else:
+            assert size == 8
+        last_lo, last_hi = lower, upper
+    live = {(0,): Fraction(1)}
+    hit = cut = Fraction(0)
+    for _ in range(120):
+        nxt = {}
+        for word, mass in live.items():
+            up = [word+(i,) for i in range(max(word)+2)]
+            down = [word[:i]+word[i+1:] for i, v in enumerate(word)
+                    if all(abs(w-v) > 1 for w in word[i+1:])]
+            unit = mass/(len(up)+4*len(down))
+            for k in up+4*down:
+                if 3 in k:
+                    hit += unit
+                elif len(k) == 4:
+                    cut += unit
+                elif k:
+                    nxt[k] = nxt.get(k, 0)+unit
+        live = nxt
+    rest = sum(live.values())
+    assert rest < Fraction(1, 10**15)
+    lo, hi = map(Fraction, d["five_sites_edge_one_quarter"][0][2:])
+    assert hit <= lo <= hit+rest and hit+cut <= hi <= hit+cut+rest
+
+    s = d["inspection"]
+    assert d["intervention"] == dict(selected=24*32, responses=[768, 0], detached_successes=[4]*4)
+    last = d["fresh"][-1]
+    assert (last["sites"], last["end_width"]) == (s["sites"], s["block"])
+    rate = Fraction(last["rate_upper"])
+    arrivals = Fraction(d["same_interval"]["arrivals_upper"])
+    combined = Fraction(d["same_interval"]["persistence_without_first_arrival_lower"])
+    assert arrivals == rate*s["duration"] and combined+arrivals == Fraction(s["joint_success_lower"])
+    assert combined > Fraction(9851, 10000)
+    n = s["sites"]
+    harmonic = fsum(1/i for i in range(1, n+1))
+    p = 2*(harmonic-1)/((n-1)*(n+2))
+    assert abs(float(s["quarter_common_upper"])-p) < 1.1e-24
+    assert int(1/(3*p)) == s["quarter_conditional_mean_floor"]
+    assert (n, s["block"], s["blocks"], s["rank"], s["duration"]) == (10**6, 64, 15625, 1024, 256)
+    den, k = 10**18*(n+1)**3, 15*10**12*(n+1)**3
+    assert Fraction(s["tuned_gap"]) == Fraction(1, den) and s["cutoff"] == k
+    assert s["priority_bins"] == 2**192 and s["mean_volume_lower"] == den-1
+    assert Fraction(s["uncovered_upper"]) == Fraction(15625*65, 2**64)
+    assert Fraction(s["small_upper"]) == Fraction(k, den)
+    with localcontext() as c:
+        c.prec = 70
+        pi = D("3.141592653589793238462643383279502884197169399375105820974944592")
+        base = (n+1)**3/(2*pi*pi)
+        suffix = ((n-1)*2048*(2*base+1)+n//2)/k
+        tie = (den-1+base)/2**192
+        churn = (n-1)*D(384).exp()/2**1024
+        assert s["churn_below_1e_minus_130"] and churn < D("1e-130")
+        assert 0 < D(s["suffix_upper"])-suffix < D("1e-24")
+        assert 0 < D(s["tie_upper"])-tie < D("1e-30")
+        prob = 1-D(k)/den-suffix-tie-D(15625*65)/2**64-churn
+        assert 0 < prob-D(s["joint_success_lower"]) < D("1e-15")
+        for row in d["fresh"]:
+            n, w = row["sites"], row["end_width"]
+            r = (n-1)//2-w
+            m = int(r*r/(4*D(n).ln()))
+            assert (r, m) == (row["r"], row["cutoff"])
+            x, u = pi/(n+1), D(r)/m
+            term = cosine = D(1)
+            for i in range(1, 16):
+                term *= -x*x/((2*i-1)*2*i)
+                cosine += term
+            first = (-2*m*cosine.ln()).exp()/m
+            exponent = -m*(2*cosine.ln()+(1-u*u).ln())+r*((1-u).ln()-(1+u).ln())
+            second = exponent.exp()*(1-u)/(2*u)
+            total = first+second
+            rate = (n-1)*total/(4*cosine*cosine)
+            for key, value, places in [("volume", first, 25), ("extent", second, 25),
+                                       ("probability", total, 23), ("rate", rate, 20)]:
+                assert 0 < D(row[key+"_upper"])-value < D(10)**(-places)
+    print("Research note 51 | heap, suffix, walk and probability bounds checked")
 
 
 def common_assembly():
@@ -4588,6 +4728,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    local_pasts()
     common_assembly()
     reuse_records()
     between_records()

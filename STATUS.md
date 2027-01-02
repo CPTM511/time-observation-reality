@@ -6,6 +6,18 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 51](research/51-local-pasts.md) removes coordinated motion. Each encounter binds two neighbors, registers their relative orientation and can pass on a pair of earlier marks. A contact can be undone once both participants expose it. The model uses local orders and stationary sampling.
+
+**Can distinct groups agree about an actual past?** At the quarter activity the two endpoints have one third of an event in common on average, regardless of chain length. At a million sites the chance of even one is below 2.679 × 10⁻¹¹. Move within a relative gap of about 10⁻³⁶ of the first pole and supply addressable memory. With probability above 99.997%, at least 15,625 disjoint pairs keep reading the same ordered pair of events for 256 local time units. The mean number of contacts exceeds 10³⁶.
+
+**Can that history grow?** For every stationary activity, the rate of distinct events reaching both outer groups of fixed width is at most of order log(n)/n in local units, across all birth sites combined. At a million sites this is below 0.00005780 per unit for groups of 64. The joint probability of the old report persisting and no event first completing the two-region test in the same interval exceeds 98.51% in the tuned example.
+
+**How independent are the pairs?** Each pair can read its own material. The partners remain linked to the common cause by surviving contacts. Undoing every link precludes detached copies. Changing the input distinguishes genuine relative coding from a control with the same display law. A separate reversible carrier can leave detached copies with prepared stores. The stationary state alone assigns equal odds to the two directions of approach.
+
+**Next test.** Derive the carriers and their returns under a bounded supply of local states. Require physically separated records, new common events at a sustained rate and evidence favoring one temporal side. Test against identical motion without the transfer. A fixed graph, calibrated access and reversible storage remain viable rival explanations of the present results.
+
+## Did the same events build all three records?
+
 [Research note 50](research/50-common-assembly.md) tests whether reversible contacts can make separate pieces of matter, give them the same new records and let them identify the direction in which their common history formed.
 
 **What was possible?** One contact binds three units and writes the relative orientation of two incoming parts. The three strands need no common absolute orientation. All 256 incoming alternatives can be recovered if the outgoing debris has 16 states. With four debris states the maximum chance of three correct records is 25%. Switching the recording to a different variable preserves all passive material observations in the stated comparison and removes the response to the specified intervention.
@@ -494,6 +506,7 @@ Three separate tests limit the claim.
 | A common spatial response for binding, cooling and communication | Conditionally selects three integer dimensions. Fails to maintain a uniform flow of new information to arbitrary distances under passive thermal current noise and a fixed input budget. | Derive the necessary modes, resource supply and response exponents from a single microscopic rule and test them against a model with separate mechanisms. |
 | Spontaneous order aligns local histories and makes their contents public | Ordered motion can orient records in a stationary model when contact rules share a bias. Opposite conventions cancel the effect. The direction can correlate across regions with no shared messages. | Derive the bias and distant common contents from the same repair and transmission law, and count true events at ordinary times. |
 | Binding, the release of old information and a common recording direction | Three separate strands can form and record a shared fact at the same encounter. Even long films can miss the difference between a retained history and a temporary replacement. | Derive persistent motion and communication between the tips from local interactions. Count unsuccessful passages, returning debris and clocks in the same law. |
+| Local encounters and the order of the contacts that survive | Disjoint pairs can hold the same ordered report through continuing changes. At fixed local rates the total supply of distinct events reaching both ends vanishes with distance under this undo rule. | Permit physical separation with returning carriers. Derive the supply of memory and compare the histories on both sides of each report. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

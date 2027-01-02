@@ -672,6 +672,18 @@ A pause lasts 100 frames. To catch the difference, observe both the incoming and
 
 [Read the derivation](50-common-assembly.md) · [Inspect the calculations](../experiments/common_assembly.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Can a shared past keep growing?
+
+A contact between neighbors can leave a mark that travels with the next contact. Give each event a random priority. When two neighbors meet, each keeps the best candidate either has seen, including the mark of a predecessor. This lets the ends of a chain agree about two events even if their last encounters occurred in an unknown order.
+
+![An ordered pair spreads through local encounters. A random inspection and an inspection starting at a new birth give very different answers.](../figures/local-pasts.svg)
+
+A random inspection favors what has survived. In a deliberately tuned million-site model there is a probability above 98.51% that at least 15,625 disjoint pairs keep reading the same ordered pair over 256 local time units while no event makes its first arrival at both outer regions during that interval.
+
+The storage required by this example is enormous. Reversing the whole history leaves its probability unchanged. Once every connecting contact has actually been undone, the separated pieces cannot still hold inherited copies under this rule.
+
+[Read the proof](51-local-pasts.md) · [Inspect the bounds](../experiments/local_pasts.json) · [Propose a counterexample](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.

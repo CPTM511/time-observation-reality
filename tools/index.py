@@ -228,6 +228,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H07", "H08", "H16", "H17", "H18"):
             page.append("[Research note 50 · Did the same events build all three records?]"
                         "(../../research/50-common-assembly.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H07", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 51 · Can a shared past keep growing?]"
+                        "(../../research/51-local-pasts.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

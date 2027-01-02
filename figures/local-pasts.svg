@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1080" viewBox="0 0 1240 1080" role="img" aria-labelledby="t d">
+<title id="t">Keeping an old record and sharing a new event</title>
+<desc id="d">Local contacts can produce many copies of one ordered pair. At one million sites a highly tuned world keeps that pair with probability above 99.997 percent. Even here, the chance a new encounter reaches both ends is below 2.32 in ten billion.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1240" height="1080" rx="0" fill="#ffffff"/>
+<text x="48" y="64" text-anchor="start" font-size="38" font-weight="700" fill="#102f46">A shared past can last while new events rarely get through</text>
+<text x="49" y="111" text-anchor="start" font-size="25" font-weight="400" fill="#3f566c">Each contact joins two neighbors. A contact can come undone once both sides expose it.</text>
+<rect x="48" y="148" width="1144" height="391" rx="12" fill="#eef4f7"/>
+<text x="77" y="194" text-anchor="start" font-size="28" font-weight="700" fill="#102f46">How two pairs inherit the same order</text>
+<line x1="108" y1="249" x2="108" y2="480" stroke="#b5c9d6" stroke-width="3"/>
+<text x="108" y="239" text-anchor="middle" font-size="19" font-weight="700" fill="#3f566c">1</text>
+<line x1="221" y1="249" x2="221" y2="480" stroke="#b5c9d6" stroke-width="3"/>
+<text x="221" y="239" text-anchor="middle" font-size="19" font-weight="700" fill="#3f566c">2</text>
+<line x1="334" y1="249" x2="334" y2="480" stroke="#b5c9d6" stroke-width="3"/>
+<text x="334" y="239" text-anchor="middle" font-size="19" font-weight="700" fill="#3f566c">3</text>
+<line x1="447" y1="249" x2="447" y2="480" stroke="#b5c9d6" stroke-width="3"/>
+<text x="447" y="239" text-anchor="middle" font-size="19" font-weight="700" fill="#3f566c">4</text>
+<line x1="560" y1="249" x2="560" y2="480" stroke="#b5c9d6" stroke-width="3"/>
+<text x="560" y="239" text-anchor="middle" font-size="19" font-weight="700" fill="#3f566c">5</text>
+<rect x="208" y="253" width="139" height="40" rx="9" fill="#102f46"/>
+<text x="277" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">A</text>
+<rect x="321" y="311" width="139" height="40" rx="9" fill="#a13e15"/>
+<text x="390" y="338" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">B</text>
+<rect x="208" y="369" width="139" height="40" rx="9" fill="#00685c"/>
+<text x="277" y="396" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">A → B</text>
+<rect x="95" y="432" width="139" height="40" rx="9" fill="#00685c"/>
+<text x="164" y="459" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">A → B</text>
+<rect x="434" y="432" width="139" height="40" rx="9" fill="#00685c"/>
+<text x="503" y="459" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">A → B</text>
+<text x="334" y="510" text-anchor="middle" font-size="19" font-weight="400" fill="#3f566c">A possible sequence of surviving contacts</text>
+<text x="669" y="260" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">Site 3 takes A into contact B.</text>
+<text x="669" y="299" text-anchor="start" font-size="22" font-weight="400" fill="#3f566c">B receives the smallest priority.</text>
+<text x="669" y="336" text-anchor="start" font-size="22" font-weight="400" fill="#3f566c">Its record includes its predecessor A.</text>
+<text x="669" y="392" text-anchor="start" font-size="24" font-weight="700" fill="#00685c">Both ends can read A before B.</text>
+<text x="669" y="431" text-anchor="start" font-size="22" font-weight="400" fill="#3f566c">The last two contacts can occur in</text>
+<text x="669" y="463" text-anchor="start" font-size="22" font-weight="400" fill="#3f566c">either order. Neither needs a signal</text>
+<text x="669" y="495" text-anchor="start" font-size="22" font-weight="400" fill="#3f566c">from a central clock.</text>
+<text x="49" y="597" text-anchor="start" font-size="30" font-weight="700" fill="#102f46">Two ways to sample the same million-site world</text>
+<rect x="48" y="627" width="556" height="271" rx="10" fill="#e6f5f0"/>
+<rect x="623" y="627" width="569" height="271" rx="10" fill="#fcf0e8"/>
+<text x="75" y="679" text-anchor="start" font-size="26" font-weight="700" fill="#00685c">Start at a random time</text>
+<text x="75" y="745" text-anchor="start" font-size="38" font-weight="700" fill="#102f46">Over 99.997%</text>
+<text x="75" y="800" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">At least 15,625 disjoint pairs retain</text>
+<text x="75" y="834" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">the same two events in order for</text>
+<text x="75" y="868" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">256 local time units.</text>
+<text x="650" y="679" text-anchor="start" font-size="26" font-weight="700" fill="#a13e15">Start at a new contact</text>
+<text x="650" y="745" text-anchor="start" font-size="38" font-weight="700" fill="#102f46">Below 2.32 in 10 billion</text>
+<text x="650" y="800" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">Chance its influence ever reaches</text>
+<text x="650" y="834" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">both outer groups of 64 sites,</text>
+<text x="650" y="868" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">even at different times.</text>
+<line x1="49" y1="935" x2="1191" y2="935" stroke="#d6e3eb" stroke-width="2"/>
+<text x="50" y="977" text-anchor="start" font-size="25" font-weight="700" fill="#102f46">The first bound needs extreme tuning and room for over 10³⁶ contacts on average.</text>
+<text x="50" y="1023" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">The second holds for every stationary activity in this model. Neither bound selects a time arrow.</text>
+</g>
+</svg>
