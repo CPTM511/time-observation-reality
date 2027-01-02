@@ -225,6 +225,9 @@ def indexed():
         if hid in ("H01", "H02", "H04", "H05", "H07", "H08", "H16", "H17", "H18"):
             page.append("[Research note 49 · Can a reversible universe reuse yesterday’s records?]"
                         "(../../research/49-reusing-records.md)")
+        if hid in ("H01", "H02", "H04", "H05", "H07", "H08", "H16", "H17", "H18"):
+            page.append("[Research note 50 · Did the same events build all three records?]"
+                        "(../../research/50-common-assembly.md)")
         if BRIDGES[hid]:
             sections = " · ".join(
                 f"[{k} — {titles[k]}](../../{lookup[k]['chapter']})" for k in BRIDGES[hid])

@@ -1,0 +1,184 @@
+{
+  "contact": {
+    "letters": 256,
+    "controlled_changes": [
+      256,
+      0
+    ],
+    "packing": [
+      [
+        4,
+        64
+      ],
+      [
+        8,
+        128
+      ],
+      [
+        12,
+        192
+      ],
+      [
+        16,
+        256
+      ]
+    ]
+  },
+  "matched_movies": [
+    {
+      "intervals": 3,
+      "length": 2,
+      "hold": 1,
+      "variation": [
+        "0",
+        "0",
+        "13/72",
+        "13/36"
+      ],
+      "endpoint_variation": [
+        "13/72",
+        "13/36"
+      ],
+      "first_bit_variation": "13/72",
+      "common_films": 252
+    },
+    {
+      "intervals": 3,
+      "length": 2,
+      "hold": 3,
+      "variation": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "13/144",
+        "13/72"
+      ],
+      "endpoint_variation": [
+        "13/144",
+        "13/72"
+      ],
+      "first_bit_variation": "13/144",
+      "common_films": 588
+    },
+    {
+      "intervals": 2,
+      "length": 1,
+      "hold": 4,
+      "variation": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13/192"
+      ],
+      "endpoint_variation": [
+        "13/192"
+      ],
+      "first_bit_variation": "13/192",
+      "common_films": 48
+    }
+  ],
+  "even": [
+    [
+      2,
+      "1/2",
+      "1/2"
+    ],
+    [
+      4,
+      "1/4",
+      "1/8"
+    ],
+    [
+      8,
+      "1/8",
+      "1/128"
+    ],
+    [
+      16,
+      "1/16",
+      "1/32768"
+    ],
+    [
+      32,
+      "1/32",
+      "1/2147483648"
+    ]
+  ],
+  "comparison": [
+    {
+      "stations": 1001,
+      "steps_per_interval": 10000,
+      "station_frames": 100,
+      "transmit": "999999/1000000",
+      "visible_changes": "0.99019704921279335",
+      "past_only": "0.99950099800399202",
+      "last_interval_past": "0.99900199600798403",
+      "certified_per_change": "0.99900199600798403",
+      "certified_per_inspection": "0.98920882860479655",
+      "passages_per_tick": "4.9460441430239827e-8",
+      "last_half_and_certified": "0.49460441430239827"
+    },
+    {
+      "stations": 1001,
+      "steps_per_interval": 10000,
+      "station_frames": 100,
+      "transmit": "999/1000",
+      "visible_changes": "0.99019704921279335",
+      "past_only": "0.75",
+      "last_interval_past": "0.5",
+      "certified_per_change": "0.5",
+      "certified_per_inspection": "0.49509852460639667",
+      "passages_per_tick": "2.4754926230319834e-8",
+      "last_half_and_certified": "0.24754926230319834"
+    },
+    {
+      "stations": 1001,
+      "steps_per_interval": 10000,
+      "station_frames": 100,
+      "transmit": "1/2",
+      "visible_changes": "0.99019704921279335",
+      "past_only": "0.5005",
+      "last_interval_past": "0.001",
+      "certified_per_change": "0.001",
+      "certified_per_inspection": "0.00099019704921279335",
+      "passages_per_tick": "4.9509852460639667e-11",
+      "last_half_and_certified": "0.00049509852460639667"
+    }
+  ],
+  "first_distinct_frames": 102,
+  "variation": "0.000049460243687493811",
+  "selected_variation": "0.499999",
+  "long_delay": 10099,
+  "long_success": "0.74730121843746906",
+  "max_independent_error": "3.3501119506059846e-10",
+  "weighting": {
+    "rows": 100,
+    "branching": 256,
+    "equal_word_ceiling": "3.8242268754338589e-237",
+    "costs": [
+      {
+        "target": "1/100",
+        "bits": "3.8149886474492461",
+        "pinned": 98
+      },
+      {
+        "target": "1/2",
+        "bits": "193.72418717215607",
+        "pinned": 99
+      },
+      {
+        "target": "99/100",
+        "bits": "385.40733543688054",
+        "pinned": 99
+      },
+      {
+        "target": "1",
+        "bits": "389.36179037336642",
+        "pinned": 100
+      }
+    ]
+  }
+}

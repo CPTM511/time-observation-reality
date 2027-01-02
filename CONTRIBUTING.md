@@ -73,6 +73,7 @@ python tools/collision_evidence_figure.py
 python tools/age_order_figure.py
 python tools/between_records_figure.py
 python tools/reuse_records_figure.py
+python tools/common_assembly_figure.py
 python tools/verify.py
 python tools/replay.py --peaks
 git diff --stat

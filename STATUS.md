@@ -6,6 +6,20 @@ The strongest result so far is a set of conditional links between **what a syste
 
 ## What the latest attempt at unification explains
 
+[Research note 50](research/50-common-assembly.md) tests whether reversible contacts can make separate pieces of matter, give them the same new records and let them identify the direction in which their common history formed.
+
+**What was possible?** One contact binds three units and writes the relative orientation of two incoming parts. The three strands need no common absolute orientation. All 256 incoming alternatives can be recovered if the outgoing debris has 16 states. With four debris states the maximum chance of three correct records is 25%. Switching the recording to a different variable preserves all passive material observations in the stated comparison and removes the response to the specified intervention.
+
+**What can readers infer?** Count a change toward a longer strand if the last boundary on the shorter side was empty and the new row survives to completion. Under ordinary detailed balance with steps of at most one row, the share among changes cannot exceed one divided by the full length. The test permits earlier failed attempts. A hidden direction that reverses with time can exceed this bound.
+
+**What fails?** Two reversible models match the distribution of every visible film of up to 101 frames. Yet 99.90% of changes pass in one and 0.10% in the other. Even origin alone has these probabilities on the final interval. The first distinguishing film spans a pause and the changes on both sides. A single bit of the earlier length suffices at this delay if a clock is available. The horizon can be made arbitrarily long by changing the models.
+
+**What paid for the high rate?** The model selects almost uninterrupted motion and equal traffic at every length. Giving equal traffic to every possible shorter word instead lowers the ceiling to about 3.82 × 10⁻²³⁷ for a 100-row example. A constant nonzero chance of turning at each stop prevents permanent retention in the unbounded version.
+
+**Next test.** Remove synchronized motion and let the sites communicate only through local, mobile material. Compare with a model that binds equally well but carries no news between sites. The direction of an episode remains distinct from a thermodynamic or experienced arrow.
+
+## Can a reversible universe reuse yesterday’s records?
+
 [Research note 49](research/49-reusing-records.md) asks whether reversible interactions can continually reuse old agreement to produce fresh records and a common direction of time. The distinction between maintaining agreement, establishing it and correcting it changes the answer.
 
 **What survives?** One carrier can update arbitrarily many prepared displays with no new blank per visit. In the classical exchange model, if the complete sides at each inspection share only the current reading, every change in a perfect common binary history can be recovered from the complete crossing log. A single sample of the traveling carrier can convey zero information. With a known bias of one in four, even the absolute 33-bit history can be guessed from changes alone with error below 0.1%.
@@ -479,6 +493,7 @@ Three separate tests limit the claim.
 | Reversible attraction with a repulsive core | A shared coefficient governs radial stiffness and global expansion. The simplest force fails an orbital test. Prepared pairs can record on both branches. Dilute histories typically lack a second pair. | Show repeated formation of separate stable records at controlled density. Predict angular motion using parameters fixed independently. |
 | A common spatial response for binding, cooling and communication | Conditionally selects three integer dimensions. Fails to maintain a uniform flow of new information to arbitrary distances under passive thermal current noise and a fixed input budget. | Derive the necessary modes, resource supply and response exponents from a single microscopic rule and test them against a model with separate mechanisms. |
 | Spontaneous order aligns local histories and makes their contents public | Ordered motion can orient records in a stationary model when contact rules share a bias. Opposite conventions cancel the effect. The direction can correlate across regions with no shared messages. | Derive the bias and distant common contents from the same repair and transmission law, and count true events at ordinary times. |
+| Binding, the release of old information and a common recording direction | Three separate strands can form and record a shared fact at the same encounter. Even long films can miss the difference between a retained history and a temporary replacement. | Derive persistent motion and communication between the tips from local interactions. Count unsuccessful passages, returning debris and clocks in the same law. |
 | Independent dynamics on specified subsystems | Reproduces all successful examples. Remains the comparison model. | A new prediction verified without fitting that neither the stipulated dynamics nor ordinary preparation effects explain. |
 
 This eliminates one precise version of H₀. The broader timeless proposal remains open. A common mathematical language is available. No common physical cause or ontology of geometry, time and subjective experience has been established.

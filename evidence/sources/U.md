@@ -4848,6 +4848,62 @@ J. Czartowski and F. C. Binder · 2026
 
 **Limits** · Note 49 allows a known word, counts capacity and imposes a test at every date. The energetic cost of maintaining unknown quantum code states is a different question.
 
+## U406
+
+**[Random walk and electric currents in networks](https://doi.org/10.1017/S0305004100033879)**
+
+C. St J. A. Nash-Williams · 1959
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Mathematical Proceedings of the Cambridge Philosophical Society 55, 181–194. Original network criterion.
+
+**Supports** · The resistance contributed by disjoint cuts is the mathematical background for the restriction on equilibrium crossings.
+
+**Limits** · The finite inequality used here is proved directly. A process with a time-odd internal direction need not obey ordinary detailed balance.
+
+## U407
+
+**[Transience, Recurrence and Critical Behavior for Long-Range Percolation](https://arxiv.org/abs/math/0110296)**
+
+N. Berger · 2001, v3 2014
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Theorem 3.2, Nash-Williams criterion for disjoint cutsets.
+
+**Supports** · Provides a statement of the role of the sum of reciprocal cut conductances in recurrence.
+
+**Limits** · No specific long-range percolation geometry is assumed in the finite assembly proof.
+
+## U408
+
+**[Milestoning estimators of dissipation in systems observed at a coarse resolution: When ignorance is truly bliss](https://arxiv.org/abs/2310.06833)**
+
+K. Blom, K. Song, E. Vouga, A. Godec and D. E. Makarov · 2023, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and PDF page 3, waiting times and reversal after coarse observation.
+
+**Supports** · Warns that apparent irreversibility can depend on how states and waiting times are recorded.
+
+**Limits** · The successful assembly counts in note 50 refer to histories between boundaries. They do not estimate dissipated heat.
+
+## U409
+
+**[Thermodynamic inference in partially accessible Markov networks: A unifying perspective from transition-based waiting time distributions](https://arxiv.org/abs/2203.12020)**
+
+J. van der Meer, B. Ertel and U. Seifert · 2022, v2
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and section on statistics of observable transitions, including equation 10.
+
+**Supports** · Shows how observations between specified transitions can probe hidden dynamics.
+
+**Limits** · The paired histories in note 50 have an exact reversal symmetry. The test asks about continuing across a pause, with no thermodynamic current inferred.
+
 ## U41
 
 **[The Minimum Information Principle for Discriminative Learning](https://people.csail.mit.edu/gamir/pubs/minmi_uai04.pdf)**
@@ -4861,6 +4917,34 @@ A. Globerson, N. Tishby · 2004
 **Supports** · Minimization of mutual information under specified constraints and class probability has been formulated in both the original and dual forms.
 
 **Limits** · This passage further specifies the allowed spacetime trajectories, intertemporal error regions, and physical interpretations, and does not treat the principle of minimal information as original.
+
+## U410
+
+**[How Hidden are Hidden Processes? A Primer on Crypticity and Entropy Convergence](https://arxiv.org/abs/1108.1510)**
+
+J. R. Mahoney, C. J. Ellison, R. G. James and J. P. Crutchfield · 2011
+
+[H01](../claims/H01.md) · [H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Definition 2 and discussion of hidden state information accessible from observations.
+
+**Supports** · Distinguishes what the hidden state contains from what an observed history can supply.
+
+**Limits** · The matched films compare two stationary models and a specified passage test. The minimum film length here is not an estimate of cryptic order.
+
+## U411
+
+**[Quantum Markov Order](https://arxiv.org/abs/1805.11341)**
+
+P. Taranto, F. A. Pollock, S. Milz, M. Tomamichel and K. Modi · 2018, v3 2019
+
+[H02](../claims/H02.md) · [H04](../claims/H04.md) · [H05](../claims/H05.md) · [H07](../claims/H07.md) · [H08](../claims/H08.md) · [H16](../claims/H16.md) · [H17](../claims/H17.md) · [H18](../claims/H18.md)
+
+**Location** · Abstract and instrument dependence of memory in quantum processes.
+
+**Supports** · Motivates specifying how the observer interacts with a process before attributing a memory length to it.
+
+**Limits** · The passive probe bound here follows from a classical input ensemble with quantum outputs. It does not cover general interventions on a quantum environment.
 
 ## U42
 

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1080" viewBox="0 0 1240 1080" role="img" aria-labelledby="t d">
+<title id="t">Can a short film establish a shared history?</title>
+<desc id="d">Both worlds give identical distributions for films up to 101 frames. A view across a pause sees continuation or reversal. The chance that a change belongs to the surviving history ranges from 99.90 percent to 0.10 percent.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1240" height="1080" rx="0" fill="white"/>
+<text x="49" y="63" text-anchor="start" font-size="43" font-weight="700" fill="#102f46">Can a short film establish a shared history?</text>
+<text x="50" y="111" text-anchor="start" font-size="25" font-weight="400" fill="#3f566c">Three strands grow together. At a pause, the next change can add a row or undo one.</text>
+<rect x="48" y="143" width="1144" height="359" rx="12" fill="#eef4f7"/>
+<text x="83" y="201" text-anchor="start" font-size="23" font-weight="700" fill="#102f46">Before</text>
+<text x="600" y="201" text-anchor="middle" font-size="24" font-weight="700" fill="#102f46">100 frames at the same length</text>
+<text x="1062" y="201" text-anchor="middle" font-size="23" font-weight="700" fill="#102f46">After</text>
+<text x="83" y="290" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">n − 1</text>
+<line x1="167" y1="282" x2="261" y2="282" stroke="#00685c" stroke-width="4"/>
+<rect x="257" y="250" width="116" height="64" rx="7" fill="white"/>
+<text x="315" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#00685c">n</text>
+<rect x="399" y="250" width="116" height="64" rx="7" fill="white"/>
+<text x="457" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#00685c">n</text>
+<rect x="541" y="250" width="116" height="64" rx="7" fill="white"/>
+<text x="599" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#00685c">···</text>
+<rect x="683" y="250" width="116" height="64" rx="7" fill="white"/>
+<text x="741" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#00685c">n</text>
+<rect x="825" y="250" width="116" height="64" rx="7" fill="white"/>
+<text x="883" y="290" text-anchor="middle" font-size="27" font-weight="700" fill="#00685c">n</text>
+<line x1="938" y1="282" x2="1006" y2="282" stroke="#00685c" stroke-width="4"/>
+<text x="1062" y="290" text-anchor="middle" font-size="26" font-weight="700" fill="#00685c">n + 1</text>
+<text x="1062" y="329" text-anchor="middle" font-size="21" font-weight="700" fill="#00685c">Grow</text>
+<text x="83" y="427" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">n − 1</text>
+<line x1="167" y1="419" x2="261" y2="419" stroke="#a13e15" stroke-width="4"/>
+<rect x="257" y="387" width="116" height="64" rx="7" fill="white"/>
+<text x="315" y="427" text-anchor="middle" font-size="27" font-weight="700" fill="#a13e15">n</text>
+<rect x="399" y="387" width="116" height="64" rx="7" fill="white"/>
+<text x="457" y="427" text-anchor="middle" font-size="27" font-weight="700" fill="#a13e15">n</text>
+<rect x="541" y="387" width="116" height="64" rx="7" fill="white"/>
+<text x="599" y="427" text-anchor="middle" font-size="27" font-weight="700" fill="#a13e15">···</text>
+<rect x="683" y="387" width="116" height="64" rx="7" fill="white"/>
+<text x="741" y="427" text-anchor="middle" font-size="27" font-weight="700" fill="#a13e15">n</text>
+<rect x="825" y="387" width="116" height="64" rx="7" fill="white"/>
+<text x="883" y="427" text-anchor="middle" font-size="27" font-weight="700" fill="#a13e15">n</text>
+<line x1="938" y1="419" x2="1006" y2="419" stroke="#a13e15" stroke-width="4"/>
+<text x="1062" y="427" text-anchor="middle" font-size="26" font-weight="700" fill="#a13e15">n − 1</text>
+<text x="1062" y="466" text-anchor="middle" font-size="21" font-weight="700" fill="#a13e15">Retract</text>
+<text x="80" y="337" text-anchor="start" font-size="21" font-weight="400" fill="#3f566c">Frames 1 to 101</text>
+<text x="80" y="473" text-anchor="start" font-size="21" font-weight="400" fill="#3f566c">The same first 101 frames</text>
+<text x="49" y="564" text-anchor="start" font-size="35" font-weight="700" fill="#102f46">How often does a change survive?</text>
+<text x="50" y="608" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">Read toward the longer strand. Count a new row only if it belongs to a passage from empty</text>
+<text x="50" y="642" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">to full and survives to the end of that passage. Earlier failed writes are allowed.</text>
+<text x="51" y="712" text-anchor="start" font-size="22" font-weight="700" fill="#102f46">Chance of continuing</text>
+<text x="368" y="712" text-anchor="start" font-size="22" font-weight="700" fill="#102f46">Share of changes that pass the test</text>
+<text x="54" y="767" text-anchor="start" font-size="25" font-weight="700" fill="#00685c">99.9999%</text>
+<rect x="368" y="741" width="667" height="33" rx="2" fill="#eef4f7"/>
+<rect x="368" y="741" width="666.3343313373254" height="33" rx="1" fill="#00685c"/>
+<text x="1188" y="767" text-anchor="end" font-size="25" font-weight="700" fill="#00685c">99.90%</text>
+<text x="54" y="827" text-anchor="start" font-size="25" font-weight="700" fill="#102f46">99.9%</text>
+<rect x="368" y="801" width="667" height="33" rx="2" fill="#eef4f7"/>
+<rect x="368" y="801" width="333.5" height="33" rx="1" fill="#102f46"/>
+<text x="1188" y="827" text-anchor="end" font-size="25" font-weight="700" fill="#102f46">50.00%</text>
+<text x="54" y="887" text-anchor="start" font-size="25" font-weight="700" fill="#a13e15">50%</text>
+<rect x="368" y="861" width="667" height="33" rx="2" fill="#eef4f7"/>
+<rect x="368" y="861" width="0.667" height="33" rx="1" fill="#a13e15"/>
+<text x="1188" y="887" text-anchor="end" font-size="25" font-weight="700" fill="#a13e15">0.10%</text>
+<line x1="49" y1="941" x2="1190" y2="941" stroke="#d6e3eb" stroke-width="2"/>
+<text x="51" y="988" text-anchor="start" font-size="24" font-weight="700" fill="#102f46">Every film of up to 101 consecutive frames has the same probability in all three models.</text>
+<text x="51" y="1033" text-anchor="start" font-size="23" font-weight="400" fill="#3f566c">The first test that can tell them apart spans a whole pause and both changes. It takes 102 frames.</text>
+</g>
+</svg>

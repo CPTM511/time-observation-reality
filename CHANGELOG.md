@@ -2,6 +2,14 @@
 
 [Current assessment](STATUS.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases) · [Release procedure](CONTRIBUTING.md)
 
+## v0.2.0-alpha.50 · 2027-01-02
+
+[Did the same events build all three records?](research/50-common-assembly.md) · [Release notes](releases/v0.2.0-alpha.50.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)
+
+* Counted the changes that survive a new assembly, allowing earlier retractions. Derived a bound for ordinary detailed balance and an exact solution with a hidden direction of motion.
+* Constructed reversible histories with the same probabilities for every visible film up to a chosen duration and sharply different probabilities of a new common origin. Identified the shortest observation that can distinguish the examples and an optimal comparison that stores one bit of the first length.
+* Checked what the interaction must expel, removed the transfer of the target event and varied the weighting of crossings. Added finite enumerations, independent checks and sources U406–U411.
+
 ## v0.2.0-alpha.49 · 2027-01-02
 
 [Can a reversible universe reuse yesterday’s records?](research/49-reusing-records.md) · [Release notes](releases/v0.2.0-alpha.49.md) · [Issue 6](https://github.com/CPTM511/time-observation-reality/issues/6)

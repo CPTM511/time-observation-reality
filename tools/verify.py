@@ -21,6 +21,7 @@ import expansion_figure
 import capture_figure
 import volume_figure
 import separation_figure
+import common_assembly_figure
 import reuse_records_figure
 import between_records_figure
 import age_order_figure
@@ -107,6 +108,7 @@ def documents():
         raise SystemExit("\n".join(f"Missing link in {p}: {s}" for p, s in missing))
     print(f"Checked {links} internal Markdown paths and source anchors.")
     assert figure.render() == figure.OUT.read_text(), "Regenerate with python3 tools/figure.py"
+    assert common_assembly_figure.render() == common_assembly_figure.OUT.read_text(), "Run python3 tools/common_assembly_figure.py"
     assert reuse_records_figure.render() == reuse_records_figure.OUT.read_text(), "Run python3 tools/reuse_records_figure.py"
     assert between_records_figure.render() == between_records_figure.OUT.read_text(), "Run python3 tools/between_records_figure.py"
     assert age_order_figure.render() == age_order_figure.OUT.read_text(), "Run python3 tools/age_order_figure.py"
@@ -1541,6 +1543,109 @@ def reversible_archive():
         assert abs(cost-optimum) < 1e-9
     print("Research note 25 | checked kinetic identity, reversible records and preparation costs.")
 
+
+
+def common_assembly():
+    """Independent finite passage, movie and phase-space checks for note 50."""
+    from decimal import Decimal as D, localcontext
+    from itertools import product
+    d = read(EXP/"common_assembly.json")
+    F = Fraction
+    assert d["contact"] == dict(letters=2**8,controlled_changes=[2**8,0],
+                                packing=[[w,16*w] for w in (4,8,12,16)])
+    for n,final,first in d["even"]:
+        assert F(final)==F(1,n) and F(first)==F(1,2)**(n-1)
+    assert [i[0] for i in d["even"]]==[2,4,8,16,32]
+
+    # Directed links of a line. Solve all return equations simultaneously
+    # using Gaussian elimination, also for unequal transmission at the stops.
+    def check(through):
+        h = len(through)+1
+        edges = [(i,i+1) for i in range(h)]+[(i+1,i) for i in range(h)]
+        rows = []
+        for i,j in edges:
+            row = [F(int(e==(i,j))) for e in edges]+[F(j==h)]
+            if j not in (0,h):
+                t = through[j-1]
+                row[edges.index((j,i))] -= 1-t
+                row[edges.index((j,2*j-i))] -= t
+            rows.append(row)
+        for j in range(len(edges)):
+            row = rows[j]
+            rows[j] = [a/row[j] for a in row]
+            for k in range(len(edges)):
+                if k!=j:
+                    rows[k] = [a-rows[k][j]*b for a,b in zip(rows[k],rows[j])]
+        f = 1/(1+sum((1-t)/t for t in through))
+        assert rows[0][-1]==f
+        for k in range(h):
+            past = 1-rows[h+k][-1]
+            future = F(1)/(1+sum((1-t)/t for t in through[k:]))
+            assert past*future==f
+        return f
+    for t in product((F(1),F(1,2),F(1,5),F(7,8)),repeat=3):
+        check(t)
+
+    for r,(h,l,s) in zip(d["matched_movies"],((3,2,1),(3,2,3),(2,1,4)),strict=True):
+        assert (r["intervals"],r["length"],r["hold"])==(h,l,s)
+        gap = F(h-1,h*(s+l-1))*abs(F(7,8)-F(1,3))
+        endpoints = [k*gap for k in range(1,l+1)]
+        assert list(map(F,r["variation"])) == [0]*(s+1)+endpoints
+        assert list(map(F,r["endpoint_variation"])) == endpoints
+        assert F(r["first_bit_variation"]) == gap
+        assert all(((n//2)^((n+2)//2))%2==1 for n in range(4))
+        # A short movie contains part of one monotone run. Count all its
+        # words by sweeping the unreflected passages in both directions.
+        line = [j for j in range(h*l) for _ in range(s if j%l==0 else 1)]
+        cycle = line+[h*l-n for n in line]
+        samples = {tuple((cycle*2)[i:i+s+1]) for i in range(len(cycle))}
+        assert sum(2**max(v) for v in samples)==r["common_films"]
+
+    def dec(x):
+        return D(x.numerator)/D(x.denominator)
+    def close(v,x):
+        assert abs(D(v)/(x if isinstance(x,D) else dec(x))-1)<D("1e-16"),(v,x)
+    with localcontext() as ctx:
+        ctx.prec=80
+        h,l,s = 1000,10000,100
+        period = l+s-1
+        for r,t in zip(d["comparison"],(F(999999,10**6),F(999,1000),F(1,2)),strict=True):
+            assert (r["stations"],r["steps_per_interval"],r["station_frames"])==(h+1,l,s)
+            assert t==F(r["transmit"])
+            f = 1/(1+(h-1)*(1-t)/t)
+            close(r["visible_changes"],F(l,period))
+            close(r["past_only"],(1+f)/2)
+            close(r["last_interval_past"],f)
+            close(r["certified_per_change"],f)
+            close(r["certified_per_inspection"],f*l/period)
+            close(r["passages_per_tick"],f/(2*h*period))
+            close(r["last_half_and_certified"],f*l/(2*period))
+        assert d["first_distinct_frames"]==s+2
+        close(d["variation"],F(h-1,h*period)*F(499999,1000000))
+        close(d["selected_variation"],F(499999,1000000))
+        assert d["long_delay"]==period
+        close(d["long_success"],(1+F((h-1)*l,h*period)*F(499999,1000000))/2)
+        assert abs((1-D(d["max_independent_error"]))**(3*h*l)-D(".99"))<D("1e-18")
+        w = d["weighting"]
+        assert (w["rows"],w["branching"])==(100,256)
+        z = (2**800-1)//255
+        close(w["equal_word_ceiling"],F(100,z))
+        # Find the clipping multiplier by bisection instead of sorting states.
+        q = [D(2**(8*j))/z for j in range(100)]
+        for row,f in zip(w["costs"],(F(1,100),F(1,2),F(99,100),F(1)),strict=True):
+            assert F(row["target"])==f
+            low = dec(f/100)
+            a,b = D(0),D(1)
+            for _ in range(140):
+                c=(a+b)/2
+                if sum(max(low,x*c) for x in q)>1:
+                    b=c
+                else:
+                    a=c
+            p=[max(low,x*a) for x in q]
+            assert sum(x==low for x in p)==row["pinned"]
+            close(row["bits"],sum(x*(x.ln()-y.ln()) for x,y in zip(p,q))/D(2).ln())
+    print("Research note 50 | crossing rates, movie lengths and counting costs checked")
 
 
 def reuse_records():
@@ -4483,6 +4588,7 @@ def main():
     disjoint_records()
     common_history()
     loop_records()
+    common_assembly()
     reuse_records()
     between_records()
     age_order()

@@ -102,23 +102,23 @@ A [separate timing study](research/47-age-and-order.md) showed how three pairs c
 
 In [the equilibrium study](research/48-between-the-records.md), the space between three groups still held the history after their bonds broke. When the intervening state makes the two sides statistically independent, it must be able to predict reliable joint reports.
 
+A [reversible model of repeated writing](research/49-reusing-records.md) shows how all the changes in a history can be visible even when its direction remains hidden. The same device preserves an initial mistake through every update.
+
 ## Current investigation
 
-**Can a universe write tomorrow’s history in the same matter that records today’s?**
+**Did the same events build all three records?**
 
-Imagine two observatories that agree on a new reading every day. Someone watching the signal between them sees a random bit, whatever day they look. Can the signal still explain the agreement?
+Imagine watching three strands of matter grow. Each new bond carries a mark that all three can read. Sometimes the strands pause, pull apart and try again. Can someone watching the marks tell which changes will be part of a complete shared history?
 
-[The latest study](research/49-reusing-records.md) builds a reversible example and proves a more general result. Suppose both sides read the same binary event at each inspection, share no further information once that reading is known and can retrace their local exchanges. The complete log of signals crossing between them must reveal **every change in the readings**. A single known reading on any date then settles the whole history.
+[The latest study](research/50-common-assembly.md) compares two reversible worlds. In both, a contact forms three separate units and writes the same fact into each. **Every film of up to 101 consecutive frames has the same probability in both worlds**, even if it shows every mark. Yet the histories behind the films differ sharply.
 
-![Each crossing on a wire looks random in isolation. Together the crossings reveal when a record changed. A second calculation shows the capacity needed to correct independent faults.](figures/reuse-records.svg)
+![Two possible continuations after a pause. The chance that a change survives as part of a new assembly depends on the hidden motion.](figures/common-assembly.svg)
 
-**Can three observers tell whether they started with the right record?** In the same device, start the three displays independently at random and let each event have four equally likely values. Even if all three compare their entire histories and see all the traffic, the best chance that all three have the right values is **one in four**. They could share the same initial mistake. A known bias in the events can break this ambiguity.
+**What counts as a success?** Read each change toward the longer strand. Check that this round began with the strands absent and that the new row remains until the strands reach full length. In one world **99.90%** of changes pass. In the other **0.10%** pass. Both write individual marks accurately.
 
-**Does that give everyone the same past?** The two rows at the top of the figure run in opposite directions. Every change is the same. Even someone who sees all the traffic can lose the distinction between forward and backward.
+**How can we tell the worlds apart?** Film a complete pause and the changes on both sides of it. Here that spans 102 frames. With an accurate clock, one observer can get the same evidence by remembering a single bit from the first length and comparing it with the last. The motion usually continues in one world. In the other it reverses half the time. Longer pauses can hide the difference for any chosen finite observation time.
 
-**What keeps the records reliable?** In the example a single moving carrier updates several displays without a fresh blank at every visit. It also preserves every initial disagreement. If each of six data bits can flip independently with probability 1% per round and the disturbance never returns, keeping all six correct for 1,000 rounds with at least 99% probability requires at least **600 initially blank bits**. This holds even for an ideal repairer given the correct answers. Letting the same disturbance return and undo each error removes that cost.
-
-**The next test** asks whether the interaction that binds matter can also create a new event, record it in separate bodies and carry the errors away. It must explain why all the bodies would identify the same direction of time without assuming the answer in the way we prepare them.
+**What does this tell us about time?** Reversible motion can give separate records a reliable common direction during assembly. The model supplies coordinated movement, storage for the displaced information and a special distribution of growth attempts. The complete history is equally probable in reverse. The next test removes the common movement and asks whether local encounters alone can keep distant records in step.
 
 [Progress by research question](STATUS.md) · [Illustrated studies](research/README.md) · [Findings by version](CHANGELOG.md) · [GitHub releases](https://github.com/CPTM511/time-observation-reality/releases)
 
@@ -157,7 +157,7 @@ cd time-observation-reality
 python3 tools/verify.py
 ```
 
-To explore one model, run `python3 experiments/reuse_records.py` and compare the output with the [saved results](experiments/reuse_records.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
+To explore one model, run `python3 experiments/common_assembly.py` and compare the output with the [saved results](experiments/common_assembly.json). The [reproduction guide](REPRODUCING.md) explains how to rerun the wider set of calculations and what each check establishes.
 
 ## Research library
 

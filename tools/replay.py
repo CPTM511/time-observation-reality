@@ -44,6 +44,9 @@ def main(tmp):
         return json.loads(out)
 
     shutil.copyfile(base/"monz_five.json", copy/"monz_five.json")
+    assembly_law = model("common_assembly")
+    assert assembly_law == json.loads((base / "common_assembly.json").read_text())
+    print("Research note 50 | trajectories, interventions and hidden reversals reproduced")
     reuse = model("reuse_records")
     assert reuse == json.loads((base / "reuse_records.json").read_text())
     print("Research note 49 | carrier histories, controller limits and two bases reproduced")

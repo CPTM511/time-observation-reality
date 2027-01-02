@@ -660,6 +660,18 @@ Maintaining six visible bits under independent 1% flips for 1,000 rounds is anot
 
 [Read the derivation](49-reusing-records.md) · [Inspect the calculations](../experiments/reuse_records.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
 
+### Did the same events build all three records?
+
+Three strands of matter form at the same contact. Each can register a difference between the two incoming parts, using only the relationship between features within its own material. A different interaction can give the same record statistics while responding to a different cause.
+
+![Two possible outcomes of a pause in growth. A film that sees both changes can distinguish the models.](../figures/common-assembly.svg)
+
+Consider a change from a shorter to a longer strand. Did this assembly begin with the strands absent? Does the new row survive to full length? Two worlds can agree on the probability of every 101-frame film even though the answers to both questions are yes for 99.90% of changes in one and 0.10% in the other.
+
+A pause lasts 100 frames. To catch the difference, observe both the incoming and outgoing change. A 102-frame film can do that. A random starting time gives an optimal chance of identifying the world only slightly above 50%. Starting just before a known interior pause raises the chance to nearly 75% under equal prior odds. One bit of the initial length suffices for the comparison at this delay. Two full length readings 10,099 ticks apart give 74.73% success even with a random starting time.
+
+[Read the derivation](50-common-assembly.md) · [Inspect the calculations](../experiments/common_assembly.json) · [Challenge the model](https://github.com/CPTM511/time-observation-reality/issues/6)
+
 ## What makes a quantum record accessible?
 
 Change what a device can measure and which parts of the output each reader can reach.
